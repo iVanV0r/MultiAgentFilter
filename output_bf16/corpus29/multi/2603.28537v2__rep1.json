@@ -1,0 +1,1724 @@
+{
+  "paper_id": "2603.28537v2",
+  "filename": "2603.28537v2.pdf",
+  "mode": "multi",
+  "problems": [],
+  "rounds": 3,
+  "best_score": 7,
+  "best_round": 1,
+  "stopping_reason": "max_rounds",
+  "final_decisions": [
+    {
+      "candidate_id": "M2",
+      "statement": "Отсутствие доступа к высококачественным данным для оценки открытых ответов из-за ограничений по конфиденциальности и интеллектуальной собственности.",
+      "status": "rejected",
+      "reason": "Это общее ограничение в области NLP, а не конкретный пробел, который эта работа решает или систематизирует.",
+      "grounded": true,
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "Access to high-quality domain-specific data is commonly one of the biggest obstacles in natural language research, especially for under-explored tasks.",
+          "verified": true
+        },
+        {
+          "page": 1,
+          "quote": "Data collection in this domain is often limited by the right to privacy of students.",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "candidate_id": "M3",
+      "statement": "Оценка полезности подвыборки данных для модели Qwen3-8B по сравнению с полным набором данных.",
+      "status": "rejected",
+      "reason": "Это описание проведенного сравнения, а не обозначенный пробел в знаниях.",
+      "grounded": true,
+      "evidence": [
+        {
+          "page": 5,
+          "quote": "We decided to compare the usefulness of the subsampled dataset to the full dataset using multiple comparison methods.",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "candidate_id": "M4",
+      "statement": "Первый метод отбора данных недостаточно эффективен для компенсации специфических смещений в наборе данных.",
+      "status": "rejected",
+      "reason": "Это констатация недостаточной эффективности *первого* метода, что является ограничением, а не обозначенным пробелом, который был решен.",
+      "grounded": true,
+      "evidence": [
+        {
+          "page": 6,
+          "quote": "This indicates that first selection method is not strong enough to balance out the specific biases this dataset elicits in our model.",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "candidate_id": "M5",
+      "statement": "Необходимость более тщательных экспериментов на различных моделях для подтверждения эффективности методов подбора данных.",
+      "status": "rejected",
+      "reason": "Это указание на необходимость будущих, более широких экспериментов, а не на пробел, который был заполнен в данной работе.",
+      "grounded": true,
+      "evidence": [
+        {
+          "page": 6,
+          "quote": "determining whether such methods truly select useful data for the purposes of training in general would require more thorough experiments on many different models",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "candidate_id": "M6",
+      "statement": "Необходимость разработки более выразительных наборов признаков для подбора подмножеств.",
+      "status": "rejected",
+      "reason": "Это предположение о том, что потребуется в будущем, а не обозначенный пробел, который был решен.",
+      "grounded": true,
+      "evidence": [
+        {
+          "page": 6,
+          "quote": "Likely, a more expressive set of features will be necessary",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "candidate_id": "M7",
+      "statement": "Недостаточное количество повторений экспериментов для обеспечения статистической значимости результатов.",
+      "status": "rejected",
+      "reason": "Это указание на недостаток в дизайне эксперимента (отсутствие повторений), а не на научный пробел, который устраняется публикацией.",
+      "grounded": true,
+      "evidence": [
+        {
+          "page": 6,
+          "quote": "Our evaluations generally work with only a single run",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "candidate_id": "N1",
+      "statement": "Необходимость проведения повторений экспериментов для обеспечения статистической значимости результатов.",
+      "status": "rejected",
+      "reason": "Это указание на недостаток в дизайне эксперимента (отсутствие повторений), а не на научный пробел, который устраняется публикацией.",
+      "grounded": true,
+      "evidence": [
+        {
+          "page": 6,
+          "quote": "Our evaluations generally work with only a single run",
+          "verified": true
+        }
+      ]
+    }
+  ],
+  "history": [
+    {
+      "round": 1,
+      "critic": {
+        "objections": [
+          {
+            "target": "M1",
+            "criticism": "Вопрос не относится к статье, так как он касается разработки методов, а статья обсуждает проблемы с доступом к данным и их подбора.",
+            "source_page": 1,
+            "support_quote": "Разработка методов генерации обучающих данных для контекстно-зависимых рубричных систем оценки коротких ответов.",
+            "verified": false
+          }
+        ],
+        "missed_problems": [
+          {
+            "statement": "Необходимость проведения повторений экспериментов для обеспечения статистической значимости результатов.",
+            "type": "experimental design",
+            "explicitness": "explicit",
+            "evidence": [
+              {
+                "page": 6,
+                "quote": "Our evaluations generally work with only a single run",
+                "verified": true
+              }
+            ]
+          }
+        ]
+      },
+      "defense": {
+        "actions": [
+          {
+            "candidate_id": "M1",
+            "action": "remove",
+            "reason": "Проблема не соответствует статье: статья фокусируется на доступе к данным и их подборе, а не на разработке методов генерации данных для рубричных систем."
+          },
+          {
+            "candidate_id": "M2",
+            "action": "keep",
+            "statement": "Отсутствие доступа к высококачественным данным для оценки открытых ответов из-за ограничений по конфиденциальности и интеллектуальной собственности.",
+            "reason": "Проблема точно отражает ограничения, описанные в статье (страница 1)."
+          },
+          {
+            "candidate_id": "M3",
+            "action": "keep",
+            "statement": "Оценка полезности подвыборки данных для модели Qwen3-8B по сравнению с полным набором данных.",
+            "reason": "Методология исследования, необходимая для достижения цели статьи."
+          },
+          {
+            "candidate_id": "M4",
+            "action": "rewrite",
+            "statement": "Первый метод отбора данных недостаточно эффективен для компенсации специфических смещений в наборе данных.",
+            "reason": "Уточнение проблемы: текущий метод не справляется с балансом смещений, что требует улучшения."
+          },
+          {
+            "candidate_id": "M5",
+            "action": "keep",
+            "statement": "Необходимость более тщательных экспериментов на различных моделях для подтверждения эффективности методов подбора данных.",
+            "reason": "Выявление пробела в знаниях относительно обобщаемости методов на другие модели."
+          },
+          {
+            "candidate_id": "M6",
+            "action": "keep",
+            "statement": "Необходимость разработки более выразительных наборов признаков для подбора подмножеств.",
+            "reason": "Указание на недостаток существующих инструментов (признаков) для задачи оптимизации подвыборки."
+          },
+          {
+            "candidate_id": "M7",
+            "action": "rewrite",
+            "statement": "Недостаточное количество повторений экспериментов для обеспечения статистической значимости результатов.",
+            "reason": "Корректировка формулировки: проблема заключается в отсутствии достаточного количества повторений (single run), что снижает надежность выводов."
+          }
+        ],
+        "additions": [
+          {
+            "statement": "Необходимость проведения повторений экспериментов для обеспечения статистической значимости результатов.",
+            "type": "experimental design",
+            "explicitness": "explicit",
+            "evidence": [
+              {
+                "page": 6,
+                "quote": "Our evaluations generally work with only a single run"
+              }
+            ]
+          }
+        ]
+      },
+      "defense_actions": [
+        {
+          "candidate_id": "M1",
+          "action": "remove",
+          "reason": "Проблема не соответствует статье: статья фокусируется на доступе к данным и их подборе, а не на разработке методов генерации данных для рубричных систем.",
+          "old_statement": "Разработка методов генерации обучающих данных для контекстно-зависимых рубричных систем оценки коротких ответов."
+        },
+        {
+          "candidate_id": "M2",
+          "action": "keep",
+          "reason": "Проблема точно отражает ограничения, описанные в статье (страница 1).",
+          "old_statement": "Отсутствие доступа к высококачественным данным для оценки открытых ответов из-за ограничений по конфиденциальности и интеллектуальной собственности.",
+          "new_statement": "Отсутствие доступа к высококачественным данным для оценки открытых ответов из-за ограничений по конфиденциальности и интеллектуальной собственности."
+        },
+        {
+          "candidate_id": "M3",
+          "action": "keep",
+          "reason": "Методология исследования, необходимая для достижения цели статьи.",
+          "old_statement": "Оценка полезности подвыборки данных для модели Qwen3-8B по сравнению с полным набором данных.",
+          "new_statement": "Оценка полезности подвыборки данных для модели Qwen3-8B по сравнению с полным набором данных."
+        },
+        {
+          "candidate_id": "M4",
+          "action": "rewrite",
+          "reason": "Уточнение проблемы: текущий метод не справляется с балансом смещений, что требует улучшения.",
+          "old_statement": "Первый метод отбора данных недостаточно эффективен для компенсации специфических смещений в наборе данных.",
+          "new_statement": "Первый метод отбора данных недостаточно эффективен для компенсации специфических смещений в наборе данных."
+        },
+        {
+          "candidate_id": "M5",
+          "action": "keep",
+          "reason": "Выявление пробела в знаниях относительно обобщаемости методов на другие модели.",
+          "old_statement": "Необходимость более тщательных экспериментов на различных моделях для подтверждения эффективности методов подбора данных.",
+          "new_statement": "Необходимость более тщательных экспериментов на различных моделях для подтверждения эффективности методов подбора данных."
+        },
+        {
+          "candidate_id": "M6",
+          "action": "keep",
+          "reason": "Указание на недостаток существующих инструментов (признаков) для задачи оптимизации подвыборки.",
+          "old_statement": "Необходимость разработки более выразительных наборов признаков для подбора подмножеств.",
+          "new_statement": "Необходимость разработки более выразительных наборов признаков для подбора подмножеств."
+        },
+        {
+          "candidate_id": "M7",
+          "action": "rewrite",
+          "reason": "Корректировка формулировки: проблема заключается в отсутствии достаточного количества повторений (single run), что снижает надежность выводов.",
+          "old_statement": "Недостаточное количество повторений экспериментов для обеспечения статистической значимости результатов.",
+          "new_statement": "Недостаточное количество повторений экспериментов для обеспечения статистической значимости результатов."
+        },
+        {
+          "candidate_id": "N1",
+          "action": "addition",
+          "reason": "Цитата подтверждена"
+        }
+      ],
+      "referee": {
+        "rubric": {
+          "gap": 2,
+          "relevance": 2,
+          "evidence": 2,
+          "precision": 1
+        },
+        "score": 7,
+        "reason": "M2 описывает общеизвестную проблему доступа к данным, которая является фоном для работы, но не формулирует конкретный пробел, который эта работа устраняет или систематизирует. M3, M4, M5, M6, M7, N1 описывают ограничения или будущие направления, а не явный пробел, который был решен в статье.",
+        "decisions": [
+          {
+            "candidate_id": "M2",
+            "accept": false,
+            "reason": "Это общее ограничение в области NLP, а не конкретный пробел, который эта работа решает или систематизирует."
+          },
+          {
+            "candidate_id": "M3",
+            "accept": false,
+            "reason": "Это описание проведенного сравнения, а не обозначенный пробел в знаниях."
+          },
+          {
+            "candidate_id": "M4",
+            "accept": false,
+            "reason": "Это констатация недостаточной эффективности *первого* метода, что является ограничением, а не обозначенным пробелом, который был решен."
+          },
+          {
+            "candidate_id": "M5",
+            "accept": false,
+            "reason": "Это указание на необходимость будущих, более широких экспериментов, а не на пробел, который был заполнен в данной работе."
+          },
+          {
+            "candidate_id": "M6",
+            "accept": false,
+            "reason": "Это предположение о том, что потребуется в будущем, а не обозначенный пробел, который был решен."
+          },
+          {
+            "candidate_id": "M7",
+            "accept": false,
+            "reason": "Это указание на недостаток в дизайне эксперимента (отсутствие повторений), а не на научный пробел, который устраняется публикацией."
+          },
+          {
+            "candidate_id": "N1",
+            "accept": false,
+            "reason": "Это указание на недостаток в дизайне эксперимента (отсутствие повторений), а не на научный пробел, который устраняется публикацией."
+          }
+        ]
+      },
+      "score": 7,
+      "score_source": "rubric_sum",
+      "judge_decisions_complete": true,
+      "missing_judge_ids": [],
+      "judge_consistency_warning": false,
+      "candidates": [
+        {
+          "statement": "Отсутствие доступа к высококачественным данным для оценки открытых ответов из-за ограничений по конфиденциальности и интеллектуальной собственности.",
+          "type": "data",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "Access to high-quality domain-specific data is commonly one of the biggest obstacles in natural language research, especially for under-explored tasks.",
+              "verified": true
+            },
+            {
+              "page": 1,
+              "quote": "Data collection in this domain is often limited by the right to privacy of students.",
+              "verified": true
+            }
+          ],
+          "grounded": true,
+          "candidate_id": "M2"
+        },
+        {
+          "statement": "Оценка полезности подвыборки данных для модели Qwen3-8B по сравнению с полным набором данных.",
+          "type": "method",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 5,
+              "quote": "We decided to compare the usefulness of the subsampled dataset to the full dataset using multiple comparison methods.",
+              "verified": true
+            }
+          ],
+          "grounded": true,
+          "candidate_id": "M3"
+        },
+        {
+          "statement": "Первый метод отбора данных недостаточно эффективен для компенсации специфических смещений в наборе данных.",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 6,
+              "quote": "This indicates that first selection method is not strong enough to balance out the specific biases this dataset elicits in our model.",
+              "verified": true
+            }
+          ],
+          "grounded": true,
+          "candidate_id": "M4"
+        },
+        {
+          "statement": "Необходимость более тщательных экспериментов на различных моделях для подтверждения эффективности методов подбора данных.",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 6,
+              "quote": "determining whether such methods truly select useful data for the purposes of training in general would require more thorough experiments on many different models",
+              "verified": true
+            }
+          ],
+          "grounded": true,
+          "candidate_id": "M5"
+        },
+        {
+          "statement": "Необходимость разработки более выразительных наборов признаков для подбора подмножеств.",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 6,
+              "quote": "Likely, a more expressive set of features will be necessary",
+              "verified": true
+            }
+          ],
+          "grounded": true,
+          "candidate_id": "M6"
+        },
+        {
+          "statement": "Недостаточное количество повторений экспериментов для обеспечения статистической значимости результатов.",
+          "type": "data",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 6,
+              "quote": "Our evaluations generally work with only a single run",
+              "verified": true
+            }
+          ],
+          "grounded": true,
+          "candidate_id": "M7"
+        },
+        {
+          "statement": "Необходимость проведения повторений экспериментов для обеспечения статистической значимости результатов.",
+          "type": "experimental design",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 6,
+              "quote": "Our evaluations generally work with only a single run",
+              "verified": true
+            }
+          ],
+          "grounded": true,
+          "candidate_id": "N1"
+        }
+      ],
+      "invalid_evidence_candidates": [],
+      "decisions": [
+        {
+          "candidate_id": "M2",
+          "statement": "Отсутствие доступа к высококачественным данным для оценки открытых ответов из-за ограничений по конфиденциальности и интеллектуальной собственности.",
+          "status": "rejected",
+          "reason": "Это общее ограничение в области NLP, а не конкретный пробел, который эта работа решает или систематизирует.",
+          "grounded": true,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "Access to high-quality domain-specific data is commonly one of the biggest obstacles in natural language research, especially for under-explored tasks.",
+              "verified": true
+            },
+            {
+              "page": 1,
+              "quote": "Data collection in this domain is often limited by the right to privacy of students.",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "candidate_id": "M3",
+          "statement": "Оценка полезности подвыборки данных для модели Qwen3-8B по сравнению с полным набором данных.",
+          "status": "rejected",
+          "reason": "Это описание проведенного сравнения, а не обозначенный пробел в знаниях.",
+          "grounded": true,
+          "evidence": [
+            {
+              "page": 5,
+              "quote": "We decided to compare the usefulness of the subsampled dataset to the full dataset using multiple comparison methods.",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "candidate_id": "M4",
+          "statement": "Первый метод отбора данных недостаточно эффективен для компенсации специфических смещений в наборе данных.",
+          "status": "rejected",
+          "reason": "Это констатация недостаточной эффективности *первого* метода, что является ограничением, а не обозначенным пробелом, который был решен.",
+          "grounded": true,
+          "evidence": [
+            {
+              "page": 6,
+              "quote": "This indicates that first selection method is not strong enough to balance out the specific biases this dataset elicits in our model.",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "candidate_id": "M5",
+          "statement": "Необходимость более тщательных экспериментов на различных моделях для подтверждения эффективности методов подбора данных.",
+          "status": "rejected",
+          "reason": "Это указание на необходимость будущих, более широких экспериментов, а не на пробел, который был заполнен в данной работе.",
+          "grounded": true,
+          "evidence": [
+            {
+              "page": 6,
+              "quote": "determining whether such methods truly select useful data for the purposes of training in general would require more thorough experiments on many different models",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "candidate_id": "M6",
+          "statement": "Необходимость разработки более выразительных наборов признаков для подбора подмножеств.",
+          "status": "rejected",
+          "reason": "Это предположение о том, что потребуется в будущем, а не обозначенный пробел, который был решен.",
+          "grounded": true,
+          "evidence": [
+            {
+              "page": 6,
+              "quote": "Likely, a more expressive set of features will be necessary",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "candidate_id": "M7",
+          "statement": "Недостаточное количество повторений экспериментов для обеспечения статистической значимости результатов.",
+          "status": "rejected",
+          "reason": "Это указание на недостаток в дизайне эксперимента (отсутствие повторений), а не на научный пробел, который устраняется публикацией.",
+          "grounded": true,
+          "evidence": [
+            {
+              "page": 6,
+              "quote": "Our evaluations generally work with only a single run",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "candidate_id": "N1",
+          "statement": "Необходимость проведения повторений экспериментов для обеспечения статистической значимости результатов.",
+          "status": "rejected",
+          "reason": "Это указание на недостаток в дизайне эксперимента (отсутствие повторений), а не на научный пробел, который устраняется публикацией.",
+          "grounded": true,
+          "evidence": [
+            {
+              "page": 6,
+              "quote": "Our evaluations generally work with only a single run",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "accepted": [],
+      "metrics": [
+        {
+          "request_id": "2603.28537v2__rep1:r1:critic",
+          "role": "critic",
+          "model": "phi4-mini:3.8b-fp16",
+          "attempt": 0,
+          "success": true,
+          "retried": false,
+          "num_predict": 1600,
+          "num_ctx": 6144,
+          "temperature": 0,
+          "repeat_penalty": null,
+          "repeat_last_n": null,
+          "recovery_mode": null,
+          "seed": 42,
+          "done_reason": "stop",
+          "wall_seconds": 57.09433960000024,
+          "load_seconds": 42.789581,
+          "prompt_eval_seconds": 0.802739,
+          "eval_seconds": 13.359496,
+          "total_server_seconds": 56.9691515,
+          "prompt_tokens": 999,
+          "generated_tokens": 143,
+          "tokens_per_second": 10.7,
+          "prompt_tokens_per_second": 1244.49,
+          "hardware": {
+            "samples": 49,
+            "max_system_ram_used_bytes": 17534214144,
+            "mean_system_ram_used_bytes": 13738458132.897959,
+            "max_system_ram_percent": 51.2,
+            "mean_system_ram_percent": 40.08571428571429,
+            "max_cpu_percent": 69.1,
+            "mean_cpu_percent": 22.09591836734694,
+            "max_python_process_rss_bytes": 78004224,
+            "mean_python_process_rss_bytes": 78003889.63265306,
+            "max_ollama_process_rss_bytes": 147156992,
+            "mean_ollama_process_rss_bytes": 146850711.51020408,
+            "max_gpu_mem_mb": 7113.0,
+            "mean_gpu_mem_mb": 6211.2040816326535,
+            "max_gpu_util_percent": 45.0,
+            "mean_gpu_util_percent": 7.224489795918367,
+            "max_gpu_temperature_c": 53.1,
+            "mean_gpu_temperature_c": 51.744897959183675,
+            "max_gpu_power_w": 68.68,
+            "mean_gpu_power_w": 57.87408163265306,
+            "estimated_gpu_joules": 3286.4486645412444
+          }
+        },
+        {
+          "request_id": "2603.28537v2__rep1:r1:defense",
+          "role": "proposer_defense",
+          "model": "qwen3.5:4b-bf16",
+          "attempt": 0,
+          "success": true,
+          "retried": false,
+          "num_predict": 2200,
+          "num_ctx": 6144,
+          "temperature": 0,
+          "repeat_penalty": null,
+          "repeat_last_n": null,
+          "recovery_mode": null,
+          "seed": 42,
+          "done_reason": "stop",
+          "wall_seconds": 66.40544880000016,
+          "load_seconds": 7.0313845,
+          "prompt_eval_seconds": 4.14372,
+          "eval_seconds": 55.089831,
+          "total_server_seconds": 66.2833876,
+          "prompt_tokens": 1705,
+          "generated_tokens": 467,
+          "tokens_per_second": 8.48,
+          "prompt_tokens_per_second": 411.47,
+          "hardware": {
+            "samples": 55,
+            "max_system_ram_used_bytes": 15415353344,
+            "mean_system_ram_used_bytes": 15072096702.836363,
+            "max_system_ram_percent": 45.0,
+            "mean_system_ram_percent": 44.00181818181818,
+            "max_cpu_percent": 59.1,
+            "mean_cpu_percent": 50.17272727272727,
+            "max_python_process_rss_bytes": 78004224,
+            "mean_python_process_rss_bytes": 78003926.10909091,
+            "max_ollama_process_rss_bytes": 148070400,
+            "mean_ollama_process_rss_bytes": 147265945.6,
+            "max_gpu_mem_mb": 6831.0,
+            "mean_gpu_mem_mb": 6492.545454545455,
+            "max_gpu_util_percent": 99.0,
+            "mean_gpu_util_percent": 22.254545454545454,
+            "max_gpu_temperature_c": 57.1,
+            "mean_gpu_temperature_c": 53.372727272727275,
+            "max_gpu_power_w": 114.17,
+            "mean_gpu_power_w": 64.80945454545454,
+            "estimated_gpu_joules": 4245.443997359276
+          }
+        },
+        {
+          "request_id": "2603.28537v2__rep1:r1:referee",
+          "role": "referee",
+          "model": "gemma4:e4b-it-bf16",
+          "attempt": 0,
+          "success": true,
+          "retried": false,
+          "num_predict": 1700,
+          "num_ctx": 4096,
+          "temperature": 0,
+          "repeat_penalty": null,
+          "repeat_last_n": null,
+          "recovery_mode": null,
+          "seed": 42,
+          "done_reason": "stop",
+          "wall_seconds": 148.52825059999986,
+          "load_seconds": 63.212931,
+          "prompt_eval_seconds": 6.300983,
+          "eval_seconds": 78.884111,
+          "total_server_seconds": 148.4143525,
+          "prompt_tokens": 1249,
+          "generated_tokens": 546,
+          "tokens_per_second": 6.92,
+          "prompt_tokens_per_second": 198.22,
+          "hardware": {
+            "samples": 125,
+            "max_system_ram_used_bytes": 16610385920,
+            "mean_system_ram_used_bytes": 15970237677.568,
+            "max_system_ram_percent": 48.5,
+            "mean_system_ram_percent": 46.584,
+            "max_cpu_percent": 64.6,
+            "mean_cpu_percent": 33.562400000000004,
+            "max_python_process_rss_bytes": 77631488,
+            "mean_python_process_rss_bytes": 77616742.4,
+            "max_ollama_process_rss_bytes": 147955712,
+            "mean_ollama_process_rss_bytes": 147233374.208,
+            "max_gpu_mem_mb": 6943.0,
+            "mean_gpu_mem_mb": 6623.376,
+            "max_gpu_util_percent": 68.0,
+            "mean_gpu_util_percent": 9.608,
+            "max_gpu_temperature_c": 55.9,
+            "mean_gpu_temperature_c": 53.5216,
+            "max_gpu_power_w": 84.67,
+            "mean_gpu_power_w": 58.780559999999994,
+            "estimated_gpu_joules": 8699.399226346017
+          }
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "critic": {
+        "objections": [
+          {
+            "target": "M1",
+            "criticism": "Неверный пробел",
+            "source_page": 1,
+            "support_quote": "None"
+          },
+          {
+            "target": "M2",
+            "criticism": "Проблема не этой статьи",
+            "source_page": 1,
+            "support_quote": "None"
+          },
+          {
+            "target": "M3",
+            "criticism": "Недоказанность",
+            "source_page": 5,
+            "support_quote": "None"
+          },
+          {
+            "target": "M4",
+            "criticism": "Недоказанность",
+            "source_page": 6,
+            "support_quote": "None"
+          },
+          {
+            "target": "M5",
+            "criticism": "Недоказанность",
+            "source_page": 6,
+            "support_quote": "None"
+          },
+          {
+            "target": "M6",
+            "criticism": "Недоказанность",
+            "source_page": 6,
+            "support_quote": "None"
+          },
+          {
+            "target": "M7",
+            "criticism": "Недоказанность",
+            "source_page": 6,
+            "support_quote": "None"
+          },
+          {
+            "target": "N1",
+            "criticism": "Недоказанность",
+            "source_page": 6,
+            "support_quote": "None"
+          }
+        ],
+        "missed_problems": [
+          {
+            "statement": "Необходимость проведения повторений экспериментов для обеспечения статистической значимости результатов.",
+            "type": "method",
+            "explicitness": "explicit",
+            "evidence": [
+              {
+                "page": 6,
+                "quote": "Our evaluations generally work with only a single run",
+                "verified": true
+              }
+            ]
+          }
+        ]
+      },
+      "defense": {
+        "actions": [
+          {
+            "candidate_id": "M2",
+            "action": "remove",
+            "reason": "Проблема не этой статьи: статья фокусируется на создании набора данных для оценки открытых ответов с использованием конфиденциальных данных и DTF, а не на доступе к данным в целом (цитата подтверждает контекст создания данных, но не ставит доступ к ним в центр как проблему данной работы)."
+          },
+          {
+            "candidate_id": "M3",
+            "action": "rewrite",
+            "reason": "Уточнение: проблема заключается в сравнении полезности подвыборки и полного набора для модели Qwen3-8B на конфиденциальных данных (цитата подтверждает цель эксперимента)."
+          },
+          {
+            "candidate_id": "M4",
+            "action": "rewrite",
+            "reason": "Уточнение: первый метод отбора данных недостаточно эффективен для компенсации специфических смещений в наборе данных, вызываемых моделью (цитата подтверждает ограничение метода)."
+          },
+          {
+            "candidate_id": "M5",
+            "action": "rewrite",
+            "reason": "Уточнение: требуется более тщательное экспериментирование на различных моделях для подтверждения общей эффективности методов подбора данных (цитата подтверждает необходимость дальнейших исследований)."
+          },
+          {
+            "candidate_id": "M6",
+            "action": "rewrite",
+            "reason": "Уточнение: вероятно, потребуется более выразительный набор признаков для подбора подмножеств (цитата подтверждает гипотетическую потребность в улучшении признаков)."
+          },
+          {
+            "candidate_id": "M7",
+            "action": "rewrite",
+            "reason": "Уточнение: оценки проводились только на одном запуске, что не обеспечивает статистическую значимость (цитата подтверждает методологический недостаток)."
+          },
+          {
+            "candidate_id": "N1",
+            "action": "remove",
+            "reason": "Дубликат проблемы M7; действие уже принято для M7."
+          }
+        ],
+        "additions": []
+      },
+      "defense_actions": [
+        {
+          "candidate_id": "M2",
+          "action": "remove",
+          "reason": "Проблема не этой статьи: статья фокусируется на создании набора данных для оценки открытых ответов с использованием конфиденциальных данных и DTF, а не на доступе к данным в целом (цитата подтверждает контекст создания данных, но не ставит доступ к ним в центр как проблему данной работы).",
+          "old_statement": "Отсутствие доступа к высококачественным данным для оценки открытых ответов из-за ограничений по конфиденциальности и интеллектуальной собственности."
+        },
+        {
+          "candidate_id": "M3",
+          "action": "keep",
+          "reason": "Уточнение: проблема заключается в сравнении полезности подвыборки и полного набора для модели Qwen3-8B на конфиденциальных данных (цитата подтверждает цель эксперимента).",
+          "old_statement": "Оценка полезности подвыборки данных для модели Qwen3-8B по сравнению с полным набором данных.",
+          "new_statement": "Оценка полезности подвыборки данных для модели Qwen3-8B по сравнению с полным набором данных."
+        },
+        {
+          "candidate_id": "M4",
+          "action": "keep",
+          "reason": "Уточнение: первый метод отбора данных недостаточно эффективен для компенсации специфических смещений в наборе данных, вызываемых моделью (цитата подтверждает ограничение метода).",
+          "old_statement": "Первый метод отбора данных недостаточно эффективен для компенсации специфических смещений в наборе данных.",
+          "new_statement": "Первый метод отбора данных недостаточно эффективен для компенсации специфических смещений в наборе данных."
+        },
+        {
+          "candidate_id": "M5",
+          "action": "keep",
+          "reason": "Уточнение: требуется более тщательное экспериментирование на различных моделях для подтверждения общей эффективности методов подбора данных (цитата подтверждает необходимость дальнейших исследований).",
+          "old_statement": "Необходимость более тщательных экспериментов на различных моделях для подтверждения эффективности методов подбора данных.",
+          "new_statement": "Необходимость более тщательных экспериментов на различных моделях для подтверждения эффективности методов подбора данных."
+        },
+        {
+          "candidate_id": "M6",
+          "action": "keep",
+          "reason": "Уточнение: вероятно, потребуется более выразительный набор признаков для подбора подмножеств (цитата подтверждает гипотетическую потребность в улучшении признаков).",
+          "old_statement": "Необходимость разработки более выразительных наборов признаков для подбора подмножеств.",
+          "new_statement": "Необходимость разработки более выразительных наборов признаков для подбора подмножеств."
+        },
+        {
+          "candidate_id": "M7",
+          "action": "keep",
+          "reason": "Уточнение: оценки проводились только на одном запуске, что не обеспечивает статистическую значимость (цитата подтверждает методологический недостаток).",
+          "old_statement": "Недостаточное количество повторений экспериментов для обеспечения статистической значимости результатов.",
+          "new_statement": "Недостаточное количество повторений экспериментов для обеспечения статистической значимости результатов."
+        },
+        {
+          "candidate_id": "N1",
+          "action": "remove",
+          "reason": "Дубликат проблемы M7; действие уже принято для M7.",
+          "old_statement": "Необходимость проведения повторений экспериментов для обеспечения статистической значимости результатов."
+        },
+        {
+          "candidate_id": "P2_6",
+          "action": "critic_addition",
+          "reason": "Новая проблема Phi с подтверждённой цитатой"
+        }
+      ],
+      "referee": {
+        "rubric": {
+          "gap": 2,
+          "relevance": 2,
+          "evidence": 2,
+          "precision": 1
+        },
+        "score": 7,
+        "reason": "M3 описывает сравнение, которое проводилось в статье, а не явно обозначенный пробел в знаниях, который эта работа устраняет. Это скорее описание эксперимента.",
+        "decisions": [
+          {
+            "candidate_id": "M3",
+            "accept": false,
+            "reason": "Это описание проведенного сравнения, а не обозначенный пробел в знаниях, который устраняется работой."
+          },
+          {
+            "candidate_id": "M4",
+            "accept": true,
+            "reason": "Утверждение указывает на недостаточную эффективность первого метода отбора данных для компенсации смещений, что является обозначенным пробелом/ограничением, требующим дальнейшего решения."
+          },
+          {
+            "candidate_id": "M5",
+            "accept": false,
+            "reason": "Это общее замечание о необходимости более широких экспериментов, а не конкретный, решаемый пробел, связанный с текущей работой."
+          },
+          {
+            "candidate_id": "M6",
+            "accept": true,
+            "reason": "Указывает на недостаток в текущем подходе (недостаточно выразительные признаки), что является конкретным пробелом, требующим улучшения."
+          },
+          {
+            "candidate_id": "M7",
+            "accept": false,
+            "reason": "Это ограничение эксперимента (недостаточное количество повторений), а не научная проблема, которую публикация решает или систематизирует."
+          },
+          {
+            "candidate_id": "P2_6",
+            "accept": false,
+            "reason": "Это ограничение эксперимента (недостаточное количество повторений), а не научная проблема, которую публикация решает или систематизирует."
+          }
+        ]
+      },
+      "score": 7,
+      "score_source": "rubric_sum",
+      "judge_decisions_complete": true,
+      "missing_judge_ids": [],
+      "judge_consistency_warning": false,
+      "candidates": [
+        {
+          "statement": "Оценка полезности подвыборки данных для модели Qwen3-8B по сравнению с полным набором данных.",
+          "type": "method",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 5,
+              "quote": "We decided to compare the usefulness of the subsampled dataset to the full dataset using multiple comparison methods.",
+              "verified": true
+            }
+          ],
+          "grounded": true,
+          "candidate_id": "M3"
+        },
+        {
+          "statement": "Первый метод отбора данных недостаточно эффективен для компенсации специфических смещений в наборе данных.",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 6,
+              "quote": "This indicates that first selection method is not strong enough to balance out the specific biases this dataset elicits in our model.",
+              "verified": true
+            }
+          ],
+          "grounded": true,
+          "candidate_id": "M4"
+        },
+        {
+          "statement": "Необходимость более тщательных экспериментов на различных моделях для подтверждения эффективности методов подбора данных.",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 6,
+              "quote": "determining whether such methods truly select useful data for the purposes of training in general would require more thorough experiments on many different models",
+              "verified": true
+            }
+          ],
+          "grounded": true,
+          "candidate_id": "M5"
+        },
+        {
+          "statement": "Необходимость разработки более выразительных наборов признаков для подбора подмножеств.",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 6,
+              "quote": "Likely, a more expressive set of features will be necessary",
+              "verified": true
+            }
+          ],
+          "grounded": true,
+          "candidate_id": "M6"
+        },
+        {
+          "statement": "Недостаточное количество повторений экспериментов для обеспечения статистической значимости результатов.",
+          "type": "data",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 6,
+              "quote": "Our evaluations generally work with only a single run",
+              "verified": true
+            }
+          ],
+          "grounded": true,
+          "candidate_id": "M7"
+        },
+        {
+          "statement": "Необходимость проведения повторений экспериментов для обеспечения статистической значимости результатов.",
+          "type": "method",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 6,
+              "quote": "Our evaluations generally work with only a single run",
+              "verified": true
+            }
+          ],
+          "grounded": true,
+          "candidate_id": "P2_6"
+        }
+      ],
+      "invalid_evidence_candidates": [],
+      "decisions": [
+        {
+          "candidate_id": "M3",
+          "statement": "Оценка полезности подвыборки данных для модели Qwen3-8B по сравнению с полным набором данных.",
+          "status": "rejected",
+          "reason": "Это описание проведенного сравнения, а не обозначенный пробел в знаниях, который устраняется работой.",
+          "grounded": true,
+          "evidence": [
+            {
+              "page": 5,
+              "quote": "We decided to compare the usefulness of the subsampled dataset to the full dataset using multiple comparison methods.",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "candidate_id": "M4",
+          "statement": "Первый метод отбора данных недостаточно эффективен для компенсации специфических смещений в наборе данных.",
+          "status": "accepted",
+          "reason": "Утверждение указывает на недостаточную эффективность первого метода отбора данных для компенсации смещений, что является обозначенным пробелом/ограничением, требующим дальнейшего решения.",
+          "grounded": true,
+          "evidence": [
+            {
+              "page": 6,
+              "quote": "This indicates that first selection method is not strong enough to balance out the specific biases this dataset elicits in our model.",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "candidate_id": "M5",
+          "statement": "Необходимость более тщательных экспериментов на различных моделях для подтверждения эффективности методов подбора данных.",
+          "status": "rejected",
+          "reason": "Это общее замечание о необходимости более широких экспериментов, а не конкретный, решаемый пробел, связанный с текущей работой.",
+          "grounded": true,
+          "evidence": [
+            {
+              "page": 6,
+              "quote": "determining whether such methods truly select useful data for the purposes of training in general would require more thorough experiments on many different models",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "candidate_id": "M6",
+          "statement": "Необходимость разработки более выразительных наборов признаков для подбора подмножеств.",
+          "status": "accepted",
+          "reason": "Указывает на недостаток в текущем подходе (недостаточно выразительные признаки), что является конкретным пробелом, требующим улучшения.",
+          "grounded": true,
+          "evidence": [
+            {
+              "page": 6,
+              "quote": "Likely, a more expressive set of features will be necessary",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "candidate_id": "M7",
+          "statement": "Недостаточное количество повторений экспериментов для обеспечения статистической значимости результатов.",
+          "status": "rejected",
+          "reason": "Это ограничение эксперимента (недостаточное количество повторений), а не научная проблема, которую публикация решает или систематизирует.",
+          "grounded": true,
+          "evidence": [
+            {
+              "page": 6,
+              "quote": "Our evaluations generally work with only a single run",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "candidate_id": "P2_6",
+          "statement": "Необходимость проведения повторений экспериментов для обеспечения статистической значимости результатов.",
+          "status": "rejected",
+          "reason": "Это ограничение эксперимента (недостаточное количество повторений), а не научная проблема, которую публикация решает или систематизирует.",
+          "grounded": true,
+          "evidence": [
+            {
+              "page": 6,
+              "quote": "Our evaluations generally work with only a single run",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "accepted": [
+        {
+          "statement": "Первый метод отбора данных недостаточно эффективен для компенсации специфических смещений в наборе данных.",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 6,
+              "quote": "This indicates that first selection method is not strong enough to balance out the specific biases this dataset elicits in our model.",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        },
+        {
+          "statement": "Необходимость разработки более выразительных наборов признаков для подбора подмножеств.",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 6,
+              "quote": "Likely, a more expressive set of features will be necessary",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": [
+        {
+          "request_id": "2603.28537v2__rep1:r2:critic",
+          "role": "critic",
+          "model": "phi4-mini:3.8b-fp16",
+          "attempt": 0,
+          "success": true,
+          "retried": false,
+          "num_predict": 1600,
+          "num_ctx": 6144,
+          "temperature": 0,
+          "repeat_penalty": null,
+          "repeat_last_n": null,
+          "recovery_mode": null,
+          "seed": 42,
+          "done_reason": "stop",
+          "wall_seconds": 80.50405819999969,
+          "load_seconds": 42.2963766,
+          "prompt_eval_seconds": 0.74587,
+          "eval_seconds": 37.262475,
+          "total_server_seconds": 80.3200288,
+          "prompt_tokens": 992,
+          "generated_tokens": 404,
+          "tokens_per_second": 10.84,
+          "prompt_tokens_per_second": 1329.99,
+          "hardware": {
+            "samples": 68,
+            "max_system_ram_used_bytes": 16602931200,
+            "mean_system_ram_used_bytes": 13844057810.82353,
+            "max_system_ram_percent": 48.4,
+            "mean_system_ram_percent": 40.39264705882353,
+            "max_cpu_percent": 67.3,
+            "mean_cpu_percent": 30.50735294117647,
+            "max_python_process_rss_bytes": 77635584,
+            "mean_python_process_rss_bytes": 77635282.8235294,
+            "max_ollama_process_rss_bytes": 148271104,
+            "mean_ollama_process_rss_bytes": 147178134.5882353,
+            "max_gpu_mem_mb": 7113.0,
+            "mean_gpu_mem_mb": 6474.838235294118,
+            "max_gpu_util_percent": 44.0,
+            "mean_gpu_util_percent": 12.161764705882353,
+            "max_gpu_temperature_c": 55.0,
+            "mean_gpu_temperature_c": 53.95441176470588,
+            "max_gpu_power_w": 69.03,
+            "mean_gpu_power_w": 61.0985294117647,
+            "estimated_gpu_joules": 4912.8193312621115
+          }
+        },
+        {
+          "request_id": "2603.28537v2__rep1:r2:defense",
+          "role": "proposer_defense",
+          "model": "qwen3.5:4b-bf16",
+          "attempt": 0,
+          "success": true,
+          "retried": false,
+          "num_predict": 2200,
+          "num_ctx": 6144,
+          "temperature": 0,
+          "repeat_penalty": null,
+          "repeat_last_n": null,
+          "recovery_mode": null,
+          "seed": 42,
+          "done_reason": "stop",
+          "wall_seconds": 105.93330789999982,
+          "load_seconds": 58.9085982,
+          "prompt_eval_seconds": 4.40174,
+          "eval_seconds": 42.48146,
+          "total_server_seconds": 105.8083096,
+          "prompt_tokens": 1813,
+          "generated_tokens": 363,
+          "tokens_per_second": 8.54,
+          "prompt_tokens_per_second": 411.88,
+          "hardware": {
+            "samples": 90,
+            "max_system_ram_used_bytes": 15409442816,
+            "mean_system_ram_used_bytes": 14732738605.51111,
+            "max_system_ram_percent": 45.0,
+            "mean_system_ram_percent": 42.98222222222223,
+            "max_cpu_percent": 58.3,
+            "mean_cpu_percent": 28.293333333333333,
+            "max_python_process_rss_bytes": 77680640,
+            "mean_python_process_rss_bytes": 77679502.22222222,
+            "max_ollama_process_rss_bytes": 147554304,
+            "mean_ollama_process_rss_bytes": 146808331.37777779,
+            "max_gpu_mem_mb": 6831.0,
+            "mean_gpu_mem_mb": 6437.9,
+            "max_gpu_util_percent": 99.0,
+            "mean_gpu_util_percent": 11.11111111111111,
+            "max_gpu_temperature_c": 58.4,
+            "mean_gpu_temperature_c": 53.52444444444444,
+            "max_gpu_power_w": 114.57,
+            "mean_gpu_power_w": 60.47555555555556,
+            "estimated_gpu_joules": 6391.536980154514
+          }
+        },
+        {
+          "request_id": "2603.28537v2__rep1:r2:referee",
+          "role": "referee",
+          "model": "gemma4:e4b-it-bf16",
+          "attempt": 0,
+          "success": true,
+          "retried": false,
+          "num_predict": 1700,
+          "num_ctx": 4096,
+          "temperature": 0,
+          "repeat_penalty": null,
+          "repeat_last_n": null,
+          "recovery_mode": null,
+          "seed": 42,
+          "done_reason": "stop",
+          "wall_seconds": 136.44118800000024,
+          "load_seconds": 63.2121916,
+          "prompt_eval_seconds": 5.739861,
+          "eval_seconds": 67.361152,
+          "total_server_seconds": 136.3264859,
+          "prompt_tokens": 1158,
+          "generated_tokens": 468,
+          "tokens_per_second": 6.95,
+          "prompt_tokens_per_second": 201.75,
+          "hardware": {
+            "samples": 115,
+            "max_system_ram_used_bytes": 16619405312,
+            "mean_system_ram_used_bytes": 15920065277.773912,
+            "max_system_ram_percent": 48.5,
+            "mean_system_ram_percent": 46.46608695652174,
+            "max_cpu_percent": 60.5,
+            "mean_cpu_percent": 31.89913043478261,
+            "max_python_process_rss_bytes": 77758464,
+            "mean_python_process_rss_bytes": 77757644.8,
+            "max_ollama_process_rss_bytes": 147836928,
+            "mean_ollama_process_rss_bytes": 146875863.9304348,
+            "max_gpu_mem_mb": 6943.0,
+            "mean_gpu_mem_mb": 6595.582608695652,
+            "max_gpu_util_percent": 76.0,
+            "mean_gpu_util_percent": 8.930434782608696,
+            "max_gpu_temperature_c": 55.2,
+            "mean_gpu_temperature_c": 52.141739130434786,
+            "max_gpu_power_w": 100.29,
+            "mean_gpu_power_w": 58.79165217391304,
+            "estimated_gpu_joules": 7961.257230415345
+          }
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "critic": {
+        "objections": [
+          {
+            "target": "M3",
+            "criticism": "Цитата не относится к научной проблеме статьи, а к общей оценке подвыборки данных.",
+            "source_page": 5,
+            "support_quote": "We decided to compare the usefulness of the subsampled dataset to the full dataset using multiple comparison methods.",
+            "verified": true
+          }
+        ],
+        "missed_problems": [
+          {
+            "statement": "Необходимость проведения повторений экспериментов для обеспечения статистической значимости результатов.",
+            "type": "problem",
+            "explicitness": "explicit",
+            "evidence": [
+              {
+                "page": 6,
+                "quote": "Our evaluations generally work with only a single run",
+                "verified": true
+              }
+            ]
+          }
+        ]
+      },
+      "defense": {
+        "actions": [
+          {
+            "candidate_id": "M3",
+            "action": "remove",
+            "reason": "Цитата описывает план эксперимента, а не научную проблему статьи (критика подтверждена)."
+          },
+          {
+            "candidate_id": "M4",
+            "action": "rewrite",
+            "statement": "Первый метод отбора данных недостаточно эффективен для компенсации специфических смещений в наборе данных.",
+            "reason": "Утверждение верно, но требует уточнения контекста эффективности."
+          },
+          {
+            "candidate_id": "M5",
+            "action": "keep",
+            "statement": "Необходимость более тщательных экспериментов на различных моделях для подтверждения эффективности методов подбора данных.",
+            "reason": "Прямое указание на пробел в знаниях о переносимости методов."
+          },
+          {
+            "candidate_id": "M6",
+            "action": "rewrite",
+            "statement": "Необходимость разработки более выразительных наборов признаков для подбора подмножеств.",
+            "reason": "Уточнение проблемы с формулировкой."
+          },
+          {
+            "candidate_id": "M7",
+            "action": "keep",
+            "statement": "Недостаточное количество повторений экспериментов для обеспечения статистической значимости результатов.",
+            "reason": "Явная научная проблема, подтвержденная цитатой."
+          }
+        ],
+        "additions": [
+          {
+            "statement": "Идеально было бы провести множество независимых прогонов и проанализировать точность на каждом этапе отдельно.",
+            "type": "problem",
+            "explicitness": "implicit",
+            "evidence": [
+              {
+                "page": 5,
+                "quote": "Ideally, we would do many independent runs and analyze accuracy at each number of steps separately."
+              }
+            ]
+          }
+        ]
+      },
+      "defense_actions": [
+        {
+          "candidate_id": "M3",
+          "action": "remove",
+          "reason": "Цитата описывает план эксперимента, а не научную проблему статьи (критика подтверждена).",
+          "old_statement": "Оценка полезности подвыборки данных для модели Qwen3-8B по сравнению с полным набором данных."
+        },
+        {
+          "candidate_id": "M4",
+          "action": "rewrite",
+          "reason": "Утверждение верно, но требует уточнения контекста эффективности.",
+          "old_statement": "Первый метод отбора данных недостаточно эффективен для компенсации специфических смещений в наборе данных.",
+          "new_statement": "Первый метод отбора данных недостаточно эффективен для компенсации специфических смещений в наборе данных."
+        },
+        {
+          "candidate_id": "M5",
+          "action": "keep",
+          "reason": "Прямое указание на пробел в знаниях о переносимости методов.",
+          "old_statement": "Необходимость более тщательных экспериментов на различных моделях для подтверждения эффективности методов подбора данных.",
+          "new_statement": "Необходимость более тщательных экспериментов на различных моделях для подтверждения эффективности методов подбора данных."
+        },
+        {
+          "candidate_id": "M6",
+          "action": "rewrite",
+          "reason": "Уточнение проблемы с формулировкой.",
+          "old_statement": "Необходимость разработки более выразительных наборов признаков для подбора подмножеств.",
+          "new_statement": "Необходимость разработки более выразительных наборов признаков для подбора подмножеств."
+        },
+        {
+          "candidate_id": "M7",
+          "action": "keep",
+          "reason": "Явная научная проблема, подтвержденная цитатой.",
+          "old_statement": "Недостаточное количество повторений экспериментов для обеспечения статистической значимости результатов.",
+          "new_statement": "Недостаточное количество повторений экспериментов для обеспечения статистической значимости результатов."
+        },
+        {
+          "candidate_id": "P2_6",
+          "action": "keep",
+          "reason": "Пропущено действие — сохранено",
+          "old_statement": "Необходимость проведения повторений экспериментов для обеспечения статистической значимости результатов.",
+          "new_statement": "Необходимость проведения повторений экспериментов для обеспечения статистической значимости результатов."
+        },
+        {
+          "candidate_id": "N1",
+          "action": "addition",
+          "reason": "Цитата подтверждена"
+        }
+      ],
+      "referee": {
+        "rubric": {
+          "gap": 2,
+          "relevance": 2,
+          "evidence": 2,
+          "precision": 1
+        },
+        "score": 7,
+        "reason": "Большинство кандидатов описывают ограничения или будущие направления работы, а не явный пробел, который устраняется данной публикацией. M4 указывает на конкретную проблему с методом отбора данных, что ближе к научной проблеме, но M5, M6, M7, P2_6, N1 — это скорее пожелания к дальнейшим исследованиям.",
+        "decisions": [
+          {
+            "candidate_id": "M4",
+            "accept": true,
+            "reason": "Указывает на конкретный недостаток существующего метода отбора данных ('first selection method is not strong enough to balance out the specific biases'), что является обозначенным пробелом в методологии."
+          },
+          {
+            "candidate_id": "M5",
+            "accept": false,
+            "reason": "Это пожелание о необходимости 'более тщательных экспериментов на различных моделях', что является направлением, а не решенной проблемой."
+          },
+          {
+            "candidate_id": "M6",
+            "accept": false,
+            "reason": "Это предположение о необходимости 'более выразительных наборов признаков', что является предложением по улучшению, а не обозначенным пробелом."
+          },
+          {
+            "candidate_id": "M7",
+            "accept": false,
+            "reason": "Это указание на недостаток в дизайне эксперимента ('only a single run'), что является ограничением, а не научной проблемой, которую статья решает."
+          },
+          {
+            "candidate_id": "P2_6",
+            "accept": false,
+            "reason": "Повторяет M7, это указание на ограничение эксперимента, а не на научный пробел."
+          },
+          {
+            "candidate_id": "N1",
+            "accept": false,
+            "reason": "Это идеальное пожелание ('Ideally, we would do many independent runs'), что является рекомендацией, а не обозначенной проблемой."
+          }
+        ]
+      },
+      "score": 7,
+      "score_source": "rubric_sum",
+      "judge_decisions_complete": true,
+      "missing_judge_ids": [],
+      "judge_consistency_warning": false,
+      "candidates": [
+        {
+          "statement": "Первый метод отбора данных недостаточно эффективен для компенсации специфических смещений в наборе данных.",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 6,
+              "quote": "This indicates that first selection method is not strong enough to balance out the specific biases this dataset elicits in our model.",
+              "verified": true
+            }
+          ],
+          "grounded": true,
+          "candidate_id": "M4"
+        },
+        {
+          "statement": "Необходимость более тщательных экспериментов на различных моделях для подтверждения эффективности методов подбора данных.",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 6,
+              "quote": "determining whether such methods truly select useful data for the purposes of training in general would require more thorough experiments on many different models",
+              "verified": true
+            }
+          ],
+          "grounded": true,
+          "candidate_id": "M5"
+        },
+        {
+          "statement": "Необходимость разработки более выразительных наборов признаков для подбора подмножеств.",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 6,
+              "quote": "Likely, a more expressive set of features will be necessary",
+              "verified": true
+            }
+          ],
+          "grounded": true,
+          "candidate_id": "M6"
+        },
+        {
+          "statement": "Недостаточное количество повторений экспериментов для обеспечения статистической значимости результатов.",
+          "type": "data",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 6,
+              "quote": "Our evaluations generally work with only a single run",
+              "verified": true
+            }
+          ],
+          "grounded": true,
+          "candidate_id": "M7"
+        },
+        {
+          "statement": "Необходимость проведения повторений экспериментов для обеспечения статистической значимости результатов.",
+          "type": "method",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 6,
+              "quote": "Our evaluations generally work with only a single run",
+              "verified": true
+            }
+          ],
+          "grounded": true,
+          "candidate_id": "P2_6"
+        },
+        {
+          "statement": "Идеально было бы провести множество независимых прогонов и проанализировать точность на каждом этапе отдельно.",
+          "type": "problem",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 5,
+              "quote": "Ideally, we would do many independent runs and analyze accuracy at each number of steps separately.",
+              "verified": true
+            }
+          ],
+          "grounded": true,
+          "candidate_id": "N1"
+        }
+      ],
+      "invalid_evidence_candidates": [],
+      "decisions": [
+        {
+          "candidate_id": "M4",
+          "statement": "Первый метод отбора данных недостаточно эффективен для компенсации специфических смещений в наборе данных.",
+          "status": "accepted",
+          "reason": "Указывает на конкретный недостаток существующего метода отбора данных ('first selection method is not strong enough to balance out the specific biases'), что является обозначенным пробелом в методологии.",
+          "grounded": true,
+          "evidence": [
+            {
+              "page": 6,
+              "quote": "This indicates that first selection method is not strong enough to balance out the specific biases this dataset elicits in our model.",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "candidate_id": "M5",
+          "statement": "Необходимость более тщательных экспериментов на различных моделях для подтверждения эффективности методов подбора данных.",
+          "status": "rejected",
+          "reason": "Это пожелание о необходимости 'более тщательных экспериментов на различных моделях', что является направлением, а не решенной проблемой.",
+          "grounded": true,
+          "evidence": [
+            {
+              "page": 6,
+              "quote": "determining whether such methods truly select useful data for the purposes of training in general would require more thorough experiments on many different models",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "candidate_id": "M6",
+          "statement": "Необходимость разработки более выразительных наборов признаков для подбора подмножеств.",
+          "status": "rejected",
+          "reason": "Это предположение о необходимости 'более выразительных наборов признаков', что является предложением по улучшению, а не обозначенным пробелом.",
+          "grounded": true,
+          "evidence": [
+            {
+              "page": 6,
+              "quote": "Likely, a more expressive set of features will be necessary",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "candidate_id": "M7",
+          "statement": "Недостаточное количество повторений экспериментов для обеспечения статистической значимости результатов.",
+          "status": "rejected",
+          "reason": "Это указание на недостаток в дизайне эксперимента ('only a single run'), что является ограничением, а не научной проблемой, которую статья решает.",
+          "grounded": true,
+          "evidence": [
+            {
+              "page": 6,
+              "quote": "Our evaluations generally work with only a single run",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "candidate_id": "P2_6",
+          "statement": "Необходимость проведения повторений экспериментов для обеспечения статистической значимости результатов.",
+          "status": "rejected",
+          "reason": "Повторяет M7, это указание на ограничение эксперимента, а не на научный пробел.",
+          "grounded": true,
+          "evidence": [
+            {
+              "page": 6,
+              "quote": "Our evaluations generally work with only a single run",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "candidate_id": "N1",
+          "statement": "Идеально было бы провести множество независимых прогонов и проанализировать точность на каждом этапе отдельно.",
+          "status": "rejected",
+          "reason": "Это идеальное пожелание ('Ideally, we would do many independent runs'), что является рекомендацией, а не обозначенной проблемой.",
+          "grounded": true,
+          "evidence": [
+            {
+              "page": 5,
+              "quote": "Ideally, we would do many independent runs and analyze accuracy at each number of steps separately.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "accepted": [
+        {
+          "statement": "Первый метод отбора данных недостаточно эффективен для компенсации специфических смещений в наборе данных.",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 6,
+              "quote": "This indicates that first selection method is not strong enough to balance out the specific biases this dataset elicits in our model.",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": [
+        {
+          "request_id": "2603.28537v2__rep1:r3:critic",
+          "role": "critic",
+          "model": "phi4-mini:3.8b-fp16",
+          "attempt": 0,
+          "success": true,
+          "retried": false,
+          "num_predict": 1600,
+          "num_ctx": 6144,
+          "temperature": 0,
+          "repeat_penalty": null,
+          "repeat_last_n": null,
+          "recovery_mode": null,
+          "seed": 42,
+          "done_reason": "stop",
+          "wall_seconds": 57.24655729999995,
+          "load_seconds": 43.0647096,
+          "prompt_eval_seconds": 0.739558,
+          "eval_seconds": 13.316861,
+          "total_server_seconds": 57.1348677,
+          "prompt_tokens": 887,
+          "generated_tokens": 130,
+          "tokens_per_second": 9.76,
+          "prompt_tokens_per_second": 1199.37,
+          "hardware": {
+            "samples": 49,
+            "max_system_ram_used_bytes": 16596140032,
+            "mean_system_ram_used_bytes": 13746163962.77551,
+            "max_system_ram_percent": 48.4,
+            "mean_system_ram_percent": 40.10612244897959,
+            "max_cpu_percent": 57.6,
+            "mean_cpu_percent": 20.281632653061223,
+            "max_python_process_rss_bytes": 77758464,
+            "mean_python_process_rss_bytes": 77758129.63265306,
+            "max_ollama_process_rss_bytes": 147288064,
+            "mean_ollama_process_rss_bytes": 146936560.3265306,
+            "max_gpu_mem_mb": 7113.0,
+            "mean_gpu_mem_mb": 6223.714285714285,
+            "max_gpu_util_percent": 54.0,
+            "mean_gpu_util_percent": 11.775510204081632,
+            "max_gpu_temperature_c": 53.7,
+            "mean_gpu_temperature_c": 50.5734693877551,
+            "max_gpu_power_w": 69.37,
+            "mean_gpu_power_w": 36.900408163265304,
+            "estimated_gpu_joules": 2073.8381616663933
+          }
+        },
+        {
+          "request_id": "2603.28537v2__rep1:r3:defense",
+          "role": "proposer_defense",
+          "model": "qwen3.5:4b-bf16",
+          "attempt": 0,
+          "success": true,
+          "retried": false,
+          "num_predict": 2200,
+          "num_ctx": 6144,
+          "temperature": 0,
+          "repeat_penalty": null,
+          "repeat_last_n": null,
+          "recovery_mode": null,
+          "seed": 42,
+          "done_reason": "stop",
+          "wall_seconds": 105.70421970000007,
+          "load_seconds": 59.6571211,
+          "prompt_eval_seconds": 3.973678,
+          "eval_seconds": 41.932778,
+          "total_server_seconds": 105.5833927,
+          "prompt_tokens": 1570,
+          "generated_tokens": 310,
+          "tokens_per_second": 7.39,
+          "prompt_tokens_per_second": 395.1,
+          "hardware": {
+            "samples": 90,
+            "max_system_ram_used_bytes": 15419604992,
+            "mean_system_ram_used_bytes": 14749741511.11111,
+            "max_system_ram_percent": 45.0,
+            "mean_system_ram_percent": 43.044444444444444,
+            "max_cpu_percent": 56.8,
+            "mean_cpu_percent": 28.075555555555557,
+            "max_python_process_rss_bytes": 77758464,
+            "mean_python_process_rss_bytes": 77758281.95555556,
+            "max_ollama_process_rss_bytes": 147312640,
+            "mean_ollama_process_rss_bytes": 147302764.08888888,
+            "max_gpu_mem_mb": 6831.0,
+            "mean_gpu_mem_mb": 6436.7,
+            "max_gpu_util_percent": 99.0,
+            "mean_gpu_util_percent": 17.88888888888889,
+            "max_gpu_temperature_c": 58.5,
+            "mean_gpu_temperature_c": 51.71222222222222,
+            "max_gpu_power_w": 114.13,
+            "mean_gpu_power_w": 42.70777777777778,
+            "estimated_gpu_joules": 4502.490198028087
+          }
+        },
+        {
+          "request_id": "2603.28537v2__rep1:r3:referee",
+          "role": "referee",
+          "model": "gemma4:e4b-it-bf16",
+          "attempt": 0,
+          "success": true,
+          "retried": false,
+          "num_predict": 1700,
+          "num_ctx": 4096,
+          "temperature": 0,
+          "repeat_penalty": null,
+          "repeat_last_n": null,
+          "recovery_mode": null,
+          "seed": 42,
+          "done_reason": "stop",
+          "wall_seconds": 153.72766450000017,
+          "load_seconds": 63.7045715,
+          "prompt_eval_seconds": 5.886457,
+          "eval_seconds": 84.009968,
+          "total_server_seconds": 153.6145561,
+          "prompt_tokens": 1139,
+          "generated_tokens": 506,
+          "tokens_per_second": 6.02,
+          "prompt_tokens_per_second": 193.5,
+          "hardware": {
+            "samples": 130,
+            "max_system_ram_used_bytes": 16632532992,
+            "mean_system_ram_used_bytes": 16012094479.753845,
+            "max_system_ram_percent": 48.5,
+            "mean_system_ram_percent": 46.723846153846154,
+            "max_cpu_percent": 58.4,
+            "mean_cpu_percent": 35.068461538461534,
+            "max_python_process_rss_bytes": 77778944,
+            "mean_python_process_rss_bytes": 77768262.8923077,
+            "max_ollama_process_rss_bytes": 148283392,
+            "mean_ollama_process_rss_bytes": 147565741.2923077,
+            "max_gpu_mem_mb": 6943.0,
+            "mean_gpu_mem_mb": 6635.669230769231,
+            "max_gpu_util_percent": 83.0,
+            "mean_gpu_util_percent": 17.56153846153846,
+            "max_gpu_temperature_c": 54.7,
+            "mean_gpu_temperature_c": 50.77461538461538,
+            "max_gpu_power_w": 85.97,
+            "mean_gpu_power_w": 43.99976923076923,
+            "estimated_gpu_joules": 6767.89064029932
+          }
+        }
+      ]
+    }
+  ],
+  "seconds_debate": 911.6415802000001,
+  "seconds_end_to_end": 1114.5803357,
+  "resumed_from_saved_single": false,
+  "repetition": 1,
+  "paper_sha256": "2aad3ae17459089ff4610de39510374ae6a3c17951aeffe38fa1137e07c1e8f0"
+}

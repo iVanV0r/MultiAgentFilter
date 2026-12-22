@@ -1,0 +1,924 @@
+{
+  "paper_id": "2603.29346v1",
+  "filename": "2603.29346v1.pdf",
+  "mode": "single",
+  "problems": [
+    {
+      "statement": "Отсутствие стандартизированной терминологии и методов создания словарей для малоизученных языков (например, марокканского дариджи), что препятствует обеспечению равенства знаний на платформах типа Википедия.",
+      "type": "knowledge",
+      "explicitness": "explicit",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "The lack of standardized terminology, exemplified by Moroccan Darija, poses a critical barrier to knowledge equity in platforms like Wikipedia",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    },
+    {
+      "statement": "Отсутствие формализованных лексических ресурсов для современных научных и технических концепций в диалектных языках.",
+      "type": "data",
+      "explicitness": "explicit",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "underrepresented, unstandardized languages, which often lack the formal, structured lexical resources necessary to articulate modern scientific and technical concepts",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    },
+    {
+      "statement": "Недостаток инструментов для не-экспертов в лингвистике при создании терминологии.",
+      "type": "tool",
+      "explicitness": "implicit",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "most editors are volunteer non-subject matter experts, who do not have the necessary tools in terms of linguistics to conduct such complex tasks",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    },
+    {
+      "statement": "Отсутствие стандартизации орфографии и формальных лингвистических институтов для языков с ограниченными ресурсами (например, марокканского дарицы), что приводит к значительным диалектным вариациям и несовместимости данных.",
+      "type": "data",
+      "explicitness": "explicit",
+      "evidence": [
+        {
+          "page": 2,
+          "quote": "Many underserved languages, including Moroccan Darija, lack standardized orthography and formal linguistic bodies to regulate term creation, resulting in significant dialectal variation and spelling inconsistency within available text",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    },
+    {
+      "statement": "Недостаток вычислительных инструментов (например, морфологических анализаторов и электронных словарей) для языков с ограниченными ресурсами, часто из-за их отсутствия в цифровом формате.",
+      "type": "tool",
+      "explicitness": "explicit",
+      "evidence": [
+        {
+          "page": 2,
+          "quote": "Computational tools like part-of-speech taggers, parsers, and comprehensive electronic dictionaries are often non-existent or of poor quality. When resources do exist, they are frequently trapped in non-digital formats, such as print dictionaries.",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    },
+    {
+      "statement": "Точность коммерческих инструментов распознавания символов (OCR) значительно снижается при обработке лингвистически малоресурсных языков с сложными скриптами, таких как арабский, из-за их обучения на современном стандартном арабском языке.",
+      "type": "method",
+      "explicitness": "explicit",
+      "evidence": [
+        {
+          "page": 2,
+          "quote": "While powerful for high-resource languages, the accuracy of commercial OCR tools significantly degrades when applied to LRLs that use complex scripts, such as Arabic.",
+          "verified": true
+        },
+        {
+          "page": 2,
+          "quote": "Commercial OCR tools are predominantly trained on Modern Standard Arabic (MSA) and frequently hallucinate corrections, altering valid Darija syntax to fit MSA norms",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    },
+    {
+      "statement": "Существующие методы автоматического распознавания текста (OCR) не справляются с диалектными армянскими графемами и вводят смещение на стандартный арабский язык.",
+      "type": "method",
+      "explicitness": "implicit",
+      "evidence": [
+        {
+          "page": 4,
+          "quote": "Crucially, 59% of these errors were attributed to MSA bias, where the engine incorrectly 'corrected' Darija-specific graphemes to match Standard Arabic morphology.",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    }
+  ],
+  "seconds_to_single": 308.4327652000002,
+  "chunk_events": [
+    {
+      "chunk": "C0000",
+      "section": "front_matter",
+      "pages": [
+        1
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Отсутствие стандартизированной терминологии и методов создания словарей для малоизученных языков (например, марокканского дариджи), что препятствует обеспечению равенства знаний на платформах типа Википедия.",
+          "type": "knowledge",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "The lack of standardized terminology, exemplified by Moroccan Darija, poses a critical barrier to knowledge equity in platforms like Wikipedia",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.29346v1__rep1:C0000",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 62.21106469999995,
+        "load_seconds": 47.0591278,
+        "prompt_eval_seconds": 1.631953,
+        "eval_seconds": 13.388894,
+        "total_server_seconds": 62.0867717,
+        "prompt_tokens": 533,
+        "generated_tokens": 101,
+        "tokens_per_second": 7.54,
+        "prompt_tokens_per_second": 326.6,
+        "hardware": {
+          "samples": 53,
+          "max_system_ram_used_bytes": 16718196736,
+          "mean_system_ram_used_bytes": 14605114155.471699,
+          "max_system_ram_percent": 48.8,
+          "mean_system_ram_percent": 42.616981132075466,
+          "max_cpu_percent": 74.8,
+          "mean_cpu_percent": 21.754716981132077,
+          "max_python_process_rss_bytes": 78716928,
+          "mean_python_process_rss_bytes": 78716618.86792453,
+          "max_ollama_process_rss_bytes": 148430848,
+          "mean_ollama_process_rss_bytes": 147673628.9811321,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6237.584905660377,
+          "max_gpu_util_percent": 99.0,
+          "mean_gpu_util_percent": 12.0,
+          "max_gpu_temperature_c": 56.5,
+          "mean_gpu_temperature_c": 51.87924528301887,
+          "max_gpu_power_w": 100.25,
+          "mean_gpu_power_w": 38.74358490566038,
+          "estimated_gpu_joules": 2382.7911450743677
+        }
+      }
+    },
+    {
+      "chunk": "C0001",
+      "section": "introduction",
+      "pages": [
+        1
+      ],
+      "generated": 3,
+      "grounded": 2,
+      "raw": [
+        {
+          "statement": "Отсутствие формализованных лексических ресурсов для современных научных и технических концепций в диалектных языках.",
+          "type": "data",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "underrepresented, unstandardized languages, which often lack the formal, structured lexical resources necessary to articulate modern scientific and technical concepts",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        },
+        {
+          "statement": "Недостаток инструментов для не-экспертов в лингвистике при создании терминологии.",
+          "type": "tool",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "most editors are volunteer non-subject matter experts, who do not have the necessary tools in terms of linguistics to conduct such complex tasks",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        },
+        {
+          "statement": "Отсутствие устойчивого методологического подхода к сбору и структурированию данных для низко-ресурсных языков.",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "Editors working in languages such as Moroccan Darija... are forced to rely on ad-hoc methods for terminology creation, leading to widespread inconsistencies",
+              "verified": false
+            }
+          ],
+          "grounded": false
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.29346v1__rep1:C0001",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 33.185445099999924,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 2.752615,
+        "eval_seconds": 30.26287,
+        "total_server_seconds": 33.0748459,
+        "prompt_tokens": 1056,
+        "generated_tokens": 227,
+        "tokens_per_second": 7.5,
+        "prompt_tokens_per_second": 383.64,
+        "hardware": {
+          "samples": 28,
+          "max_system_ram_used_bytes": 15673511936,
+          "mean_system_ram_used_bytes": 15655289563.428572,
+          "max_system_ram_percent": 45.7,
+          "mean_system_ram_percent": 45.667857142857144,
+          "max_cpu_percent": 59.2,
+          "mean_cpu_percent": 53.92857142857143,
+          "max_python_process_rss_bytes": 78716928,
+          "mean_python_process_rss_bytes": 78716342.85714285,
+          "max_ollama_process_rss_bytes": 147476480,
+          "mean_ollama_process_rss_bytes": 147461120.0,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 86.0,
+          "mean_gpu_util_percent": 32.142857142857146,
+          "max_gpu_temperature_c": 58.7,
+          "mean_gpu_temperature_c": 53.864285714285714,
+          "max_gpu_power_w": 114.25,
+          "mean_gpu_power_w": 62.60321428571429,
+          "estimated_gpu_joules": 2031.9089923405647
+        }
+      }
+    },
+    {
+      "chunk": "C0002",
+      "section": "introduction",
+      "pages": [
+        2
+      ],
+      "generated": 2,
+      "grounded": 2,
+      "raw": [
+        {
+          "statement": "Отсутствие стандартизации орфографии и формальных лингвистических институтов для языков с ограниченными ресурсами (например, марокканского дарицы), что приводит к значительным диалектным вариациям и несовместимости данных.",
+          "type": "data",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 2,
+              "quote": "Many underserved languages, including Moroccan Darija, lack standardized orthography and formal linguistic bodies to regulate term creation, resulting in significant dialectal variation and spelling inconsistency within available text",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        },
+        {
+          "statement": "Недостаток вычислительных инструментов (например, морфологических анализаторов и электронных словарей) для языков с ограниченными ресурсами, часто из-за их отсутствия в цифровом формате.",
+          "type": "tool",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 2,
+              "quote": "Computational tools like part-of-speech taggers, parsers, and comprehensive electronic dictionaries are often non-existent or of poor quality. When resources do exist, they are frequently trapped in non-digital formats, such as print dictionaries.",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.29346v1__rep1:C0002",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 35.42007190000004,
+        "load_seconds": 0.0025577,
+        "prompt_eval_seconds": 3.093084,
+        "eval_seconds": 31.943535,
+        "total_server_seconds": 35.1723703,
+        "prompt_tokens": 1214,
+        "generated_tokens": 238,
+        "tokens_per_second": 7.45,
+        "prompt_tokens_per_second": 392.49,
+        "hardware": {
+          "samples": 30,
+          "max_system_ram_used_bytes": 15849619456,
+          "mean_system_ram_used_bytes": 15834754798.933332,
+          "max_system_ram_percent": 46.2,
+          "mean_system_ram_percent": 46.166666666666664,
+          "max_cpu_percent": 59.5,
+          "mean_cpu_percent": 52.580000000000005,
+          "max_python_process_rss_bytes": 78782464,
+          "mean_python_process_rss_bytes": 78777548.8,
+          "max_ollama_process_rss_bytes": 147456000,
+          "mean_ollama_process_rss_bytes": 147456000.0,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 97.0,
+          "mean_gpu_util_percent": 32.96666666666667,
+          "max_gpu_temperature_c": 57.8,
+          "mean_gpu_temperature_c": 52.85,
+          "max_gpu_power_w": 113.87,
+          "mean_gpu_power_w": 62.02366666666667,
+          "estimated_gpu_joules": 2197.5654172849654
+        }
+      }
+    },
+    {
+      "chunk": "C0003",
+      "section": "introduction",
+      "pages": [
+        2
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Точность коммерческих инструментов распознавания символов (OCR) значительно снижается при обработке лингвистически малоресурсных языков с сложными скриптами, таких как арабский, из-за их обучения на современном стандартном арабском языке.",
+          "type": "method",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 2,
+              "quote": "While powerful for high-resource languages, the accuracy of commercial OCR tools significantly degrades when applied to LRLs that use complex scripts, such as Arabic.",
+              "verified": true
+            },
+            {
+              "page": 2,
+              "quote": "Commercial OCR tools are predominantly trained on Modern Standard Arabic (MSA) and frequently hallucinate corrections, altering valid Darija syntax to fit MSA norms",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.29346v1__rep1:C0003",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 21.296559000000343,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 1.256248,
+        "eval_seconds": 19.880383,
+        "total_server_seconds": 21.1876084,
+        "prompt_tokens": 446,
+        "generated_tokens": 152,
+        "tokens_per_second": 7.65,
+        "prompt_tokens_per_second": 355.03,
+        "hardware": {
+          "samples": 18,
+          "max_system_ram_used_bytes": 16069169152,
+          "mean_system_ram_used_bytes": 16044711025.777779,
+          "max_system_ram_percent": 46.9,
+          "mean_system_ram_percent": 46.827777777777776,
+          "max_cpu_percent": 59.7,
+          "mean_cpu_percent": 51.23888888888889,
+          "max_python_process_rss_bytes": 78913536,
+          "mean_python_process_rss_bytes": 78898062.22222222,
+          "max_ollama_process_rss_bytes": 147456000,
+          "mean_ollama_process_rss_bytes": 147445987.55555555,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 33.0,
+          "mean_gpu_util_percent": 28.444444444444443,
+          "max_gpu_temperature_c": 54.5,
+          "mean_gpu_temperature_c": 52.27777777777778,
+          "max_gpu_power_w": 100.12,
+          "mean_gpu_power_w": 59.51888888888888,
+          "estimated_gpu_joules": 1234.0341275596618
+        }
+      }
+    },
+    {
+      "chunk": "C0004",
+      "section": "introduction",
+      "pages": [
+        3
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Отсутствие стандартизированного рабочего процесса для смягчения проблем очистки и унификации данных в лингвистических ресурсах.",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 3,
+              "quote": "While current literature acknowledges these problems, it does not propose a standardized workflow to mitigate it.",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.29346v1__rep1:C0004",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 12.911308900000222,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 3.525395,
+        "eval_seconds": 9.232542,
+        "total_server_seconds": 12.8031221,
+        "prompt_tokens": 1439,
+        "generated_tokens": 72,
+        "tokens_per_second": 7.8,
+        "prompt_tokens_per_second": 408.18,
+        "hardware": {
+          "samples": 11,
+          "max_system_ram_used_bytes": 16233254912,
+          "mean_system_ram_used_bytes": 16188951458.90909,
+          "max_system_ram_percent": 47.4,
+          "mean_system_ram_percent": 47.209090909090904,
+          "max_cpu_percent": 100.0,
+          "mean_cpu_percent": 56.25454545454545,
+          "max_python_process_rss_bytes": 78925824,
+          "mean_python_process_rss_bytes": 78922100.36363636,
+          "max_ollama_process_rss_bytes": 147660800,
+          "mean_ollama_process_rss_bytes": 147640692.36363637,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 99.0,
+          "mean_gpu_util_percent": 48.54545454545455,
+          "max_gpu_temperature_c": 56.9,
+          "mean_gpu_temperature_c": 53.27272727272727,
+          "max_gpu_power_w": 113.92,
+          "mean_gpu_power_w": 64.55545454545455,
+          "estimated_gpu_joules": 796.1453695225715
+        }
+      }
+    },
+    {
+      "chunk": "C0005",
+      "section": "introduction",
+      "pages": [
+        3
+      ],
+      "generated": 1,
+      "grounded": 0,
+      "raw": [
+        {
+          "statement": "Недостаток современных словарей марокканского дариджи с учетом региональных различий и новых данных",
+          "type": "data",
+          "explicitness": "implicit",
+          "evidence": [],
+          "grounded": false
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.29346v1__rep1:C0005",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 6.742714799999703,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 1.274904,
+        "eval_seconds": 5.313789,
+        "total_server_seconds": 6.6360009,
+        "prompt_tokens": 468,
+        "generated_tokens": 44,
+        "tokens_per_second": 8.28,
+        "prompt_tokens_per_second": 367.09,
+        "hardware": {
+          "samples": 6,
+          "max_system_ram_used_bytes": 16437137408,
+          "mean_system_ram_used_bytes": 16388155392.0,
+          "max_system_ram_percent": 48.0,
+          "mean_system_ram_percent": 47.833333333333336,
+          "max_cpu_percent": 60.4,
+          "mean_cpu_percent": 45.050000000000004,
+          "max_python_process_rss_bytes": 78929920,
+          "mean_python_process_rss_bytes": 78927189.33333333,
+          "max_ollama_process_rss_bytes": 147660800,
+          "mean_ollama_process_rss_bytes": 147660800.0,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 40.0,
+          "mean_gpu_util_percent": 26.5,
+          "max_gpu_temperature_c": 55.6,
+          "mean_gpu_temperature_c": 53.03333333333333,
+          "max_gpu_power_w": 96.89,
+          "mean_gpu_power_w": 63.41166666666667,
+          "estimated_gpu_joules": 391.8441376543045
+        }
+      }
+    },
+    {
+      "chunk": "C0006",
+      "section": "introduction",
+      "pages": [
+        4
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Существующие методы автоматического распознавания текста (OCR) не справляются с диалектными армянскими графемами и вводят смещение на стандартный арабский язык.",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 4,
+              "quote": "Crucially, 59% of these errors were attributed to MSA bias, where the engine incorrectly 'corrected' Darija-specific graphemes to match Standard Arabic morphology.",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.29346v1__rep1:C0006",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 17.07421190000059,
+        "load_seconds": 0.0025348,
+        "prompt_eval_seconds": 3.175812,
+        "eval_seconds": 13.69815,
+        "total_server_seconds": 16.9177805,
+        "prompt_tokens": 1282,
+        "generated_tokens": 105,
+        "tokens_per_second": 7.67,
+        "prompt_tokens_per_second": 403.68,
+        "hardware": {
+          "samples": 15,
+          "max_system_ram_used_bytes": 16621535232,
+          "mean_system_ram_used_bytes": 16594147464.533333,
+          "max_system_ram_percent": 48.5,
+          "mean_system_ram_percent": 48.419999999999995,
+          "max_cpu_percent": 60.1,
+          "mean_cpu_percent": 49.81333333333334,
+          "max_python_process_rss_bytes": 78929920,
+          "mean_python_process_rss_bytes": 78928827.73333333,
+          "max_ollama_process_rss_bytes": 147660800,
+          "mean_ollama_process_rss_bytes": 147595810.13333333,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 99.0,
+          "mean_gpu_util_percent": 38.86666666666667,
+          "max_gpu_temperature_c": 57.0,
+          "mean_gpu_temperature_c": 52.92666666666666,
+          "max_gpu_power_w": 113.82,
+          "mean_gpu_power_w": 64.26333333333334,
+          "estimated_gpu_joules": 1089.519303946495
+        }
+      }
+    },
+    {
+      "chunk": "C0007",
+      "section": "introduction",
+      "pages": [
+        4
+      ],
+      "generated": 0,
+      "grounded": 0,
+      "raw": [],
+      "metrics": {
+        "request_id": "2603.29346v1__rep1:C0007",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 1.7590023000002475,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 1.162322,
+        "eval_seconds": 0.452726,
+        "total_server_seconds": 1.6522834,
+        "prompt_tokens": 408,
+        "generated_tokens": 5,
+        "tokens_per_second": 11.04,
+        "prompt_tokens_per_second": 351.02,
+        "hardware": {
+          "samples": 2,
+          "max_system_ram_used_bytes": 16798568448,
+          "mean_system_ram_used_bytes": 16702451712.0,
+          "max_system_ram_percent": 49.0,
+          "mean_system_ram_percent": 48.75,
+          "max_cpu_percent": 44.6,
+          "mean_cpu_percent": 22.3,
+          "max_python_process_rss_bytes": 78929920,
+          "mean_python_process_rss_bytes": 78921728.0,
+          "max_ollama_process_rss_bytes": 147595264,
+          "mean_ollama_process_rss_bytes": 147593216.0,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 63.0,
+          "mean_gpu_util_percent": 47.0,
+          "max_gpu_temperature_c": 53.7,
+          "mean_gpu_temperature_c": 52.95,
+          "max_gpu_power_w": 70.15,
+          "mean_gpu_power_w": 61.71000000000001,
+          "estimated_gpu_joules": 61.79056285619736
+        }
+      }
+    },
+    {
+      "chunk": "C0008",
+      "section": "introduction",
+      "pages": [
+        5
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Отсутствие специализированных инструментов для распознавания оптического текста (OCR) и очистки данных в условиях дефицита ресурсов.",
+          "type": "tool",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 5,
+              "quote": "These challenges highlight the need for investment in LRL-specific OCR tools and robust, semi-automated data cleaning scripts in future iterations of this framework to reduce dependence on costly human labor.",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.29346v1__rep1:C0008",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 13.46921839999959,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 1.582254,
+        "eval_seconds": 11.685156,
+        "total_server_seconds": 13.2763443,
+        "prompt_tokens": 558,
+        "generated_tokens": 91,
+        "tokens_per_second": 7.79,
+        "prompt_tokens_per_second": 352.66,
+        "hardware": {
+          "samples": 12,
+          "max_system_ram_used_bytes": 16880803840,
+          "mean_system_ram_used_bytes": 16860360021.333334,
+          "max_system_ram_percent": 49.3,
+          "mean_system_ram_percent": 49.175000000000004,
+          "max_cpu_percent": 60.8,
+          "mean_cpu_percent": 50.025,
+          "max_python_process_rss_bytes": 78929920,
+          "mean_python_process_rss_bytes": 78928554.66666667,
+          "max_ollama_process_rss_bytes": 147603456,
+          "mean_ollama_process_rss_bytes": 147602773.33333334,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 66.0,
+          "mean_gpu_util_percent": 35.5,
+          "max_gpu_temperature_c": 57.0,
+          "mean_gpu_temperature_c": 53.050000000000004,
+          "max_gpu_power_w": 114.12,
+          "mean_gpu_power_w": 63.5625,
+          "estimated_gpu_joules": 835.8057987713814
+        }
+      }
+    },
+    {
+      "chunk": "C0009",
+      "section": "methods",
+      "pages": [
+        5
+      ],
+      "generated": 0,
+      "grounded": 0,
+      "raw": [],
+      "metrics": {
+        "request_id": "2603.29346v1__rep1:C0009",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 2.2937984000000142,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 1.713534,
+        "eval_seconds": 0.441061,
+        "total_server_seconds": 2.1881195,
+        "prompt_tokens": 589,
+        "generated_tokens": 5,
+        "tokens_per_second": 11.34,
+        "prompt_tokens_per_second": 343.73,
+        "hardware": {
+          "samples": 2,
+          "max_system_ram_used_bytes": 16981221376,
+          "mean_system_ram_used_bytes": 16920985600.0,
+          "max_system_ram_percent": 49.6,
+          "mean_system_ram_percent": 49.400000000000006,
+          "max_cpu_percent": 54.0,
+          "mean_cpu_percent": 27.0,
+          "max_python_process_rss_bytes": 78929920,
+          "mean_python_process_rss_bytes": 78921728.0,
+          "max_ollama_process_rss_bytes": 147603456,
+          "mean_ollama_process_rss_bytes": 147603456.0,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 29.0,
+          "mean_gpu_util_percent": 28.5,
+          "max_gpu_temperature_c": 56.6,
+          "mean_gpu_temperature_c": 54.400000000000006,
+          "max_gpu_power_w": 100.5,
+          "mean_gpu_power_w": 76.94,
+          "estimated_gpu_joules": 62.15739549160004
+        }
+      }
+    }
+  ],
+  "merge_metrics": [
+    {
+      "request_id": "2603.29346v1__rep1:merge:0:0",
+      "role": "proposer_merge",
+      "model": "qwen3.5:4b-bf16",
+      "attempt": 0,
+      "success": true,
+      "retried": false,
+      "num_predict": 1800,
+      "num_ctx": 6144,
+      "temperature": 0,
+      "repeat_penalty": null,
+      "repeat_last_n": null,
+      "recovery_mode": null,
+      "seed": 42,
+      "done_reason": "stop",
+      "wall_seconds": 66.61417139999958,
+      "load_seconds": 0.0,
+      "prompt_eval_seconds": 1.880767,
+      "eval_seconds": 64.588932,
+      "total_server_seconds": 66.502149,
+      "prompt_tokens": 776,
+      "generated_tokens": 482,
+      "tokens_per_second": 7.46,
+      "prompt_tokens_per_second": 412.6,
+      "hardware": {
+        "samples": 55,
+        "max_system_ram_used_bytes": 17248055296,
+        "mean_system_ram_used_bytes": 17233648546.909092,
+        "max_system_ram_percent": 50.3,
+        "mean_system_ram_percent": 50.28363636363636,
+        "max_cpu_percent": 61.8,
+        "mean_cpu_percent": 54.04909090909091,
+        "max_python_process_rss_bytes": 78929920,
+        "mean_python_process_rss_bytes": 78929622.10909091,
+        "max_ollama_process_rss_bytes": 147615744,
+        "mean_ollama_process_rss_bytes": 147603902.83636364,
+        "max_gpu_mem_mb": 6825.0,
+        "mean_gpu_mem_mb": 6825.0,
+        "max_gpu_util_percent": 97.0,
+        "mean_gpu_util_percent": 31.30909090909091,
+        "max_gpu_temperature_c": 55.7,
+        "mean_gpu_temperature_c": 52.72545454545455,
+        "max_gpu_power_w": 85.07,
+        "mean_gpu_power_w": 59.122181818181815,
+        "estimated_gpu_joules": 3878.5488236689566
+      }
+    },
+    {
+      "request_id": "2603.29346v1__rep1:merge:0:1",
+      "role": "proposer_merge",
+      "model": "qwen3.5:4b-bf16",
+      "attempt": 0,
+      "success": true,
+      "retried": false,
+      "num_predict": 1800,
+      "num_ctx": 6144,
+      "temperature": 0,
+      "repeat_penalty": null,
+      "repeat_last_n": null,
+      "recovery_mode": null,
+      "seed": 42,
+      "done_reason": "stop",
+      "wall_seconds": 35.42981710000004,
+      "load_seconds": 0.0,
+      "prompt_eval_seconds": 1.822268,
+      "eval_seconds": 33.458322,
+      "total_server_seconds": 35.3195088,
+      "prompt_tokens": 697,
+      "generated_tokens": 253,
+      "tokens_per_second": 7.56,
+      "prompt_tokens_per_second": 382.49,
+      "hardware": {
+        "samples": 30,
+        "max_system_ram_used_bytes": 17431633920,
+        "mean_system_ram_used_bytes": 17418429098.666668,
+        "max_system_ram_percent": 50.9,
+        "mean_system_ram_percent": 50.86,
+        "max_cpu_percent": 59.8,
+        "mean_cpu_percent": 54.580000000000005,
+        "max_python_process_rss_bytes": 79048704,
+        "mean_python_process_rss_bytes": 79040238.93333334,
+        "max_ollama_process_rss_bytes": 147681280,
+        "mean_ollama_process_rss_bytes": 147646600.53333333,
+        "max_gpu_mem_mb": 6825.0,
+        "mean_gpu_mem_mb": 6825.0,
+        "max_gpu_util_percent": 97.0,
+        "mean_gpu_util_percent": 32.333333333333336,
+        "max_gpu_temperature_c": 55.9,
+        "mean_gpu_temperature_c": 53.306666666666665,
+        "max_gpu_power_w": 85.24,
+        "mean_gpu_power_w": 57.426,
+        "estimated_gpu_joules": 2016.3697852253913
+      }
+    }
+  ],
+  "repetition": 1,
+  "paper_sha256": "41962f642e239027578db8da5890bbafeba0f86fb15cdbe3ada148b34cce7c04"
+}

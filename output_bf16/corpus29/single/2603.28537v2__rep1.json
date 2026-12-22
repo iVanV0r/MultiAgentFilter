@@ -1,0 +1,1160 @@
+{
+  "paper_id": "2603.28537v2",
+  "filename": "2603.28537v2.pdf",
+  "mode": "single",
+  "problems": [
+    {
+      "statement": "Разработка методов генерации обучающих данных для контекстно-зависимых рубричных систем оценки коротких ответов.",
+      "type": "data",
+      "explicitness": "explicit",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "Training data generation for context-dependent rubric-based",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    },
+    {
+      "statement": "Отсутствие доступа к высококачественным данным для оценки открытых ответов из-за ограничений по конфиденциальности и интеллектуальной собственности.",
+      "type": "data",
+      "explicitness": "explicit",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "Access to high-quality domain-specific data is commonly one of the biggest obstacles in natural language research, especially for under-explored tasks.",
+          "verified": true
+        },
+        {
+          "page": 1,
+          "quote": "Data collection in this domain is often limited by the right to privacy of students.",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    },
+    {
+      "statement": "Оценка полезности подвыборки данных для модели Qwen3-8B по сравнению с полным набором данных.",
+      "type": "method",
+      "explicitness": "explicit",
+      "evidence": [
+        {
+          "page": 5,
+          "quote": "We decided to compare the usefulness of the subsampled dataset to the full dataset using multiple comparison methods.",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    },
+    {
+      "statement": "Первый метод отбора данных недостаточно эффективен для компенсации специфических смещений в наборе данных.",
+      "type": "method",
+      "explicitness": "implicit",
+      "evidence": [
+        {
+          "page": 6,
+          "quote": "This indicates that first selection method is not strong enough to balance out the specific biases this dataset elicits in our model.",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    },
+    {
+      "statement": "Необходимость более тщательных экспериментов на различных моделях для подтверждения эффективности методов подбора данных.",
+      "type": "method",
+      "explicitness": "implicit",
+      "evidence": [
+        {
+          "page": 6,
+          "quote": "determining whether such methods truly select useful data for the purposes of training in general would require more thorough experiments on many different models",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    },
+    {
+      "statement": "Необходимость разработки более выразительных наборов признаков для подбора подмножеств.",
+      "type": "method",
+      "explicitness": "implicit",
+      "evidence": [
+        {
+          "page": 6,
+          "quote": "Likely, a more expressive set of features will be necessary",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    },
+    {
+      "statement": "Недостаточное количество повторений экспериментов для обеспечения статистической значимости результатов.",
+      "type": "data",
+      "explicitness": "implicit",
+      "evidence": [
+        {
+          "page": 6,
+          "quote": "Our evaluations generally work with only a single run",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    }
+  ],
+  "seconds_to_single": 202.93875549999984,
+  "chunk_events": [
+    {
+      "chunk": "C0000",
+      "section": "front_matter",
+      "pages": [
+        1
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Разработка методов генерации обучающих данных для контекстно-зависимых рубричных систем оценки коротких ответов.",
+          "type": "data",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "Training data generation for context-dependent rubric-based",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.28537v2__rep1:C0000",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 30.35604199999989,
+        "load_seconds": 21.9665097,
+        "prompt_eval_seconds": 1.089963,
+        "eval_seconds": 7.176117,
+        "total_server_seconds": 30.2387664,
+        "prompt_tokens": 323,
+        "generated_tokens": 63,
+        "tokens_per_second": 8.78,
+        "prompt_tokens_per_second": 296.34,
+        "hardware": {
+          "samples": 26,
+          "max_system_ram_used_bytes": 16576249856,
+          "mean_system_ram_used_bytes": 14289646513.23077,
+          "max_system_ram_percent": 48.4,
+          "mean_system_ram_percent": 41.7,
+          "max_cpu_percent": 58.1,
+          "mean_cpu_percent": 22.926923076923078,
+          "max_python_process_rss_bytes": 78082048,
+          "mean_python_process_rss_bytes": 78081417.84615384,
+          "max_ollama_process_rss_bytes": 147410944,
+          "mean_ollama_process_rss_bytes": 147205671.3846154,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 5945.576923076923,
+          "max_gpu_util_percent": 77.0,
+          "mean_gpu_util_percent": 9.653846153846153,
+          "max_gpu_temperature_c": 56.1,
+          "mean_gpu_temperature_c": 54.815384615384616,
+          "max_gpu_power_w": 70.04,
+          "mean_gpu_power_w": 57.268076923076926,
+          "estimated_gpu_joules": 1702.4445012378692
+        }
+      }
+    },
+    {
+      "chunk": "C0001",
+      "section": "introduction",
+      "pages": [
+        1
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Отсутствие доступа к высококачественным данным для оценки открытых ответов из-за ограничений по конфиденциальности и интеллектуальной собственности.",
+          "type": "data",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "Access to high-quality domain-specific data is commonly one of the biggest obstacles in natural language research, especially for under-explored tasks.",
+              "verified": true
+            },
+            {
+              "page": 1,
+              "quote": "Data collection in this domain is often limited by the right to privacy of students.",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.28537v2__rep1:C0001",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 14.057156700000178,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 1.775925,
+        "eval_seconds": 12.16757,
+        "total_server_seconds": 13.9523694,
+        "prompt_tokens": 615,
+        "generated_tokens": 106,
+        "tokens_per_second": 8.71,
+        "prompt_tokens_per_second": 346.3,
+        "hardware": {
+          "samples": 12,
+          "max_system_ram_used_bytes": 15369474048,
+          "mean_system_ram_used_bytes": 15355066368.0,
+          "max_system_ram_percent": 44.8,
+          "mean_system_ram_percent": 44.775,
+          "max_cpu_percent": 62.0,
+          "mean_cpu_percent": 50.15,
+          "max_python_process_rss_bytes": 78082048,
+          "mean_python_process_rss_bytes": 78080682.66666667,
+          "max_ollama_process_rss_bytes": 146706432,
+          "mean_ollama_process_rss_bytes": 146705066.66666666,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 98.0,
+          "mean_gpu_util_percent": 27.333333333333332,
+          "max_gpu_temperature_c": 58.6,
+          "mean_gpu_temperature_c": 55.35833333333333,
+          "max_gpu_power_w": 86.01,
+          "mean_gpu_power_w": 65.14416666666666,
+          "estimated_gpu_joules": 868.390816347599
+        }
+      }
+    },
+    {
+      "chunk": "C0002",
+      "section": "abstract",
+      "pages": [
+        1
+      ],
+      "generated": 1,
+      "grounded": 0,
+      "raw": [
+        {
+          "statement": "Недостаток данных для обучения моделей автоматической оценки ответов на тестах PISA из-за ограничений конфиденциальности и невозможности публикации оригинальных наборов.",
+          "type": "data",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "To train some of these methods, which require machine learning... a large amount of domain-specific data is needed.",
+              "verified": false
+            }
+          ],
+          "grounded": false
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.28537v2__rep1:C0002",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 11.731687899999997,
+        "load_seconds": 0.0023915,
+        "prompt_eval_seconds": 1.920488,
+        "eval_seconds": 9.673926,
+        "total_server_seconds": 11.6289462,
+        "prompt_tokens": 748,
+        "generated_tokens": 84,
+        "tokens_per_second": 8.68,
+        "prompt_tokens_per_second": 389.48,
+        "hardware": {
+          "samples": 10,
+          "max_system_ram_used_bytes": 15530815488,
+          "mean_system_ram_used_bytes": 15504145203.2,
+          "max_system_ram_percent": 45.3,
+          "mean_system_ram_percent": 45.23,
+          "max_cpu_percent": 62.7,
+          "mean_cpu_percent": 49.230000000000004,
+          "max_python_process_rss_bytes": 78082048,
+          "mean_python_process_rss_bytes": 78080409.6,
+          "max_ollama_process_rss_bytes": 146706432,
+          "mean_ollama_process_rss_bytes": 146706432.0,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 97.0,
+          "mean_gpu_util_percent": 29.4,
+          "max_gpu_temperature_c": 57.1,
+          "mean_gpu_temperature_c": 54.77,
+          "max_gpu_power_w": 85.76,
+          "mean_gpu_power_w": 68.651,
+          "estimated_gpu_joules": 762.8461715054513
+        }
+      }
+    },
+    {
+      "chunk": "C0003",
+      "section": "abstract",
+      "pages": [
+        2
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Существующие методы выбора оптимального подмножества данных (например, GRAD-MATCH, LESS) требуют значительных вычислительных ресурсов и часто не учитывают структуру зависимых полей в данных.",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 2,
+              "quote": "While potentially less powerful, our method requires significantly less computing power than most of these methods by leveraging the fact that our data has a large number of dependent fields.",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.28537v2__rep1:C0003",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 13.397479600000224,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 1.086128,
+        "eval_seconds": 12.163665,
+        "total_server_seconds": 13.2916447,
+        "prompt_tokens": 602,
+        "generated_tokens": 106,
+        "tokens_per_second": 8.71,
+        "prompt_tokens_per_second": 554.26,
+        "hardware": {
+          "samples": 11,
+          "max_system_ram_used_bytes": 15721578496,
+          "mean_system_ram_used_bytes": 15699007674.181818,
+          "max_system_ram_percent": 45.9,
+          "mean_system_ram_percent": 45.82727272727272,
+          "max_cpu_percent": 55.8,
+          "mean_cpu_percent": 49.35454545454545,
+          "max_python_process_rss_bytes": 78082048,
+          "mean_python_process_rss_bytes": 78073856.0,
+          "max_ollama_process_rss_bytes": 146915328,
+          "mean_ollama_process_rss_bytes": 146891869.0909091,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 85.0,
+          "mean_gpu_util_percent": 23.90909090909091,
+          "max_gpu_temperature_c": 55.7,
+          "mean_gpu_temperature_c": 54.24545454545455,
+          "max_gpu_power_w": 69.57,
+          "mean_gpu_power_w": 63.31727272727273,
+          "estimated_gpu_joules": 764.5016566944122
+        }
+      }
+    },
+    {
+      "chunk": "C0004",
+      "section": "methods",
+      "pages": [
+        2
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Ограничение использования реальных данных PISA из-за соглашения о неразглашении (NDA) не позволяет их использовать для обучения или оценки, требуя создание синтетических данных.",
+          "type": "data",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 2,
+              "quote": "Due to the non-disclosure agreement, these items could not effectively be used for anything beyond a closed evaluation.",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.28537v2__rep1:C0004",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 11.786660099999608,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 1.702442,
+        "eval_seconds": 9.936224,
+        "total_server_seconds": 11.6785761,
+        "prompt_tokens": 811,
+        "generated_tokens": 87,
+        "tokens_per_second": 8.76,
+        "prompt_tokens_per_second": 476.37,
+        "hardware": {
+          "samples": 10,
+          "max_system_ram_used_bytes": 15900196864,
+          "mean_system_ram_used_bytes": 15873375027.2,
+          "max_system_ram_percent": 46.4,
+          "mean_system_ram_percent": 46.33,
+          "max_cpu_percent": 57.0,
+          "mean_cpu_percent": 48.739999999999995,
+          "max_python_process_rss_bytes": 77475840,
+          "mean_python_process_rss_bytes": 77412352.0,
+          "max_ollama_process_rss_bytes": 146927616,
+          "mean_ollama_process_rss_bytes": 146925158.4,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 96.0,
+          "mean_gpu_util_percent": 29.3,
+          "max_gpu_temperature_c": 57.7,
+          "mean_gpu_temperature_c": 54.25,
+          "max_gpu_power_w": 114.66,
+          "mean_gpu_power_w": 64.94,
+          "estimated_gpu_joules": 718.7982183337211
+        }
+      }
+    },
+    {
+      "chunk": "C0005",
+      "section": "methods",
+      "pages": [
+        3
+      ],
+      "generated": 0,
+      "grounded": 0,
+      "raw": [],
+      "metrics": {
+        "request_id": "2603.28537v2__rep1:C0005",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 2.8157345999998142,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 2.188413,
+        "eval_seconds": 0.48233,
+        "total_server_seconds": 2.7143742,
+        "prompt_tokens": 1081,
+        "generated_tokens": 5,
+        "tokens_per_second": 10.37,
+        "prompt_tokens_per_second": 493.97,
+        "hardware": {
+          "samples": 3,
+          "max_system_ram_used_bytes": 16080371712,
+          "mean_system_ram_used_bytes": 15998226432.0,
+          "max_system_ram_percent": 46.9,
+          "mean_system_ram_percent": 46.666666666666664,
+          "max_cpu_percent": 48.2,
+          "mean_cpu_percent": 31.833333333333332,
+          "max_python_process_rss_bytes": 77828096,
+          "mean_python_process_rss_bytes": 77589162.66666667,
+          "max_ollama_process_rss_bytes": 146980864,
+          "mean_ollama_process_rss_bytes": 146963114.66666666,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 97.0,
+          "mean_gpu_util_percent": 67.0,
+          "max_gpu_temperature_c": 56.5,
+          "mean_gpu_temperature_c": 54.73333333333333,
+          "max_gpu_power_w": 96.98,
+          "mean_gpu_power_w": 73.36,
+          "estimated_gpu_joules": 176.2351965737343
+        }
+      }
+    },
+    {
+      "chunk": "C0006",
+      "section": "methods",
+      "pages": [
+        4
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Отсутствие методов для обеспечения разнообразия доменной охватности при подвыборке данных.",
+          "type": "data",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 4,
+              "quote": "The lack of domain coverage after subsampling.",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.28537v2__rep1:C0006",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 8.639306399999896,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 2.174,
+        "eval_seconds": 6.279115,
+        "total_server_seconds": 8.5010188,
+        "prompt_tokens": 1120,
+        "generated_tokens": 55,
+        "tokens_per_second": 8.76,
+        "prompt_tokens_per_second": 515.18,
+        "hardware": {
+          "samples": 8,
+          "max_system_ram_used_bytes": 16288571392,
+          "mean_system_ram_used_bytes": 16248509440.0,
+          "max_system_ram_percent": 47.5,
+          "mean_system_ram_percent": 47.4,
+          "max_cpu_percent": 57.7,
+          "mean_cpu_percent": 46.0,
+          "max_python_process_rss_bytes": 77828096,
+          "mean_python_process_rss_bytes": 77826048.0,
+          "max_ollama_process_rss_bytes": 147021824,
+          "mean_ollama_process_rss_bytes": 147016704.0,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 97.0,
+          "mean_gpu_util_percent": 47.0,
+          "max_gpu_temperature_c": 56.6,
+          "mean_gpu_temperature_c": 54.3,
+          "max_gpu_power_w": 97.0,
+          "mean_gpu_power_w": 68.52875,
+          "estimated_gpu_joules": 578.2697519469261
+        }
+      }
+    },
+    {
+      "chunk": "C0007",
+      "section": "methods",
+      "pages": [
+        5
+      ],
+      "generated": 0,
+      "grounded": 0,
+      "raw": [],
+      "metrics": {
+        "request_id": "2603.28537v2__rep1:C0007",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 1.3521380000001955,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 0.672678,
+        "eval_seconds": 0.460471,
+        "total_server_seconds": 1.1780754,
+        "prompt_tokens": 326,
+        "generated_tokens": 5,
+        "tokens_per_second": 10.86,
+        "prompt_tokens_per_second": 484.63,
+        "hardware": {
+          "samples": 2,
+          "max_system_ram_used_bytes": 16464826368,
+          "mean_system_ram_used_bytes": 16374986752.0,
+          "max_system_ram_percent": 48.0,
+          "mean_system_ram_percent": 47.75,
+          "max_cpu_percent": 53.0,
+          "mean_cpu_percent": 26.5,
+          "max_python_process_rss_bytes": 77340672,
+          "mean_python_process_rss_bytes": 77158400.0,
+          "max_ollama_process_rss_bytes": 147034112,
+          "mean_ollama_process_rss_bytes": 147030016.0,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 51.0,
+          "mean_gpu_util_percent": 34.5,
+          "max_gpu_temperature_c": 53.8,
+          "mean_gpu_temperature_c": 53.7,
+          "max_gpu_power_w": 68.51,
+          "mean_gpu_power_w": 61.1,
+          "estimated_gpu_joules": 62.35830962896347
+        }
+      }
+    },
+    {
+      "chunk": "C0008",
+      "section": "results",
+      "pages": [
+        5
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Оценка полезности подвыборки данных для модели Qwen3-8B по сравнению с полным набором данных.",
+          "type": "method",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 5,
+              "quote": "We decided to compare the usefulness of the subsampled dataset to the full dataset using multiple comparison methods.",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.28537v2__rep1:C0008",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 11.236001100000067,
+        "load_seconds": 0.0026965,
+        "prompt_eval_seconds": 2.787504,
+        "eval_seconds": 8.336663,
+        "total_server_seconds": 11.1346235,
+        "prompt_tokens": 1319,
+        "generated_tokens": 72,
+        "tokens_per_second": 8.64,
+        "prompt_tokens_per_second": 473.18,
+        "hardware": {
+          "samples": 10,
+          "max_system_ram_used_bytes": 16545234944,
+          "mean_system_ram_used_bytes": 16520657715.2,
+          "max_system_ram_percent": 48.3,
+          "mean_system_ram_percent": 48.21,
+          "max_cpu_percent": 61.4,
+          "mean_cpu_percent": 47.61,
+          "max_python_process_rss_bytes": 77475840,
+          "mean_python_process_rss_bytes": 77473382.4,
+          "max_ollama_process_rss_bytes": 147042304,
+          "mean_ollama_process_rss_bytes": 147041484.8,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 97.0,
+          "mean_gpu_util_percent": 33.6,
+          "max_gpu_temperature_c": 57.7,
+          "mean_gpu_temperature_c": 54.31,
+          "max_gpu_power_w": 113.94,
+          "mean_gpu_power_w": 70.377,
+          "estimated_gpu_joules": 756.7059918022155
+        }
+      }
+    },
+    {
+      "chunk": "C0009",
+      "section": "results",
+      "pages": [
+        6
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Первый метод отбора данных недостаточно эффективен для компенсации специфических смещений в наборе данных.",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 6,
+              "quote": "This indicates that first selection method is not strong enough to balance out the specific biases this dataset elicits in our model.",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.28537v2__rep1:C0009",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 10.393749999999727,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 1.871244,
+        "eval_seconds": 8.382293,
+        "total_server_seconds": 10.2921149,
+        "prompt_tokens": 913,
+        "generated_tokens": 73,
+        "tokens_per_second": 8.71,
+        "prompt_tokens_per_second": 487.91,
+        "hardware": {
+          "samples": 9,
+          "max_system_ram_used_bytes": 16747933696,
+          "mean_system_ram_used_bytes": 16711444707.555555,
+          "max_system_ram_percent": 48.9,
+          "mean_system_ram_percent": 48.77777777777778,
+          "max_cpu_percent": 61.7,
+          "mean_cpu_percent": 48.55555555555556,
+          "max_python_process_rss_bytes": 77959168,
+          "mean_python_process_rss_bytes": 77864960.0,
+          "max_ollama_process_rss_bytes": 147042304,
+          "mean_ollama_process_rss_bytes": 147042304.0,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 95.0,
+          "mean_gpu_util_percent": 32.22222222222222,
+          "max_gpu_temperature_c": 55.8,
+          "mean_gpu_temperature_c": 53.733333333333334,
+          "max_gpu_power_w": 97.86,
+          "mean_gpu_power_w": 66.82444444444444,
+          "estimated_gpu_joules": 640.3943047761917
+        }
+      }
+    },
+    {
+      "chunk": "C0010",
+      "section": "conclusion",
+      "pages": [
+        6
+      ],
+      "generated": 2,
+      "grounded": 2,
+      "raw": [
+        {
+          "statement": "Необходимость более тщательных экспериментов на различных моделях для подтверждения эффективности методов подбора данных.",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 6,
+              "quote": "determining whether such methods truly select useful data for the purposes of training in general would require more thorough experiments on many different models",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        },
+        {
+          "statement": "Необходимость разработки более выразительных наборов признаков для подбора подмножеств.",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 6,
+              "quote": "Likely, a more expressive set of features will be necessary",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.28537v2__rep1:C0010",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 16.084072600000127,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 0.857232,
+        "eval_seconds": 15.030371,
+        "total_server_seconds": 15.9216137,
+        "prompt_tokens": 452,
+        "generated_tokens": 131,
+        "tokens_per_second": 8.72,
+        "prompt_tokens_per_second": 527.28,
+        "hardware": {
+          "samples": 14,
+          "max_system_ram_used_bytes": 16948224000,
+          "mean_system_ram_used_bytes": 16922550272.0,
+          "max_system_ram_percent": 49.5,
+          "mean_system_ram_percent": 49.364285714285714,
+          "max_cpu_percent": 62.5,
+          "mean_cpu_percent": 51.91428571428571,
+          "max_python_process_rss_bytes": 78000128,
+          "mean_python_process_rss_bytes": 77993106.28571428,
+          "max_ollama_process_rss_bytes": 147042304,
+          "mean_ollama_process_rss_bytes": 147042304.0,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 68.0,
+          "mean_gpu_util_percent": 21.285714285714285,
+          "max_gpu_temperature_c": 53.7,
+          "mean_gpu_temperature_c": 53.135714285714286,
+          "max_gpu_power_w": 68.56,
+          "mean_gpu_power_w": 64.19642857142857,
+          "estimated_gpu_joules": 1031.434420170784
+        }
+      }
+    },
+    {
+      "chunk": "C0011",
+      "section": "limitations",
+      "pages": [
+        6
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Недостаточное количество повторений экспериментов для обеспечения статистической значимости результатов.",
+          "type": "data",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 6,
+              "quote": "Our evaluations generally work with only a single run",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.28537v2__rep1:C0011",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 7.026164400000198,
+        "load_seconds": 0.002597,
+        "prompt_eval_seconds": 0.596096,
+        "eval_seconds": 6.288943,
+        "total_server_seconds": 6.9170679,
+        "prompt_tokens": 281,
+        "generated_tokens": 56,
+        "tokens_per_second": 8.9,
+        "prompt_tokens_per_second": 471.4,
+        "hardware": {
+          "samples": 6,
+          "max_system_ram_used_bytes": 17119014912,
+          "mean_system_ram_used_bytes": 17082895018.666666,
+          "max_system_ram_percent": 50.0,
+          "mean_system_ram_percent": 49.833333333333336,
+          "max_cpu_percent": 56.7,
+          "mean_cpu_percent": 45.86666666666667,
+          "max_python_process_rss_bytes": 78000128,
+          "mean_python_process_rss_bytes": 77997397.33333333,
+          "max_ollama_process_rss_bytes": 147152896,
+          "mean_ollama_process_rss_bytes": 147134464.0,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 49.0,
+          "mean_gpu_util_percent": 22.5,
+          "max_gpu_temperature_c": 53.1,
+          "mean_gpu_temperature_c": 52.85,
+          "max_gpu_power_w": 68.73,
+          "mean_gpu_power_w": 61.38666666666666,
+          "estimated_gpu_joules": 362.68063099384307
+        }
+      }
+    },
+    {
+      "chunk": "C0012",
+      "section": "limitations",
+      "pages": [
+        7
+      ],
+      "generated": 0,
+      "grounded": 0,
+      "raw": [],
+      "metrics": {
+        "request_id": "2603.28537v2__rep1:C0012",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 2.1919671000000562,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 0.597727,
+        "eval_seconds": 1.479814,
+        "total_server_seconds": 2.0840436,
+        "prompt_tokens": 278,
+        "generated_tokens": 14,
+        "tokens_per_second": 9.46,
+        "prompt_tokens_per_second": 465.1,
+        "hardware": {
+          "samples": 2,
+          "max_system_ram_used_bytes": 17116303360,
+          "mean_system_ram_used_bytes": 17105039360.0,
+          "max_system_ram_percent": 49.9,
+          "mean_system_ram_percent": 49.9,
+          "max_cpu_percent": 55.1,
+          "mean_cpu_percent": 27.55,
+          "max_python_process_rss_bytes": 78000128,
+          "mean_python_process_rss_bytes": 77991936.0,
+          "max_ollama_process_rss_bytes": 147152896,
+          "mean_ollama_process_rss_bytes": 147152896.0,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 51.0,
+          "mean_gpu_util_percent": 33.5,
+          "max_gpu_temperature_c": 52.6,
+          "mean_gpu_temperature_c": 52.5,
+          "max_gpu_power_w": 68.74,
+          "mean_gpu_power_w": 61.285,
+          "estimated_gpu_joules": 62.85914191961288
+        }
+      }
+    },
+    {
+      "chunk": "C0013",
+      "section": "methods",
+      "pages": [
+        7
+      ],
+      "generated": 0,
+      "grounded": 0,
+      "raw": [],
+      "metrics": {
+        "request_id": "2603.28537v2__rep1:C0013",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 2.560316900000089,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 1.772898,
+        "eval_seconds": 0.453685,
+        "total_server_seconds": 2.2391894,
+        "prompt_tokens": 863,
+        "generated_tokens": 5,
+        "tokens_per_second": 11.02,
+        "prompt_tokens_per_second": 486.77,
+        "hardware": {
+          "samples": 3,
+          "max_system_ram_used_bytes": 17129897984,
+          "mean_system_ram_used_bytes": 17102120277.333334,
+          "max_system_ram_percent": 50.0,
+          "mean_system_ram_percent": 49.93333333333334,
+          "max_cpu_percent": 53.4,
+          "mean_cpu_percent": 32.1,
+          "max_python_process_rss_bytes": 78000128,
+          "mean_python_process_rss_bytes": 77994666.66666667,
+          "max_ollama_process_rss_bytes": 147156992,
+          "mean_ollama_process_rss_bytes": 147155626.66666666,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 99.0,
+          "mean_gpu_util_percent": 58.0,
+          "max_gpu_temperature_c": 56.3,
+          "mean_gpu_temperature_c": 53.96666666666666,
+          "max_gpu_power_w": 101.49,
+          "mean_gpu_power_w": 74.66666666666667,
+          "estimated_gpu_joules": 197.21410435438156
+        }
+      }
+    }
+  ],
+  "merge_metrics": [
+    {
+      "request_id": "2603.28537v2__rep1:merge:0:0",
+      "role": "proposer_merge",
+      "model": "qwen3.5:4b-bf16",
+      "attempt": 0,
+      "success": true,
+      "retried": false,
+      "num_predict": 1800,
+      "num_ctx": 6144,
+      "temperature": 0,
+      "repeat_penalty": null,
+      "repeat_last_n": null,
+      "recovery_mode": null,
+      "seed": 42,
+      "done_reason": "stop",
+      "wall_seconds": 21.256870100000015,
+      "load_seconds": 0.0028114,
+      "prompt_eval_seconds": 1.750995,
+      "eval_seconds": 19.36213,
+      "total_server_seconds": 21.1490727,
+      "prompt_tokens": 697,
+      "generated_tokens": 167,
+      "tokens_per_second": 8.63,
+      "prompt_tokens_per_second": 398.06,
+      "hardware": {
+        "samples": 18,
+        "max_system_ram_used_bytes": 17353281536,
+        "mean_system_ram_used_bytes": 17333260743.11111,
+        "max_system_ram_percent": 50.6,
+        "mean_system_ram_percent": 50.55,
+        "max_cpu_percent": 61.3,
+        "mean_cpu_percent": 52.294444444444444,
+        "max_python_process_rss_bytes": 78000128,
+        "mean_python_process_rss_bytes": 77999217.77777778,
+        "max_ollama_process_rss_bytes": 147156992,
+        "mean_ollama_process_rss_bytes": 147156992.0,
+        "max_gpu_mem_mb": 6825.0,
+        "mean_gpu_mem_mb": 6825.0,
+        "max_gpu_util_percent": 96.0,
+        "mean_gpu_util_percent": 24.333333333333332,
+        "max_gpu_temperature_c": 56.5,
+        "mean_gpu_temperature_c": 52.983333333333334,
+        "max_gpu_power_w": 98.48,
+        "mean_gpu_power_w": 65.23222222222222,
+        "estimated_gpu_joules": 1345.8230886483193
+      }
+    },
+    {
+      "request_id": "2603.28537v2__rep1:merge:0:1",
+      "role": "proposer_merge",
+      "model": "qwen3.5:4b-bf16",
+      "attempt": 0,
+      "success": true,
+      "retried": false,
+      "num_predict": 1800,
+      "num_ctx": 6144,
+      "temperature": 0,
+      "repeat_penalty": null,
+      "repeat_last_n": null,
+      "recovery_mode": null,
+      "seed": 42,
+      "done_reason": "stop",
+      "wall_seconds": 38.032755599999746,
+      "load_seconds": 0.0,
+      "prompt_eval_seconds": 1.216942,
+      "eval_seconds": 36.662279,
+      "total_server_seconds": 37.9184504,
+      "prompt_tokens": 615,
+      "generated_tokens": 318,
+      "tokens_per_second": 8.67,
+      "prompt_tokens_per_second": 505.37,
+      "hardware": {
+        "samples": 31,
+        "max_system_ram_used_bytes": 17537007616,
+        "mean_system_ram_used_bytes": 17526751232.0,
+        "max_system_ram_percent": 51.2,
+        "mean_system_ram_percent": 51.1741935483871,
+        "max_cpu_percent": 62.5,
+        "mean_cpu_percent": 55.75483870967742,
+        "max_python_process_rss_bytes": 78004224,
+        "mean_python_process_rss_bytes": 78002638.4516129,
+        "max_ollama_process_rss_bytes": 147156992,
+        "mean_ollama_process_rss_bytes": 147156992.0,
+        "max_gpu_mem_mb": 6825.0,
+        "mean_gpu_mem_mb": 6825.0,
+        "max_gpu_util_percent": 82.0,
+        "mean_gpu_util_percent": 19.903225806451612,
+        "max_gpu_temperature_c": 54.3,
+        "mean_gpu_temperature_c": 52.57419354838709,
+        "max_gpu_power_w": 68.55,
+        "mean_gpu_power_w": 64.18548387096774,
+        "estimated_gpu_joules": 2374.41748156786
+      }
+    }
+  ],
+  "repetition": 1,
+  "paper_sha256": "2aad3ae17459089ff4610de39510374ae6a3c17951aeffe38fa1137e07c1e8f0"
+}

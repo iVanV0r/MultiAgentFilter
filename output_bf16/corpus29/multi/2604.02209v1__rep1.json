@@ -1,0 +1,475 @@
+{
+  "paper_id": "2604.02209v1",
+  "filename": "2604.02209v1.pdf",
+  "mode": "multi",
+  "problems": [
+    {
+      "statement": "Недостаток аннотированных данных для задач распознавания названных сущностей (NER) в арабском языке из-за морфологической сложности, отсутствия коротких гласных и ограниченных ресурсов.",
+      "type": "data",
+      "explicitness": "explicit",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "Arabic remains under-explored due to its morphological complexity, the absence of short vowels, and limited annotated resources.",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    }
+  ],
+  "rounds": 1,
+  "best_score": 10,
+  "best_round": 1,
+  "stopping_reason": "threshold",
+  "final_decisions": [
+    {
+      "candidate_id": "M1",
+      "statement": "Недостаток аннотированных данных для задач распознавания названных сущностей (NER) в арабском языке из-за морфологической сложности, отсутствия коротких гласных и ограниченных ресурсов.",
+      "status": "accepted",
+      "reason": "Четко идентифицирует пробел (недостаток аннотированных данных) и его причины (морфологическая сложность, отсутствие гласных), что является фокусом статьи, которая предоставляет первый такой датасет.",
+      "grounded": true,
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "Arabic remains under-explored due to its morphological complexity, the absence of short vowels, and limited annotated resources.",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "candidate_id": "M2",
+      "statement": "Недостаток данных и отсутствие стандартизированных бенчмарков для E2E NER в арабском языке из-за морфологической сложности и ограниченных ресурсов.",
+      "status": "rejected",
+      "reason": "Слишком общее утверждение ('недостаток данных и отсутствие стандартизированных бенчмарков'), хотя и близко, но M1 более точно формулирует проблему, которую решает публикация.",
+      "grounded": true,
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "remain underexplored due to the limited availability of annotated datasets and standardized benchmarks",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "candidate_id": "M3",
+      "statement": "Существующие модели ASR и NER показывают разную эффективность в зависимости от частотности сущностей, что требует исследования влияния этого фактора на итоговую производительность пайплайна.",
+      "status": "rejected",
+      "reason": "Это наблюдение о производительности (следствие), а не фундаментальный пробел в знаниях, который устраняется созданием датасета/методологии.",
+      "grounded": true,
+      "evidence": [
+        {
+          "page": 6,
+          "quote": "performance drops sharply for low-frequency categories such as PRODUCT, LAW, and QUANTITY",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "candidate_id": "M4",
+      "statement": "Существующие методы распознавания сущностей из речи неэффективны для редких типов сущностей.",
+      "status": "rejected",
+      "reason": "Это обобщение, которое является следствием проблемы, а не самой научной проблемой, которую решает работа (создание датасета для решения проблемы низких ресурсов).",
+      "grounded": true,
+      "evidence": [
+        {
+          "page": 7,
+          "quote": "performance remains limited on low-frequency types such as LAW, PERCENT, and PRODUCT, which were completely missed or poorly predicted.",
+          "verified": true
+        }
+      ]
+    }
+  ],
+  "history": [
+    {
+      "round": 1,
+      "critic": {
+        "objections": [
+          {
+            "target": "M1",
+            "criticism": "Обозначение проблемы как 'недостаток аннотированных данных' слишком широкое, так как статья также упоминает 'мorphological complexity' и 'absence of short vowels' как причины.",
+            "source_page": 1,
+            "support_quote": "Arabic remains under-explored due to its morphological complexity, the absence of short vowels, and limited annotated resources.",
+            "verified": true
+          }
+        ],
+        "}{": "missed_problems"
+      },
+      "defense": {
+        "actions": [
+          {
+            "candidate_id": "M1",
+            "action": "rewrite",
+            "statement": "Недостаток аннотированных данных для задач распознавания названных сущностей (NER) в арабском языке из-за морфологической сложности, отсутствия коротких гласных и ограниченных ресурсов.",
+            "reason": "Критика указывает на то, что проблема слишком широкая; статья явно связывает 'limited annotated resources' с 'morphological complexity' и 'absence of short vowels'."
+          },
+          {
+            "candidate_id": "M2",
+            "action": "rewrite",
+            "statement": "Недостаток данных и отсутствие стандартизированных бенчмарков для E2E NER в арабском языке из-за морфологической сложности и ограниченных ресурсов.",
+            "reason": "Критика указывает на то, что 'limited availability of annotated datasets' является частью причины, а не отдельной проблемой от морфологии."
+          },
+          {
+            "candidate_id": "M3",
+            "action": "keep",
+            "statement": "Существующие модели ASR и NER показывают разную эффективность в зависимости от частотности сущностей, что требует исследования влияния этого фактора на итоговую производительность пайплайна.",
+            "reason": "Проблема четко обоснована цитатой о падении производительности для низкочастотных категорий."
+          },
+          {
+            "candidate_id": "M4",
+            "action": "keep",
+            "statement": "Существующие методы распознавания сущностей из речи неэффективны для редких типов сущностей.",
+            "reason": "Проблема четко обоснована цитатой о том, что низкочастотные типы были пропущены или плохо предсказаны."
+          }
+        ],
+        "additions": []
+      },
+      "defense_actions": [
+        {
+          "candidate_id": "M1",
+          "action": "rewrite",
+          "reason": "Критика указывает на то, что проблема слишком широкая; статья явно связывает 'limited annotated resources' с 'morphological complexity' и 'absence of short vowels'.",
+          "old_statement": "Недостаток аннотированных данных для задач распознавания названных сущностей (NER) в арабском языке из-за морфологической сложности и отсутствия коротких гласных.",
+          "new_statement": "Недостаток аннотированных данных для задач распознавания названных сущностей (NER) в арабском языке из-за морфологической сложности, отсутствия коротких гласных и ограниченных ресурсов."
+        },
+        {
+          "candidate_id": "M2",
+          "action": "rewrite",
+          "reason": "Критика указывает на то, что 'limited availability of annotated datasets' является частью причины, а не отдельной проблемой от морфологии.",
+          "old_statement": "Недостаток данных и отсутствия стандартизированных бенчмарков для E2E NER в арабском языке из-за морфологической сложности.",
+          "new_statement": "Недостаток данных и отсутствие стандартизированных бенчмарков для E2E NER в арабском языке из-за морфологической сложности и ограниченных ресурсов."
+        },
+        {
+          "candidate_id": "M3",
+          "action": "keep",
+          "reason": "Проблема четко обоснована цитатой о падении производительности для низкочастотных категорий.",
+          "old_statement": "Существующие модели ASR и NER показывают разную эффективность в зависимости от частотности сущностей, что требует исследования влияния этого фактора на итоговую производительность пайплайна.",
+          "new_statement": "Существующие модели ASR и NER показывают разную эффективность в зависимости от частотности сущностей, что требует исследования влияния этого фактора на итоговую производительность пайплайна."
+        },
+        {
+          "candidate_id": "M4",
+          "action": "keep",
+          "reason": "Проблема четко обоснована цитатой о том, что низкочастотные типы были пропущены или плохо предсказаны.",
+          "old_statement": "Существующие методы распознавания сущностей из речи неэффективны для редких типов сущностей.",
+          "new_statement": "Существующие методы распознавания сущностей из речи неэффективны для редких типов сущностей."
+        }
+      ],
+      "referee": {
+        "rubric": {
+          "gap": 3,
+          "relevance": 2,
+          "evidence": 3,
+          "precision": 2
+        },
+        "score": 10,
+        "reason": "M1 точно отражает научный пробел, который статья решает (недостаток ресурсов/данных для NER в арабском), и это подтверждается цитатой. M2 схож, но M1 более конкретен, а M3 и M4 описывают следствия, а не первопричину, которую решает работа.",
+        "decisions": [
+          {
+            "candidate_id": "M1",
+            "accept": true,
+            "reason": "Четко идентифицирует пробел (недостаток аннотированных данных) и его причины (морфологическая сложность, отсутствие гласных), что является фокусом статьи, которая предоставляет первый такой датасет."
+          },
+          {
+            "candidate_id": "M2",
+            "accept": false,
+            "reason": "Слишком общее утверждение ('недостаток данных и отсутствие стандартизированных бенчмарков'), хотя и близко, но M1 более точно формулирует проблему, которую решает публикация."
+          },
+          {
+            "candidate_id": "M3",
+            "accept": false,
+            "reason": "Это наблюдение о производительности (следствие), а не фундаментальный пробел в знаниях, который устраняется созданием датасета/методологии."
+          },
+          {
+            "candidate_id": "M4",
+            "accept": false,
+            "reason": "Это обобщение, которое является следствием проблемы, а не самой научной проблемой, которую решает работа (создание датасета для решения проблемы низких ресурсов)."
+          }
+        ]
+      },
+      "score": 10,
+      "score_source": "rubric_sum",
+      "judge_decisions_complete": true,
+      "missing_judge_ids": [],
+      "judge_consistency_warning": false,
+      "candidates": [
+        {
+          "statement": "Недостаток аннотированных данных для задач распознавания названных сущностей (NER) в арабском языке из-за морфологической сложности, отсутствия коротких гласных и ограниченных ресурсов.",
+          "type": "data",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "Arabic remains under-explored due to its morphological complexity, the absence of short vowels, and limited annotated resources.",
+              "verified": true
+            }
+          ],
+          "grounded": true,
+          "candidate_id": "M1"
+        },
+        {
+          "statement": "Недостаток данных и отсутствие стандартизированных бенчмарков для E2E NER в арабском языке из-за морфологической сложности и ограниченных ресурсов.",
+          "type": "data",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "remain underexplored due to the limited availability of annotated datasets and standardized benchmarks",
+              "verified": true
+            }
+          ],
+          "grounded": true,
+          "candidate_id": "M2"
+        },
+        {
+          "statement": "Существующие модели ASR и NER показывают разную эффективность в зависимости от частотности сущностей, что требует исследования влияния этого фактора на итоговую производительность пайплайна.",
+          "type": "knowledge",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 6,
+              "quote": "performance drops sharply for low-frequency categories such as PRODUCT, LAW, and QUANTITY",
+              "verified": true
+            }
+          ],
+          "grounded": true,
+          "candidate_id": "M3"
+        },
+        {
+          "statement": "Существующие методы распознавания сущностей из речи неэффективны для редких типов сущностей.",
+          "type": "method",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 7,
+              "quote": "performance remains limited on low-frequency types such as LAW, PERCENT, and PRODUCT, which were completely missed or poorly predicted.",
+              "verified": true
+            }
+          ],
+          "grounded": true,
+          "candidate_id": "M4"
+        }
+      ],
+      "invalid_evidence_candidates": [],
+      "decisions": [
+        {
+          "candidate_id": "M1",
+          "statement": "Недостаток аннотированных данных для задач распознавания названных сущностей (NER) в арабском языке из-за морфологической сложности, отсутствия коротких гласных и ограниченных ресурсов.",
+          "status": "accepted",
+          "reason": "Четко идентифицирует пробел (недостаток аннотированных данных) и его причины (морфологическая сложность, отсутствие гласных), что является фокусом статьи, которая предоставляет первый такой датасет.",
+          "grounded": true,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "Arabic remains under-explored due to its morphological complexity, the absence of short vowels, and limited annotated resources.",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "candidate_id": "M2",
+          "statement": "Недостаток данных и отсутствие стандартизированных бенчмарков для E2E NER в арабском языке из-за морфологической сложности и ограниченных ресурсов.",
+          "status": "rejected",
+          "reason": "Слишком общее утверждение ('недостаток данных и отсутствие стандартизированных бенчмарков'), хотя и близко, но M1 более точно формулирует проблему, которую решает публикация.",
+          "grounded": true,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "remain underexplored due to the limited availability of annotated datasets and standardized benchmarks",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "candidate_id": "M3",
+          "statement": "Существующие модели ASR и NER показывают разную эффективность в зависимости от частотности сущностей, что требует исследования влияния этого фактора на итоговую производительность пайплайна.",
+          "status": "rejected",
+          "reason": "Это наблюдение о производительности (следствие), а не фундаментальный пробел в знаниях, который устраняется созданием датасета/методологии.",
+          "grounded": true,
+          "evidence": [
+            {
+              "page": 6,
+              "quote": "performance drops sharply for low-frequency categories such as PRODUCT, LAW, and QUANTITY",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "candidate_id": "M4",
+          "statement": "Существующие методы распознавания сущностей из речи неэффективны для редких типов сущностей.",
+          "status": "rejected",
+          "reason": "Это обобщение, которое является следствием проблемы, а не самой научной проблемой, которую решает работа (создание датасета для решения проблемы низких ресурсов).",
+          "grounded": true,
+          "evidence": [
+            {
+              "page": 7,
+              "quote": "performance remains limited on low-frequency types such as LAW, PERCENT, and PRODUCT, which were completely missed or poorly predicted.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "accepted": [
+        {
+          "statement": "Недостаток аннотированных данных для задач распознавания названных сущностей (NER) в арабском языке из-за морфологической сложности, отсутствия коротких гласных и ограниченных ресурсов.",
+          "type": "data",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "Arabic remains under-explored due to its morphological complexity, the absence of short vowels, and limited annotated resources.",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": [
+        {
+          "request_id": "2604.02209v1__rep1:r1:critic",
+          "role": "critic",
+          "model": "phi4-mini:3.8b-fp16",
+          "attempt": 0,
+          "success": true,
+          "retried": false,
+          "num_predict": 1600,
+          "num_ctx": 6144,
+          "temperature": 0,
+          "repeat_penalty": null,
+          "repeat_last_n": null,
+          "recovery_mode": null,
+          "seed": 42,
+          "done_reason": "stop",
+          "wall_seconds": 54.495400400002836,
+          "load_seconds": 43.035057,
+          "prompt_eval_seconds": 0.748831,
+          "eval_seconds": 10.486221,
+          "total_server_seconds": 54.2843755,
+          "prompt_tokens": 967,
+          "generated_tokens": 102,
+          "tokens_per_second": 9.73,
+          "prompt_tokens_per_second": 1291.35,
+          "hardware": {
+            "samples": 47,
+            "max_system_ram_used_bytes": 18001162240,
+            "mean_system_ram_used_bytes": 13935649988.085106,
+            "max_system_ram_percent": 52.5,
+            "mean_system_ram_percent": 40.66595744680851,
+            "max_cpu_percent": 56.4,
+            "mean_cpu_percent": 18.782978723404256,
+            "max_python_process_rss_bytes": 79409152,
+            "mean_python_process_rss_bytes": 79408803.40425532,
+            "max_ollama_process_rss_bytes": 465977344,
+            "mean_ollama_process_rss_bytes": 154708970.21276596,
+            "max_gpu_mem_mb": 7077.0,
+            "mean_gpu_mem_mb": 6150.787234042553,
+            "max_gpu_util_percent": 65.0,
+            "mean_gpu_util_percent": 11.170212765957446,
+            "max_gpu_temperature_c": 52.7,
+            "mean_gpu_temperature_c": 49.60851063829787,
+            "max_gpu_power_w": 68.99,
+            "mean_gpu_power_w": 36.16893617021277,
+            "estimated_gpu_joules": 1954.5522702002525
+          }
+        },
+        {
+          "request_id": "2604.02209v1__rep1:r1:defense",
+          "role": "proposer_defense",
+          "model": "qwen3.5:4b-bf16",
+          "attempt": 0,
+          "success": true,
+          "retried": false,
+          "num_predict": 2200,
+          "num_ctx": 6144,
+          "temperature": 0,
+          "repeat_penalty": null,
+          "repeat_last_n": null,
+          "recovery_mode": null,
+          "seed": 42,
+          "done_reason": "stop",
+          "wall_seconds": 59.20699789999708,
+          "load_seconds": 7.29684,
+          "prompt_eval_seconds": 3.99068,
+          "eval_seconds": 47.77853,
+          "total_server_seconds": 59.081412,
+          "prompt_tokens": 1566,
+          "generated_tokens": 350,
+          "tokens_per_second": 7.33,
+          "prompt_tokens_per_second": 392.41,
+          "hardware": {
+            "samples": 49,
+            "max_system_ram_used_bytes": 15606423552,
+            "mean_system_ram_used_bytes": 15189821648.979591,
+            "max_system_ram_percent": 45.5,
+            "mean_system_ram_percent": 44.31836734693877,
+            "max_cpu_percent": 61.4,
+            "mean_cpu_percent": 49.8469387755102,
+            "max_python_process_rss_bytes": 79409152,
+            "mean_python_process_rss_bytes": 79408817.63265306,
+            "max_ollama_process_rss_bytes": 148377600,
+            "mean_ollama_process_rss_bytes": 147979452.08163264,
+            "max_gpu_mem_mb": 6795.0,
+            "mean_gpu_mem_mb": 6407.306122448979,
+            "max_gpu_util_percent": 99.0,
+            "mean_gpu_util_percent": 29.979591836734695,
+            "max_gpu_temperature_c": 58.1,
+            "mean_gpu_temperature_c": 53.07142857142857,
+            "max_gpu_power_w": 114.09,
+            "mean_gpu_power_w": 62.65244897959183,
+            "estimated_gpu_joules": 3630.363550772667
+          }
+        },
+        {
+          "request_id": "2604.02209v1__rep1:r1:referee",
+          "role": "referee",
+          "model": "gemma4:e4b-it-bf16",
+          "attempt": 0,
+          "success": true,
+          "retried": false,
+          "num_predict": 1700,
+          "num_ctx": 4096,
+          "temperature": 0,
+          "repeat_penalty": null,
+          "repeat_last_n": null,
+          "recovery_mode": null,
+          "seed": 42,
+          "done_reason": "stop",
+          "wall_seconds": 140.364463599999,
+          "load_seconds": 63.9658186,
+          "prompt_eval_seconds": 6.357305,
+          "eval_seconds": 69.902345,
+          "total_server_seconds": 140.2386048,
+          "prompt_tokens": 1177,
+          "generated_tokens": 421,
+          "tokens_per_second": 6.02,
+          "prompt_tokens_per_second": 185.14,
+          "hardware": {
+            "samples": 118,
+            "max_system_ram_used_bytes": 16786771968,
+            "mean_system_ram_used_bytes": 16118515052.474577,
+            "max_system_ram_percent": 49.0,
+            "mean_system_ram_percent": 47.034745762711864,
+            "max_cpu_percent": 57.9,
+            "mean_cpu_percent": 32.14491525423729,
+            "max_python_process_rss_bytes": 79413248,
+            "mean_python_process_rss_bytes": 79413109.15254237,
+            "max_ollama_process_rss_bytes": 148676608,
+            "mean_ollama_process_rss_bytes": 147736263.59322035,
+            "max_gpu_mem_mb": 6907.0,
+            "mean_gpu_mem_mb": 6570.177966101695,
+            "max_gpu_util_percent": 74.0,
+            "mean_gpu_util_percent": 16.64406779661017,
+            "max_gpu_temperature_c": 55.1,
+            "mean_gpu_temperature_c": 51.338135593220336,
+            "max_gpu_power_w": 86.18,
+            "mean_gpu_power_w": 42.67449152542373,
+            "estimated_gpu_joules": 5966.9482792949675
+          }
+        }
+      ]
+    }
+  ],
+  "seconds_debate": 254.08723269999973,
+  "seconds_end_to_end": 509.16343029999916,
+  "resumed_from_saved_single": false,
+  "repetition": 1,
+  "paper_sha256": "8921704fc771d8c8edafd1c167c23d3aa2c0a15373ad5fcb56d749f21d3f4d64"
+}

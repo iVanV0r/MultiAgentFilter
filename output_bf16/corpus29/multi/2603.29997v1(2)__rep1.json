@@ -1,0 +1,821 @@
+{
+  "paper_id": "2603.29997v1(2)",
+  "filename": "2603.29997v1(2).pdf",
+  "mode": "multi",
+  "problems": [
+    {
+      "statement": "Улучшение структурного картирования в нарративах за счет использования абстракций, полученных от LLM, вместо предвытянутых сущностей.",
+      "type": "method",
+      "explicitness": "explicit",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "ENHANCING STRUCTURAL MAPPING WITH LLM-DERIVED ABSTRACTIONS FOR ANALOGICAL REASONING IN NARRATIVES",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    },
+    {
+      "statement": "Разработка методов улучшения аналогического рассуждения в нарративах за счет использования абстракций, полученных от LLM, вместо предвытянутых сущностей.",
+      "type": "method",
+      "explicitness": "explicit",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "Cognitive engines for structural mapping are not directly applicable, as they assume pre-extracted entities, whereas LLMs' performance is sensitive to prompt format and the degree of surface similarity between narratives.",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    },
+    {
+      "statement": "Существующие семантические парсеры не способны генерировать контекстно-зависимые нарративные абстракции, необходимые для анализа историй.",
+      "type": "method",
+      "explicitness": "explicit",
+      "evidence": [
+        {
+          "page": 8,
+          "quote": "We use LLM prompting instead of existing semantic parsers [59, 60, 61] because they cannot produce context-dependent narrative abstractions.",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    },
+    {
+      "statement": "Существующие бенчмарки для оценки аналогического рассуждения могут позволять выбор правильного ответа на основе грамматической или поверхностной схожести, а не структурного сопоставления.",
+      "type": "method",
+      "explicitness": "explicit",
+      "evidence": [
+        {
+          "page": 14,
+          "quote": "in MCQ, the correct answer can often be selected based on grammatical similarity rather than structural reasoning.",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    },
+    {
+      "statement": "Сложность извлечения и работы с абстракциями высокого уровня в нарративах для эффективного обнаружения аналогий.",
+      "type": "method",
+      "explicitness": "implicit",
+      "evidence": [
+        {
+          "page": 15,
+          "quote": "capturing high-level narrative meaning proved difficult when deriving abstractions from graph structures",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    },
+    {
+      "statement": "Ограниченность существующих бенчмарков, не позволяющая оценить структурный уровень аналогического рассуждения.",
+      "type": "data",
+      "explicitness": "explicit",
+      "evidence": [
+        {
+          "page": 15,
+          "quote": "current datasets lack fine-grained annotations of relational alignments and mappings, making it difficult to evaluate analogical reasoning at a structural level",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    },
+    {
+      "statement": "Отсутствие существующих наборов данных для аналогического рассуждения, необходимых для тонкой настройки языковых моделей (LLM) и оценки их производительности.",
+      "type": "data",
+      "explicitness": "explicit",
+      "evidence": [
+        {
+          "page": 15,
+          "quote": "However, no dataset currently exists for analogical reasoning to enable such fine-tuning.",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    }
+  ],
+  "rounds": 1,
+  "best_score": 10,
+  "best_round": 1,
+  "stopping_reason": "threshold",
+  "final_decisions": [
+    {
+      "candidate_id": "M1",
+      "statement": "Улучшение структурного картирования в нарративах за счет использования абстракций, полученных от LLM, вместо предвытянутых сущностей.",
+      "status": "accepted",
+      "reason": "Заявление точно отражает научную проблему, которую решает работа: необходимость улучшения структурного картирования в нарративах за счет использования абстракций, полученных от LLM, что является центральной темой статьи.",
+      "grounded": true,
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "ENHANCING STRUCTURAL MAPPING WITH LLM-DERIVED ABSTRACTIONS FOR ANALOGICAL REASONING IN NARRATIVES",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "candidate_id": "M2",
+      "statement": "Разработка методов улучшения аналогического рассуждения в нарративах за счет использования абстракций, полученных от LLM, вместо предвытянутых сущностей.",
+      "status": "accepted",
+      "reason": "Заявление точно формулирует проблему, основанную на ограничении существующих когнитивных движков, что подтверждается цитатой.",
+      "grounded": true,
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "Cognitive engines for structural mapping are not directly applicable, as they assume pre-extracted entities, whereas LLMs' performance is sensitive to prompt format and the degree of surface similarity between narratives.",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "candidate_id": "M3",
+      "statement": "Существующие семантические парсеры не способны генерировать контекстно-зависимые нарративные абстракции, необходимые для анализа историй.",
+      "status": "accepted",
+      "reason": "Заявление точно описывает пробел, который устраняется в работе, используя LLM вместо существующих парсеров, что подтверждается цитатой.",
+      "grounded": true,
+      "evidence": [
+        {
+          "page": 8,
+          "quote": "We use LLM prompting instead of existing semantic parsers [59, 60, 61] because they cannot produce context-dependent narrative abstractions.",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "candidate_id": "M4",
+      "statement": "Существующие бенчмарки для оценки аналогического рассуждения могут позволять выбор правильного ответа на основе грамматической или поверхностной схожести, а не структурного сопоставления.",
+      "status": "accepted",
+      "reason": "Заявление четко обозначает недостаток существующих бенчмарков, что является научной проблемой, подтвержденной цитатой.",
+      "grounded": true,
+      "evidence": [
+        {
+          "page": 14,
+          "quote": "in MCQ, the correct answer can often be selected based on grammatical similarity rather than structural reasoning.",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "candidate_id": "M5",
+      "statement": "Сложность извлечения и работы с абстракциями высокого уровня в нарративах для эффективного обнаружения аналогий.",
+      "status": "accepted",
+      "reason": "Заявление описывает конкретную сложность (пробел в знаниях/методах) при работе с абстракциями высокого уровня, что подтверждается цитатой.",
+      "grounded": true,
+      "evidence": [
+        {
+          "page": 15,
+          "quote": "capturing high-level narrative meaning proved difficult when deriving abstractions from graph structures",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "candidate_id": "M6",
+      "statement": "Ограниченность существующих бенчмарков, не позволяющая оценить структурный уровень аналогического рассуждения.",
+      "status": "accepted",
+      "reason": "Заявление точно формулирует проблему недостаточной детализации существующих бенчмарков для оценки структурного уровня, что подтверждается цитатой.",
+      "grounded": true,
+      "evidence": [
+        {
+          "page": 15,
+          "quote": "current datasets lack fine-grained annotations of relational alignments and mappings, making it difficult to evaluate analogical reasoning at a structural level",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "candidate_id": "M7",
+      "statement": "Отсутствие существующих наборов данных для аналогического рассуждения, необходимых для тонкой настройки языковых моделей (LLM) и оценки их производительности.",
+      "status": "accepted",
+      "reason": "Заявление точно указывает на отсутствие необходимого ресурса (набора данных) для дальнейших исследований, что является явным пробелом.",
+      "grounded": true,
+      "evidence": [
+        {
+          "page": 15,
+          "quote": "However, no dataset currently exists for analogical reasoning to enable such fine-tuning.",
+          "verified": true
+        }
+      ]
+    }
+  ],
+  "history": [
+    {
+      "round": 1,
+      "critic": {
+        "objections": [
+          {
+            "target": "M1",
+            "criticism": "Цитата не соответствует заявлению, так как заявление касается улучшения, а не структурного картирования с использованием абстракций, полученных от LLM, для аналогического рассуждения в нарративах",
+            "source_page": 1,
+            "support_quote": "None"
+          }
+        ],
+        "https://www.example.com/missed_problems.json": {
+          "statement": "Автор не рассмотрел возможность использования существующих методов для улучшения аналогического рассуждения в нарративах, вместо того чтобы полагаться исключительно на LLM-обучение.",
+          "type": "method",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 3,
+              "quote": "we propose a novel approach that leverages LLM-derived abstractions to enhance analogical reasoning in narratives",
+              "verified": false
+            }
+          ]
+        }
+      },
+      "defense": {
+        "actions": [
+          {
+            "candidate_id": "M1",
+            "action": "rewrite",
+            "statement": "Улучшение структурного картирования в нарративах за счет использования абстракций, полученных от LLM, вместо предвытянутых сущностей.",
+            "reason": "Цитата на стр. 1 гласит: 'Cognitive engines for structural mapping are not directly applicable, as they assume pre-extracted entities, whereas LLMs' performance is sensitive to prompt format and the degree of surface similarity between narratives.'"
+          },
+          {
+            "candidate_id": "M2",
+            "action": "keep",
+            "statement": "Разработка методов улучшения аналогического рассуждения в нарративах за счет использования абстракций, полученных от LLM, вместо предвытянутых сущностей.",
+            "reason": "Утверждение точно отражает цитату на стр. 1: 'Cognitive engines for structural mapping are not directly applicable, as they assume pre-extracted entities, whereas LLMs' performance is sensitive to prompt format and the degree of surface similarity between narratives.'"
+          },
+          {
+            "candidate_id": "M3",
+            "action": "keep",
+            "statement": "Существующие семантические парсеры не способны генерировать контекстно-зависимые нарративные абстракции, необходимые для анализа историй.",
+            "reason": "Цитата на стр. 8 подтверждает: 'We use LLM prompting instead of existing semantic parsers [59, 60, 61] because they cannot produce context-dependent narrative abstractions.'"
+          },
+          {
+            "candidate_id": "M4",
+            "action": "keep",
+            "statement": "Существующие бенчмарки для оценки аналогического рассуждения могут позволять выбор правильного ответа на основе грамматической или поверхностной схожести, а не структурного сопоставления.",
+            "reason": "Цитата на стр. 14 подтверждает: 'in MCQ, the correct answer can often be selected based on grammatical similarity rather than structural reasoning.'"
+          },
+          {
+            "candidate_id": "M5",
+            "action": "keep",
+            "statement": "Сложность извлечения и работы с абстракциями высокого уровня в нарративах для эффективного обнаружения аналогий.",
+            "reason": "Цитата на стр. 15 подтверждает: 'capturing high-level narrative meaning proved difficult when deriving abstractions from graph structures'"
+          },
+          {
+            "candidate_id": "M6",
+            "action": "keep",
+            "statement": "Ограниченность существующих бенчмарков, не позволяющая оценить структурный уровень аналогического рассуждения.",
+            "reason": "Цитата на стр. 15 подтверждает: 'current datasets lack fine-grained annotations of relational alignments and mappings, making it difficult to evaluate analogical reasoning at a structural level'"
+          },
+          {
+            "candidate_id": "M7",
+            "action": "keep",
+            "statement": "Отсутствие существующих наборов данных для аналогического рассуждения, необходимых для тонкой настройки языковых моделей (LLM) и оценки их производительности.",
+            "reason": "Цитата на стр. 15 подтверждает: 'However, no dataset currently exists for analogical reasoning to enable such fine-tuning.'"
+          }
+        ],
+        "additions": []
+      },
+      "defense_actions": [
+        {
+          "candidate_id": "M1",
+          "action": "rewrite",
+          "reason": "Цитата на стр. 1 гласит: 'Cognitive engines for structural mapping are not directly applicable, as they assume pre-extracted entities, whereas LLMs' performance is sensitive to prompt format and the degree of surface similarity between narratives.'",
+          "old_statement": "Улучшение структурного картирования с использованием абстракций, полученных от LLM, для аналогического рассуждения в нарративах",
+          "new_statement": "Улучшение структурного картирования в нарративах за счет использования абстракций, полученных от LLM, вместо предвытянутых сущностей."
+        },
+        {
+          "candidate_id": "M2",
+          "action": "keep",
+          "reason": "Утверждение точно отражает цитату на стр. 1: 'Cognitive engines for structural mapping are not directly applicable, as they assume pre-extracted entities, whereas LLMs' performance is sensitive to prompt format and the degree of surface similarity between narratives.'",
+          "old_statement": "Разработка методов улучшения аналогического рассуждения в нарративах за счет использования абстракций, полученных от LLM, вместо предвытянутых сущностей.",
+          "new_statement": "Разработка методов улучшения аналогического рассуждения в нарративах за счет использования абстракций, полученных от LLM, вместо предвытянутых сущностей."
+        },
+        {
+          "candidate_id": "M3",
+          "action": "keep",
+          "reason": "Цитата на стр. 8 подтверждает: 'We use LLM prompting instead of existing semantic parsers [59, 60, 61] because they cannot produce context-dependent narrative abstractions.'",
+          "old_statement": "Существующие семантические парсеры не способны генерировать контекстно-зависимые нарративные абстракции, необходимые для анализа историй.",
+          "new_statement": "Существующие семантические парсеры не способны генерировать контекстно-зависимые нарративные абстракции, необходимые для анализа историй."
+        },
+        {
+          "candidate_id": "M4",
+          "action": "keep",
+          "reason": "Цитата на стр. 14 подтверждает: 'in MCQ, the correct answer can often be selected based on grammatical similarity rather than structural reasoning.'",
+          "old_statement": "Существующие бенчмарки для оценки аналогического рассуждения могут позволять выбор правильного ответа на основе грамматической или поверхностной схожести, а не структурного сопоставления.",
+          "new_statement": "Существующие бенчмарки для оценки аналогического рассуждения могут позволять выбор правильного ответа на основе грамматической или поверхностной схожести, а не структурного сопоставления."
+        },
+        {
+          "candidate_id": "M5",
+          "action": "keep",
+          "reason": "Цитата на стр. 15 подтверждает: 'capturing high-level narrative meaning proved difficult when deriving abstractions from graph structures'",
+          "old_statement": "Сложность извлечения и работы с абстракциями высокого уровня в нарративах для эффективного обнаружения аналогий.",
+          "new_statement": "Сложность извлечения и работы с абстракциями высокого уровня в нарративах для эффективного обнаружения аналогий."
+        },
+        {
+          "candidate_id": "M6",
+          "action": "keep",
+          "reason": "Цитата на стр. 15 подтверждает: 'current datasets lack fine-grained annotations of relational alignments and mappings, making it difficult to evaluate analogical reasoning at a structural level'",
+          "old_statement": "Ограниченность существующих бенчмарков, не позволяющая оценить структурный уровень аналогического рассуждения.",
+          "new_statement": "Ограниченность существующих бенчмарков, не позволяющая оценить структурный уровень аналогического рассуждения."
+        },
+        {
+          "candidate_id": "M7",
+          "action": "keep",
+          "reason": "Цитата на стр. 15 подтверждает: 'However, no dataset currently exists for analogical reasoning to enable such fine-tuning.'",
+          "old_statement": "Отсутствие существующих наборов данных для аналогического рассуждения, необходимых для тонкой настройки языковых моделей (LLM) и оценки их производительности.",
+          "new_statement": "Отсутствие существующих наборов данных для аналогического рассуждения, необходимых для тонкой настройки языковых моделей (LLM) и оценки их производительности."
+        }
+      ],
+      "referee": {
+        "rubric": {
+          "gap": 3,
+          "relevance": 2,
+          "evidence": 3,
+          "precision": 2
+        },
+        "score": 10,
+        "reason": "M1 точно отражает проблему, которую решает работа (улучшение картирования с помощью LLM-абстракций), и это является центральной темой статьи.",
+        "decisions": [
+          {
+            "candidate_id": "M1",
+            "accept": true,
+            "reason": "Заявление точно отражает научную проблему, которую решает работа: необходимость улучшения структурного картирования в нарративах за счет использования абстракций, полученных от LLM, что является центральной темой статьи."
+          },
+          {
+            "candidate_id": "M2",
+            "accept": true,
+            "reason": "Заявление точно формулирует проблему, основанную на ограничении существующих когнитивных движков, что подтверждается цитатой."
+          },
+          {
+            "candidate_id": "M3",
+            "accept": true,
+            "reason": "Заявление точно описывает пробел, который устраняется в работе, используя LLM вместо существующих парсеров, что подтверждается цитатой."
+          },
+          {
+            "candidate_id": "M4",
+            "accept": true,
+            "reason": "Заявление четко обозначает недостаток существующих бенчмарков, что является научной проблемой, подтвержденной цитатой."
+          },
+          {
+            "candidate_id": "M5",
+            "accept": true,
+            "reason": "Заявление описывает конкретную сложность (пробел в знаниях/методах) при работе с абстракциями высокого уровня, что подтверждается цитатой."
+          },
+          {
+            "candidate_id": "M6",
+            "accept": true,
+            "reason": "Заявление точно формулирует проблему недостаточной детализации существующих бенчмарков для оценки структурного уровня, что подтверждается цитатой."
+          },
+          {
+            "candidate_id": "M7",
+            "accept": true,
+            "reason": "Заявление точно указывает на отсутствие необходимого ресурса (набора данных) для дальнейших исследований, что является явным пробелом."
+          }
+        ]
+      },
+      "score": 10,
+      "score_source": "rubric_sum",
+      "judge_decisions_complete": true,
+      "missing_judge_ids": [],
+      "judge_consistency_warning": false,
+      "candidates": [
+        {
+          "statement": "Улучшение структурного картирования в нарративах за счет использования абстракций, полученных от LLM, вместо предвытянутых сущностей.",
+          "type": "method",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "ENHANCING STRUCTURAL MAPPING WITH LLM-DERIVED ABSTRACTIONS FOR ANALOGICAL REASONING IN NARRATIVES",
+              "verified": true
+            }
+          ],
+          "grounded": true,
+          "candidate_id": "M1"
+        },
+        {
+          "statement": "Разработка методов улучшения аналогического рассуждения в нарративах за счет использования абстракций, полученных от LLM, вместо предвытянутых сущностей.",
+          "type": "method",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "Cognitive engines for structural mapping are not directly applicable, as they assume pre-extracted entities, whereas LLMs' performance is sensitive to prompt format and the degree of surface similarity between narratives.",
+              "verified": true
+            }
+          ],
+          "grounded": true,
+          "candidate_id": "M2"
+        },
+        {
+          "statement": "Существующие семантические парсеры не способны генерировать контекстно-зависимые нарративные абстракции, необходимые для анализа историй.",
+          "type": "method",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 8,
+              "quote": "We use LLM prompting instead of existing semantic parsers [59, 60, 61] because they cannot produce context-dependent narrative abstractions.",
+              "verified": true
+            }
+          ],
+          "grounded": true,
+          "candidate_id": "M3"
+        },
+        {
+          "statement": "Существующие бенчмарки для оценки аналогического рассуждения могут позволять выбор правильного ответа на основе грамматической или поверхностной схожести, а не структурного сопоставления.",
+          "type": "method",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 14,
+              "quote": "in MCQ, the correct answer can often be selected based on grammatical similarity rather than structural reasoning.",
+              "verified": true
+            }
+          ],
+          "grounded": true,
+          "candidate_id": "M4"
+        },
+        {
+          "statement": "Сложность извлечения и работы с абстракциями высокого уровня в нарративах для эффективного обнаружения аналогий.",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 15,
+              "quote": "capturing high-level narrative meaning proved difficult when deriving abstractions from graph structures",
+              "verified": true
+            }
+          ],
+          "grounded": true,
+          "candidate_id": "M5"
+        },
+        {
+          "statement": "Ограниченность существующих бенчмарков, не позволяющая оценить структурный уровень аналогического рассуждения.",
+          "type": "data",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 15,
+              "quote": "current datasets lack fine-grained annotations of relational alignments and mappings, making it difficult to evaluate analogical reasoning at a structural level",
+              "verified": true
+            }
+          ],
+          "grounded": true,
+          "candidate_id": "M6"
+        },
+        {
+          "statement": "Отсутствие существующих наборов данных для аналогического рассуждения, необходимых для тонкой настройки языковых моделей (LLM) и оценки их производительности.",
+          "type": "data",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 15,
+              "quote": "However, no dataset currently exists for analogical reasoning to enable such fine-tuning.",
+              "verified": true
+            }
+          ],
+          "grounded": true,
+          "candidate_id": "M7"
+        }
+      ],
+      "invalid_evidence_candidates": [],
+      "decisions": [
+        {
+          "candidate_id": "M1",
+          "statement": "Улучшение структурного картирования в нарративах за счет использования абстракций, полученных от LLM, вместо предвытянутых сущностей.",
+          "status": "accepted",
+          "reason": "Заявление точно отражает научную проблему, которую решает работа: необходимость улучшения структурного картирования в нарративах за счет использования абстракций, полученных от LLM, что является центральной темой статьи.",
+          "grounded": true,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "ENHANCING STRUCTURAL MAPPING WITH LLM-DERIVED ABSTRACTIONS FOR ANALOGICAL REASONING IN NARRATIVES",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "candidate_id": "M2",
+          "statement": "Разработка методов улучшения аналогического рассуждения в нарративах за счет использования абстракций, полученных от LLM, вместо предвытянутых сущностей.",
+          "status": "accepted",
+          "reason": "Заявление точно формулирует проблему, основанную на ограничении существующих когнитивных движков, что подтверждается цитатой.",
+          "grounded": true,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "Cognitive engines for structural mapping are not directly applicable, as they assume pre-extracted entities, whereas LLMs' performance is sensitive to prompt format and the degree of surface similarity between narratives.",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "candidate_id": "M3",
+          "statement": "Существующие семантические парсеры не способны генерировать контекстно-зависимые нарративные абстракции, необходимые для анализа историй.",
+          "status": "accepted",
+          "reason": "Заявление точно описывает пробел, который устраняется в работе, используя LLM вместо существующих парсеров, что подтверждается цитатой.",
+          "grounded": true,
+          "evidence": [
+            {
+              "page": 8,
+              "quote": "We use LLM prompting instead of existing semantic parsers [59, 60, 61] because they cannot produce context-dependent narrative abstractions.",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "candidate_id": "M4",
+          "statement": "Существующие бенчмарки для оценки аналогического рассуждения могут позволять выбор правильного ответа на основе грамматической или поверхностной схожести, а не структурного сопоставления.",
+          "status": "accepted",
+          "reason": "Заявление четко обозначает недостаток существующих бенчмарков, что является научной проблемой, подтвержденной цитатой.",
+          "grounded": true,
+          "evidence": [
+            {
+              "page": 14,
+              "quote": "in MCQ, the correct answer can often be selected based on grammatical similarity rather than structural reasoning.",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "candidate_id": "M5",
+          "statement": "Сложность извлечения и работы с абстракциями высокого уровня в нарративах для эффективного обнаружения аналогий.",
+          "status": "accepted",
+          "reason": "Заявление описывает конкретную сложность (пробел в знаниях/методах) при работе с абстракциями высокого уровня, что подтверждается цитатой.",
+          "grounded": true,
+          "evidence": [
+            {
+              "page": 15,
+              "quote": "capturing high-level narrative meaning proved difficult when deriving abstractions from graph structures",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "candidate_id": "M6",
+          "statement": "Ограниченность существующих бенчмарков, не позволяющая оценить структурный уровень аналогического рассуждения.",
+          "status": "accepted",
+          "reason": "Заявление точно формулирует проблему недостаточной детализации существующих бенчмарков для оценки структурного уровня, что подтверждается цитатой.",
+          "grounded": true,
+          "evidence": [
+            {
+              "page": 15,
+              "quote": "current datasets lack fine-grained annotations of relational alignments and mappings, making it difficult to evaluate analogical reasoning at a structural level",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "candidate_id": "M7",
+          "statement": "Отсутствие существующих наборов данных для аналогического рассуждения, необходимых для тонкой настройки языковых моделей (LLM) и оценки их производительности.",
+          "status": "accepted",
+          "reason": "Заявление точно указывает на отсутствие необходимого ресурса (набора данных) для дальнейших исследований, что является явным пробелом.",
+          "grounded": true,
+          "evidence": [
+            {
+              "page": 15,
+              "quote": "However, no dataset currently exists for analogical reasoning to enable such fine-tuning.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "accepted": [
+        {
+          "statement": "Улучшение структурного картирования в нарративах за счет использования абстракций, полученных от LLM, вместо предвытянутых сущностей.",
+          "type": "method",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "ENHANCING STRUCTURAL MAPPING WITH LLM-DERIVED ABSTRACTIONS FOR ANALOGICAL REASONING IN NARRATIVES",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        },
+        {
+          "statement": "Разработка методов улучшения аналогического рассуждения в нарративах за счет использования абстракций, полученных от LLM, вместо предвытянутых сущностей.",
+          "type": "method",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "Cognitive engines for structural mapping are not directly applicable, as they assume pre-extracted entities, whereas LLMs' performance is sensitive to prompt format and the degree of surface similarity between narratives.",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        },
+        {
+          "statement": "Существующие семантические парсеры не способны генерировать контекстно-зависимые нарративные абстракции, необходимые для анализа историй.",
+          "type": "method",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 8,
+              "quote": "We use LLM prompting instead of existing semantic parsers [59, 60, 61] because they cannot produce context-dependent narrative abstractions.",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        },
+        {
+          "statement": "Существующие бенчмарки для оценки аналогического рассуждения могут позволять выбор правильного ответа на основе грамматической или поверхностной схожести, а не структурного сопоставления.",
+          "type": "method",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 14,
+              "quote": "in MCQ, the correct answer can often be selected based on grammatical similarity rather than structural reasoning.",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        },
+        {
+          "statement": "Сложность извлечения и работы с абстракциями высокого уровня в нарративах для эффективного обнаружения аналогий.",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 15,
+              "quote": "capturing high-level narrative meaning proved difficult when deriving abstractions from graph structures",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        },
+        {
+          "statement": "Ограниченность существующих бенчмарков, не позволяющая оценить структурный уровень аналогического рассуждения.",
+          "type": "data",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 15,
+              "quote": "current datasets lack fine-grained annotations of relational alignments and mappings, making it difficult to evaluate analogical reasoning at a structural level",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        },
+        {
+          "statement": "Отсутствие существующих наборов данных для аналогического рассуждения, необходимых для тонкой настройки языковых моделей (LLM) и оценки их производительности.",
+          "type": "data",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 15,
+              "quote": "However, no dataset currently exists for analogical reasoning to enable such fine-tuning.",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": [
+        {
+          "request_id": "2603.29997v1(2)__rep1:r1:critic",
+          "role": "critic",
+          "model": "phi4-mini:3.8b-fp16",
+          "attempt": 0,
+          "success": true,
+          "retried": false,
+          "num_predict": 1600,
+          "num_ctx": 6144,
+          "temperature": 0,
+          "repeat_penalty": null,
+          "repeat_last_n": null,
+          "recovery_mode": null,
+          "seed": 42,
+          "done_reason": "stop",
+          "wall_seconds": 64.18450110000049,
+          "load_seconds": 42.7855017,
+          "prompt_eval_seconds": 1.41323,
+          "eval_seconds": 19.834403,
+          "total_server_seconds": 64.0623015,
+          "prompt_tokens": 1699,
+          "generated_tokens": 203,
+          "tokens_per_second": 10.23,
+          "prompt_tokens_per_second": 1202.21,
+          "hardware": {
+            "samples": 54,
+            "max_system_ram_used_bytes": 20332240896,
+            "mean_system_ram_used_bytes": 13981132420.74074,
+            "max_system_ram_percent": 59.3,
+            "mean_system_ram_percent": 40.80185185185186,
+            "max_cpu_percent": 57.9,
+            "mean_cpu_percent": 25.074074074074073,
+            "max_python_process_rss_bytes": 79077376,
+            "mean_python_process_rss_bytes": 79076845.03703703,
+            "max_ollama_process_rss_bytes": 218390528,
+            "mean_ollama_process_rss_bytes": 148845302.5185185,
+            "max_gpu_mem_mb": 7079.0,
+            "mean_gpu_mem_mb": 6272.37037037037,
+            "max_gpu_util_percent": 96.0,
+            "mean_gpu_util_percent": 9.703703703703704,
+            "max_gpu_temperature_c": 54.5,
+            "mean_gpu_temperature_c": 53.04074074074074,
+            "max_gpu_power_w": 86.74,
+            "mean_gpu_power_w": 59.21333333333333,
+            "estimated_gpu_joules": 3727.675227327347
+          }
+        },
+        {
+          "request_id": "2603.29997v1(2)__rep1:r1:defense",
+          "role": "proposer_defense",
+          "model": "qwen3.5:4b-bf16",
+          "attempt": 0,
+          "success": true,
+          "retried": false,
+          "num_predict": 2200,
+          "num_ctx": 6144,
+          "temperature": 0,
+          "repeat_penalty": null,
+          "repeat_last_n": null,
+          "recovery_mode": null,
+          "seed": 42,
+          "done_reason": "stop",
+          "wall_seconds": 87.88954360000025,
+          "load_seconds": 7.2811635,
+          "prompt_eval_seconds": 4.30256,
+          "eval_seconds": 76.016437,
+          "total_server_seconds": 87.6176545,
+          "prompt_tokens": 1845,
+          "generated_tokens": 647,
+          "tokens_per_second": 8.51,
+          "prompt_tokens_per_second": 428.81,
+          "hardware": {
+            "samples": 73,
+            "max_system_ram_used_bytes": 15542665216,
+            "mean_system_ram_used_bytes": 15281993138.849316,
+            "max_system_ram_percent": 45.4,
+            "mean_system_ram_percent": 44.57397260273972,
+            "max_cpu_percent": 62.7,
+            "mean_cpu_percent": 51.445205479452056,
+            "max_python_process_rss_bytes": 79204352,
+            "mean_python_process_rss_bytes": 79200312.10958904,
+            "max_ollama_process_rss_bytes": 148381696,
+            "mean_ollama_process_rss_bytes": 147547514.73972604,
+            "max_gpu_mem_mb": 6795.0,
+            "mean_gpu_mem_mb": 6534.767123287671,
+            "max_gpu_util_percent": 99.0,
+            "mean_gpu_util_percent": 21.328767123287673,
+            "max_gpu_temperature_c": 58.0,
+            "mean_gpu_temperature_c": 53.3027397260274,
+            "max_gpu_power_w": 114.19,
+            "mean_gpu_power_w": 64.88520547945205,
+            "estimated_gpu_joules": 5699.8119144368175
+          }
+        },
+        {
+          "request_id": "2603.29997v1(2)__rep1:r1:referee",
+          "role": "referee",
+          "model": "gemma4:e4b-it-bf16",
+          "attempt": 0,
+          "success": true,
+          "retried": false,
+          "num_predict": 1700,
+          "num_ctx": 4096,
+          "temperature": 0,
+          "repeat_penalty": null,
+          "repeat_last_n": null,
+          "recovery_mode": null,
+          "seed": 42,
+          "done_reason": "stop",
+          "wall_seconds": 150.16218649999973,
+          "load_seconds": 65.4825667,
+          "prompt_eval_seconds": 6.870096,
+          "eval_seconds": 77.676391,
+          "total_server_seconds": 150.0445983,
+          "prompt_tokens": 1406,
+          "generated_tokens": 542,
+          "tokens_per_second": 6.98,
+          "prompt_tokens_per_second": 204.66,
+          "hardware": {
+            "samples": 126,
+            "max_system_ram_used_bytes": 16745897984,
+            "mean_system_ram_used_bytes": 16070612471.873016,
+            "max_system_ram_percent": 48.9,
+            "mean_system_ram_percent": 46.87936507936508,
+            "max_cpu_percent": 59.7,
+            "mean_cpu_percent": 33.054761904761904,
+            "max_python_process_rss_bytes": 79204352,
+            "mean_python_process_rss_bytes": 79204221.96825397,
+            "max_ollama_process_rss_bytes": 148307968,
+            "mean_ollama_process_rss_bytes": 147550370.53968254,
+            "max_gpu_mem_mb": 6907.0,
+            "mean_gpu_mem_mb": 6568.952380952381,
+            "max_gpu_util_percent": 81.0,
+            "mean_gpu_util_percent": 9.031746031746032,
+            "max_gpu_temperature_c": 54.5,
+            "mean_gpu_temperature_c": 52.59285714285714,
+            "max_gpu_power_w": 72.53,
+            "mean_gpu_power_w": 58.27777777777778,
+            "estimated_gpu_joules": 8698.749031610489
+          }
+        }
+      ]
+    }
+  ],
+  "seconds_debate": 302.28744840000036,
+  "seconds_end_to_end": 895.910114100001,
+  "resumed_from_saved_single": false,
+  "repetition": 1,
+  "paper_sha256": "85f0bf8bfc83d0973f55d2a987443a6d037850f463bff29a0e3d56d179e3aa33"
+}

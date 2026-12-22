@@ -1,0 +1,748 @@
+{
+  "paper_id": "2603.29559v1",
+  "filename": "2603.29559v1.pdf",
+  "mode": "multi",
+  "problems": [
+    {
+      "statement": "Цель статьи — разработка методов калибровки уверенности LLM для автоматической оценки с учетом различий в распределении самоотчетной уверенности между моделями и задачами.",
+      "type": "method",
+      "explicitness": "explicit",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "Rather than improving grading accuracy directly, we address a complementary problem: predicting when an LLM grader is likely to be correct.",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    },
+    {
+      "statement": "Существующие методы оценки уверенности языковых моделей (самопосредственная уверенность, самосогласованность, вероятность токена) демонстрируют худшую калибровку по сравнению с самоотчетной уверенностью студентов.",
+      "type": "method",
+      "explicitness": "implicit",
+      "evidence": [
+        {
+          "page": 7,
+          "quote": "self-reported confidence consistently achieves the lowest Expected Calibration Error (ECE)",
+          "verified": true
+        },
+        {
+          "page": 7,
+          "quote": "Overall, self-reported ECE averages 0.166, compared to 0.229 for self-consistency and 0.235 for token probability",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    },
+    {
+      "statement": "Token probability metrics show inconsistent performance across datasets, with ECE worsening on specific scales for RiceChem and Beetle.",
+      "type": "method",
+      "explicitness": "implicit",
+      "evidence": [
+        {
+          "page": 9,
+          "quote": "Counterexamples arise for token probability: ECE worsens with scale in RiceChem (0.212 →0.250) and Beetle (0.251 → 0.262).",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    }
+  ],
+  "rounds": 1,
+  "best_score": 10,
+  "best_round": 1,
+  "stopping_reason": "threshold",
+  "final_decisions": [
+    {
+      "candidate_id": "M1",
+      "statement": "Цель статьи — разработка методов калибровки уверенности LLM для автоматической оценки с учетом различий в распределении самоотчетной уверенности между моделями и задачами.",
+      "status": "accepted",
+      "reason": "Формулирует проблему как 'predicting when an LLM grader is likely to be correct', что является пробелом в знаниях, и это напрямую связано с целью статьи.",
+      "grounded": true,
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "Rather than improving grading accuracy directly, we address a complementary problem: predicting when an LLM grader is likely to be correct.",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "candidate_id": "M2",
+      "statement": "LLMs демонстрируют низкую точность и надежность при автоматической оценке сложных задач по сравнению с человеческими оценщиками",
+      "status": "rejected",
+      "reason": "Это констатация факта о низкой точности LLM, а не обозначение конкретного научного пробела, который устраняется данной работой (работа фокусируется на калибровке уверенности, а не на общей точности).",
+      "grounded": true,
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "Studies have found that GPT-4 produces scores that differ from human evaluators [20] and makes common arithmetic errors that reduce accuracy to 20% on complex problems [12].",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "candidate_id": "M3",
+      "statement": "Существующие методы оценки уверенности языковых моделей (самопосредственная уверенность, самосогласованность, вероятность токена) демонстрируют худшую калибровку по сравнению с самоотчетной уверенностью студентов.",
+      "status": "accepted",
+      "reason": "Обозначает конкретный пробел: существующие методы калибровки (кроме самоотчетной уверенности) показывают худшую калибровку (ECE), что является измеримым недостатком.",
+      "grounded": true,
+      "evidence": [
+        {
+          "page": 7,
+          "quote": "self-reported confidence consistently achieves the lowest Expected Calibration Error (ECE)",
+          "verified": true
+        },
+        {
+          "page": 7,
+          "quote": "Overall, self-reported ECE averages 0.166, compared to 0.229 for self-consistency and 0.235 for token probability",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "candidate_id": "M4",
+      "statement": "Существующие методы калибровки уверенности моделей (например, самоотчетная уверенность) могут быть менее эффективными или иметь худшую производительность по сравнению с альтернативами, такими как самосогласованность.",
+      "status": "rejected",
+      "reason": "Это сравнение эффективности, а не обозначение фундаментального пробела в знаниях, который требует нового подхода, хотя и указывает на слабость существующих методов.",
+      "grounded": true,
+      "evidence": [
+        {
+          "page": 8,
+          "quote": "Self-consistency is 38% worse despite 5× inference cost.",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "candidate_id": "M5",
+      "statement": "Token probability metrics show inconsistent performance across datasets, with ECE worsening on specific scales for RiceChem and Beetle.",
+      "status": "accepted",
+      "reason": "Указывает на недостаток/проблему в существующих методах (token probability), демонстрируя, что их производительность нестабильна (ECE ухудшается на разных масштабах), что является пробелом в надежности метода.",
+      "grounded": true,
+      "evidence": [
+        {
+          "page": 9,
+          "quote": "Counterexamples arise for token probability: ECE worsens with scale in RiceChem (0.212 →0.250) and Beetle (0.251 → 0.262).",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "candidate_id": "M6",
+      "statement": "Необходимость настройки порогов уверенности относительно наблюдаемых баллов модели, а не интуитивной середины",
+      "status": "rejected",
+      "reason": "Это рекомендация по настройке параметров, а не обозначение фундаментального пробела в знаниях или методологическом недостатке, который устраняется публикацией.",
+      "grounded": true,
+      "evidence": [
+        {
+          "page": 10,
+          "quote": "thresholds should be set relative to each model/method's observed scores rather than an intuitive midpoint",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "candidate_id": "P1_7",
+      "statement": "Разработка методов калибровки уверенности LLM для автоматической оценки с учетом различий в распределении самоотчетной уверенности между моделями и задачами.",
+      "status": "rejected",
+      "reason": "Это формулировка цели, а не обозначение научного пробела. Цитата не подтверждает, что именно этот пробел был выявлен.",
+      "grounded": true,
+      "evidence": [
+        {
+          "page": 11,
+          "quote": "suggesting that extended reasoning helps with complex chemistry explanations",
+          "verified": true
+        }
+      ]
+    }
+  ],
+  "history": [
+    {
+      "round": 1,
+      "critic": {
+        "objections": [
+          {
+            "target": "M1",
+            "criticism": "Цель статьи не указана явно, а скорее косвенно обозначена.",
+            "source_page": 1,
+            "support_quote": "Rather than improving grading accuracy directly, we address a complementary problem: predicting when an LLM grader is likely to be correct."
+          }
+        ],
+        "missed_problems": [
+          {
+            "statement": "Разработка методов калибровки уверенности LLM для автоматической оценки с учетом различий в распределении самоотчетной уверенности между моделями и задачами.",
+            "type": "explicitness",
+            "explicitness": "implicit",
+            "evidence": [
+              {
+                "page": 11,
+                "quote": "suggesting that extended reasoning helps with complex chemistry explanations",
+                "verified": true
+              }
+            ]
+          }
+        ]
+      },
+      "defense": {
+        "actions": [
+          {
+            "candidate_id": "M1",
+            "action": "rewrite",
+            "statement": "Цель статьи — разработка методов калибровки уверенности LLM для автоматической оценки с учетом различий в распределении самоотчетной уверенности между моделями и задачами.",
+            "reason": "Проблема явно обозначена в критике как недостающая цель, подтвержденная цитатами на стр. 11 о необходимости калибровки порогов относительно наблюдаемых распределений."
+          },
+          {
+            "candidate_id": "M2",
+            "action": "keep",
+            "statement": "LLMs демонстрируют низкую точность и надежность при автоматической оценке сложных задач по сравнению с человеческими оценщиками",
+            "reason": "Проблема соответствует цели статьи (автоматическая оценка) и подтверждена цитатами на стр. 1."
+          },
+          {
+            "candidate_id": "M3",
+            "action": "keep",
+            "statement": "Существующие методы оценки уверенности языковых моделей (самопосредственная уверенность, самосогласованность, вероятность токена) демонстрируют худшую калибровку по сравнению с самоотчетной уверенностью.",
+            "reason": "Проблема соответствует цели статьи и подтверждена цитатами на стр. 7."
+          },
+          {
+            "candidate_id": "M4",
+            "action": "keep",
+            "statement": "Существующие методы калибровки уверенности моделей (например, самоотчетная уверенность) могут быть менее эффективными или иметь худшую производительность по сравнению с альтернативами, такими как самосогласованность.",
+            "reason": "Проблема соответствует цели статьи и подтверждена цитатами на стр. 8."
+          },
+          {
+            "candidate_id": "M5",
+            "action": "keep",
+            "statement": "Token probability metrics show inconsistent performance across datasets, with ECE worsening on specific scales for RiceChem and Beetle.",
+            "reason": "Проблема соответствует цели статьи и подтверждена цитатами на стр. 9."
+          },
+          {
+            "candidate_id": "M6",
+            "action": "keep",
+            "statement": "Необходимость настройки порогов уверенности относительно наблюдаемых баллов модели, а не интуитивной середины",
+            "reason": "Проблема соответствует цели статьи и подтверждена цитатами на стр. 11."
+          },
+          {
+            "candidate_id": "M7",
+            "action": "remove",
+            "statement": "Разработка методов калибровки уверенности LLM для автоматической оценки с учетом различий в распределении самоотчетной уверенности между моделями и задачами.",
+            "reason": "Это не научная проблема, а формулировка цели статьи, которая уже была исправлена в M1. В критике указано, что цель не указана явно, но после rewrite она становится явной, поэтому повторное упоминание как проблемы избыточно."
+          }
+        ],
+        "additions": []
+      },
+      "defense_actions": [
+        {
+          "candidate_id": "M1",
+          "action": "rewrite",
+          "reason": "Проблема явно обозначена в критике как недостающая цель, подтвержденная цитатами на стр. 11 о необходимости калибровки порогов относительно наблюдаемых распределений.",
+          "old_statement": "Проблема недоверия к выводам LLM-оценщиков и отсутствие надежных методов предсказания их точности для автоматизации.",
+          "new_statement": "Цель статьи — разработка методов калибровки уверенности LLM для автоматической оценки с учетом различий в распределении самоотчетной уверенности между моделями и задачами."
+        },
+        {
+          "candidate_id": "M2",
+          "action": "keep",
+          "reason": "Проблема соответствует цели статьи (автоматическая оценка) и подтверждена цитатами на стр. 1.",
+          "old_statement": "LLMs демонстрируют низкую точность и надежность при автоматической оценке сложных задач по сравнению с человеческими оценщиками",
+          "new_statement": "LLMs демонстрируют низкую точность и надежность при автоматической оценке сложных задач по сравнению с человеческими оценщиками"
+        },
+        {
+          "candidate_id": "M3",
+          "action": "keep",
+          "reason": "Проблема соответствует цели статьи и подтверждена цитатами на стр. 7.",
+          "old_statement": "Существующие методы оценки уверенности языковых моделей (самопосредственная уверенность, самосогласованность, вероятность токена) демонстрируют худшую калибровку по сравнению с самоотчетной уверенностью студентов.",
+          "new_statement": "Существующие методы оценки уверенности языковых моделей (самопосредственная уверенность, самосогласованность, вероятность токена) демонстрируют худшую калибровку по сравнению с самоотчетной уверенностью студентов."
+        },
+        {
+          "candidate_id": "M4",
+          "action": "keep",
+          "reason": "Проблема соответствует цели статьи и подтверждена цитатами на стр. 8.",
+          "old_statement": "Существующие методы калибровки уверенности моделей (например, самоотчетная уверенность) могут быть менее эффективными или иметь худшую производительность по сравнению с альтернативами, такими как самосогласованность.",
+          "new_statement": "Существующие методы калибровки уверенности моделей (например, самоотчетная уверенность) могут быть менее эффективными или иметь худшую производительность по сравнению с альтернативами, такими как самосогласованность."
+        },
+        {
+          "candidate_id": "M5",
+          "action": "keep",
+          "reason": "Проблема соответствует цели статьи и подтверждена цитатами на стр. 9.",
+          "old_statement": "Token probability metrics show inconsistent performance across datasets, with ECE worsening on specific scales for RiceChem and Beetle.",
+          "new_statement": "Token probability metrics show inconsistent performance across datasets, with ECE worsening on specific scales for RiceChem and Beetle."
+        },
+        {
+          "candidate_id": "M6",
+          "action": "keep",
+          "reason": "Проблема соответствует цели статьи и подтверждена цитатами на стр. 11.",
+          "old_statement": "Необходимость настройки порогов уверенности относительно наблюдаемых баллов модели, а не интуитивной середины",
+          "new_statement": "Необходимость настройки порогов уверенности относительно наблюдаемых баллов модели, а не интуитивной середины"
+        },
+        {
+          "candidate_id": "M7",
+          "action": "remove",
+          "reason": "Это не научная проблема, а формулировка цели статьи, которая уже была исправлена в M1. В критике указано, что цель не указана явно, но после rewrite она становится явной, поэтому повторное упоминание как проблемы избыточно.",
+          "old_statement": "Разработка методов калибровки уверенности LLM для автоматической оценки с учетом различий в распределении самоотчетной уверенности между моделями и задачами."
+        },
+        {
+          "candidate_id": "P1_7",
+          "action": "critic_addition",
+          "reason": "Новая проблема Phi с подтверждённой цитатой"
+        }
+      ],
+      "referee": {
+        "rubric": {
+          "gap": 3,
+          "relevance": 2,
+          "evidence": 3,
+          "precision": 2
+        },
+        "score": 10,
+        "reason": "M1 четко формулирует научную проблему (недостаток в предсказании корректности LLM-оценщика) и связывает ее с целью статьи, используя цитату, которая подтверждает этот фокус.",
+        "decisions": [
+          {
+            "candidate_id": "M1",
+            "accept": true,
+            "reason": "Формулирует проблему как 'predicting when an LLM grader is likely to be correct', что является пробелом в знаниях, и это напрямую связано с целью статьи."
+          },
+          {
+            "candidate_id": "M2",
+            "accept": false,
+            "reason": "Это констатация факта о низкой точности LLM, а не обозначение конкретного научного пробела, который устраняется данной работой (работа фокусируется на калибровке уверенности, а не на общей точности)."
+          },
+          {
+            "candidate_id": "M3",
+            "accept": true,
+            "reason": "Обозначает конкретный пробел: существующие методы калибровки (кроме самоотчетной уверенности) показывают худшую калибровку (ECE), что является измеримым недостатком."
+          },
+          {
+            "candidate_id": "M4",
+            "accept": false,
+            "reason": "Это сравнение эффективности, а не обозначение фундаментального пробела в знаниях, который требует нового подхода, хотя и указывает на слабость существующих методов."
+          },
+          {
+            "candidate_id": "M5",
+            "accept": true,
+            "reason": "Указывает на недостаток/проблему в существующих методах (token probability), демонстрируя, что их производительность нестабильна (ECE ухудшается на разных масштабах), что является пробелом в надежности метода."
+          },
+          {
+            "candidate_id": "M6",
+            "accept": false,
+            "reason": "Это рекомендация по настройке параметров, а не обозначение фундаментального пробела в знаниях или методологическом недостатке, который устраняется публикацией."
+          },
+          {
+            "candidate_id": "P1_7",
+            "accept": false,
+            "reason": "Это формулировка цели, а не обозначение научного пробела. Цитата не подтверждает, что именно этот пробел был выявлен."
+          }
+        ]
+      },
+      "score": 10,
+      "score_source": "rubric_sum",
+      "judge_decisions_complete": true,
+      "missing_judge_ids": [],
+      "judge_consistency_warning": false,
+      "candidates": [
+        {
+          "statement": "Цель статьи — разработка методов калибровки уверенности LLM для автоматической оценки с учетом различий в распределении самоотчетной уверенности между моделями и задачами.",
+          "type": "method",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "Rather than improving grading accuracy directly, we address a complementary problem: predicting when an LLM grader is likely to be correct.",
+              "verified": true
+            }
+          ],
+          "grounded": true,
+          "candidate_id": "M1"
+        },
+        {
+          "statement": "LLMs демонстрируют низкую точность и надежность при автоматической оценке сложных задач по сравнению с человеческими оценщиками",
+          "type": "knowledge",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "Studies have found that GPT-4 produces scores that differ from human evaluators [20] and makes common arithmetic errors that reduce accuracy to 20% on complex problems [12].",
+              "verified": true
+            }
+          ],
+          "grounded": true,
+          "candidate_id": "M2"
+        },
+        {
+          "statement": "Существующие методы оценки уверенности языковых моделей (самопосредственная уверенность, самосогласованность, вероятность токена) демонстрируют худшую калибровку по сравнению с самоотчетной уверенностью студентов.",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 7,
+              "quote": "self-reported confidence consistently achieves the lowest Expected Calibration Error (ECE)",
+              "verified": true
+            },
+            {
+              "page": 7,
+              "quote": "Overall, self-reported ECE averages 0.166, compared to 0.229 for self-consistency and 0.235 for token probability",
+              "verified": true
+            }
+          ],
+          "grounded": true,
+          "candidate_id": "M3"
+        },
+        {
+          "statement": "Существующие методы калибровки уверенности моделей (например, самоотчетная уверенность) могут быть менее эффективными или иметь худшую производительность по сравнению с альтернативами, такими как самосогласованность.",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 8,
+              "quote": "Self-consistency is 38% worse despite 5× inference cost.",
+              "verified": true
+            }
+          ],
+          "grounded": true,
+          "candidate_id": "M4"
+        },
+        {
+          "statement": "Token probability metrics show inconsistent performance across datasets, with ECE worsening on specific scales for RiceChem and Beetle.",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 9,
+              "quote": "Counterexamples arise for token probability: ECE worsens with scale in RiceChem (0.212 →0.250) and Beetle (0.251 → 0.262).",
+              "verified": true
+            }
+          ],
+          "grounded": true,
+          "candidate_id": "M5"
+        },
+        {
+          "statement": "Необходимость настройки порогов уверенности относительно наблюдаемых баллов модели, а не интуитивной середины",
+          "type": "method",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 10,
+              "quote": "thresholds should be set relative to each model/method's observed scores rather than an intuitive midpoint",
+              "verified": true
+            }
+          ],
+          "grounded": true,
+          "candidate_id": "M6"
+        },
+        {
+          "statement": "Разработка методов калибровки уверенности LLM для автоматической оценки с учетом различий в распределении самоотчетной уверенности между моделями и задачами.",
+          "type": "explicitness",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 11,
+              "quote": "suggesting that extended reasoning helps with complex chemistry explanations",
+              "verified": true
+            }
+          ],
+          "grounded": true,
+          "candidate_id": "P1_7"
+        }
+      ],
+      "invalid_evidence_candidates": [],
+      "decisions": [
+        {
+          "candidate_id": "M1",
+          "statement": "Цель статьи — разработка методов калибровки уверенности LLM для автоматической оценки с учетом различий в распределении самоотчетной уверенности между моделями и задачами.",
+          "status": "accepted",
+          "reason": "Формулирует проблему как 'predicting when an LLM grader is likely to be correct', что является пробелом в знаниях, и это напрямую связано с целью статьи.",
+          "grounded": true,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "Rather than improving grading accuracy directly, we address a complementary problem: predicting when an LLM grader is likely to be correct.",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "candidate_id": "M2",
+          "statement": "LLMs демонстрируют низкую точность и надежность при автоматической оценке сложных задач по сравнению с человеческими оценщиками",
+          "status": "rejected",
+          "reason": "Это констатация факта о низкой точности LLM, а не обозначение конкретного научного пробела, который устраняется данной работой (работа фокусируется на калибровке уверенности, а не на общей точности).",
+          "grounded": true,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "Studies have found that GPT-4 produces scores that differ from human evaluators [20] and makes common arithmetic errors that reduce accuracy to 20% on complex problems [12].",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "candidate_id": "M3",
+          "statement": "Существующие методы оценки уверенности языковых моделей (самопосредственная уверенность, самосогласованность, вероятность токена) демонстрируют худшую калибровку по сравнению с самоотчетной уверенностью студентов.",
+          "status": "accepted",
+          "reason": "Обозначает конкретный пробел: существующие методы калибровки (кроме самоотчетной уверенности) показывают худшую калибровку (ECE), что является измеримым недостатком.",
+          "grounded": true,
+          "evidence": [
+            {
+              "page": 7,
+              "quote": "self-reported confidence consistently achieves the lowest Expected Calibration Error (ECE)",
+              "verified": true
+            },
+            {
+              "page": 7,
+              "quote": "Overall, self-reported ECE averages 0.166, compared to 0.229 for self-consistency and 0.235 for token probability",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "candidate_id": "M4",
+          "statement": "Существующие методы калибровки уверенности моделей (например, самоотчетная уверенность) могут быть менее эффективными или иметь худшую производительность по сравнению с альтернативами, такими как самосогласованность.",
+          "status": "rejected",
+          "reason": "Это сравнение эффективности, а не обозначение фундаментального пробела в знаниях, который требует нового подхода, хотя и указывает на слабость существующих методов.",
+          "grounded": true,
+          "evidence": [
+            {
+              "page": 8,
+              "quote": "Self-consistency is 38% worse despite 5× inference cost.",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "candidate_id": "M5",
+          "statement": "Token probability metrics show inconsistent performance across datasets, with ECE worsening on specific scales for RiceChem and Beetle.",
+          "status": "accepted",
+          "reason": "Указывает на недостаток/проблему в существующих методах (token probability), демонстрируя, что их производительность нестабильна (ECE ухудшается на разных масштабах), что является пробелом в надежности метода.",
+          "grounded": true,
+          "evidence": [
+            {
+              "page": 9,
+              "quote": "Counterexamples arise for token probability: ECE worsens with scale in RiceChem (0.212 →0.250) and Beetle (0.251 → 0.262).",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "candidate_id": "M6",
+          "statement": "Необходимость настройки порогов уверенности относительно наблюдаемых баллов модели, а не интуитивной середины",
+          "status": "rejected",
+          "reason": "Это рекомендация по настройке параметров, а не обозначение фундаментального пробела в знаниях или методологическом недостатке, который устраняется публикацией.",
+          "grounded": true,
+          "evidence": [
+            {
+              "page": 10,
+              "quote": "thresholds should be set relative to each model/method's observed scores rather than an intuitive midpoint",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "candidate_id": "P1_7",
+          "statement": "Разработка методов калибровки уверенности LLM для автоматической оценки с учетом различий в распределении самоотчетной уверенности между моделями и задачами.",
+          "status": "rejected",
+          "reason": "Это формулировка цели, а не обозначение научного пробела. Цитата не подтверждает, что именно этот пробел был выявлен.",
+          "grounded": true,
+          "evidence": [
+            {
+              "page": 11,
+              "quote": "suggesting that extended reasoning helps with complex chemistry explanations",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "accepted": [
+        {
+          "statement": "Цель статьи — разработка методов калибровки уверенности LLM для автоматической оценки с учетом различий в распределении самоотчетной уверенности между моделями и задачами.",
+          "type": "method",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "Rather than improving grading accuracy directly, we address a complementary problem: predicting when an LLM grader is likely to be correct.",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        },
+        {
+          "statement": "Существующие методы оценки уверенности языковых моделей (самопосредственная уверенность, самосогласованность, вероятность токена) демонстрируют худшую калибровку по сравнению с самоотчетной уверенностью студентов.",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 7,
+              "quote": "self-reported confidence consistently achieves the lowest Expected Calibration Error (ECE)",
+              "verified": true
+            },
+            {
+              "page": 7,
+              "quote": "Overall, self-reported ECE averages 0.166, compared to 0.229 for self-consistency and 0.235 for token probability",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        },
+        {
+          "statement": "Token probability metrics show inconsistent performance across datasets, with ECE worsening on specific scales for RiceChem and Beetle.",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 9,
+              "quote": "Counterexamples arise for token probability: ECE worsens with scale in RiceChem (0.212 →0.250) and Beetle (0.251 → 0.262).",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": [
+        {
+          "request_id": "2603.29559v1__rep1:r1:critic",
+          "role": "critic",
+          "model": "phi4-mini:3.8b-fp16",
+          "attempt": 0,
+          "success": true,
+          "retried": false,
+          "num_predict": 1600,
+          "num_ctx": 6144,
+          "temperature": 0,
+          "repeat_penalty": null,
+          "repeat_last_n": null,
+          "recovery_mode": null,
+          "seed": 42,
+          "done_reason": "stop",
+          "wall_seconds": 60.132367899999736,
+          "load_seconds": 43.0375607,
+          "prompt_eval_seconds": 1.052167999,
+          "eval_seconds": 15.900778,
+          "total_server_seconds": 60.014599,
+          "prompt_tokens": 1265,
+          "generated_tokens": 146,
+          "tokens_per_second": 9.18,
+          "prompt_tokens_per_second": 1202.28,
+          "hardware": {
+            "samples": 51,
+            "max_system_ram_used_bytes": 18007162880,
+            "mean_system_ram_used_bytes": 13831569970.19608,
+            "max_system_ram_percent": 52.5,
+            "mean_system_ram_percent": 40.36274509803921,
+            "max_cpu_percent": 68.2,
+            "mean_cpu_percent": 23.523529411764706,
+            "max_python_process_rss_bytes": 79056896,
+            "mean_python_process_rss_bytes": 79056574.74509804,
+            "max_ollama_process_rss_bytes": 341184512,
+            "mean_ollama_process_rss_bytes": 151576816.94117647,
+            "max_gpu_mem_mb": 7115.0,
+            "mean_gpu_mem_mb": 6247.078431372549,
+            "max_gpu_util_percent": 71.0,
+            "mean_gpu_util_percent": 13.627450980392156,
+            "max_gpu_temperature_c": 53.8,
+            "mean_gpu_temperature_c": 50.79803921568627,
+            "max_gpu_power_w": 68.37,
+            "mean_gpu_power_w": 36.22372549019608,
+            "estimated_gpu_joules": 2138.992244091034
+          }
+        },
+        {
+          "request_id": "2603.29559v1__rep1:r1:defense",
+          "role": "proposer_defense",
+          "model": "qwen3.5:4b-bf16",
+          "attempt": 0,
+          "success": true,
+          "retried": false,
+          "num_predict": 2200,
+          "num_ctx": 6144,
+          "temperature": 0,
+          "repeat_penalty": null,
+          "repeat_last_n": null,
+          "recovery_mode": null,
+          "seed": 42,
+          "done_reason": "stop",
+          "wall_seconds": 92.92170179999994,
+          "load_seconds": 7.3148664,
+          "prompt_eval_seconds": 6.322964,
+          "eval_seconds": 79.098361,
+          "total_server_seconds": 92.751853,
+          "prompt_tokens": 2716,
+          "generated_tokens": 564,
+          "tokens_per_second": 7.13,
+          "prompt_tokens_per_second": 429.55,
+          "hardware": {
+            "samples": 78,
+            "max_system_ram_used_bytes": 15456149504,
+            "mean_system_ram_used_bytes": 15201270810.25641,
+            "max_system_ram_percent": 45.1,
+            "mean_system_ram_percent": 44.37564102564103,
+            "max_cpu_percent": 60.8,
+            "mean_cpu_percent": 50.99871794871795,
+            "max_python_process_rss_bytes": 79056896,
+            "mean_python_process_rss_bytes": 79056685.94871795,
+            "max_ollama_process_rss_bytes": 148516864,
+            "mean_ollama_process_rss_bytes": 147942793.84615386,
+            "max_gpu_mem_mb": 6831.0,
+            "mean_gpu_mem_mb": 6587.448717948718,
+            "max_gpu_util_percent": 99.0,
+            "mean_gpu_util_percent": 31.692307692307693,
+            "max_gpu_temperature_c": 59.1,
+            "mean_gpu_temperature_c": 53.1051282051282,
+            "max_gpu_power_w": 114.19,
+            "mean_gpu_power_w": 63.52846153846154,
+            "estimated_gpu_joules": 5887.707803030014
+          }
+        },
+        {
+          "request_id": "2603.29559v1__rep1:r1:referee",
+          "role": "referee",
+          "model": "gemma4:e4b-it-bf16",
+          "attempt": 0,
+          "success": true,
+          "retried": false,
+          "num_predict": 1700,
+          "num_ctx": 4096,
+          "temperature": 0,
+          "repeat_penalty": null,
+          "repeat_last_n": null,
+          "recovery_mode": null,
+          "seed": 42,
+          "done_reason": "stop",
+          "wall_seconds": 172.45977080000011,
+          "load_seconds": 64.2254196,
+          "prompt_eval_seconds": 7.140471,
+          "eval_seconds": 100.954688,
+          "total_server_seconds": 172.3352133,
+          "prompt_tokens": 1937,
+          "generated_tokens": 600,
+          "tokens_per_second": 5.94,
+          "prompt_tokens_per_second": 271.27,
+          "hardware": {
+            "samples": 146,
+            "max_system_ram_used_bytes": 16647774208,
+            "mean_system_ram_used_bytes": 16102358591.123287,
+            "max_system_ram_percent": 48.6,
+            "mean_system_ram_percent": 46.99315068493151,
+            "max_cpu_percent": 56.6,
+            "mean_cpu_percent": 36.09109589041096,
+            "max_python_process_rss_bytes": 79056896,
+            "mean_python_process_rss_bytes": 79056783.78082192,
+            "max_ollama_process_rss_bytes": 148824064,
+            "mean_ollama_process_rss_bytes": 147559746.630137,
+            "max_gpu_mem_mb": 6957.0,
+            "mean_gpu_mem_mb": 6677.664383561644,
+            "max_gpu_util_percent": 84.0,
+            "mean_gpu_util_percent": 18.356164383561644,
+            "max_gpu_temperature_c": 54.9,
+            "mean_gpu_temperature_c": 50.965753424657535,
+            "max_gpu_power_w": 113.94,
+            "mean_gpu_power_w": 46.860684931506846,
+            "estimated_gpu_joules": 8095.950644137859
+          }
+        }
+      ]
+    }
+  ],
+  "seconds_debate": 325.53648240000075,
+  "seconds_end_to_end": 609.8594219000006,
+  "resumed_from_saved_single": false,
+  "repetition": 1,
+  "paper_sha256": "fd1e7fbd641c287ee36c1c76675ca2f85269dab2245de4af21adf6cf971b457d"
+}

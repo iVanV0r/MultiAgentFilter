@@ -1,0 +1,2061 @@
+{
+  "paper_id": "2603.29399v1",
+  "filename": "2603.29399v1.pdf",
+  "mode": "single",
+  "problems": [
+    {
+      "statement": "Существующие бенчмарки для оценки агентов искусственного интеллекта некорректно оценивают их реальные возможности, что требует разработки более точных инструментов валидации.",
+      "type": "tool",
+      "explicitness": "explicit",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "ELT-Bench-Verified: Benchmark Quality Issues Underestimate AI Agent Capabilities",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    },
+    {
+      "statement": "Существующие бенчмарки для оценки агентов в области ELT-пайплайнов систематически недооценивают их возможности из-за ошибок в разметке и спецификациях.",
+      "type": "data",
+      "explicitness": "implicit",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "Benchmark Quality Issues Underestimate AI Agent Capabilities.",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    },
+    {
+      "statement": "Необходимость разработки более сложных бенчмарков для оценки этапов пайплайна ELT, так как текущие стандарты недостаточно охватывают сложные задачи.",
+      "type": "data",
+      "explicitness": "explicit",
+      "evidence": [
+        {
+          "page": 10,
+          "quote": "future benchmark development should focus on more challenging pipeline stages",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    },
+    {
+      "statement": "Agents fail to verify generated SQL queries against actual data characteristics before execution.",
+      "type": "method",
+      "explicitness": "explicit",
+      "evidence": [
+        {
+          "page": 11,
+          "quote": "Many errors stem from agents assuming data formats without inspecting actual values.",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    }
+  ],
+  "seconds_to_single": 496.5106749000006,
+  "chunk_events": [
+    {
+      "chunk": "C0000",
+      "section": "front_matter",
+      "pages": [
+        1
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Существующие бенчмарки для оценки агентов искусственного интеллекта некорректно оценивают их реальные возможности, что требует разработки более точных инструментов валидации.",
+          "type": "tool",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "ELT-Bench-Verified: Benchmark Quality Issues Underestimate AI Agent Capabilities",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.29399v1__rep1:C0000",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 35.1104591000003,
+        "load_seconds": 23.3961691,
+        "prompt_eval_seconds": 1.162636,
+        "eval_seconds": 10.43184,
+        "total_server_seconds": 34.9959519,
+        "prompt_tokens": 342,
+        "generated_tokens": 82,
+        "tokens_per_second": 7.86,
+        "prompt_tokens_per_second": 294.16,
+        "hardware": {
+          "samples": 30,
+          "max_system_ram_used_bytes": 16572616704,
+          "mean_system_ram_used_bytes": 14411003904.0,
+          "max_system_ram_percent": 48.4,
+          "mean_system_ram_percent": 42.04333333333333,
+          "max_cpu_percent": 57.0,
+          "mean_cpu_percent": 24.883333333333333,
+          "max_python_process_rss_bytes": 79306752,
+          "mean_python_process_rss_bytes": 79306205.86666666,
+          "max_ollama_process_rss_bytes": 148668416,
+          "mean_ollama_process_rss_bytes": 148277794.13333333,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6048.566666666667,
+          "max_gpu_util_percent": 52.0,
+          "mean_gpu_util_percent": 13.4,
+          "max_gpu_temperature_c": 55.5,
+          "mean_gpu_temperature_c": 53.07,
+          "max_gpu_power_w": 70.36,
+          "mean_gpu_power_w": 42.255,
+          "estimated_gpu_joules": 1432.647307343483
+        }
+      }
+    },
+    {
+      "chunk": "C0001",
+      "section": "abstract",
+      "pages": [
+        1
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Существующие бенчмарки для оценки агентов в области ELT-пайплайнов систематически недооценивают их возможности из-за ошибок в разметке и спецификациях.",
+          "type": "data",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "Benchmark Quality Issues Underestimate AI Agent Capabilities.",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.29399v1__rep1:C0001",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 13.492783599999711,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 2.973515,
+        "eval_seconds": 10.388365,
+        "total_server_seconds": 13.3913544,
+        "prompt_tokens": 1134,
+        "generated_tokens": 80,
+        "tokens_per_second": 7.7,
+        "prompt_tokens_per_second": 381.37,
+        "hardware": {
+          "samples": 12,
+          "max_system_ram_used_bytes": 15404474368,
+          "mean_system_ram_used_bytes": 15372096853.333334,
+          "max_system_ram_percent": 44.9,
+          "mean_system_ram_percent": 44.833333333333336,
+          "max_cpu_percent": 63.5,
+          "mean_cpu_percent": 49.025,
+          "max_python_process_rss_bytes": 78786560,
+          "mean_python_process_rss_bytes": 78735018.66666667,
+          "max_ollama_process_rss_bytes": 147505152,
+          "mean_ollama_process_rss_bytes": 147505152.0,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 99.0,
+          "mean_gpu_util_percent": 43.166666666666664,
+          "max_gpu_temperature_c": 59.8,
+          "mean_gpu_temperature_c": 55.76666666666667,
+          "max_gpu_power_w": 114.14,
+          "mean_gpu_power_w": 69.0875,
+          "estimated_gpu_joules": 904.4952996635437
+        }
+      }
+    },
+    {
+      "chunk": "C0002",
+      "section": "introduction",
+      "pages": [
+        1
+      ],
+      "generated": 0,
+      "grounded": 0,
+      "raw": [],
+      "metrics": {
+        "request_id": "2603.29399v1__rep1:C0002",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 1.8460252000004402,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 1.26239,
+        "eval_seconds": 0.441765,
+        "total_server_seconds": 1.741315,
+        "prompt_tokens": 410,
+        "generated_tokens": 5,
+        "tokens_per_second": 11.32,
+        "prompt_tokens_per_second": 324.78,
+        "hardware": {
+          "samples": 2,
+          "max_system_ram_used_bytes": 15492501504,
+          "mean_system_ram_used_bytes": 15441418240.0,
+          "max_system_ram_percent": 45.2,
+          "mean_system_ram_percent": 45.05,
+          "max_cpu_percent": 100.0,
+          "mean_cpu_percent": 73.5,
+          "max_python_process_rss_bytes": 78786560,
+          "mean_python_process_rss_bytes": 78778368.0,
+          "max_ollama_process_rss_bytes": 147505152,
+          "mean_ollama_process_rss_bytes": 147505152.0,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 47.0,
+          "mean_gpu_util_percent": 40.0,
+          "max_gpu_temperature_c": 57.1,
+          "mean_gpu_temperature_c": 55.900000000000006,
+          "max_gpu_power_w": 99.55,
+          "mean_gpu_power_w": 78.015,
+          "estimated_gpu_joules": 65.5600707244873
+        }
+      }
+    },
+    {
+      "chunk": "C0003",
+      "section": "introduction",
+      "pages": [
+        2
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Существующие бенчмарки для оценки AI-агентов в задачах ELT содержат систематические ошибки в спецификациях и данных, что искажает результаты тестирования.",
+          "type": "data",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 2,
+              "quote": "Motivated by recent discoveries of pervasive annotation errors in text-to-SQL benchmarks [9], we conduct a systematic data quality audit of ELT-Bench.",
+              "verified": true
+            },
+            {
+              "page": 2,
+              "quote": "82.7% of these 81 tasks contain at least one benchmark-attributable error.",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.29399v1__rep1:C0003",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 20.266971499999272,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 3.369976,
+        "eval_seconds": 16.771322,
+        "total_server_seconds": 20.1575525,
+        "prompt_tokens": 1439,
+        "generated_tokens": 126,
+        "tokens_per_second": 7.51,
+        "prompt_tokens_per_second": 427.01,
+        "hardware": {
+          "samples": 17,
+          "max_system_ram_used_bytes": 15608594432,
+          "mean_system_ram_used_bytes": 15590418552.470589,
+          "max_system_ram_percent": 45.5,
+          "mean_system_ram_percent": 45.46470588235294,
+          "max_cpu_percent": 61.5,
+          "mean_cpu_percent": 50.688235294117646,
+          "max_python_process_rss_bytes": 79052800,
+          "mean_python_process_rss_bytes": 79051354.35294117,
+          "max_ollama_process_rss_bytes": 147521536,
+          "mean_ollama_process_rss_bytes": 147520572.2352941,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 99.0,
+          "mean_gpu_util_percent": 39.1764705882353,
+          "max_gpu_temperature_c": 58.0,
+          "mean_gpu_temperature_c": 54.98823529411764,
+          "max_gpu_power_w": 96.36,
+          "mean_gpu_power_w": 64.44764705882353,
+          "estimated_gpu_joules": 1257.1414942073823
+        }
+      }
+    },
+    {
+      "chunk": "C0004",
+      "section": "introduction",
+      "pages": [
+        2
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Отсутствие актуальной оценки производительности существующих моделей на обновленном бенчмарке ELT-Bench.",
+          "type": "data",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 2,
+              "quote": "Before auditing benchmark quality, we first establish an updated performance baseline by re-evaluating ELT-Bench with a more recent model than those used in the original study.",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.29399v1__rep1:C0004",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 12.463449100000616,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 1.239545,
+        "eval_seconds": 11.058706,
+        "total_server_seconds": 12.340004,
+        "prompt_tokens": 421,
+        "generated_tokens": 85,
+        "tokens_per_second": 7.69,
+        "prompt_tokens_per_second": 339.64,
+        "hardware": {
+          "samples": 11,
+          "max_system_ram_used_bytes": 15869468672,
+          "mean_system_ram_used_bytes": 15803873466.181818,
+          "max_system_ram_percent": 46.3,
+          "mean_system_ram_percent": 46.1,
+          "max_cpu_percent": 63.7,
+          "mean_cpu_percent": 51.43636363636363,
+          "max_python_process_rss_bytes": 78807040,
+          "mean_python_process_rss_bytes": 78707246.54545455,
+          "max_ollama_process_rss_bytes": 147521536,
+          "mean_ollama_process_rss_bytes": 147521536.0,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 49.0,
+          "mean_gpu_util_percent": 28.818181818181817,
+          "max_gpu_temperature_c": 56.5,
+          "mean_gpu_temperature_c": 54.07272727272727,
+          "max_gpu_power_w": 69.34,
+          "mean_gpu_power_w": 58.18272727272727,
+          "estimated_gpu_joules": 718.6688928222657
+        }
+      }
+    },
+    {
+      "chunk": "C0005",
+      "section": "introduction",
+      "pages": [
+        3
+      ],
+      "generated": 1,
+      "grounded": 0,
+      "raw": [
+        {
+          "statement": "Оценка эффективности обновленной модели LLM (Claude Sonnet 4.5) в рамках существующей платформы SWE-Agent для задач ELT-пайплайнов.",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [],
+          "grounded": false
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.29399v1__rep1:C0005",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 9.035396000000219,
+        "load_seconds": 0.002402,
+        "prompt_eval_seconds": 1.801943,
+        "eval_seconds": 7.09101,
+        "total_server_seconds": 8.9285597,
+        "prompt_tokens": 583,
+        "generated_tokens": 57,
+        "tokens_per_second": 8.04,
+        "prompt_tokens_per_second": 323.54,
+        "hardware": {
+          "samples": 8,
+          "max_system_ram_used_bytes": 15948333056,
+          "mean_system_ram_used_bytes": 15912758784.0,
+          "max_system_ram_percent": 46.5,
+          "mean_system_ram_percent": 46.4125,
+          "max_cpu_percent": 56.6,
+          "mean_cpu_percent": 52.15,
+          "max_python_process_rss_bytes": 78807040,
+          "mean_python_process_rss_bytes": 78804992.0,
+          "max_ollama_process_rss_bytes": 147558400,
+          "mean_ollama_process_rss_bytes": 147553792.0,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 92.0,
+          "mean_gpu_util_percent": 39.75,
+          "max_gpu_temperature_c": 57.1,
+          "mean_gpu_temperature_c": 54.125,
+          "max_gpu_power_w": 85.07,
+          "mean_gpu_power_w": 59.8675,
+          "estimated_gpu_joules": 511.8348387002945
+        }
+      }
+    },
+    {
+      "chunk": "C0006",
+      "section": "results",
+      "pages": [
+        3
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Определение степени влияния качества бенчмарка на результаты оценки агентов по сравнению с реальными ограничениями самих агентов.",
+          "type": "knowledge",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 3,
+              "quote": "This raises a natural question: to what extent do these remaining failures reflect genuine agent limitations versus benchmark quality issues?",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.29399v1__rep1:C0006",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 11.952556899999763,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 2.157127,
+        "eval_seconds": 9.641343,
+        "total_server_seconds": 11.8375353,
+        "prompt_tokens": 875,
+        "generated_tokens": 75,
+        "tokens_per_second": 7.78,
+        "prompt_tokens_per_second": 405.63,
+        "hardware": {
+          "samples": 10,
+          "max_system_ram_used_bytes": 16124915712,
+          "mean_system_ram_used_bytes": 16096571801.6,
+          "max_system_ram_percent": 47.1,
+          "mean_system_ram_percent": 46.97,
+          "max_cpu_percent": 61.7,
+          "mean_cpu_percent": 53.06,
+          "max_python_process_rss_bytes": 78807040,
+          "mean_python_process_rss_bytes": 78805401.6,
+          "max_ollama_process_rss_bytes": 147566592,
+          "mean_ollama_process_rss_bytes": 147565772.8,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 99.0,
+          "mean_gpu_util_percent": 40.3,
+          "max_gpu_temperature_c": 56.3,
+          "mean_gpu_temperature_c": 53.52,
+          "max_gpu_power_w": 84.84,
+          "mean_gpu_power_w": 66.378,
+          "estimated_gpu_joules": 733.2322612929345
+        }
+      }
+    },
+    {
+      "chunk": "C0007",
+      "section": "methods",
+      "pages": [
+        3
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Отсутствие автоматизированного механизма аудита и уточнения бенчмарков для выявления причин несоответствий в задачах ELT-Bench.",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 3,
+              "quote": "To audit and refine ELT-Bench, we introduce a two-stage Auditor- Corrector framework.",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.29399v1__rep1:C0007",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 11.216584199999488,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 1.075782,
+        "eval_seconds": 9.993118,
+        "total_server_seconds": 11.1084498,
+        "prompt_tokens": 357,
+        "generated_tokens": 78,
+        "tokens_per_second": 7.81,
+        "prompt_tokens_per_second": 331.85,
+        "hardware": {
+          "samples": 10,
+          "max_system_ram_used_bytes": 16305340416,
+          "mean_system_ram_used_bytes": 16281890816.0,
+          "max_system_ram_percent": 47.6,
+          "mean_system_ram_percent": 47.53,
+          "max_cpu_percent": 59.9,
+          "mean_cpu_percent": 53.65,
+          "max_python_process_rss_bytes": 78839808,
+          "mean_python_process_rss_bytes": 78831616.0,
+          "max_ollama_process_rss_bytes": 147574784,
+          "mean_ollama_process_rss_bytes": 147573964.8,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 86.0,
+          "mean_gpu_util_percent": 32.7,
+          "max_gpu_temperature_c": 54.2,
+          "mean_gpu_temperature_c": 53.029999999999994,
+          "max_gpu_power_w": 69.28,
+          "mean_gpu_power_w": 58.923,
+          "estimated_gpu_joules": 649.338400220871
+        }
+      }
+    },
+    {
+      "chunk": "C0008",
+      "section": "methods",
+      "pages": [
+        4
+      ],
+      "generated": 1,
+      "grounded": 0,
+      "raw": [
+        {
+          "statement": "Отсутствие автоматизированного инструмента для диагностики и исправления ошибок на уровне столбцов в задачах трансформации данных.",
+          "type": "tool",
+          "explicitness": "implicit",
+          "evidence": [],
+          "grounded": false
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.29399v1__rep1:C0008",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 9.339258900000459,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 3.374764,
+        "eval_seconds": 5.842714,
+        "total_server_seconds": 9.2336017,
+        "prompt_tokens": 1460,
+        "generated_tokens": 47,
+        "tokens_per_second": 8.04,
+        "prompt_tokens_per_second": 432.62,
+        "hardware": {
+          "samples": 8,
+          "max_system_ram_used_bytes": 16353558528,
+          "mean_system_ram_used_bytes": 16326310400.0,
+          "max_system_ram_percent": 47.7,
+          "mean_system_ram_percent": 47.6375,
+          "max_cpu_percent": 56.0,
+          "mean_cpu_percent": 43.85,
+          "max_python_process_rss_bytes": 78839808,
+          "mean_python_process_rss_bytes": 78837760.0,
+          "max_ollama_process_rss_bytes": 147587072,
+          "mean_ollama_process_rss_bytes": 147585536.0,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 99.0,
+          "mean_gpu_util_percent": 54.375,
+          "max_gpu_temperature_c": 57.6,
+          "mean_gpu_temperature_c": 54.025,
+          "max_gpu_power_w": 113.66,
+          "mean_gpu_power_w": 68.84875,
+          "estimated_gpu_joules": 574.4861471366883
+        }
+      }
+    },
+    {
+      "chunk": "C0009",
+      "section": "methods",
+      "pages": [
+        4
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Недостаток данных о вариативности промежуточных артефактов автономного агента при выполнении задач.",
+          "type": "data",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 4,
+              "quote": "Because the agent operates autonomously, its intermediate artifacts exhibit variation",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.29399v1__rep1:C0009",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 9.780022400000234,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 1.390902,
+        "eval_seconds": 8.097078,
+        "total_server_seconds": 9.5385272,
+        "prompt_tokens": 541,
+        "generated_tokens": 64,
+        "tokens_per_second": 7.9,
+        "prompt_tokens_per_second": 388.96,
+        "hardware": {
+          "samples": 9,
+          "max_system_ram_used_bytes": 16561577984,
+          "mean_system_ram_used_bytes": 16528812259.555555,
+          "max_system_ram_percent": 48.3,
+          "mean_system_ram_percent": 48.21111111111111,
+          "max_cpu_percent": 56.0,
+          "mean_cpu_percent": 47.833333333333336,
+          "max_python_process_rss_bytes": 78839808,
+          "mean_python_process_rss_bytes": 78837987.55555555,
+          "max_ollama_process_rss_bytes": 147587072,
+          "mean_ollama_process_rss_bytes": 147576149.33333334,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 71.0,
+          "mean_gpu_util_percent": 36.111111111111114,
+          "max_gpu_temperature_c": 57.4,
+          "mean_gpu_temperature_c": 53.12222222222223,
+          "max_gpu_power_w": 113.82,
+          "mean_gpu_power_w": 67.23888888888888,
+          "estimated_gpu_joules": 659.1599256467819
+        }
+      }
+    },
+    {
+      "chunk": "C0010",
+      "section": "methods",
+      "pages": [
+        5
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Существующие бенчмарки для оценки агентов в области SQL-инженерии содержат ошибки в вычислении ground truth и жесткие скрипты оценки, которые наказывают корректные ответы агента за различия в представлении данных (например, нормализацию булевых значений или плавающей точки).",
+          "type": "data",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 5,
+              "quote": "Evaluation False Positives (correct agent outputs penalized by rigid evaluation scripts)",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.29399v1__rep1:C0010",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 17.759660800000347,
+        "load_seconds": 0.0022436,
+        "prompt_eval_seconds": 3.086152,
+        "eval_seconds": 14.505032,
+        "total_server_seconds": 17.6508195,
+        "prompt_tokens": 1233,
+        "generated_tokens": 110,
+        "tokens_per_second": 7.58,
+        "prompt_tokens_per_second": 399.53,
+        "hardware": {
+          "samples": 15,
+          "max_system_ram_used_bytes": 16730157056,
+          "mean_system_ram_used_bytes": 16700307046.4,
+          "max_system_ram_percent": 48.8,
+          "mean_system_ram_percent": 48.733333333333334,
+          "max_cpu_percent": 60.3,
+          "mean_cpu_percent": 49.89333333333333,
+          "max_python_process_rss_bytes": 78839808,
+          "mean_python_process_rss_bytes": 78838715.73333333,
+          "max_ollama_process_rss_bytes": 147570688,
+          "mean_ollama_process_rss_bytes": 147310728.53333333,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 97.0,
+          "mean_gpu_util_percent": 40.93333333333333,
+          "max_gpu_temperature_c": 57.3,
+          "mean_gpu_temperature_c": 53.06666666666667,
+          "max_gpu_power_w": 113.92,
+          "mean_gpu_power_w": 66.262,
+          "estimated_gpu_joules": 1131.790171236992
+        }
+      }
+    },
+    {
+      "chunk": "C0011",
+      "section": "methods",
+      "pages": [
+        6
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Существующие скрипты оценки не учитывают агент-приписываемые ошибки, что приводит к систематическим предвзятостям в классификации соответствий данных.",
+          "type": "method",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 6,
+              "quote": "Agent-attributable errors receive no correction, as these represent genuine evaluation signal.",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.29399v1__rep1:C0011",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 14.86457640000026,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 3.595428,
+        "eval_seconds": 11.106277,
+        "total_server_seconds": 14.7565451,
+        "prompt_tokens": 1575,
+        "generated_tokens": 85,
+        "tokens_per_second": 7.65,
+        "prompt_tokens_per_second": 438.06,
+        "hardware": {
+          "samples": 13,
+          "max_system_ram_used_bytes": 16931610624,
+          "mean_system_ram_used_bytes": 16891766941.538462,
+          "max_system_ram_percent": 49.4,
+          "mean_system_ram_percent": 49.29230769230769,
+          "max_cpu_percent": 57.0,
+          "mean_cpu_percent": 48.53076923076923,
+          "max_python_process_rss_bytes": 78839808,
+          "mean_python_process_rss_bytes": 78838547.6923077,
+          "max_ollama_process_rss_bytes": 147292160,
+          "mean_ollama_process_rss_bytes": 147292160.0,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 99.0,
+          "mean_gpu_util_percent": 39.61538461538461,
+          "max_gpu_temperature_c": 57.5,
+          "mean_gpu_temperature_c": 53.392307692307696,
+          "max_gpu_power_w": 113.99,
+          "mean_gpu_power_w": 70.42538461538462,
+          "estimated_gpu_joules": 1006.5149939584732
+        }
+      }
+    },
+    {
+      "chunk": "C0012",
+      "section": "methods",
+      "pages": [
+        6
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Отсутствие надежного механизма валидации исправлений ошибок в данных от независимых экспертов без доступа к исходным данным или предыдущему анализу.",
+          "type": "data",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 6,
+              "quote": "Three data engineers—with no access to the auditor's proposed SQL, the original ground truth, or any prior analysis—independently author SQL queries for all 30 columns",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.29399v1__rep1:C0012",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 13.431291599999895,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 1.252871,
+        "eval_seconds": 12.006079,
+        "total_server_seconds": 13.3113777,
+        "prompt_tokens": 514,
+        "generated_tokens": 93,
+        "tokens_per_second": 7.75,
+        "prompt_tokens_per_second": 410.26,
+        "hardware": {
+          "samples": 12,
+          "max_system_ram_used_bytes": 17143136256,
+          "mean_system_ram_used_bytes": 17113387349.333334,
+          "max_system_ram_percent": 50.0,
+          "mean_system_ram_percent": 49.93333333333334,
+          "max_cpu_percent": 59.0,
+          "mean_cpu_percent": 49.824999999999996,
+          "max_python_process_rss_bytes": 78839808,
+          "mean_python_process_rss_bytes": 78838442.66666667,
+          "max_ollama_process_rss_bytes": 147292160,
+          "mean_ollama_process_rss_bytes": 147292160.0,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 63.0,
+          "mean_gpu_util_percent": 34.0,
+          "max_gpu_temperature_c": 54.8,
+          "mean_gpu_temperature_c": 52.49166666666667,
+          "max_gpu_power_w": 113.93,
+          "mean_gpu_power_w": 68.2375,
+          "estimated_gpu_joules": 900.5080915141106
+        }
+      }
+    },
+    {
+      "chunk": "C0013",
+      "section": "methods",
+      "pages": [
+        7
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Отсутствие надежного способа коррекции ошибок в данных (ground truth) из-за низкой согласованности между экспертами.",
+          "type": "data",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 7,
+              "quote": "Low inter-annotator agreement indicates that the ground truth errors cannot be reliably corrected",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.29399v1__rep1:C0013",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 12.29114219999974,
+        "load_seconds": 0.0028533,
+        "prompt_eval_seconds": 3.181942,
+        "eval_seconds": 8.887811,
+        "total_server_seconds": 12.1176459,
+        "prompt_tokens": 1330,
+        "generated_tokens": 69,
+        "tokens_per_second": 7.76,
+        "prompt_tokens_per_second": 417.98,
+        "hardware": {
+          "samples": 11,
+          "max_system_ram_used_bytes": 17320026112,
+          "mean_system_ram_used_bytes": 17283996578.909092,
+          "max_system_ram_percent": 50.5,
+          "mean_system_ram_percent": 50.40909090909091,
+          "max_cpu_percent": 59.0,
+          "mean_cpu_percent": 47.59090909090909,
+          "max_python_process_rss_bytes": 79171584,
+          "mean_python_process_rss_bytes": 79108282.18181819,
+          "max_ollama_process_rss_bytes": 147304448,
+          "mean_ollama_process_rss_bytes": 147303330.9090909,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 97.0,
+          "mean_gpu_util_percent": 39.27272727272727,
+          "max_gpu_temperature_c": 56.9,
+          "mean_gpu_temperature_c": 53.07272727272727,
+          "max_gpu_power_w": 113.79,
+          "mean_gpu_power_w": 67.08727272727273,
+          "estimated_gpu_joules": 805.2697968649865
+        }
+      }
+    },
+    {
+      "chunk": "C0014",
+      "section": "methods",
+      "pages": [
+        8
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Evaluation scripts flag semantically correct agent outputs as failures due to rigid formatting expectations (e.g., decimal vs percentage) or NULL handling differences.",
+          "type": "method",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 8,
+              "quote": "These occur when an agent's output is semantically correct but is flagged as a failure due to rigid evaluation scripts.",
+              "verified": true
+            },
+            {
+              "page": 8,
+              "quote": "Every one of the 178 non-null values is exactly 100× smaller than the ground truth—the underlying formula is correct, only the output scale differs.",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.29399v1__rep1:C0014",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 19.477783600000294,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 3.274086,
+        "eval_seconds": 16.040064,
+        "total_server_seconds": 19.3696124,
+        "prompt_tokens": 1401,
+        "generated_tokens": 121,
+        "tokens_per_second": 7.54,
+        "prompt_tokens_per_second": 427.91,
+        "hardware": {
+          "samples": 17,
+          "max_system_ram_used_bytes": 17529982976,
+          "mean_system_ram_used_bytes": 17500960165.64706,
+          "max_system_ram_percent": 51.2,
+          "mean_system_ram_percent": 51.04705882352942,
+          "max_cpu_percent": 61.0,
+          "mean_cpu_percent": 50.7235294117647,
+          "max_python_process_rss_bytes": 79171584,
+          "mean_python_process_rss_bytes": 79170620.23529412,
+          "max_ollama_process_rss_bytes": 147304448,
+          "mean_ollama_process_rss_bytes": 147304448.0,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 99.0,
+          "mean_gpu_util_percent": 40.529411764705884,
+          "max_gpu_temperature_c": 57.0,
+          "mean_gpu_temperature_c": 52.78235294117647,
+          "max_gpu_power_w": 113.75,
+          "mean_gpu_power_w": 63.77882352941177,
+          "estimated_gpu_joules": 1217.3252661418915
+        }
+      }
+    },
+    {
+      "chunk": "C0015",
+      "section": "methods",
+      "pages": [
+        9
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Существующие бенчмарки для оценки агентов в области ELT (Extract, Load, Transform) содержат ложноположительные результаты и ненадежные данные ground truth, что искажает оценку производительности.",
+          "type": "data",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 9,
+              "quote": "correcting evaluation false positives that previously penalized correct agent outputs, and (ii) removing unreliable ground truth columns that no agent could match correctly",
+              "verified": true
+            },
+            {
+              "page": 9,
+              "quote": "The improvement reflects two effects: (i) correcting evaluation false positives... and (ii) removing unreliable ground truth columns",
+              "verified": false
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.29399v1__rep1:C0015",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 21.02539220000017,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 3.399359,
+        "eval_seconds": 17.46996,
+        "total_server_seconds": 20.9205775,
+        "prompt_tokens": 1441,
+        "generated_tokens": 131,
+        "tokens_per_second": 7.5,
+        "prompt_tokens_per_second": 423.9,
+        "hardware": {
+          "samples": 18,
+          "max_system_ram_used_bytes": 17743376384,
+          "mean_system_ram_used_bytes": 17714168490.666668,
+          "max_system_ram_percent": 51.8,
+          "mean_system_ram_percent": 51.71111111111111,
+          "max_cpu_percent": 63.7,
+          "mean_cpu_percent": 50.605555555555554,
+          "max_python_process_rss_bytes": 79175680,
+          "mean_python_process_rss_bytes": 79174314.66666667,
+          "max_ollama_process_rss_bytes": 147427328,
+          "mean_ollama_process_rss_bytes": 147420501.33333334,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 99.0,
+          "mean_gpu_util_percent": 37.888888888888886,
+          "max_gpu_temperature_c": 57.0,
+          "mean_gpu_temperature_c": 53.105555555555554,
+          "max_gpu_power_w": 113.63,
+          "mean_gpu_power_w": 65.2088888888889,
+          "estimated_gpu_joules": 1325.0385622859
+        }
+      }
+    },
+    {
+      "chunk": "C0016",
+      "section": "related_work",
+      "pages": [
+        9
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Конструирование ELT-пайплайнов остается трудоемким процессом, требующим глубоких знаний в конфигурации извлечения данных и оркестрации загрузки.",
+          "type": "method",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 9,
+              "quote": "constructing ELT pipelines remains labor-intensive",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.29399v1__rep1:C0016",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 10.545913999999357,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 1.052165999,
+        "eval_seconds": 9.344226,
+        "total_server_seconds": 10.4389612,
+        "prompt_tokens": 393,
+        "generated_tokens": 74,
+        "tokens_per_second": 7.92,
+        "prompt_tokens_per_second": 373.52,
+        "hardware": {
+          "samples": 9,
+          "max_system_ram_used_bytes": 17945972736,
+          "mean_system_ram_used_bytes": 17916584391.11111,
+          "max_system_ram_percent": 52.4,
+          "mean_system_ram_percent": 52.31111111111111,
+          "max_cpu_percent": 55.7,
+          "mean_cpu_percent": 47.87777777777777,
+          "max_python_process_rss_bytes": 79175680,
+          "mean_python_process_rss_bytes": 79173859.55555555,
+          "max_ollama_process_rss_bytes": 147427328,
+          "mean_ollama_process_rss_bytes": 147427328.0,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 78.0,
+          "mean_gpu_util_percent": 33.0,
+          "max_gpu_temperature_c": 53.9,
+          "mean_gpu_temperature_c": 52.599999999999994,
+          "max_gpu_power_w": 68.88,
+          "mean_gpu_power_w": 58.93333333333333,
+          "estimated_gpu_joules": 575.3578636264801
+        }
+      }
+    },
+    {
+      "chunk": "C0017",
+      "section": "related_work",
+      "pages": [
+        10
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Отсутствие стандартизированной оценки и бенчмарков для AI-агентов в задачах Data Engineering, которые учитывают полный цикл ELT (извлечение, загрузка, трансформация), а не только генерацию SQL.",
+          "type": "method",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 10,
+              "quote": "but standardized evaluation of these capabilities has lagged behind system development.",
+              "verified": true
+            },
+            {
+              "page": 10,
+              "quote": "ELT-Bench evaluates capabilities that no prior benchmark captures.",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.29399v1__rep1:C0017",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 16.749193200000263,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 1.964548,
+        "eval_seconds": 14.669219,
+        "total_server_seconds": 16.6427568,
+        "prompt_tokens": 722,
+        "generated_tokens": 111,
+        "tokens_per_second": 7.57,
+        "prompt_tokens_per_second": 367.51,
+        "hardware": {
+          "samples": 14,
+          "max_system_ram_used_bytes": 18000089088,
+          "mean_system_ram_used_bytes": 17988098633.142857,
+          "max_system_ram_percent": 52.5,
+          "mean_system_ram_percent": 52.478571428571435,
+          "max_cpu_percent": 66.5,
+          "mean_cpu_percent": 50.68571428571429,
+          "max_python_process_rss_bytes": 79175680,
+          "mean_python_process_rss_bytes": 79174509.71428572,
+          "max_ollama_process_rss_bytes": 147435520,
+          "mean_ollama_process_rss_bytes": 147430838.85714287,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 58.0,
+          "mean_gpu_util_percent": 31.285714285714285,
+          "max_gpu_temperature_c": 55.6,
+          "mean_gpu_temperature_c": 53.035714285714285,
+          "max_gpu_power_w": 73.51,
+          "mean_gpu_power_w": 60.737857142857145,
+          "estimated_gpu_joules": 959.5888424515724
+        }
+      }
+    },
+    {
+      "chunk": "C0018",
+      "section": "discussion",
+      "pages": [
+        10
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Необходимость разработки более сложных бенчмарков для оценки этапов пайплайна ELT, так как текущие стандарты недостаточно охватывают сложные задачи.",
+          "type": "data",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 10,
+              "quote": "future benchmark development should focus on more challenging pipeline stages",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.29399v1__rep1:C0018",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 11.697083299999576,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 2.18291,
+        "eval_seconds": 9.373032,
+        "total_server_seconds": 11.5915373,
+        "prompt_tokens": 1019,
+        "generated_tokens": 73,
+        "tokens_per_second": 7.79,
+        "prompt_tokens_per_second": 466.81,
+        "hardware": {
+          "samples": 10,
+          "max_system_ram_used_bytes": 18183462912,
+          "mean_system_ram_used_bytes": 18153635020.8,
+          "max_system_ram_percent": 53.1,
+          "mean_system_ram_percent": 53.0,
+          "max_cpu_percent": 56.4,
+          "mean_cpu_percent": 48.44,
+          "max_python_process_rss_bytes": 79175680,
+          "mean_python_process_rss_bytes": 79174041.6,
+          "max_ollama_process_rss_bytes": 147492864,
+          "mean_ollama_process_rss_bytes": 147480576.0,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 97.0,
+          "mean_gpu_util_percent": 41.6,
+          "max_gpu_temperature_c": 55.9,
+          "mean_gpu_temperature_c": 53.339999999999996,
+          "max_gpu_power_w": 83.98,
+          "mean_gpu_power_w": 65.16499999999999,
+          "estimated_gpu_joules": 702.1591459035874
+        }
+      }
+    },
+    {
+      "chunk": "C0019",
+      "section": "discussion",
+      "pages": [
+        11
+      ],
+      "generated": 3,
+      "grounded": 3,
+      "raw": [
+        {
+          "statement": "Agents fail to verify generated SQL queries against actual data characteristics before execution.",
+          "type": "method",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 11,
+              "quote": "Many errors stem from agents assuming data formats without inspecting actual values.",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        },
+        {
+          "statement": "Single-agent approaches lack the complementarity needed to solve diverse database tasks effectively.",
+          "type": "tool",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 11,
+              "quote": "SWE-Agent and ReAct share only 14 of their fully correct databases, with each exclusively solving additional tasks the other cannot.",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        },
+        {
+          "statement": "Current methods struggle with ambiguous specifications where agents select incorrect interpretations without human intervention.",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 11,
+              "quote": "Ambiguous specifications account for 4.8% of column errors, where agents select a defensible but incorrect interpretation.",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.29399v1__rep1:C0019",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 25.69731639999918,
+        "load_seconds": 0.002493,
+        "prompt_eval_seconds": 1.378713,
+        "eval_seconds": 24.175728,
+        "total_server_seconds": 25.5912717,
+        "prompt_tokens": 713,
+        "generated_tokens": 183,
+        "tokens_per_second": 7.57,
+        "prompt_tokens_per_second": 517.15,
+        "hardware": {
+          "samples": 22,
+          "max_system_ram_used_bytes": 18388856832,
+          "mean_system_ram_used_bytes": 18366796893.090908,
+          "max_system_ram_percent": 53.7,
+          "mean_system_ram_percent": 53.57727272727273,
+          "max_cpu_percent": 60.3,
+          "mean_cpu_percent": 52.23181818181818,
+          "max_python_process_rss_bytes": 79175680,
+          "mean_python_process_rss_bytes": 79174935.27272727,
+          "max_ollama_process_rss_bytes": 147632128,
+          "mean_ollama_process_rss_bytes": 147622074.1818182,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 99.0,
+          "mean_gpu_util_percent": 32.27272727272727,
+          "max_gpu_temperature_c": 57.9,
+          "mean_gpu_temperature_c": 53.527272727272724,
+          "max_gpu_power_w": 113.77,
+          "mean_gpu_power_w": 61.69590909090909,
+          "estimated_gpu_joules": 1571.9043817543984
+        }
+      }
+    },
+    {
+      "chunk": "C0020",
+      "section": "limitations",
+      "pages": [
+        11
+      ],
+      "generated": 2,
+      "grounded": 2,
+      "raw": [
+        {
+          "statement": "Методология аудита ограничена применением пайплайна Auditor-Corrector только к одной конфигурации агента (SWE-Agent с Claude Sonnet 4.5), что может пропустить ошибки, специфичные для других агентов.",
+          "type": "method",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 11,
+              "quote": "Our analysis has several limitations. First, our Auditor-Corrector pipeline was applied to the failed tasks of a single agent configuration (SWE-Agent with Claude Sonnet 4.5).",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        },
+        {
+          "statement": "Полное аудирование неудач нескольких агентов является prohibitively expensive из-за высоких затрат на API и времени.",
+          "type": "data",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 11,
+              "quote": "each full evaluation run requires multiple days and hundreds of dollars in API costs, making exhaustive multi-agent auditing prohibitively expensive.",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.29399v1__rep1:C0020",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 27.31589359999998,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 1.734207,
+        "eval_seconds": 25.435568,
+        "total_server_seconds": 27.2089845,
+        "prompt_tokens": 772,
+        "generated_tokens": 192,
+        "tokens_per_second": 7.55,
+        "prompt_tokens_per_second": 445.16,
+        "hardware": {
+          "samples": 23,
+          "max_system_ram_used_bytes": 18569306112,
+          "mean_system_ram_used_bytes": 18551142132.869564,
+          "max_system_ram_percent": 54.2,
+          "mean_system_ram_percent": 54.160869565217396,
+          "max_cpu_percent": 60.6,
+          "mean_cpu_percent": 52.30869565217391,
+          "max_python_process_rss_bytes": 79175680,
+          "mean_python_process_rss_bytes": 79174967.6521739,
+          "max_ollama_process_rss_bytes": 147636224,
+          "mean_ollama_process_rss_bytes": 147636045.91304347,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 99.0,
+          "mean_gpu_util_percent": 33.391304347826086,
+          "max_gpu_temperature_c": 57.3,
+          "mean_gpu_temperature_c": 53.869565217391305,
+          "max_gpu_power_w": 113.88,
+          "mean_gpu_power_w": 60.28434782608696,
+          "estimated_gpu_joules": 1586.780523533821
+        }
+      }
+    },
+    {
+      "chunk": "C0021",
+      "section": "conclusion",
+      "pages": [
+        11
+      ],
+      "generated": 1,
+      "grounded": 0,
+      "raw": [
+        {
+          "statement": "Существующие бенчмарки для оценки агентных систем ELT существенно недооценивают их возможности из-за ошибок в данных и нечеткости ground truth.",
+          "type": "data",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 11,
+              "quote": "We presented a comprehensive reassessment of ELT-Bench revealing that model improvement... and benchmark quality issues... jointly led the original evaluation to substantially underestimate agent capabilities.",
+              "verified": false
+            }
+          ],
+          "grounded": false
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.29399v1__rep1:C0021",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 13.799024399999325,
+        "load_seconds": 0.0024015,
+        "prompt_eval_seconds": 1.160013,
+        "eval_seconds": 12.496197,
+        "total_server_seconds": 13.693374,
+        "prompt_tokens": 577,
+        "generated_tokens": 96,
+        "tokens_per_second": 7.68,
+        "prompt_tokens_per_second": 497.41,
+        "hardware": {
+          "samples": 12,
+          "max_system_ram_used_bytes": 18755354624,
+          "mean_system_ram_used_bytes": 18732850517.333332,
+          "max_system_ram_percent": 54.7,
+          "mean_system_ram_percent": 54.64166666666667,
+          "max_cpu_percent": 60.2,
+          "mean_cpu_percent": 49.975,
+          "max_python_process_rss_bytes": 79175680,
+          "mean_python_process_rss_bytes": 79174314.66666667,
+          "max_ollama_process_rss_bytes": 147636224,
+          "mean_ollama_process_rss_bytes": 147636224.0,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 50.0,
+          "mean_gpu_util_percent": 29.75,
+          "max_gpu_temperature_c": 55.1,
+          "mean_gpu_temperature_c": 53.90833333333333,
+          "max_gpu_power_w": 69.2,
+          "mean_gpu_power_w": 60.61833333333333,
+          "estimated_gpu_joules": 812.053752887249
+        }
+      }
+    },
+    {
+      "chunk": "C0022",
+      "section": "conclusion",
+      "pages": [
+        12
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Ground truth definition of 'most influential user' is arbitrary and contradicts standard ranking metrics, using a fixed reputation threshold (995) instead of relative rank.",
+          "type": "data",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 12,
+              "quote": "The GT flags only users with Reputation = 995 as 'most influential,' ignoring users with far higher reputation, post counts, and engagement metrics.",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.29399v1__rep1:C0022",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 15.267807299998822,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 3.089779,
+        "eval_seconds": 12.0311,
+        "total_server_seconds": 15.1591166,
+        "prompt_tokens": 1390,
+        "generated_tokens": 92,
+        "tokens_per_second": 7.65,
+        "prompt_tokens_per_second": 449.87,
+        "hardware": {
+          "samples": 13,
+          "max_system_ram_used_bytes": 18946547712,
+          "mean_system_ram_used_bytes": 18907648630.153847,
+          "max_system_ram_percent": 55.3,
+          "mean_system_ram_percent": 55.19230769230769,
+          "max_cpu_percent": 61.1,
+          "mean_cpu_percent": 48.93846153846154,
+          "max_python_process_rss_bytes": 79175680,
+          "mean_python_process_rss_bytes": 79174419.6923077,
+          "max_ollama_process_rss_bytes": 147636224,
+          "mean_ollama_process_rss_bytes": 147636224.0,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 99.0,
+          "mean_gpu_util_percent": 41.76923076923077,
+          "max_gpu_temperature_c": 58.8,
+          "mean_gpu_temperature_c": 54.8,
+          "max_gpu_power_w": 102.4,
+          "mean_gpu_power_w": 63.543076923076924,
+          "estimated_gpu_joules": 925.3767919707299
+        }
+      }
+    }
+  ],
+  "merge_metrics": [
+    {
+      "request_id": "2603.29399v1__rep1:merge:0:0",
+      "role": "proposer_merge",
+      "model": "qwen3.5:4b-bf16",
+      "attempt": 0,
+      "success": true,
+      "retried": false,
+      "num_predict": 1800,
+      "num_ctx": 6144,
+      "temperature": 0,
+      "repeat_penalty": null,
+      "repeat_last_n": null,
+      "recovery_mode": null,
+      "seed": 42,
+      "done_reason": "stop",
+      "wall_seconds": 23.026614899999913,
+      "load_seconds": 0.0,
+      "prompt_eval_seconds": 1.952726,
+      "eval_seconds": 20.843497,
+      "total_server_seconds": 22.8384896,
+      "prompt_tokens": 728,
+      "generated_tokens": 158,
+      "tokens_per_second": 7.58,
+      "prompt_tokens_per_second": 372.81,
+      "hardware": {
+        "samples": 20,
+        "max_system_ram_used_bytes": 19143634944,
+        "mean_system_ram_used_bytes": 19126989619.2,
+        "max_system_ram_percent": 55.9,
+        "mean_system_ram_percent": 55.845000000000006,
+        "max_cpu_percent": 60.0,
+        "mean_cpu_percent": 53.94500000000001,
+        "max_python_process_rss_bytes": 79175680,
+        "mean_python_process_rss_bytes": 79174860.8,
+        "max_ollama_process_rss_bytes": 147640320,
+        "mean_ollama_process_rss_bytes": 147640115.2,
+        "max_gpu_mem_mb": 6825.0,
+        "mean_gpu_mem_mb": 6825.0,
+        "max_gpu_util_percent": 98.0,
+        "mean_gpu_util_percent": 33.5,
+        "max_gpu_temperature_c": 56.6,
+        "mean_gpu_temperature_c": 53.89,
+        "max_gpu_power_w": 85.68,
+        "mean_gpu_power_w": 63.770500000000006,
+        "estimated_gpu_joules": 1451.0833922576903
+      }
+    },
+    {
+      "request_id": "2603.29399v1__rep1:merge:0:1",
+      "role": "proposer_merge",
+      "model": "qwen3.5:4b-bf16",
+      "attempt": 0,
+      "success": true,
+      "retried": false,
+      "num_predict": 1800,
+      "num_ctx": 6144,
+      "temperature": 0,
+      "repeat_penalty": null,
+      "repeat_last_n": null,
+      "recovery_mode": null,
+      "seed": 42,
+      "done_reason": "stop",
+      "wall_seconds": 11.526142200000322,
+      "load_seconds": 0.0,
+      "prompt_eval_seconds": 1.360064,
+      "eval_seconds": 10.005217,
+      "total_server_seconds": 11.4209994,
+      "prompt_tokens": 708,
+      "generated_tokens": 78,
+      "tokens_per_second": 7.8,
+      "prompt_tokens_per_second": 520.56,
+      "hardware": {
+        "samples": 10,
+        "max_system_ram_used_bytes": 19335147520,
+        "mean_system_ram_used_bytes": 19295207833.6,
+        "max_system_ram_percent": 56.4,
+        "mean_system_ram_percent": 56.32000000000001,
+        "max_cpu_percent": 61.3,
+        "mean_cpu_percent": 48.089999999999996,
+        "max_python_process_rss_bytes": 79175680,
+        "mean_python_process_rss_bytes": 79174041.6,
+        "max_ollama_process_rss_bytes": 147644416,
+        "mean_ollama_process_rss_bytes": 147644006.4,
+        "max_gpu_mem_mb": 6825.0,
+        "mean_gpu_mem_mb": 6825.0,
+        "max_gpu_util_percent": 70.0,
+        "mean_gpu_util_percent": 34.9,
+        "max_gpu_temperature_c": 58.2,
+        "mean_gpu_temperature_c": 54.05,
+        "max_gpu_power_w": 113.93,
+        "mean_gpu_power_w": 69.188,
+        "estimated_gpu_joules": 747.6317263603211
+      }
+    },
+    {
+      "request_id": "2603.29399v1__rep1:merge:0:2",
+      "role": "proposer_merge",
+      "model": "qwen3.5:4b-bf16",
+      "attempt": 0,
+      "success": true,
+      "retried": false,
+      "num_predict": 1800,
+      "num_ctx": 6144,
+      "temperature": 0,
+      "repeat_penalty": null,
+      "repeat_last_n": null,
+      "recovery_mode": null,
+      "seed": 42,
+      "done_reason": "stop",
+      "wall_seconds": 26.795647300001292,
+      "load_seconds": 0.0,
+      "prompt_eval_seconds": 1.742902,
+      "eval_seconds": 24.910892,
+      "total_server_seconds": 26.6913751,
+      "prompt_tokens": 792,
+      "generated_tokens": 187,
+      "tokens_per_second": 7.51,
+      "prompt_tokens_per_second": 454.41,
+      "hardware": {
+        "samples": 23,
+        "max_system_ram_used_bytes": 19519172608,
+        "mean_system_ram_used_bytes": 19499985697.391304,
+        "max_system_ram_percent": 57.0,
+        "mean_system_ram_percent": 56.88260869565217,
+        "max_cpu_percent": 60.9,
+        "mean_cpu_percent": 52.178260869565214,
+        "max_python_process_rss_bytes": 79175680,
+        "mean_python_process_rss_bytes": 79174967.6521739,
+        "max_ollama_process_rss_bytes": 147652608,
+        "mean_ollama_process_rss_bytes": 147649046.26086956,
+        "max_gpu_mem_mb": 6825.0,
+        "mean_gpu_mem_mb": 6825.0,
+        "max_gpu_util_percent": 97.0,
+        "mean_gpu_util_percent": 32.73913043478261,
+        "max_gpu_temperature_c": 57.5,
+        "mean_gpu_temperature_c": 53.5,
+        "max_gpu_power_w": 113.18,
+        "mean_gpu_power_w": 62.14043478260869,
+        "estimated_gpu_joules": 1638.3591875743866
+      }
+    },
+    {
+      "request_id": "2603.29399v1__rep1:merge:0:3",
+      "role": "proposer_merge",
+      "model": "qwen3.5:4b-bf16",
+      "attempt": 0,
+      "success": true,
+      "retried": false,
+      "num_predict": 1800,
+      "num_ctx": 6144,
+      "temperature": 0,
+      "repeat_penalty": null,
+      "repeat_last_n": null,
+      "recovery_mode": null,
+      "seed": 42,
+      "done_reason": "stop",
+      "wall_seconds": 17.712334499999997,
+      "load_seconds": 0.0,
+      "prompt_eval_seconds": 1.260741,
+      "eval_seconds": 16.313359,
+      "total_server_seconds": 17.6116046,
+      "prompt_tokens": 663,
+      "generated_tokens": 125,
+      "tokens_per_second": 7.66,
+      "prompt_tokens_per_second": 525.88,
+      "hardware": {
+        "samples": 15,
+        "max_system_ram_used_bytes": 19697053696,
+        "mean_system_ram_used_bytes": 19677755801.6,
+        "max_system_ram_percent": 57.5,
+        "mean_system_ram_percent": 57.44666666666667,
+        "max_cpu_percent": 59.0,
+        "mean_cpu_percent": 54.18,
+        "max_python_process_rss_bytes": 79175680,
+        "mean_python_process_rss_bytes": 79174587.73333333,
+        "max_ollama_process_rss_bytes": 147673088,
+        "mean_ollama_process_rss_bytes": 147672541.86666667,
+        "max_gpu_mem_mb": 6825.0,
+        "mean_gpu_mem_mb": 6825.0,
+        "max_gpu_util_percent": 64.0,
+        "mean_gpu_util_percent": 33.53333333333333,
+        "max_gpu_temperature_c": 56.4,
+        "mean_gpu_temperature_c": 53.4,
+        "max_gpu_power_w": 98.93,
+        "mean_gpu_power_w": 64.36266666666667,
+        "estimated_gpu_joules": 1088.985028989315
+      }
+    },
+    {
+      "request_id": "2603.29399v1__rep1:merge:0:4",
+      "role": "proposer_merge",
+      "model": "qwen3.5:4b-bf16",
+      "attempt": 0,
+      "success": true,
+      "retried": false,
+      "num_predict": 1800,
+      "num_ctx": 6144,
+      "temperature": 0,
+      "repeat_penalty": null,
+      "repeat_last_n": null,
+      "recovery_mode": null,
+      "seed": 42,
+      "done_reason": "stop",
+      "wall_seconds": 23.04059689999849,
+      "load_seconds": 0.0,
+      "prompt_eval_seconds": 0.925466,
+      "eval_seconds": 21.867719,
+      "total_server_seconds": 22.8288833,
+      "prompt_tokens": 436,
+      "generated_tokens": 166,
+      "tokens_per_second": 7.59,
+      "prompt_tokens_per_second": 471.11,
+      "hardware": {
+        "samples": 20,
+        "max_system_ram_used_bytes": 19887263744,
+        "mean_system_ram_used_bytes": 19870519500.8,
+        "max_system_ram_percent": 58.0,
+        "mean_system_ram_percent": 57.970000000000006,
+        "max_cpu_percent": 60.8,
+        "mean_cpu_percent": 52.504999999999995,
+        "max_python_process_rss_bytes": 79175680,
+        "mean_python_process_rss_bytes": 79174860.8,
+        "max_ollama_process_rss_bytes": 147681280,
+        "mean_ollama_process_rss_bytes": 147680870.4,
+        "max_gpu_mem_mb": 6825.0,
+        "mean_gpu_mem_mb": 6825.0,
+        "max_gpu_util_percent": 78.0,
+        "mean_gpu_util_percent": 30.7,
+        "max_gpu_temperature_c": 54.0,
+        "mean_gpu_temperature_c": 53.410000000000004,
+        "max_gpu_power_w": 69.19,
+        "mean_gpu_power_w": 63.286500000000004,
+        "estimated_gpu_joules": 1459.2763140940665
+      }
+    },
+    {
+      "request_id": "2603.29399v1__rep1:merge:1:0",
+      "role": "proposer_merge",
+      "model": "qwen3.5:4b-bf16",
+      "attempt": 0,
+      "success": true,
+      "retried": false,
+      "num_predict": 1800,
+      "num_ctx": 6144,
+      "temperature": 0,
+      "repeat_penalty": null,
+      "repeat_last_n": null,
+      "recovery_mode": null,
+      "seed": 42,
+      "done_reason": "stop",
+      "wall_seconds": 22.346114599999055,
+      "load_seconds": 0.0023685,
+      "prompt_eval_seconds": 1.370395,
+      "eval_seconds": 20.808935,
+      "total_server_seconds": 22.2351275,
+      "prompt_tokens": 710,
+      "generated_tokens": 158,
+      "tokens_per_second": 7.59,
+      "prompt_tokens_per_second": 518.1,
+      "hardware": {
+        "samples": 19,
+        "max_system_ram_used_bytes": 19890089984,
+        "mean_system_ram_used_bytes": 19875149931.789474,
+        "max_system_ram_percent": 58.0,
+        "mean_system_ram_percent": 57.98947368421052,
+        "max_cpu_percent": 59.0,
+        "mean_cpu_percent": 51.28421052631579,
+        "max_python_process_rss_bytes": 79183872,
+        "mean_python_process_rss_bytes": 79183009.68421052,
+        "max_ollama_process_rss_bytes": 147697664,
+        "mean_ollama_process_rss_bytes": 147696801.68421054,
+        "max_gpu_mem_mb": 6825.0,
+        "mean_gpu_mem_mb": 6825.0,
+        "max_gpu_util_percent": 97.0,
+        "mean_gpu_util_percent": 32.31578947368421,
+        "max_gpu_temperature_c": 58.1,
+        "mean_gpu_temperature_c": 53.67894736842105,
+        "max_gpu_power_w": 113.97,
+        "mean_gpu_power_w": 64.6478947368421,
+        "estimated_gpu_joules": 1391.9163512706757
+      }
+    },
+    {
+      "request_id": "2603.29399v1__rep1:merge:1:1",
+      "role": "proposer_merge",
+      "model": "qwen3.5:4b-bf16",
+      "attempt": 0,
+      "success": true,
+      "retried": false,
+      "num_predict": 1800,
+      "num_ctx": 6144,
+      "temperature": 0,
+      "repeat_penalty": null,
+      "repeat_last_n": null,
+      "recovery_mode": null,
+      "seed": 42,
+      "done_reason": "stop",
+      "wall_seconds": 17.59103359999972,
+      "load_seconds": 0.0,
+      "prompt_eval_seconds": 1.184247,
+      "eval_seconds": 16.254305,
+      "total_server_seconds": 17.4903265,
+      "prompt_tokens": 572,
+      "generated_tokens": 125,
+      "tokens_per_second": 7.69,
+      "prompt_tokens_per_second": 483.01,
+      "hardware": {
+        "samples": 15,
+        "max_system_ram_used_bytes": 19877851136,
+        "mean_system_ram_used_bytes": 19868979746.133335,
+        "max_system_ram_percent": 58.0,
+        "mean_system_ram_percent": 57.986666666666665,
+        "max_cpu_percent": 61.0,
+        "mean_cpu_percent": 51.559999999999995,
+        "max_python_process_rss_bytes": 79183872,
+        "mean_python_process_rss_bytes": 79182779.73333333,
+        "max_ollama_process_rss_bytes": 147697664,
+        "mean_ollama_process_rss_bytes": 147697664.0,
+        "max_gpu_mem_mb": 6825.0,
+        "mean_gpu_mem_mb": 6825.0,
+        "max_gpu_util_percent": 82.0,
+        "mean_gpu_util_percent": 32.0,
+        "max_gpu_temperature_c": 55.6,
+        "mean_gpu_temperature_c": 53.84,
+        "max_gpu_power_w": 67.61,
+        "mean_gpu_power_w": 56.96066666666666,
+        "estimated_gpu_joules": 961.0377067756652
+      }
+    }
+  ],
+  "repetition": 1,
+  "paper_sha256": "ee3349b651bf0467af0b6e587d2e421c26b794711223b8b3189512007a08c532"
+}

@@ -1,0 +1,309 @@
+{
+  "paper_id": "ru_01_primenenie-neyronnyh-setey-v-obrabotke-estestvennogo-yazyka(1)",
+  "filename": "ru_01_primenenie-neyronnyh-setey-v-obrabotke-estestvennogo-yazyka(1).pdf",
+  "mode": "single",
+  "problems": [
+    {
+      "statement": "Недостаточное понимание влияния контекста и смысла на точность распознавания речи.",
+      "type": "knowledge",
+      "explicitness": "implicit",
+      "evidence": [
+        {
+          "page": 3,
+          "quote": "Важно учитывать контекст и смысл в тексте, полученном после распознавания речи.",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    },
+    {
+      "statement": "Необходимость преодоления ограничений генерации текста (несвязность, ошибки, подделка данных) для повышения качества нейронных моделей.",
+      "type": "method",
+      "explicitness": "explicit",
+      "evidence": [
+        {
+          "page": 4,
+          "quote": "Однако генерация текста имеет некоторые ограничения. Во-первых, сгенерированный текст может быть несвязным и не иметь логической структуры. Во-вторых, некоторые генерированные тексты могут содержать неправильные или ошибочные данные. В-третьих, существует проблема подделки текстовых данных",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    }
+  ],
+  "seconds_to_single": 71.44459110000025,
+  "chunk_events": [
+    {
+      "chunk": "C0000",
+      "section": "front_matter",
+      "pages": [
+        1
+      ],
+      "generated": 0,
+      "grounded": 0,
+      "raw": [],
+      "metrics": {
+        "request_id": "ru_01_primenenie-neyronnyh-setey-v-obrabotke-estestvennogo-yazyka(1)__rep1:C0000",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 26.597238199999993,
+        "load_seconds": 23.747615,
+        "prompt_eval_seconds": 2.27377,
+        "eval_seconds": 0.449599,
+        "total_server_seconds": 26.4789652,
+        "prompt_tokens": 885,
+        "generated_tokens": 5,
+        "tokens_per_second": 11.12,
+        "prompt_tokens_per_second": 389.22,
+        "hardware": {
+          "samples": 23,
+          "max_system_ram_used_bytes": 16779468800,
+          "mean_system_ram_used_bytes": 14304907976.347826,
+          "max_system_ram_percent": 49.0,
+          "mean_system_ram_percent": 41.743478260869566,
+          "max_cpu_percent": 41.1,
+          "mean_cpu_percent": 15.217391304347826,
+          "max_python_process_rss_bytes": 79413248,
+          "mean_python_process_rss_bytes": 79412535.6521739,
+          "max_ollama_process_rss_bytes": 148955136,
+          "mean_ollama_process_rss_bytes": 148625318.95652175,
+          "max_gpu_mem_mb": 6789.0,
+          "mean_gpu_mem_mb": 5772.521739130435,
+          "max_gpu_util_percent": 95.0,
+          "mean_gpu_util_percent": 12.652173913043478,
+          "max_gpu_temperature_c": 59.6,
+          "mean_gpu_temperature_c": 53.821739130434786,
+          "max_gpu_power_w": 114.36,
+          "mean_gpu_power_w": 43.17652173913043,
+          "estimated_gpu_joules": 1034.1953488111496
+        }
+      }
+    },
+    {
+      "chunk": "C0001",
+      "section": "front_matter",
+      "pages": [
+        2
+      ],
+      "generated": 1,
+      "grounded": 0,
+      "raw": [
+        {
+          "statement": "Недостаточная точность автоматического перевода при работе со специализированными текстами, сленгом и идиомами.",
+          "type": "method",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "Однако автоматический перевод также имеет свои ограничения, особенно при переводе текста с высокой степенью специализации или с использованием сленга и идиом.",
+              "verified": false
+            }
+          ],
+          "grounded": false
+        }
+      ],
+      "metrics": {
+        "request_id": "ru_01_primenenie-neyronnyh-setey-v-obrabotke-estestvennogo-yazyka(1)__rep1:C0001",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 14.928923399998894,
+        "load_seconds": 0.0022053,
+        "prompt_eval_seconds": 2.96598,
+        "eval_seconds": 11.801835,
+        "total_server_seconds": 14.8134982,
+        "prompt_tokens": 1182,
+        "generated_tokens": 91,
+        "tokens_per_second": 7.71,
+        "prompt_tokens_per_second": 398.52,
+        "hardware": {
+          "samples": 13,
+          "max_system_ram_used_bytes": 15773192192,
+          "mean_system_ram_used_bytes": 15735160516.923077,
+          "max_system_ram_percent": 46.0,
+          "mean_system_ram_percent": 45.9076923076923,
+          "max_cpu_percent": 55.6,
+          "mean_cpu_percent": 52.361538461538466,
+          "max_python_process_rss_bytes": 79413248,
+          "mean_python_process_rss_bytes": 79411987.6923077,
+          "max_ollama_process_rss_bytes": 147369984,
+          "mean_ollama_process_rss_bytes": 147369984.0,
+          "max_gpu_mem_mb": 6789.0,
+          "mean_gpu_mem_mb": 6789.0,
+          "max_gpu_util_percent": 99.0,
+          "mean_gpu_util_percent": 40.69230769230769,
+          "max_gpu_temperature_c": 59.0,
+          "mean_gpu_temperature_c": 55.66923076923077,
+          "max_gpu_power_w": 102.07,
+          "mean_gpu_power_w": 67.89384615384616,
+          "estimated_gpu_joules": 998.586031844616
+        }
+      }
+    },
+    {
+      "chunk": "C0002",
+      "section": "front_matter",
+      "pages": [
+        3
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Недостаточное понимание влияния контекста и смысла на точность распознавания речи.",
+          "type": "knowledge",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 3,
+              "quote": "Важно учитывать контекст и смысл в тексте, полученном после распознавания речи.",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "ru_01_primenenie-neyronnyh-setey-v-obrabotke-estestvennogo-yazyka(1)__rep1:C0002",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 11.278335599999991,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 3.11061,
+        "eval_seconds": 8.010596,
+        "total_server_seconds": 11.1691654,
+        "prompt_tokens": 1166,
+        "generated_tokens": 63,
+        "tokens_per_second": 7.86,
+        "prompt_tokens_per_second": 374.85,
+        "hardware": {
+          "samples": 10,
+          "max_system_ram_used_bytes": 15964016640,
+          "mean_system_ram_used_bytes": 15922613862.4,
+          "max_system_ram_percent": 46.6,
+          "mean_system_ram_percent": 46.480000000000004,
+          "max_cpu_percent": 56.3,
+          "mean_cpu_percent": 47.230000000000004,
+          "max_python_process_rss_bytes": 79413248,
+          "mean_python_process_rss_bytes": 79411609.6,
+          "max_ollama_process_rss_bytes": 147382272,
+          "mean_ollama_process_rss_bytes": 147373670.4,
+          "max_gpu_mem_mb": 6789.0,
+          "mean_gpu_mem_mb": 6789.0,
+          "max_gpu_util_percent": 99.0,
+          "mean_gpu_util_percent": 39.7,
+          "max_gpu_temperature_c": 59.4,
+          "mean_gpu_temperature_c": 55.379999999999995,
+          "max_gpu_power_w": 102.24,
+          "mean_gpu_power_w": 65.092,
+          "estimated_gpu_joules": 717.296594979763
+        }
+      }
+    },
+    {
+      "chunk": "C0003",
+      "section": "front_matter",
+      "pages": [
+        4
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Необходимость преодоления ограничений генерации текста (несвязность, ошибки, подделка данных) для повышения качества нейронных моделей.",
+          "type": "method",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 4,
+              "quote": "Однако генерация текста имеет некоторые ограничения. Во-первых, сгенерированный текст может быть несвязным и не иметь логической структуры. Во-вторых, некоторые генерированные тексты могут содержать неправильные или ошибочные данные. В-третьих, существует проблема подделки текстовых данных",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "ru_01_primenenie-neyronnyh-setey-v-obrabotke-estestvennogo-yazyka(1)__rep1:C0003",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 18.634881300000416,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 1.961827,
+        "eval_seconds": 16.523465,
+        "total_server_seconds": 18.5252049,
+        "prompt_tokens": 687,
+        "generated_tokens": 126,
+        "tokens_per_second": 7.63,
+        "prompt_tokens_per_second": 350.18,
+        "hardware": {
+          "samples": 16,
+          "max_system_ram_used_bytes": 16171790336,
+          "mean_system_ram_used_bytes": 16144823552.0,
+          "max_system_ram_percent": 47.2,
+          "mean_system_ram_percent": 47.125,
+          "max_cpu_percent": 61.0,
+          "mean_cpu_percent": 51.05625,
+          "max_python_process_rss_bytes": 79413248,
+          "mean_python_process_rss_bytes": 79412224.0,
+          "max_ollama_process_rss_bytes": 147382272,
+          "mean_ollama_process_rss_bytes": 147382272.0,
+          "max_gpu_mem_mb": 6789.0,
+          "mean_gpu_mem_mb": 6789.0,
+          "max_gpu_util_percent": 54.0,
+          "mean_gpu_util_percent": 31.0625,
+          "max_gpu_temperature_c": 57.2,
+          "mean_gpu_temperature_c": 54.1375,
+          "max_gpu_power_w": 97.41,
+          "mean_gpu_power_w": 65.714375,
+          "estimated_gpu_joules": 1199.1616893434525
+        }
+      }
+    }
+  ],
+  "merge_metrics": [],
+  "repetition": 1,
+  "paper_sha256": "a194beb7c53bb3689bf04926db342f2a3af992b92f4a6cb86be51ab5ae87199f"
+}

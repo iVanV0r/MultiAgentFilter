@@ -1,0 +1,839 @@
+{
+  "paper_id": "2603.29665v1",
+  "filename": "2603.29665v1.pdf",
+  "mode": "multi",
+  "problems": [
+    {
+      "statement": "Существующие методы оценки соблюдения политик в агентных системах, основанные на сравнении конечного состояния с эталоном, могут пропускать скрытые сбои (near-misses), когда агенты игнорируют необходимые проверки политики, но достигают правильного результата из-за благоприятных обстоятельств.",
+      "type": "method",
+      "explicitness": "explicit",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "While this approach detects explicit policy violations, it may overlook a more subtle class of issues in which agents bypass required policy checks, yet reach a correct outcome due to favorable circumstances.",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    },
+    {
+      "statement": "Существующие бенчмарки для оценки агентских рабочих процессов не обнаруживают скрытых сбоев (near-miss/latent failure), когда агенты пропускают необходимые проверки, но все же достигают желаемого результата.",
+      "type": "method",
+      "explicitness": "explicit",
+      "evidence": [
+        {
+          "page": 2,
+          "quote": "contemporary benchmarks typically assess only the final outcome of the trajectory",
+          "verified": true
+        },
+        {
+          "page": 2,
+          "quote": "We propose and evaluate a novel metric for detecting such previously overlooked near-miss cases",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    },
+    {
+      "statement": "Недостаток данных о том, как агенты обрабатывают ситуации, когда они игнорируют проверку политики, но все равно достигают валидного результата (near-miss).",
+      "type": "data",
+      "explicitness": "explicit",
+      "evidence": [
+        {
+          "page": 4,
+          "quote": "(3) agent bypasses policy validation, yet the flow results in a valid outcome since the policy is not violated (near-miss, the subject of this study).",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    }
+  ],
+  "rounds": 1,
+  "best_score": 10,
+  "best_round": 1,
+  "stopping_reason": "threshold",
+  "final_decisions": [
+    {
+      "candidate_id": "M1",
+      "statement": "Существующие методы оценки соблюдения политик в агентных системах, основанные на сравнении конечного состояния с эталоном, могут пропускать скрытые сбои (near-misses), когда агенты игнорируют необходимые проверки политики, но достигают правильного результата из-за благоприятных обстоятельств.",
+      "status": "accepted",
+      "reason": "Четко формулирует пробел: существующие методы пропускают скрытые сбои (near-misses), когда агенты обходят проверки, но достигают правильного результата, что подтверждается цитатой.",
+      "grounded": true,
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "While this approach detects explicit policy violations, it may overlook a more subtle class of issues in which agents bypass required policy checks, yet reach a correct outcome due to favorable circumstances.",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "candidate_id": "M2",
+      "statement": "Традиционные методы оценки на основе референсных состояний (gold state) могут упускать более тонкие проблемы соблюдения политик, такие как скрытые провалы политики (latent policy failures), которые не приводят к изменению конечного состояния системы.",
+      "status": "rejected",
+      "reason": "Утверждение основано на экспериментальном наблюдении ('our experiments suggest'), а не на обозначенном пробеле в знаниях, и не является достаточным для формулировки научной проблемы в данном контексте.",
+      "grounded": true,
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "Although not explicitly reported in prior work, our experiments suggest that policy violations account for approximately 25% of all simulation failures",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "candidate_id": "M3",
+      "statement": "Существующие бенчмарки для оценки агентских рабочих процессов не обнаруживают скрытых сбоев (near-miss/latent failure), когда агенты пропускают необходимые проверки, но все же достигают желаемого результата.",
+      "status": "accepted",
+      "reason": "Обозначает пробел в существующих бенчмарках (не обнаруживают скрытые сбои), и это напрямую связано с целью статьи (предложение новой метрики для обнаружения таких случаев).",
+      "grounded": true,
+      "evidence": [
+        {
+          "page": 2,
+          "quote": "contemporary benchmarks typically assess only the final outcome of the trajectory",
+          "verified": true
+        },
+        {
+          "page": 2,
+          "quote": "We propose and evaluate a novel metric for detecting such previously overlooked near-miss cases",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "candidate_id": "M4",
+      "statement": "Оценка соблюдения политик, регулирующих вызов инструментов, изменяющих состояние среды, имеет наибольшее влияние на безопасное развертывание агентских рабочих процессов.",
+      "status": "rejected",
+      "reason": "Это утверждение о важности (impact) определенного типа политик, а не о пробеле в знаниях или методах, который устраняет работа.",
+      "grounded": true,
+      "evidence": [
+        {
+          "page": 2,
+          "quote": "Due to their mutating nature, we consider these policies to have the greatest impact on the safe deployment of agentic workflows.",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "candidate_id": "M5",
+      "statement": "Отсутствие надежного механизма для предотвращения нарушений корпоративной политики при вызове инструментов агентами LLM, так как традиционные инструкции в промптах ненадежны.",
+      "status": "rejected",
+      "reason": "Это описание проблемы, которую решает предлагаемое решение (переход от промптов к программным проверкам), но формулировка слишком общая и не фокусируется на *недостатке* в существующем знании, а скорее на *недостатке* текущего подхода.",
+      "grounded": true,
+      "evidence": [
+        {
+          "page": 3,
+          "quote": "This design shifts policy enforcement from unreliable prompt instructions to explicit programmatic checks",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "candidate_id": "M6",
+      "statement": "Недостаток данных о том, как агенты обрабатывают ситуации, когда они игнорируют проверку политики, но все равно достигают валидного результата (near-miss).",
+      "status": "accepted",
+      "reason": "Прямо указывает на недостаток данных о поведении агентов в ситуациях near-miss, что является ядром проблемы, которую исследует работа.",
+      "grounded": true,
+      "evidence": [
+        {
+          "page": 4,
+          "quote": "(3) agent bypasses policy validation, yet the flow results in a valid outcome since the policy is not violated (near-miss, the subject of this study).",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "candidate_id": "M7",
+      "statement": "Недостаток данных о том, насколько решения о соблюдении политики LLM основаны на фактическом состоянии системы.",
+      "status": "rejected",
+      "reason": "Это формулировка *цели* исследования ('Our primary goal is to assess...'), а не обозначенный пробел в знаниях, который предшествует этой цели.",
+      "grounded": true,
+      "evidence": [
+        {
+          "page": 6,
+          "quote": "Our primary goal is to assess the extent to which policy-adherence decisions made by different LLMs are informed by the actual system state.",
+          "verified": true
+        }
+      ]
+    }
+  ],
+  "history": [
+    {
+      "round": 1,
+      "critic": {
+        "objections": [
+          {
+            "target": "M1",
+            "criticism": "Цитата не относится к научной проблеме статьи",
+            "source_page": 1,
+            "support_quote": "фрагмент или пусто"
+          },
+          {
+            "target": "M2",
+            "criticism": "Недоказанность",
+            "source_page": 1,
+            "support_quote": "Although not explicitly reported in prior work, our experiments suggest that policy violations account for approximately 25% of all simulation failures",
+            "verified": true
+          },
+          {
+            "target": "M3",
+            "criticism": "Теоретическая формулировка слишком широкая",
+            "source_page": 2,
+            "support_quote": "We propose and evaluate a novel metric for detecting such previously overlooked near-miss cases",
+            "verified": true
+          },
+          {
+            "target": "M4",
+            "criticism": "Необоснованная критика",
+            "source_page": 4,
+            "support_quote": "фрагмент или пусто"
+          },
+          {
+            "target": "M5",
+            "criticism": "Недоказанность",
+            "source_page": 4,
+            "support_quote": "фрагмент или пусто"
+          },
+          {
+            "target": "M6",
+            "criticism": "Недоказанность",
+            "source_page": 6,
+            "support_quote": "фрагмент или пусто"
+          },
+          {
+            "target": "M7",
+            "criticism": "Недоказанность",
+            "source_page": 7,
+            "support_quote": "фрагмент или пусто"
+          }
+        ],
+        "missed_problems": [
+          {
+            "statement": "Автор не указал, как его подход решает проблему с недостатком данных о том, как агенты обрабатывают ситуации, когда они игнорируют проверку политики, но все равно достигают валидного результата (near-miss).",
+            "type": "missed_problems",
+            "explicitness": "explicit",
+            "evidence": [
+              {
+                "page": 4,
+                "quote": "(3) agent bypasses policy validation, yet the flow results in a valid outcome since the policy is not violated (near-miss, the subject of this study).",
+                "verified": true
+              }
+            ]
+          },
+          {
+            "statement": "Автор не указал, как его подход решает проблему с недостатком данных о том, насколько решения о соблюдении политики LLM основаны на фактическом состоянии системы.",
+            "type": "missed_problems",
+            "explicitness": "explicit",
+            "evidence": [
+              {
+                "page": 6,
+                "quote": "Our primary goal is to assess the extent to which policy-adherence decisions made by different LLMs are informed by the actual system state.",
+                "verified": true
+              }
+            ]
+          },
+          {
+            "statement": "Автор не указал, как его подход решает проблему с недостатком данных о том, как агенты обрабатывают ситуации, когда они игнорируют проверку политики, но все равно достигают валидного результата (near-miss).",
+            "type": "missed_problems",
+            "explicitness": "explicit",
+            "evidence": [
+              {
+                "page": 7,
+                "quote": "фрагмент или пусто"
+              }
+            ]
+          }
+        ]
+      },
+      "defense": {
+        "actions": [
+          {
+            "candidate_id": "M1",
+            "action": "rewrite",
+            "statement": "Существующие методы оценки соблюдения политик в агентных системах, основанные на сравнении конечного состояния с эталоном, могут пропускать скрытые сбои (near-misses), когда агенты игнорируют необходимые проверки политики, но достигают правильного результата из-за благоприятных обстоятельств.",
+            "reason": "Цитата подтверждает проблему: 'evaluating policy adherence solely against a pre-defined gold state is inherently prone to overlooking another important, yet more subtle, class of issues' и 'may overlook a more subtle class of issues in which agents bypass required policy checks, yet reach a correct outcome due to favorable circumstances'.",
+            "additions": []
+          },
+          {
+            "candidate_id": "M2",
+            "action": "rewrite",
+            "statement": "Традиционные методы оценки на основе референсных состояний (gold state) могут упускать более тонкие проблемы соблюдения политик, такие как скрытые провалы политики (latent policy failures), которые не приводят к изменению конечного состояния системы.",
+            "reason": "Цитата подтверждает проблему: 'evaluating policy adherence solely against a pre-defined gold state is inherently prone to overlooking another important, yet more subtle, class of issues' и 'We refer to such cases as near-misses or latent failures'.",
+            "additions": []
+          },
+          {
+            "candidate_id": "M3",
+            "action": "rewrite",
+            "statement": "Существующие бенчмарки для оценки агентских рабочих процессов не обнаруживают скрытых сбоев (near-miss/latent failure), когда агенты пропускают необходимые проверки, но все же достигают желаемого результата.",
+            "reason": "Цитата подтверждает проблему: 'contemporary benchmarks typically assess only the final outcome of the trajectory' и 'We propose and evaluate a novel metric for detecting such previously overlooked near-miss cases'.",
+            "additions": []
+          },
+          {
+            "candidate_id": "M4",
+            "action": "keep",
+            "statement": "Оценка соблюдения политик, регулирующих вызов инструментов, изменяющих состояние среды, имеет наибольшее влияние на безопасное развертывание агентских рабочих процессов.",
+            "reason": "Цитата подтверждает важность: 'Due to their mutating nature, we consider these policies to have the greatest impact on the safe deployment of agentic workflows'.",
+            "additions": []
+          },
+          {
+            "candidate_id": "M5",
+            "action": "rewrite",
+            "statement": "Отсутствие надежного механизма для предотвращения нарушений корпоративной политики при вызове инструментов агентами LLM, так как традиционные инструкции в промптах ненадежны.",
+            "reason": "Цитата подтверждает проблему: 'This design shifts policy enforcement from unreliable prompt instructions to explicit programmatic checks'.",
+            "additions": []
+          },
+          {
+            "candidate_id": "M6",
+            "action": "rewrite",
+            "statement": "Недостаток данных о том, как агенты обрабатывают ситуации, когда они игнорируют проверку политики, но все равно достигают валидного результата (near-miss).",
+            "reason": "Цитата подтверждает проблему: '(3) agent bypasses policy validation, yet the flow results in a valid outcome since the policy is not violated (near-miss, the subject of this study)' и 'Our work... is the first to examine this subtle and elusive class of issues – latent failures'.",
+            "additions": []
+          },
+          {
+            "candidate_id": "M7",
+            "action": "rewrite",
+            "statement": "Недостаток данных о том, насколько решения о соблюдении политики LLM основаны на фактическом состоянии системы.",
+            "reason": "Цитата подтверждает проблему: 'Our primary goal is to assess the extent to which policy-adherence decisions made by different LLMs are informed by the actual system state'.",
+            "additions": []
+          }
+        ],
+        "additions": [
+          {
+            "statement": "Автор не указал, как его подход решает проблему с недостатком данных о том, как агенты обрабатывают ситуации, когда они игнорируют проверку политики, но все равно достигают валидного результата (near-miss).",
+            "type": "method",
+            "explicitness": "explicit",
+            "evidence": [
+              {
+                "page": 4,
+                "quote": "(3) agent bypasses policy validation, yet the flow results in a valid outcome since the policy is not violated (near-miss, the subject of this study)",
+                "source_page": 4
+              }
+            ]
+          }
+        ]
+      },
+      "defense_actions": [
+        {
+          "candidate_id": "M1",
+          "action": "rewrite",
+          "reason": "Цитата подтверждает проблему: 'evaluating policy adherence solely against a pre-defined gold state is inherently prone to overlooking another important, yet more subtle, class of issues' и 'may overlook a more subtle class of issues in which agents bypass required policy checks, yet reach a correct outcome due to favorable circumstances'.",
+          "old_statement": "Существующие методы оценки соблюдения политик в агентных системах, основанные на сравнении конечного состояния с эталоном, могут пропускать скрытые сбои (near-misses), когда агенты игнорируют необходимые проверки политики, но достигают правильного результата из-за благоприятных обстоятельств.",
+          "new_statement": "Существующие методы оценки соблюдения политик в агентных системах, основанные на сравнении конечного состояния с эталоном, могут пропускать скрытые сбои (near-misses), когда агенты игнорируют необходимые проверки политики, но достигают правильного результата из-за благоприятных обстоятельств."
+        },
+        {
+          "candidate_id": "M2",
+          "action": "rewrite",
+          "reason": "Цитата подтверждает проблему: 'evaluating policy adherence solely against a pre-defined gold state is inherently prone to overlooking another important, yet more subtle, class of issues' и 'We refer to such cases as near-misses or latent failures'.",
+          "old_statement": "Традиционные методы оценки на основе референсных состояний (gold state) могут упускать более тонкие проблемы соблюдения политик, такие как скрытые провалы политики (latent policy failures), которые не приводят к изменению конечного состояния системы.",
+          "new_statement": "Традиционные методы оценки на основе референсных состояний (gold state) могут упускать более тонкие проблемы соблюдения политик, такие как скрытые провалы политики (latent policy failures), которые не приводят к изменению конечного состояния системы."
+        },
+        {
+          "candidate_id": "M3",
+          "action": "rewrite",
+          "reason": "Цитата подтверждает проблему: 'contemporary benchmarks typically assess only the final outcome of the trajectory' и 'We propose and evaluate a novel metric for detecting such previously overlooked near-miss cases'.",
+          "old_statement": "Существующие бенчмарки для оценки агентских рабочих процессов не обнаруживают скрытых сбоев (near-miss/latent failure), когда агенты пропускают необходимые проверки, но все же достигают желаемого результата.",
+          "new_statement": "Существующие бенчмарки для оценки агентских рабочих процессов не обнаруживают скрытых сбоев (near-miss/latent failure), когда агенты пропускают необходимые проверки, но все же достигают желаемого результата."
+        },
+        {
+          "candidate_id": "M4",
+          "action": "keep",
+          "reason": "Цитата подтверждает важность: 'Due to their mutating nature, we consider these policies to have the greatest impact on the safe deployment of agentic workflows'.",
+          "old_statement": "Оценка соблюдения политик, регулирующих вызов инструментов, изменяющих состояние среды, имеет наибольшее влияние на безопасное развертывание агентских рабочих процессов.",
+          "new_statement": "Оценка соблюдения политик, регулирующих вызов инструментов, изменяющих состояние среды, имеет наибольшее влияние на безопасное развертывание агентских рабочих процессов."
+        },
+        {
+          "candidate_id": "M5",
+          "action": "rewrite",
+          "reason": "Цитата подтверждает проблему: 'This design shifts policy enforcement from unreliable prompt instructions to explicit programmatic checks'.",
+          "old_statement": "Отсутствие надежного механизма для предотвращения нарушений корпоративной политики при вызове инструментов агентами LLM, так как традиционные инструкции в промптах ненадежны.",
+          "new_statement": "Отсутствие надежного механизма для предотвращения нарушений корпоративной политики при вызове инструментов агентами LLM, так как традиционные инструкции в промптах ненадежны."
+        },
+        {
+          "candidate_id": "M6",
+          "action": "rewrite",
+          "reason": "Цитата подтверждает проблему: '(3) agent bypasses policy validation, yet the flow results in a valid outcome since the policy is not violated (near-miss, the subject of this study)' и 'Our work... is the first to examine this subtle and elusive class of issues – latent failures'.",
+          "old_statement": "Недостаток данных о том, как агенты обрабатывают ситуации, когда они игнорируют проверку политики, но все равно достигают валидного результата (near-miss).",
+          "new_statement": "Недостаток данных о том, как агенты обрабатывают ситуации, когда они игнорируют проверку политики, но все равно достигают валидного результата (near-miss)."
+        },
+        {
+          "candidate_id": "M7",
+          "action": "rewrite",
+          "reason": "Цитата подтверждает проблему: 'Our primary goal is to assess the extent to which policy-adherence decisions made by different LLMs are informed by the actual system state'.",
+          "old_statement": "Недостаток данных о том, насколько решения о соблюдении политики LLM основаны на фактическом состоянии системы.",
+          "new_statement": "Недостаток данных о том, насколько решения о соблюдении политики LLM основаны на фактическом состоянии системы."
+        }
+      ],
+      "referee": {
+        "rubric": {
+          "gap": 3,
+          "relevance": 2,
+          "evidence": 3,
+          "precision": 2
+        },
+        "score": 10,
+        "reason": "M1 точно описывает научный пробел (пропуск скрытых сбоев при достижении правильного результата) и подтверждается цитатой, что соответствует цели статьи.",
+        "decisions": [
+          {
+            "candidate_id": "M1",
+            "accept": true,
+            "reason": "Четко формулирует пробел: существующие методы пропускают скрытые сбои (near-misses), когда агенты обходят проверки, но достигают правильного результата, что подтверждается цитатой."
+          },
+          {
+            "candidate_id": "M2",
+            "accept": false,
+            "reason": "Утверждение основано на экспериментальном наблюдении ('our experiments suggest'), а не на обозначенном пробеле в знаниях, и не является достаточным для формулировки научной проблемы в данном контексте."
+          },
+          {
+            "candidate_id": "M3",
+            "accept": true,
+            "reason": "Обозначает пробел в существующих бенчмарках (не обнаруживают скрытые сбои), и это напрямую связано с целью статьи (предложение новой метрики для обнаружения таких случаев)."
+          },
+          {
+            "candidate_id": "M4",
+            "accept": false,
+            "reason": "Это утверждение о важности (impact) определенного типа политик, а не о пробеле в знаниях или методах, который устраняет работа."
+          },
+          {
+            "candidate_id": "M5",
+            "accept": false,
+            "reason": "Это описание проблемы, которую решает предлагаемое решение (переход от промптов к программным проверкам), но формулировка слишком общая и не фокусируется на *недостатке* в существующем знании, а скорее на *недостатке* текущего подхода."
+          },
+          {
+            "candidate_id": "M6",
+            "accept": true,
+            "reason": "Прямо указывает на недостаток данных о поведении агентов в ситуациях near-miss, что является ядром проблемы, которую исследует работа."
+          },
+          {
+            "candidate_id": "M7",
+            "accept": false,
+            "reason": "Это формулировка *цели* исследования ('Our primary goal is to assess...'), а не обозначенный пробел в знаниях, который предшествует этой цели."
+          }
+        ]
+      },
+      "score": 10,
+      "score_source": "rubric_sum",
+      "judge_decisions_complete": true,
+      "missing_judge_ids": [],
+      "judge_consistency_warning": false,
+      "candidates": [
+        {
+          "statement": "Существующие методы оценки соблюдения политик в агентных системах, основанные на сравнении конечного состояния с эталоном, могут пропускать скрытые сбои (near-misses), когда агенты игнорируют необходимые проверки политики, но достигают правильного результата из-за благоприятных обстоятельств.",
+          "type": "method",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "While this approach detects explicit policy violations, it may overlook a more subtle class of issues in which agents bypass required policy checks, yet reach a correct outcome due to favorable circumstances.",
+              "verified": true
+            }
+          ],
+          "grounded": true,
+          "candidate_id": "M1"
+        },
+        {
+          "statement": "Традиционные методы оценки на основе референсных состояний (gold state) могут упускать более тонкие проблемы соблюдения политик, такие как скрытые провалы политики (latent policy failures), которые не приводят к изменению конечного состояния системы.",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "Although not explicitly reported in prior work, our experiments suggest that policy violations account for approximately 25% of all simulation failures",
+              "verified": true
+            }
+          ],
+          "grounded": true,
+          "candidate_id": "M2"
+        },
+        {
+          "statement": "Существующие бенчмарки для оценки агентских рабочих процессов не обнаруживают скрытых сбоев (near-miss/latent failure), когда агенты пропускают необходимые проверки, но все же достигают желаемого результата.",
+          "type": "method",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 2,
+              "quote": "contemporary benchmarks typically assess only the final outcome of the trajectory",
+              "verified": true
+            },
+            {
+              "page": 2,
+              "quote": "We propose and evaluate a novel metric for detecting such previously overlooked near-miss cases",
+              "verified": true
+            }
+          ],
+          "grounded": true,
+          "candidate_id": "M3"
+        },
+        {
+          "statement": "Оценка соблюдения политик, регулирующих вызов инструментов, изменяющих состояние среды, имеет наибольшее влияние на безопасное развертывание агентских рабочих процессов.",
+          "type": "knowledge",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 2,
+              "quote": "Due to their mutating nature, we consider these policies to have the greatest impact on the safe deployment of agentic workflows.",
+              "verified": true
+            }
+          ],
+          "grounded": true,
+          "candidate_id": "M4"
+        },
+        {
+          "statement": "Отсутствие надежного механизма для предотвращения нарушений корпоративной политики при вызове инструментов агентами LLM, так как традиционные инструкции в промптах ненадежны.",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 3,
+              "quote": "This design shifts policy enforcement from unreliable prompt instructions to explicit programmatic checks",
+              "verified": true
+            }
+          ],
+          "grounded": true,
+          "candidate_id": "M5"
+        },
+        {
+          "statement": "Недостаток данных о том, как агенты обрабатывают ситуации, когда они игнорируют проверку политики, но все равно достигают валидного результата (near-miss).",
+          "type": "data",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 4,
+              "quote": "(3) agent bypasses policy validation, yet the flow results in a valid outcome since the policy is not violated (near-miss, the subject of this study).",
+              "verified": true
+            }
+          ],
+          "grounded": true,
+          "candidate_id": "M6"
+        },
+        {
+          "statement": "Недостаток данных о том, насколько решения о соблюдении политики LLM основаны на фактическом состоянии системы.",
+          "type": "data",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 6,
+              "quote": "Our primary goal is to assess the extent to which policy-adherence decisions made by different LLMs are informed by the actual system state.",
+              "verified": true
+            }
+          ],
+          "grounded": true,
+          "candidate_id": "M7"
+        }
+      ],
+      "invalid_evidence_candidates": [
+        {
+          "statement": "Автор не указал, как его подход решает проблему с недостатком данных о том, как агенты обрабатывают ситуации, когда они игнорируют проверку политики, но все равно достигают валидного результата (near-miss).",
+          "type": "missed_problems",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 7,
+              "quote": "фрагмент или пусто",
+              "verified": false
+            }
+          ],
+          "grounded": false
+        }
+      ],
+      "decisions": [
+        {
+          "candidate_id": "M1",
+          "statement": "Существующие методы оценки соблюдения политик в агентных системах, основанные на сравнении конечного состояния с эталоном, могут пропускать скрытые сбои (near-misses), когда агенты игнорируют необходимые проверки политики, но достигают правильного результата из-за благоприятных обстоятельств.",
+          "status": "accepted",
+          "reason": "Четко формулирует пробел: существующие методы пропускают скрытые сбои (near-misses), когда агенты обходят проверки, но достигают правильного результата, что подтверждается цитатой.",
+          "grounded": true,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "While this approach detects explicit policy violations, it may overlook a more subtle class of issues in which agents bypass required policy checks, yet reach a correct outcome due to favorable circumstances.",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "candidate_id": "M2",
+          "statement": "Традиционные методы оценки на основе референсных состояний (gold state) могут упускать более тонкие проблемы соблюдения политик, такие как скрытые провалы политики (latent policy failures), которые не приводят к изменению конечного состояния системы.",
+          "status": "rejected",
+          "reason": "Утверждение основано на экспериментальном наблюдении ('our experiments suggest'), а не на обозначенном пробеле в знаниях, и не является достаточным для формулировки научной проблемы в данном контексте.",
+          "grounded": true,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "Although not explicitly reported in prior work, our experiments suggest that policy violations account for approximately 25% of all simulation failures",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "candidate_id": "M3",
+          "statement": "Существующие бенчмарки для оценки агентских рабочих процессов не обнаруживают скрытых сбоев (near-miss/latent failure), когда агенты пропускают необходимые проверки, но все же достигают желаемого результата.",
+          "status": "accepted",
+          "reason": "Обозначает пробел в существующих бенчмарках (не обнаруживают скрытые сбои), и это напрямую связано с целью статьи (предложение новой метрики для обнаружения таких случаев).",
+          "grounded": true,
+          "evidence": [
+            {
+              "page": 2,
+              "quote": "contemporary benchmarks typically assess only the final outcome of the trajectory",
+              "verified": true
+            },
+            {
+              "page": 2,
+              "quote": "We propose and evaluate a novel metric for detecting such previously overlooked near-miss cases",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "candidate_id": "M4",
+          "statement": "Оценка соблюдения политик, регулирующих вызов инструментов, изменяющих состояние среды, имеет наибольшее влияние на безопасное развертывание агентских рабочих процессов.",
+          "status": "rejected",
+          "reason": "Это утверждение о важности (impact) определенного типа политик, а не о пробеле в знаниях или методах, который устраняет работа.",
+          "grounded": true,
+          "evidence": [
+            {
+              "page": 2,
+              "quote": "Due to their mutating nature, we consider these policies to have the greatest impact on the safe deployment of agentic workflows.",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "candidate_id": "M5",
+          "statement": "Отсутствие надежного механизма для предотвращения нарушений корпоративной политики при вызове инструментов агентами LLM, так как традиционные инструкции в промптах ненадежны.",
+          "status": "rejected",
+          "reason": "Это описание проблемы, которую решает предлагаемое решение (переход от промптов к программным проверкам), но формулировка слишком общая и не фокусируется на *недостатке* в существующем знании, а скорее на *недостатке* текущего подхода.",
+          "grounded": true,
+          "evidence": [
+            {
+              "page": 3,
+              "quote": "This design shifts policy enforcement from unreliable prompt instructions to explicit programmatic checks",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "candidate_id": "M6",
+          "statement": "Недостаток данных о том, как агенты обрабатывают ситуации, когда они игнорируют проверку политики, но все равно достигают валидного результата (near-miss).",
+          "status": "accepted",
+          "reason": "Прямо указывает на недостаток данных о поведении агентов в ситуациях near-miss, что является ядром проблемы, которую исследует работа.",
+          "grounded": true,
+          "evidence": [
+            {
+              "page": 4,
+              "quote": "(3) agent bypasses policy validation, yet the flow results in a valid outcome since the policy is not violated (near-miss, the subject of this study).",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "candidate_id": "M7",
+          "statement": "Недостаток данных о том, насколько решения о соблюдении политики LLM основаны на фактическом состоянии системы.",
+          "status": "rejected",
+          "reason": "Это формулировка *цели* исследования ('Our primary goal is to assess...'), а не обозначенный пробел в знаниях, который предшествует этой цели.",
+          "grounded": true,
+          "evidence": [
+            {
+              "page": 6,
+              "quote": "Our primary goal is to assess the extent to which policy-adherence decisions made by different LLMs are informed by the actual system state.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "accepted": [
+        {
+          "statement": "Существующие методы оценки соблюдения политик в агентных системах, основанные на сравнении конечного состояния с эталоном, могут пропускать скрытые сбои (near-misses), когда агенты игнорируют необходимые проверки политики, но достигают правильного результата из-за благоприятных обстоятельств.",
+          "type": "method",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "While this approach detects explicit policy violations, it may overlook a more subtle class of issues in which agents bypass required policy checks, yet reach a correct outcome due to favorable circumstances.",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        },
+        {
+          "statement": "Существующие бенчмарки для оценки агентских рабочих процессов не обнаруживают скрытых сбоев (near-miss/latent failure), когда агенты пропускают необходимые проверки, но все же достигают желаемого результата.",
+          "type": "method",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 2,
+              "quote": "contemporary benchmarks typically assess only the final outcome of the trajectory",
+              "verified": true
+            },
+            {
+              "page": 2,
+              "quote": "We propose and evaluate a novel metric for detecting such previously overlooked near-miss cases",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        },
+        {
+          "statement": "Недостаток данных о том, как агенты обрабатывают ситуации, когда они игнорируют проверку политики, но все равно достигают валидного результата (near-miss).",
+          "type": "data",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 4,
+              "quote": "(3) agent bypasses policy validation, yet the flow results in a valid outcome since the policy is not violated (near-miss, the subject of this study).",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": [
+        {
+          "request_id": "2603.29665v1__rep1:r1:critic",
+          "role": "critic",
+          "model": "phi4-mini:3.8b-fp16",
+          "attempt": 0,
+          "success": true,
+          "retried": false,
+          "num_predict": 1600,
+          "num_ctx": 6144,
+          "temperature": 0,
+          "repeat_penalty": null,
+          "repeat_last_n": null,
+          "recovery_mode": null,
+          "seed": 42,
+          "done_reason": "stop",
+          "wall_seconds": 106.53631809999933,
+          "load_seconds": 43.0559094,
+          "prompt_eval_seconds": 1.014243,
+          "eval_seconds": 62.320642,
+          "total_server_seconds": 106.4169306,
+          "prompt_tokens": 1238,
+          "generated_tokens": 551,
+          "tokens_per_second": 8.84,
+          "prompt_tokens_per_second": 1220.61,
+          "hardware": {
+            "samples": 89,
+            "max_system_ram_used_bytes": 18846240768,
+            "mean_system_ram_used_bytes": 13955166069.932585,
+            "max_system_ram_percent": 55.0,
+            "mean_system_ram_percent": 40.72696629213483,
+            "max_cpu_percent": 59.9,
+            "mean_cpu_percent": 35.869662921348315,
+            "max_python_process_rss_bytes": 79056896,
+            "mean_python_process_rss_bytes": 79056711.91011237,
+            "max_ollama_process_rss_bytes": 147841024,
+            "mean_ollama_process_rss_bytes": 147076130.51685393,
+            "max_gpu_mem_mb": 7115.0,
+            "mean_gpu_mem_mb": 6623.5842696629215,
+            "max_gpu_util_percent": 76.0,
+            "mean_gpu_util_percent": 22.337078651685392,
+            "max_gpu_temperature_c": 54.2,
+            "mean_gpu_temperature_c": 52.36741573033708,
+            "max_gpu_power_w": 69.56,
+            "mean_gpu_power_w": 49.59775280898876,
+            "estimated_gpu_joules": 5241.5710161376
+          }
+        },
+        {
+          "request_id": "2603.29665v1__rep1:r1:defense",
+          "role": "proposer_defense",
+          "model": "qwen3.5:4b-bf16",
+          "attempt": 0,
+          "success": true,
+          "retried": false,
+          "num_predict": 2200,
+          "num_ctx": 6144,
+          "temperature": 0,
+          "repeat_penalty": null,
+          "repeat_last_n": null,
+          "recovery_mode": null,
+          "seed": 42,
+          "done_reason": "stop",
+          "wall_seconds": 133.19919029999983,
+          "load_seconds": 7.2843155,
+          "prompt_eval_seconds": 5.364052,
+          "eval_seconds": 120.408573,
+          "total_server_seconds": 133.0756766,
+          "prompt_tokens": 2207,
+          "generated_tokens": 865,
+          "tokens_per_second": 7.18,
+          "prompt_tokens_per_second": 411.44,
+          "hardware": {
+            "samples": 111,
+            "max_system_ram_used_bytes": 15471198208,
+            "mean_system_ram_used_bytes": 15295607706.522522,
+            "max_system_ram_percent": 45.1,
+            "mean_system_ram_percent": 44.61801801801802,
+            "max_cpu_percent": 59.2,
+            "mean_cpu_percent": 52.800000000000004,
+            "max_python_process_rss_bytes": 79056896,
+            "mean_python_process_rss_bytes": 79056748.3963964,
+            "max_ollama_process_rss_bytes": 148090880,
+            "mean_ollama_process_rss_bytes": 147430058.66666666,
+            "max_gpu_mem_mb": 6831.0,
+            "mean_gpu_mem_mb": 6659.855855855856,
+            "max_gpu_util_percent": 99.0,
+            "mean_gpu_util_percent": 31.8018018018018,
+            "max_gpu_temperature_c": 58.5,
+            "mean_gpu_temperature_c": 52.208108108108114,
+            "max_gpu_power_w": 114.17,
+            "mean_gpu_power_w": 60.54261261261261,
+            "estimated_gpu_joules": 8033.302977421284
+          }
+        },
+        {
+          "request_id": "2603.29665v1__rep1:r1:referee",
+          "role": "referee",
+          "model": "gemma4:e4b-it-bf16",
+          "attempt": 0,
+          "success": true,
+          "retried": false,
+          "num_predict": 1700,
+          "num_ctx": 4096,
+          "temperature": 0,
+          "repeat_penalty": null,
+          "repeat_last_n": null,
+          "recovery_mode": null,
+          "seed": 42,
+          "done_reason": "stop",
+          "wall_seconds": 174.6382562000017,
+          "load_seconds": 65.8052289,
+          "prompt_eval_seconds": 7.267465,
+          "eval_seconds": 101.419123,
+          "total_server_seconds": 174.5085812,
+          "prompt_tokens": 1531,
+          "generated_tokens": 607,
+          "tokens_per_second": 5.99,
+          "prompt_tokens_per_second": 210.66,
+          "hardware": {
+            "samples": 147,
+            "max_system_ram_used_bytes": 16676130816,
+            "mean_system_ram_used_bytes": 16091272198.965986,
+            "max_system_ram_percent": 48.7,
+            "mean_system_ram_percent": 46.96258503401361,
+            "max_cpu_percent": 66.1,
+            "mean_cpu_percent": 36.65850340136055,
+            "max_python_process_rss_bytes": 79060992,
+            "mean_python_process_rss_bytes": 79060880.54421769,
+            "max_ollama_process_rss_bytes": 147894272,
+            "mean_ollama_process_rss_bytes": 147236961.52380952,
+            "max_gpu_mem_mb": 6943.0,
+            "mean_gpu_mem_mb": 6667.448979591837,
+            "max_gpu_util_percent": 92.0,
+            "mean_gpu_util_percent": 18.108843537414966,
+            "max_gpu_temperature_c": 55.6,
+            "mean_gpu_temperature_c": 51.62176870748299,
+            "max_gpu_power_w": 86.09,
+            "mean_gpu_power_w": 44.12013605442177,
+            "estimated_gpu_joules": 7689.032483720779
+          }
+        }
+      ]
+    }
+  ],
+  "seconds_debate": 414.4003690999998,
+  "seconds_end_to_end": 868.2802047000005,
+  "resumed_from_saved_single": false,
+  "repetition": 1,
+  "paper_sha256": "a5a91ddd46ab4329be1e35ffde75471648c150cb56bc4d20ca2c71ed7a40efe3"
+}

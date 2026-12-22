@@ -1,0 +1,289 @@
+{
+  "basis": "automatic_multilingual_embedding_similarity_only",
+  "by_mode": {
+    "single": {
+      "articles_x_repetitions": 29,
+      "tp": 27,
+      "fp": 119,
+      "fn": 66,
+      "precision": 0.18493150684931506,
+      "recall": 0.2903225806451613,
+      "micro_f1": 0.22594142259414227,
+      "macro_f1": 0.2204632532218739
+    },
+    "multi": {
+      "articles_x_repetitions": 29,
+      "tp": 17,
+      "fp": 55,
+      "fn": 76,
+      "precision": 0.2361111111111111,
+      "recall": 0.1827956989247312,
+      "micro_f1": 0.20606060606060606,
+      "macro_f1": 0.2069512862616311
+    }
+  },
+  "by_language": {
+    "single": {
+      "ru": {
+        "articles_x_repetitions": 9,
+        "tp": 3,
+        "fp": 40,
+        "fn": 24,
+        "precision": 0.06976744186046512,
+        "recall": 0.1111111111111111,
+        "micro_f1": 0.08571428571428572,
+        "macro_f1": 0.08174603174603175
+      },
+      "en": {
+        "articles_x_repetitions": 20,
+        "tp": 24,
+        "fp": 79,
+        "fn": 42,
+        "precision": 0.23300970873786409,
+        "recall": 0.36363636363636365,
+        "micro_f1": 0.28402366863905326,
+        "macro_f1": 0.28288600288600285
+      }
+    },
+    "multi": {
+      "ru": {
+        "articles_x_repetitions": 9,
+        "tp": 0,
+        "fp": 20,
+        "fn": 27,
+        "precision": 0.0,
+        "recall": 0.0,
+        "micro_f1": 0.0,
+        "macro_f1": 0.0
+      },
+      "en": {
+        "articles_x_repetitions": 20,
+        "tp": 17,
+        "fp": 35,
+        "fn": 49,
+        "precision": 0.3269230769230769,
+        "recall": 0.25757575757575757,
+        "micro_f1": 0.288135593220339,
+        "macro_f1": 0.3000793650793651
+      }
+    }
+  },
+  "paired_difference": {
+    "n_independent_articles": 29,
+    "mean_multi_minus_single_f1": -0.013511966960242816,
+    "bootstrap_95_ci": [
+      -0.07149730059212818,
+      0.04645401054883812
+    ],
+    "wilcoxon_p_exploratory": 0.3270291611060716
+  },
+  "paired_runs": [
+    {
+      "paper_id": "2603.28304v1",
+      "repetition": 1,
+      "single_f1": 0.3333333333333333,
+      "multi_f1": 0.5,
+      "delta_f1": 0.16666666666666669
+    },
+    {
+      "paper_id": "2603.28351v1",
+      "repetition": 1,
+      "single_f1": 0.2,
+      "multi_f1": 0.2,
+      "delta_f1": 0.0
+    },
+    {
+      "paper_id": "2603.28537v2",
+      "repetition": 1,
+      "single_f1": 0.0,
+      "multi_f1": 0.0,
+      "delta_f1": 0.0
+    },
+    {
+      "paper_id": "2603.28643v1",
+      "repetition": 1,
+      "single_f1": 0.0,
+      "multi_f1": 0.5,
+      "delta_f1": 0.5
+    },
+    {
+      "paper_id": "2603.29025v1",
+      "repetition": 1,
+      "single_f1": 0.0,
+      "multi_f1": 0.0,
+      "delta_f1": 0.0
+    },
+    {
+      "paper_id": "2603.29112v1",
+      "repetition": 1,
+      "single_f1": 0.25,
+      "multi_f1": 0.4,
+      "delta_f1": 0.15000000000000002
+    },
+    {
+      "paper_id": "2603.29244v1",
+      "repetition": 1,
+      "single_f1": 0.2222222222222222,
+      "multi_f1": 0.0,
+      "delta_f1": -0.2222222222222222
+    },
+    {
+      "paper_id": "2603.29346v1",
+      "repetition": 1,
+      "single_f1": 0.0,
+      "multi_f1": 0.0,
+      "delta_f1": 0.0
+    },
+    {
+      "paper_id": "2603.29399v1",
+      "repetition": 1,
+      "single_f1": 0.2857142857142857,
+      "multi_f1": 0.4,
+      "delta_f1": 0.11428571428571432
+    },
+    {
+      "paper_id": "2603.29403v1",
+      "repetition": 1,
+      "single_f1": 0.3333333333333333,
+      "multi_f1": 0.4,
+      "delta_f1": 0.06666666666666671
+    },
+    {
+      "paper_id": "2603.29497v1",
+      "repetition": 1,
+      "single_f1": 0.5714285714285714,
+      "multi_f1": 0.5,
+      "delta_f1": -0.0714285714285714
+    },
+    {
+      "paper_id": "2603.29541v1",
+      "repetition": 1,
+      "single_f1": 0.5454545454545454,
+      "multi_f1": 0.4,
+      "delta_f1": -0.1454545454545454
+    },
+    {
+      "paper_id": "2603.29559v1",
+      "repetition": 1,
+      "single_f1": 0.5454545454545454,
+      "multi_f1": 0.5714285714285714,
+      "delta_f1": 0.025974025974025983
+    },
+    {
+      "paper_id": "2603.29665v1",
+      "repetition": 1,
+      "single_f1": 0.2,
+      "multi_f1": 0.3333333333333333,
+      "delta_f1": 0.1333333333333333
+    },
+    {
+      "paper_id": "2603.29801v1",
+      "repetition": 1,
+      "single_f1": 0.36363636363636365,
+      "multi_f1": 0.4444444444444444,
+      "delta_f1": 0.08080808080808077
+    },
+    {
+      "paper_id": "2603.29846v1",
+      "repetition": 1,
+      "single_f1": 0.8571428571428571,
+      "multi_f1": 0.6666666666666666,
+      "delta_f1": -0.19047619047619047
+    },
+    {
+      "paper_id": "2603.29997v1(2)",
+      "repetition": 1,
+      "single_f1": 0.0,
+      "multi_f1": 0.0,
+      "delta_f1": 0.0
+    },
+    {
+      "paper_id": "2603.30025v1(1)",
+      "repetition": 1,
+      "single_f1": 0.5,
+      "multi_f1": 0.2857142857142857,
+      "delta_f1": -0.2142857142857143
+    },
+    {
+      "paper_id": "2604.02171v1",
+      "repetition": 1,
+      "single_f1": 0.2,
+      "multi_f1": 0.0,
+      "delta_f1": -0.2
+    },
+    {
+      "paper_id": "2604.02209v1",
+      "repetition": 1,
+      "single_f1": 0.25,
+      "multi_f1": 0.4,
+      "delta_f1": 0.15000000000000002
+    },
+    {
+      "paper_id": "ru_01_primenenie-neyronnyh-setey-v-obrabotke-estestvennogo-yazyka(1)",
+      "repetition": 1,
+      "single_f1": 0.0,
+      "multi_f1": 0.0,
+      "delta_f1": 0.0
+    },
+    {
+      "paper_id": "ru_03_generatsiya-teksta-s-pomoschyu-neyronnyh-setey",
+      "repetition": 1,
+      "single_f1": 0.0,
+      "multi_f1": 0.0,
+      "delta_f1": 0.0
+    },
+    {
+      "paper_id": "ru_05_metody-izvlecheniya-informatsii-iz-teksta",
+      "repetition": 1,
+      "single_f1": 0.0,
+      "multi_f1": 0.0,
+      "delta_f1": 0.0
+    },
+    {
+      "paper_id": "ru_06_izvlechenie-informatsii-s-ispolzovaniem-neyrosetevyh-modeley",
+      "repetition": 1,
+      "single_f1": 0.0,
+      "multi_f1": 0.0,
+      "delta_f1": 0.0
+    },
+    {
+      "paper_id": "ru_08_analiz-tonalnosti-teksta-metodami-mashinnogo-obucheniya",
+      "repetition": 1,
+      "single_f1": 0.0,
+      "multi_f1": 0.0,
+      "delta_f1": 0.0
+    },
+    {
+      "paper_id": "ru_09_metody-raspoznavaniya-imenovannyh-suschnostey-v-russkom-yazy",
+      "repetition": 1,
+      "single_f1": 0.2,
+      "multi_f1": 0.0,
+      "delta_f1": -0.2
+    },
+    {
+      "paper_id": "ru_10_analiz-modeli-bert-kak-instrumenta-opredeleniya-mery-smyslov",
+      "repetition": 1,
+      "single_f1": 0.2857142857142857,
+      "multi_f1": 0.0,
+      "delta_f1": -0.2857142857142857
+    },
+    {
+      "paper_id": "ru_14_issledovanie-primenimosti-modeley-glubokogo-obucheniya-dlya-",
+      "repetition": 1,
+      "single_f1": 0.25,
+      "multi_f1": 0.0,
+      "delta_f1": -0.25
+    },
+    {
+      "paper_id": "ru_16_kontsept-predobuchennyh-yazykovyh-modeley-v-kontekste-inzhen",
+      "repetition": 1,
+      "single_f1": 0.0,
+      "multi_f1": 0.0,
+      "delta_f1": 0.0
+    }
+  ],
+  "matching_method": "semantic",
+  "embedding_model": "bge-m3",
+  "matching_threshold": 0.7,
+  "caution": "Семантические embeddings позволяют сравнивать смысл, но не подтверждают истинность TP. Для научного вывода проверьте пары в review.csv."
+}

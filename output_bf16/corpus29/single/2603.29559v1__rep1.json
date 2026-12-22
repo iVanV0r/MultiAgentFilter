@@ -1,0 +1,1401 @@
+{
+  "paper_id": "2603.29559v1",
+  "filename": "2603.29559v1.pdf",
+  "mode": "single",
+  "problems": [
+    {
+      "statement": "Проблема недоверия к выводам LLM-оценщиков и отсутствие надежных методов предсказания их точности для автоматизации.",
+      "type": "method",
+      "explicitness": "explicit",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "Rather than improving grading accuracy directly, we address a complementary problem: predicting when an LLM grader is likely to be correct.",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    },
+    {
+      "statement": "LLMs демонстрируют низкую точность и надежность при автоматической оценке сложных задач по сравнению с человеческими оценщиками",
+      "type": "knowledge",
+      "explicitness": "explicit",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "Studies have found that GPT-4 produces scores that differ from human evaluators [20] and makes common arithmetic errors that reduce accuracy to 20% on complex problems [12].",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    },
+    {
+      "statement": "Существующие методы оценки уверенности языковых моделей (самопосредственная уверенность, самосогласованность, вероятность токена) демонстрируют худшую калибровку по сравнению с самоотчетной уверенностью студентов.",
+      "type": "method",
+      "explicitness": "implicit",
+      "evidence": [
+        {
+          "page": 7,
+          "quote": "self-reported confidence consistently achieves the lowest Expected Calibration Error (ECE)",
+          "verified": true
+        },
+        {
+          "page": 7,
+          "quote": "Overall, self-reported ECE averages 0.166, compared to 0.229 for self-consistency and 0.235 for token probability",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    },
+    {
+      "statement": "Существующие методы калибровки уверенности моделей (например, самоотчетная уверенность) могут быть менее эффективными или иметь худшую производительность по сравнению с альтернативами, такими как самосогласованность.",
+      "type": "method",
+      "explicitness": "implicit",
+      "evidence": [
+        {
+          "page": 8,
+          "quote": "Self-consistency is 38% worse despite 5× inference cost.",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    },
+    {
+      "statement": "Token probability metrics show inconsistent performance across datasets, with ECE worsening on specific scales for RiceChem and Beetle.",
+      "type": "method",
+      "explicitness": "implicit",
+      "evidence": [
+        {
+          "page": 9,
+          "quote": "Counterexamples arise for token probability: ECE worsens with scale in RiceChem (0.212 →0.250) and Beetle (0.251 → 0.262).",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    },
+    {
+      "statement": "Необходимость настройки порогов уверенности относительно наблюдаемых баллов модели, а не интуитивной середины",
+      "type": "method",
+      "explicitness": "explicit",
+      "evidence": [
+        {
+          "page": 10,
+          "quote": "thresholds should be set relative to each model/method's observed scores rather than an intuitive midpoint",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    },
+    {
+      "statement": "Разработка методов калибровки уверенности LLM для автоматической оценки с учетом различий в распределении самоотчетной уверенности между моделями и задачами.",
+      "type": "method",
+      "explicitness": "implicit",
+      "evidence": [
+        {
+          "page": 11,
+          "quote": "thresholds should be calibrated to observed confidence distributions rather than a fixed midpoint",
+          "verified": true
+        },
+        {
+          "page": 11,
+          "quote": "suggesting that extended reasoning helps with complex chemistry explanations",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    }
+  ],
+  "seconds_to_single": 284.32293949999985,
+  "chunk_events": [
+    {
+      "chunk": "C0000",
+      "section": "front_matter",
+      "pages": [
+        1
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Проблема недоверия к выводам LLM-оценщиков и отсутствие надежных методов предсказания их точности для автоматизации.",
+          "type": "method",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "Rather than improving grading accuracy directly, we address a complementary problem: predicting when an LLM grader is likely to be correct.",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.29559v1__rep1:C0000",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 35.256020900000294,
+        "load_seconds": 22.1627284,
+        "prompt_eval_seconds": 1.989986,
+        "eval_seconds": 10.970813,
+        "total_server_seconds": 35.1309207,
+        "prompt_tokens": 700,
+        "generated_tokens": 85,
+        "tokens_per_second": 7.75,
+        "prompt_tokens_per_second": 351.76,
+        "hardware": {
+          "samples": 30,
+          "max_system_ram_used_bytes": 16635744256,
+          "mean_system_ram_used_bytes": 14510967330.133333,
+          "max_system_ram_percent": 48.5,
+          "mean_system_ram_percent": 42.35,
+          "max_cpu_percent": 62.2,
+          "mean_cpu_percent": 26.746666666666666,
+          "max_python_process_rss_bytes": 79052800,
+          "mean_python_process_rss_bytes": 79052253.86666666,
+          "max_ollama_process_rss_bytes": 149364736,
+          "mean_ollama_process_rss_bytes": 148635101.86666667,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6065.033333333334,
+          "max_gpu_util_percent": 93.0,
+          "mean_gpu_util_percent": 18.233333333333334,
+          "max_gpu_temperature_c": 57.0,
+          "mean_gpu_temperature_c": 53.233333333333334,
+          "max_gpu_power_w": 85.05,
+          "mean_gpu_power_w": 45.99133333333334,
+          "estimated_gpu_joules": 1581.9423527669906
+        }
+      }
+    },
+    {
+      "chunk": "C0001",
+      "section": "introduction",
+      "pages": [
+        1
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "LLMs демонстрируют низкую точность и надежность при автоматической оценке сложных задач по сравнению с человеческими оценщиками",
+          "type": "knowledge",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "Studies have found that GPT-4 produces scores that differ from human evaluators [20] and makes common arithmetic errors that reduce accuracy to 20% on complex problems [12].",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.29559v1__rep1:C0001",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 12.761110800000097,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 0.858124,
+        "eval_seconds": 11.75364,
+        "total_server_seconds": 12.6486277,
+        "prompt_tokens": 354,
+        "generated_tokens": 91,
+        "tokens_per_second": 7.74,
+        "prompt_tokens_per_second": 412.53,
+        "hardware": {
+          "samples": 11,
+          "max_system_ram_used_bytes": 15629160448,
+          "mean_system_ram_used_bytes": 15599869952.0,
+          "max_system_ram_percent": 45.6,
+          "mean_system_ram_percent": 45.52727272727273,
+          "max_cpu_percent": 60.2,
+          "mean_cpu_percent": 50.290909090909096,
+          "max_python_process_rss_bytes": 79052800,
+          "mean_python_process_rss_bytes": 79051310.54545455,
+          "max_ollama_process_rss_bytes": 147505152,
+          "mean_ollama_process_rss_bytes": 147505152.0,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 67.0,
+          "mean_gpu_util_percent": 30.818181818181817,
+          "max_gpu_temperature_c": 55.2,
+          "mean_gpu_temperature_c": 54.28181818181818,
+          "max_gpu_power_w": 69.37,
+          "mean_gpu_power_w": 59.75454545454545,
+          "estimated_gpu_joules": 726.8906150031089
+        }
+      }
+    },
+    {
+      "chunk": "C0002",
+      "section": "introduction",
+      "pages": [
+        2
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Существующие методы оценки уверенности (самоконсистентность, вербализация неопределенности, вероятность токенов) плохо калиброваны и требуют систематической оценки для применения в автоматизированной проверке работ.",
+          "type": "method",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 2,
+              "quote": "Unfortunately, modern neural networks tend to be poorly calibrated, often exhibiting systematic overconfidence [14], and this problem persists in LLMs [35].",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.29559v1__rep1:C0002",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 17.184019000000262,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 1.958157,
+        "eval_seconds": 15.110509,
+        "total_server_seconds": 17.0782637,
+        "prompt_tokens": 858,
+        "generated_tokens": 114,
+        "tokens_per_second": 7.54,
+        "prompt_tokens_per_second": 438.17,
+        "hardware": {
+          "samples": 15,
+          "max_system_ram_used_bytes": 15672156160,
+          "mean_system_ram_used_bytes": 15655025868.8,
+          "max_system_ram_percent": 45.7,
+          "mean_system_ram_percent": 45.686666666666675,
+          "max_cpu_percent": 67.8,
+          "mean_cpu_percent": 54.18666666666666,
+          "max_python_process_rss_bytes": 79052800,
+          "mean_python_process_rss_bytes": 79051707.73333333,
+          "max_ollama_process_rss_bytes": 147570688,
+          "mean_ollama_process_rss_bytes": 147566318.93333334,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 97.0,
+          "mean_gpu_util_percent": 34.46666666666667,
+          "max_gpu_temperature_c": 57.0,
+          "mean_gpu_temperature_c": 54.17333333333333,
+          "max_gpu_power_w": 85.28,
+          "mean_gpu_power_w": 58.692,
+          "estimated_gpu_joules": 976.5772175741196
+        }
+      }
+    },
+    {
+      "chunk": "C0003",
+      "section": "introduction",
+      "pages": [
+        3
+      ],
+      "generated": 0,
+      "grounded": 0,
+      "raw": [],
+      "metrics": {
+        "request_id": "2603.29559v1__rep1:C0003",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 1.3683672000006482,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 0.741413,
+        "eval_seconds": 0.470978,
+        "total_server_seconds": 1.2501686,
+        "prompt_tokens": 263,
+        "generated_tokens": 5,
+        "tokens_per_second": 10.62,
+        "prompt_tokens_per_second": 354.73,
+        "hardware": {
+          "samples": 2,
+          "max_system_ram_used_bytes": 15842111488,
+          "mean_system_ram_used_bytes": 15751344128.0,
+          "max_system_ram_percent": 46.2,
+          "mean_system_ram_percent": 45.95,
+          "max_cpu_percent": 52.9,
+          "mean_cpu_percent": 26.45,
+          "max_python_process_rss_bytes": 79052800,
+          "mean_python_process_rss_bytes": 79044608.0,
+          "max_ollama_process_rss_bytes": 147570688,
+          "mean_ollama_process_rss_bytes": 147570688.0,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 47.0,
+          "mean_gpu_util_percent": 39.0,
+          "max_gpu_temperature_c": 54.6,
+          "mean_gpu_temperature_c": 54.05,
+          "max_gpu_power_w": 68.82,
+          "mean_gpu_power_w": 68.52,
+          "estimated_gpu_joules": 79.47943551063537
+        }
+      }
+    },
+    {
+      "chunk": "C0004",
+      "section": "related_work",
+      "pages": [
+        3
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Существующие методы калибровки уверенности для LLM требуют множественных проходов или копий модели, что непрактично для больших языковых моделей.",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 3,
+              "quote": "However, these methods require multiple forward passes or model copies, which is prohibitive for large language models.",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.29559v1__rep1:C0004",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 12.363629199999195,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 1.685847,
+        "eval_seconds": 10.560168,
+        "total_server_seconds": 12.2552959,
+        "prompt_tokens": 739,
+        "generated_tokens": 82,
+        "tokens_per_second": 7.77,
+        "prompt_tokens_per_second": 438.36,
+        "hardware": {
+          "samples": 11,
+          "max_system_ram_used_bytes": 15919063040,
+          "mean_system_ram_used_bytes": 15901478912.0,
+          "max_system_ram_percent": 46.5,
+          "mean_system_ram_percent": 46.4,
+          "max_cpu_percent": 59.2,
+          "mean_cpu_percent": 49.290909090909096,
+          "max_python_process_rss_bytes": 79052800,
+          "mean_python_process_rss_bytes": 79051310.54545455,
+          "max_ollama_process_rss_bytes": 147570688,
+          "mean_ollama_process_rss_bytes": 147570688.0,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 97.0,
+          "mean_gpu_util_percent": 37.54545454545455,
+          "max_gpu_temperature_c": 57.9,
+          "mean_gpu_temperature_c": 53.89090909090908,
+          "max_gpu_power_w": 101.4,
+          "mean_gpu_power_w": 65.38727272727273,
+          "estimated_gpu_joules": 793.2135771512985
+        }
+      }
+    },
+    {
+      "chunk": "C0005",
+      "section": "related_work",
+      "pages": [
+        4
+      ],
+      "generated": 0,
+      "grounded": 0,
+      "raw": [],
+      "metrics": {
+        "request_id": "2603.29559v1__rep1:C0005",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 1.3301445999986754,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 0.635967,
+        "eval_seconds": 0.453316,
+        "total_server_seconds": 1.1228472,
+        "prompt_tokens": 273,
+        "generated_tokens": 5,
+        "tokens_per_second": 11.03,
+        "prompt_tokens_per_second": 429.27,
+        "hardware": {
+          "samples": 2,
+          "max_system_ram_used_bytes": 16080515072,
+          "mean_system_ram_used_bytes": 15995473920.0,
+          "max_system_ram_percent": 46.9,
+          "mean_system_ram_percent": 46.65,
+          "max_cpu_percent": 54.1,
+          "mean_cpu_percent": 27.05,
+          "max_python_process_rss_bytes": 79052800,
+          "mean_python_process_rss_bytes": 79044608.0,
+          "max_ollama_process_rss_bytes": 147636224,
+          "mean_ollama_process_rss_bytes": 147603456.0,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 56.0,
+          "mean_gpu_util_percent": 44.0,
+          "max_gpu_temperature_c": 53.3,
+          "mean_gpu_temperature_c": 53.05,
+          "max_gpu_power_w": 67.94,
+          "mean_gpu_power_w": 60.56,
+          "estimated_gpu_joules": 61.19178384304047
+        }
+      }
+    },
+    {
+      "chunk": "C0006",
+      "section": "methods",
+      "pages": [
+        4
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Отсутствие методов оценки уверенности в автоматических оценках LLM для обеспечения практического внедрения с человеческим надзором.",
+          "type": "method",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 4,
+              "quote": "While this prior work focuses on improving grading accuracy, our work addresses the complementary problem of predicting when automated grades are reliable.",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.29559v1__rep1:C0006",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 11.194022300000142,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 1.194976,
+        "eval_seconds": 9.884348,
+        "total_server_seconds": 11.0874129,
+        "prompt_tokens": 656,
+        "generated_tokens": 77,
+        "tokens_per_second": 7.79,
+        "prompt_tokens_per_second": 548.97,
+        "hardware": {
+          "samples": 10,
+          "max_system_ram_used_bytes": 16101752832,
+          "mean_system_ram_used_bytes": 16095661670.4,
+          "max_system_ram_percent": 47.0,
+          "mean_system_ram_percent": 46.989999999999995,
+          "max_cpu_percent": 59.6,
+          "mean_cpu_percent": 48.5,
+          "max_python_process_rss_bytes": 79052800,
+          "mean_python_process_rss_bytes": 79051161.6,
+          "max_ollama_process_rss_bytes": 147791872,
+          "mean_ollama_process_rss_bytes": 147776307.2,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 56.0,
+          "mean_gpu_util_percent": 31.6,
+          "max_gpu_temperature_c": 54.8,
+          "mean_gpu_temperature_c": 53.35,
+          "max_gpu_power_w": 69.61,
+          "mean_gpu_power_w": 59.153,
+          "estimated_gpu_joules": 646.9167070579529
+        }
+      }
+    },
+    {
+      "chunk": "C0007",
+      "section": "methods",
+      "pages": [
+        5
+      ],
+      "generated": 1,
+      "grounded": 0,
+      "raw": [
+        {
+          "statement": "Отсутствие надежных методов оценки уверенности языковых моделей в задачах автоматической проверки работ.",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [],
+          "grounded": false
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.29559v1__rep1:C0007",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 6.372382699999434,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 1.561441,
+        "eval_seconds": 4.68674,
+        "total_server_seconds": 6.2870977,
+        "prompt_tokens": 747,
+        "generated_tokens": 39,
+        "tokens_per_second": 8.32,
+        "prompt_tokens_per_second": 478.4,
+        "hardware": {
+          "samples": 6,
+          "max_system_ram_used_bytes": 16278196224,
+          "mean_system_ram_used_bytes": 16230546090.666666,
+          "max_system_ram_percent": 47.5,
+          "mean_system_ram_percent": 47.35,
+          "max_cpu_percent": 57.0,
+          "mean_cpu_percent": 43.93333333333334,
+          "max_python_process_rss_bytes": 79052800,
+          "mean_python_process_rss_bytes": 79050069.33333333,
+          "max_ollama_process_rss_bytes": 147841024,
+          "mean_ollama_process_rss_bytes": 147839658.66666666,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 35.0,
+          "mean_gpu_util_percent": 26.666666666666668,
+          "max_gpu_temperature_c": 57.5,
+          "mean_gpu_temperature_c": 53.833333333333336,
+          "max_gpu_power_w": 114.04,
+          "mean_gpu_power_w": 69.5,
+          "estimated_gpu_joules": 426.2825158762932
+        }
+      }
+    },
+    {
+      "chunk": "C0008",
+      "section": "methods",
+      "pages": [
+        6
+      ],
+      "generated": 1,
+      "grounded": 0,
+      "raw": [
+        {
+          "statement": "Отсутствие стандартизированных метрик оценки калибровки и дискриминации для задач автоматизированной оценки знаний студентов (ASAG) в контексте использования LLM.",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [],
+          "grounded": false
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.29559v1__rep1:C0008",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 8.73818989999927,
+        "load_seconds": 0.0021818,
+        "prompt_eval_seconds": 1.383201,
+        "eval_seconds": 7.202405,
+        "total_server_seconds": 8.6281075,
+        "prompt_tokens": 727,
+        "generated_tokens": 57,
+        "tokens_per_second": 7.91,
+        "prompt_tokens_per_second": 525.59,
+        "hardware": {
+          "samples": 8,
+          "max_system_ram_used_bytes": 16473972736,
+          "mean_system_ram_used_bytes": 16428259840.0,
+          "max_system_ram_percent": 48.1,
+          "mean_system_ram_percent": 47.925,
+          "max_cpu_percent": 62.4,
+          "mean_cpu_percent": 47.7625,
+          "max_python_process_rss_bytes": 79052800,
+          "mean_python_process_rss_bytes": 79050752.0,
+          "max_ollama_process_rss_bytes": 147849216,
+          "mean_ollama_process_rss_bytes": 147847168.0,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 93.0,
+          "mean_gpu_util_percent": 35.875,
+          "max_gpu_temperature_c": 57.7,
+          "mean_gpu_temperature_c": 53.6125,
+          "max_gpu_power_w": 102.23,
+          "mean_gpu_power_w": 64.67875000000001,
+          "estimated_gpu_joules": 551.3531814527512
+        }
+      }
+    },
+    {
+      "chunk": "C0009",
+      "section": "methods",
+      "pages": [
+        7
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Существующие методы оценки уверенности языковых моделей (самопосредственная уверенность, самосогласованность, вероятность токена) демонстрируют худшую калибровку по сравнению с самоотчетной уверенностью студентов.",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 7,
+              "quote": "self-reported confidence consistently achieves the lowest Expected Calibration Error (ECE)",
+              "verified": true
+            },
+            {
+              "page": 7,
+              "quote": "Overall, self-reported ECE averages 0.166, compared to 0.229 for self-consistency and 0.235 for token probability",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.29559v1__rep1:C0009",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 19.94332949999989,
+        "load_seconds": 0.0023642,
+        "prompt_eval_seconds": 2.184935,
+        "eval_seconds": 17.606405,
+        "total_server_seconds": 19.8333599,
+        "prompt_tokens": 1043,
+        "generated_tokens": 133,
+        "tokens_per_second": 7.55,
+        "prompt_tokens_per_second": 477.36,
+        "hardware": {
+          "samples": 17,
+          "max_system_ram_used_bytes": 16652509184,
+          "mean_system_ram_used_bytes": 16627408655.058823,
+          "max_system_ram_percent": 48.6,
+          "mean_system_ram_percent": 48.53529411764706,
+          "max_cpu_percent": 59.1,
+          "mean_cpu_percent": 51.15294117647059,
+          "max_python_process_rss_bytes": 79052800,
+          "mean_python_process_rss_bytes": 79051836.23529412,
+          "max_ollama_process_rss_bytes": 147935232,
+          "mean_ollama_process_rss_bytes": 147930172.2352941,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 77.0,
+          "mean_gpu_util_percent": 31.823529411764707,
+          "max_gpu_temperature_c": 55.9,
+          "mean_gpu_temperature_c": 53.04117647058824,
+          "max_gpu_power_w": 84.43,
+          "mean_gpu_power_w": 60.49235294117646,
+          "estimated_gpu_joules": 1154.7611639738084
+        }
+      }
+    },
+    {
+      "chunk": "C0010",
+      "section": "methods",
+      "pages": [
+        8
+      ],
+      "generated": 0,
+      "grounded": 0,
+      "raw": [],
+      "metrics": {
+        "request_id": "2603.29559v1__rep1:C0010",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 1.3918216000001848,
+        "load_seconds": 0.0024286,
+        "prompt_eval_seconds": 0.754294,
+        "eval_seconds": 0.473652,
+        "total_server_seconds": 1.2707993,
+        "prompt_tokens": 336,
+        "generated_tokens": 5,
+        "tokens_per_second": 10.56,
+        "prompt_tokens_per_second": 445.45,
+        "hardware": {
+          "samples": 2,
+          "max_system_ram_used_bytes": 16821690368,
+          "mean_system_ram_used_bytes": 16730566656.0,
+          "max_system_ram_percent": 49.1,
+          "mean_system_ram_percent": 48.85,
+          "max_cpu_percent": 53.9,
+          "mean_cpu_percent": 26.95,
+          "max_python_process_rss_bytes": 79052800,
+          "mean_python_process_rss_bytes": 79044608.0,
+          "max_ollama_process_rss_bytes": 147968000,
+          "mean_ollama_process_rss_bytes": 147968000.0,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 58.0,
+          "mean_gpu_util_percent": 44.0,
+          "max_gpu_temperature_c": 53.3,
+          "mean_gpu_temperature_c": 52.65,
+          "max_gpu_power_w": 67.87,
+          "mean_gpu_power_w": 61.295,
+          "estimated_gpu_joules": 63.81408142089844
+        }
+      }
+    },
+    {
+      "chunk": "C0011",
+      "section": "methods",
+      "pages": [
+        8
+      ],
+      "generated": 0,
+      "grounded": 0,
+      "raw": [],
+      "metrics": {
+        "request_id": "2603.29559v1__rep1:C0011",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 1.758366300000489,
+        "load_seconds": 0.0023996,
+        "prompt_eval_seconds": 1.184234,
+        "eval_seconds": 0.456482,
+        "total_server_seconds": 1.6477862,
+        "prompt_tokens": 637,
+        "generated_tokens": 5,
+        "tokens_per_second": 10.95,
+        "prompt_tokens_per_second": 537.9,
+        "hardware": {
+          "samples": 2,
+          "max_system_ram_used_bytes": 16836558848,
+          "mean_system_ram_used_bytes": 16835418112.0,
+          "max_system_ram_percent": 49.1,
+          "mean_system_ram_percent": 49.1,
+          "max_cpu_percent": 44.7,
+          "mean_cpu_percent": 43.150000000000006,
+          "max_python_process_rss_bytes": 79052800,
+          "mean_python_process_rss_bytes": 79044608.0,
+          "max_ollama_process_rss_bytes": 147968000,
+          "mean_ollama_process_rss_bytes": 147968000.0,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 88.0,
+          "mean_gpu_util_percent": 73.0,
+          "max_gpu_temperature_c": 54.0,
+          "mean_gpu_temperature_c": 53.65,
+          "max_gpu_power_w": 70.36,
+          "mean_gpu_power_w": 61.864999999999995,
+          "estimated_gpu_joules": 62.19783213615417
+        }
+      }
+    },
+    {
+      "chunk": "C0012",
+      "section": "methods",
+      "pages": [
+        8
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Существующие методы калибровки уверенности моделей (например, самоотчетная уверенность) могут быть менее эффективными или иметь худшую производительность по сравнению с альтернативами, такими как самосогласованность.",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 8,
+              "quote": "Self-consistency is 38% worse despite 5× inference cost.",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.29559v1__rep1:C0012",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 14.017617299999984,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 1.781954,
+        "eval_seconds": 12.088403,
+        "total_server_seconds": 13.9090637,
+        "prompt_tokens": 846,
+        "generated_tokens": 93,
+        "tokens_per_second": 7.69,
+        "prompt_tokens_per_second": 474.76,
+        "hardware": {
+          "samples": 12,
+          "max_system_ram_used_bytes": 17029828608,
+          "mean_system_ram_used_bytes": 17001367552.0,
+          "max_system_ram_percent": 49.7,
+          "mean_system_ram_percent": 49.625,
+          "max_cpu_percent": 60.5,
+          "mean_cpu_percent": 49.76666666666667,
+          "max_python_process_rss_bytes": 79052800,
+          "mean_python_process_rss_bytes": 79051434.66666667,
+          "max_ollama_process_rss_bytes": 147968000,
+          "mean_ollama_process_rss_bytes": 147968000.0,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 88.0,
+          "mean_gpu_util_percent": 34.666666666666664,
+          "max_gpu_temperature_c": 56.6,
+          "mean_gpu_temperature_c": 53.11666666666667,
+          "max_gpu_power_w": 97.41,
+          "mean_gpu_power_w": 65.60166666666667,
+          "estimated_gpu_joules": 881.7508078002929
+        }
+      }
+    },
+    {
+      "chunk": "C0013",
+      "section": "methods",
+      "pages": [
+        9
+      ],
+      "generated": 0,
+      "grounded": 0,
+      "raw": [],
+      "metrics": {
+        "request_id": "2603.29559v1__rep1:C0013",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 1.9636733999996068,
+        "load_seconds": 0.0023458,
+        "prompt_eval_seconds": 1.360551,
+        "eval_seconds": 0.4593,
+        "total_server_seconds": 1.8595754,
+        "prompt_tokens": 744,
+        "generated_tokens": 5,
+        "tokens_per_second": 10.89,
+        "prompt_tokens_per_second": 546.84,
+        "hardware": {
+          "samples": 2,
+          "max_system_ram_used_bytes": 17143562240,
+          "mean_system_ram_used_bytes": 17080373248.0,
+          "max_system_ram_percent": 50.0,
+          "mean_system_ram_percent": 49.85,
+          "max_cpu_percent": 47.1,
+          "mean_cpu_percent": 23.55,
+          "max_python_process_rss_bytes": 79052800,
+          "mean_python_process_rss_bytes": 79044608.0,
+          "max_ollama_process_rss_bytes": 147968000,
+          "mean_ollama_process_rss_bytes": 147968000.0,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 55.0,
+          "mean_gpu_util_percent": 44.0,
+          "max_gpu_temperature_c": 57.3,
+          "mean_gpu_temperature_c": 54.599999999999994,
+          "max_gpu_power_w": 113.89,
+          "mean_gpu_power_w": 83.435,
+          "estimated_gpu_joules": 61.28295836448669
+        }
+      }
+    },
+    {
+      "chunk": "C0014",
+      "section": "methods",
+      "pages": [
+        9
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Token probability metrics show inconsistent performance across datasets, with ECE worsening on specific scales for RiceChem and Beetle.",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 9,
+              "quote": "Counterexamples arise for token probability: ECE worsens with scale in RiceChem (0.212 →0.250) and Beetle (0.251 → 0.262).",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.29559v1__rep1:C0014",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 14.356551400000171,
+        "load_seconds": 0.0024611,
+        "prompt_eval_seconds": 1.917702,
+        "eval_seconds": 12.282641,
+        "total_server_seconds": 14.2378007,
+        "prompt_tokens": 876,
+        "generated_tokens": 94,
+        "tokens_per_second": 7.65,
+        "prompt_tokens_per_second": 456.8,
+        "hardware": {
+          "samples": 12,
+          "max_system_ram_used_bytes": 17427505152,
+          "mean_system_ram_used_bytes": 17393576960.0,
+          "max_system_ram_percent": 50.9,
+          "mean_system_ram_percent": 50.74166666666667,
+          "max_cpu_percent": 58.4,
+          "mean_cpu_percent": 49.61666666666667,
+          "max_python_process_rss_bytes": 79052800,
+          "mean_python_process_rss_bytes": 79051434.66666667,
+          "max_ollama_process_rss_bytes": 147951616,
+          "mean_ollama_process_rss_bytes": 147951616.0,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 97.0,
+          "mean_gpu_util_percent": 39.416666666666664,
+          "max_gpu_temperature_c": 55.4,
+          "mean_gpu_temperature_c": 52.875,
+          "max_gpu_power_w": 97.34,
+          "mean_gpu_power_w": 66.08083333333333,
+          "estimated_gpu_joules": 893.1802328395844
+        }
+      }
+    },
+    {
+      "chunk": "C0015",
+      "section": "methods",
+      "pages": [
+        10
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Необходимость настройки порогов уверенности относительно наблюдаемых баллов модели, а не интуитивной середины",
+          "type": "method",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 10,
+              "quote": "thresholds should be set relative to each model/method's observed scores rather than an intuitive midpoint",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.29559v1__rep1:C0015",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 10.3510443999985,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 0.953385,
+        "eval_seconds": 9.223418,
+        "total_server_seconds": 10.2474589,
+        "prompt_tokens": 420,
+        "generated_tokens": 72,
+        "tokens_per_second": 7.81,
+        "prompt_tokens_per_second": 440.54,
+        "hardware": {
+          "samples": 9,
+          "max_system_ram_used_bytes": 17410867200,
+          "mean_system_ram_used_bytes": 17401341269.333332,
+          "max_system_ram_percent": 50.8,
+          "mean_system_ram_percent": 50.788888888888884,
+          "max_cpu_percent": 61.7,
+          "mean_cpu_percent": 49.02222222222222,
+          "max_python_process_rss_bytes": 79052800,
+          "mean_python_process_rss_bytes": 79050979.55555555,
+          "max_ollama_process_rss_bytes": 147951616,
+          "mean_ollama_process_rss_bytes": 147951616.0,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 37.0,
+          "mean_gpu_util_percent": 27.666666666666668,
+          "max_gpu_temperature_c": 53.5,
+          "mean_gpu_temperature_c": 52.333333333333336,
+          "max_gpu_power_w": 69.02,
+          "mean_gpu_power_w": 59.96,
+          "estimated_gpu_joules": 586.3788014173508
+        }
+      }
+    },
+    {
+      "chunk": "C0016",
+      "section": "methods",
+      "pages": [
+        11
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Разработка методов калибровки уверенности LLM для автоматической оценки с учетом различий в распределении самоотчетной уверенности между моделями и задачами.",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 11,
+              "quote": "thresholds should be calibrated to observed confidence distributions rather than a fixed midpoint",
+              "verified": true
+            },
+            {
+              "page": 11,
+              "quote": "suggesting that extended reasoning helps with complex chemistry explanations",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.29559v1__rep1:C0016",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 15.626576900000146,
+        "load_seconds": 0.0022508,
+        "prompt_eval_seconds": 2.727745,
+        "eval_seconds": 12.78588,
+        "total_server_seconds": 15.5227848,
+        "prompt_tokens": 1227,
+        "generated_tokens": 97,
+        "tokens_per_second": 7.59,
+        "prompt_tokens_per_second": 449.82,
+        "hardware": {
+          "samples": 13,
+          "max_system_ram_used_bytes": 17461678080,
+          "mean_system_ram_used_bytes": 17438293700.923077,
+          "max_system_ram_percent": 51.0,
+          "mean_system_ram_percent": 50.86923076923077,
+          "max_cpu_percent": 59.6,
+          "mean_cpu_percent": 53.099999999999994,
+          "max_python_process_rss_bytes": 79052800,
+          "mean_python_process_rss_bytes": 79051539.6923077,
+          "max_ollama_process_rss_bytes": 147951616,
+          "mean_ollama_process_rss_bytes": 147951616.0,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 96.0,
+          "mean_gpu_util_percent": 39.38461538461539,
+          "max_gpu_temperature_c": 57.3,
+          "mean_gpu_temperature_c": 53.276923076923076,
+          "max_gpu_power_w": 113.99,
+          "mean_gpu_power_w": 67.36384615384615,
+          "estimated_gpu_joules": 983.2966225290298
+        }
+      }
+    },
+    {
+      "chunk": "C0017",
+      "section": "methods",
+      "pages": [
+        12
+      ],
+      "generated": 0,
+      "grounded": 0,
+      "raw": [],
+      "metrics": {
+        "request_id": "2603.29559v1__rep1:C0017",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 1.3644636999997601,
+        "load_seconds": 0.0022776,
+        "prompt_eval_seconds": 0.722512,
+        "eval_seconds": 0.463841,
+        "total_server_seconds": 1.2239244,
+        "prompt_tokens": 281,
+        "generated_tokens": 5,
+        "tokens_per_second": 10.78,
+        "prompt_tokens_per_second": 388.92,
+        "hardware": {
+          "samples": 2,
+          "max_system_ram_used_bytes": 17638916096,
+          "mean_system_ram_used_bytes": 17550592000.0,
+          "max_system_ram_percent": 51.5,
+          "mean_system_ram_percent": 51.25,
+          "max_cpu_percent": 56.4,
+          "mean_cpu_percent": 28.2,
+          "max_python_process_rss_bytes": 79052800,
+          "mean_python_process_rss_bytes": 79044608.0,
+          "max_ollama_process_rss_bytes": 147951616,
+          "mean_ollama_process_rss_bytes": 147951616.0,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 54.0,
+          "mean_gpu_util_percent": 41.5,
+          "max_gpu_temperature_c": 53.2,
+          "mean_gpu_temperature_c": 52.55,
+          "max_gpu_power_w": 67.95,
+          "mean_gpu_power_w": 60.495000000000005,
+          "estimated_gpu_joules": 62.055362434387206
+        }
+      }
+    }
+  ],
+  "merge_metrics": [
+    {
+      "request_id": "2603.29559v1__rep1:merge:0:0",
+      "role": "proposer_merge",
+      "model": "qwen3.5:4b-bf16",
+      "attempt": 0,
+      "success": true,
+      "retried": false,
+      "num_predict": 1800,
+      "num_ctx": 6144,
+      "temperature": 0,
+      "repeat_penalty": null,
+      "repeat_last_n": null,
+      "recovery_mode": null,
+      "seed": 42,
+      "done_reason": "stop",
+      "wall_seconds": 25.17667480000091,
+      "load_seconds": 0.0,
+      "prompt_eval_seconds": 1.947579,
+      "eval_seconds": 23.092257,
+      "total_server_seconds": 25.0724066,
+      "prompt_tokens": 726,
+      "generated_tokens": 173,
+      "tokens_per_second": 7.49,
+      "prompt_tokens_per_second": 372.77,
+      "hardware": {
+        "samples": 21,
+        "max_system_ram_used_bytes": 17832116224,
+        "mean_system_ram_used_bytes": 17816741010.285713,
+        "max_system_ram_percent": 52.0,
+        "mean_system_ram_percent": 51.96666666666666,
+        "max_cpu_percent": 59.2,
+        "mean_cpu_percent": 51.976190476190474,
+        "max_python_process_rss_bytes": 79052800,
+        "mean_python_process_rss_bytes": 79052019.8095238,
+        "max_ollama_process_rss_bytes": 148013056,
+        "mean_ollama_process_rss_bytes": 148010130.2857143,
+        "max_gpu_mem_mb": 6825.0,
+        "mean_gpu_mem_mb": 6825.0,
+        "max_gpu_util_percent": 97.0,
+        "mean_gpu_util_percent": 35.142857142857146,
+        "max_gpu_temperature_c": 55.5,
+        "mean_gpu_temperature_c": 52.75238095238095,
+        "max_gpu_power_w": 85.74,
+        "mean_gpu_power_w": 59.425714285714285,
+        "estimated_gpu_joules": 1422.9893120741845
+      }
+    },
+    {
+      "request_id": "2603.29559v1__rep1:merge:0:1",
+      "role": "proposer_merge",
+      "model": "qwen3.5:4b-bf16",
+      "attempt": 0,
+      "success": true,
+      "retried": false,
+      "num_predict": 1800,
+      "num_ctx": 6144,
+      "temperature": 0,
+      "repeat_penalty": null,
+      "repeat_last_n": null,
+      "recovery_mode": null,
+      "seed": 42,
+      "done_reason": "stop",
+      "wall_seconds": 71.78209650000099,
+      "load_seconds": 0.0,
+      "prompt_eval_seconds": 1.731281,
+      "eval_seconds": 69.889514,
+      "total_server_seconds": 71.6794267,
+      "prompt_tokens": 774,
+      "generated_tokens": 518,
+      "tokens_per_second": 7.41,
+      "prompt_tokens_per_second": 447.07,
+      "hardware": {
+        "samples": 60,
+        "max_system_ram_used_bytes": 18017124352,
+        "mean_system_ram_used_bytes": 18004901888.0,
+        "max_system_ram_percent": 52.6,
+        "mean_system_ram_percent": 52.52833333333333,
+        "max_cpu_percent": 59.8,
+        "mean_cpu_percent": 53.663333333333334,
+        "max_python_process_rss_bytes": 79052800,
+        "mean_python_process_rss_bytes": 79052526.93333334,
+        "max_ollama_process_rss_bytes": 148021248,
+        "mean_ollama_process_rss_bytes": 148021111.46666667,
+        "max_gpu_mem_mb": 6825.0,
+        "mean_gpu_mem_mb": 6825.0,
+        "max_gpu_util_percent": 97.0,
+        "mean_gpu_util_percent": 31.116666666666667,
+        "max_gpu_temperature_c": 56.5,
+        "mean_gpu_temperature_c": 52.77333333333333,
+        "max_gpu_power_w": 99.86,
+        "mean_gpu_power_w": 60.44883333333333,
+        "estimated_gpu_joules": 4288.699949297905
+      }
+    }
+  ],
+  "repetition": 1,
+  "paper_sha256": "fd1e7fbd641c287ee36c1c76675ca2f85269dab2245de4af21adf6cf971b457d"
+}

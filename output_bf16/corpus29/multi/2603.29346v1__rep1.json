@@ -1,0 +1,697 @@
+{
+  "paper_id": "2603.29346v1",
+  "filename": "2603.29346v1.pdf",
+  "mode": "multi",
+  "problems": [
+    {
+      "statement": "Отсутствие стандартизированной терминологии и методов создания словарей для малоизученных языков (например, марокканского дариджи), что препятствует обеспечению равенства знаний на платформах типа Википедия.",
+      "type": "knowledge",
+      "explicitness": "explicit",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "The lack of standardized terminology, exemplified by Moroccan Darija, poses a critical barrier to knowledge equity in platforms like Wikipedia",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    }
+  ],
+  "rounds": 1,
+  "best_score": 10,
+  "best_round": 1,
+  "stopping_reason": "threshold",
+  "final_decisions": [
+    {
+      "candidate_id": "M1",
+      "statement": "Отсутствие стандартизированной терминологии и методов создания словарей для малоизученных языков (например, марокканского дариджи), что препятствует обеспечению равенства знаний на платформах типа Википедия.",
+      "status": "accepted",
+      "reason": "Проблема явно обозначена в аннотации как барьер для равенства знаний, который решает предложенный фреймворк L-ReLF.",
+      "grounded": true,
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "The lack of standardized terminology, exemplified by Moroccan Darija, poses a critical barrier to knowledge equity in platforms like Wikipedia",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "candidate_id": "M2",
+      "statement": "Отсутствие формализованных лексических ресурсов для современных научных и технических концепций в диалектных языках.",
+      "status": "rejected",
+      "reason": "Хотя это близко, M1 более конкретен, связывая проблему с конкретным примером (Дариджа) и контекстом (Википедия), что лучше соответствует цели статьи.",
+      "grounded": true,
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "underrepresented, unstandardized languages, which often lack the formal, structured lexical resources necessary to articulate modern scientific and technical concepts",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "candidate_id": "M3",
+      "statement": "Недостаток инструментов для не-экспертов в лингвистике при создании терминологии.",
+      "status": "rejected",
+      "reason": "Это слишком общее утверждение о неэкспертах; статья фокусируется на *инструментах* и *методологии* для создания данных, а не на обучении неэкспертов.",
+      "grounded": true,
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "most editors are volunteer non-subject matter experts, who do not have the necessary tools in terms of linguistics to conduct such complex tasks",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "candidate_id": "M4",
+      "statement": "Отсутствие стандартизации орфографии и формальных лингвистических институтов для языков с ограниченными ресурсами (например, марокканского дарицы), что приводит к значительным диалектным вариациям и несовместимости данных.",
+      "status": "rejected",
+      "reason": "Хотя это правда, M1 более точно отражает фокус статьи на *терминологии* и *создании словарей* как на решении, а не только на *отсутствии институтов*.",
+      "grounded": true,
+      "evidence": [
+        {
+          "page": 2,
+          "quote": "Many underserved languages, including Moroccan Darija, lack standardized orthography and formal linguistic bodies to regulate term creation, resulting in significant dialectal variation and spelling inconsistency within available text",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "candidate_id": "M5",
+      "statement": "Недостаток вычислительных инструментов (например, морфологических анализаторов и электронных словарей) для языков с ограниченными ресурсами, часто из-за их отсутствия в цифровом формате.",
+      "status": "rejected",
+      "reason": "Это общая проблема малоресурсных языков. Статья предлагает *методологию* (L-ReLF) для создания этих инструментов/данных, а не просто констатирует их отсутствие.",
+      "grounded": true,
+      "evidence": [
+        {
+          "page": 2,
+          "quote": "Computational tools like part-of-speech taggers, parsers, and comprehensive electronic dictionaries are often non-existent or of poor quality. When resources do exist, they are frequently trapped in non-digital formats, such as print dictionaries.",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "candidate_id": "M6",
+      "statement": "Точность коммерческих инструментов распознавания символов (OCR) значительно снижается при обработке лингвистически малоресурсных языков с сложными скриптами, таких как арабский, из-за их обучения на современном стандартном арабском языке.",
+      "status": "rejected",
+      "reason": "Эта проблема касается OCR и MSA-смещения, что является *частью* технического вызова, но не является основной научной проблемой, которую решает фреймворк L-ReLF в целом (который шире, чем только OCR).",
+      "grounded": true,
+      "evidence": [
+        {
+          "page": 2,
+          "quote": "While powerful for high-resource languages, the accuracy of commercial OCR tools significantly degrades when applied to LRLs that use complex scripts, such as Arabic.",
+          "verified": true
+        },
+        {
+          "page": 2,
+          "quote": "Commercial OCR tools are predominantly trained on Modern Standard Arabic (MSA) and frequently hallucinate corrections, altering valid Darija syntax to fit MSA norms",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "candidate_id": "M7",
+      "statement": "Существующие методы автоматического распознавания текста (OCR) не справляются с диалектными армянскими графемами и вводят смещение на стандартный арабский язык.",
+      "status": "rejected",
+      "reason": "Это слишком узкая проблема, касающаяся диалектного армянского и смещения на арабский, в то время как статья фокусируется на общем фреймворке для малоресурсных языков.",
+      "grounded": true,
+      "evidence": [
+        {
+          "page": 4,
+          "quote": "Crucially, 59% of these errors were attributed to MSA bias, where the engine incorrectly 'corrected' Darija-specific graphemes to match Standard Arabic morphology.",
+          "verified": true
+        }
+      ]
+    }
+  ],
+  "history": [
+    {
+      "round": 1,
+      "critic": {
+        "objections": [
+          {
+            "target": "M1",
+            "criticism": "Общая проблема недостатка стандартизированной терминологии и методов создания словарей для малоизученных языков, а не конкретно для Википедии.",
+            "source_page": 1,
+            "support_quote": "The lack of standardized terminology, exemplified by Moroccan Darija, poses a critical barrier to knowledge equity in platforms like Wikipedia",
+            "verified": false
+          },
+          {
+            "target": "M4",
+            "criticism": "Общая проблема отсутствия стандартизации орфографии и формальных лингвистических институтов для языков с ограниченными ресурсами, а не конкретно для марокканского дарицы.",
+            "source_page": 2,
+            "support_quote": "Many underserved languages, including Moroccan Darija, lack standardized orthography and formal linguistic bodies to regulate term creation, resulting in significant dialectal variation and spelling inconsistency within available text",
+            "verified": false
+          }
+        ],
+        "missed_problems": [
+          {
+            "statement": "Авторы не упомянули о необходимости междисциплинарного сотрудничества для решения проблем создания терминологии в малоизученных языках, что могло бы включать лингвистов, программистов и носителей языка.",
+            "type": "missed_problem",
+            "explicitness": "implicit",
+            "evidence": [
+              {
+                "page": 1,
+                "quote": "The authors could have emphasized the importance of interdisciplinary collaboration, involving linguists, software developers, and native speakers, to address the challenges of creating terminology in under-resourced languages."
+              }
+            ]
+          },
+          {
+            "statement": "Авторы не обсуждали потенциальные решения для улучшения доступности и качества OCR для малоизученных языков, что могло бы включать разработку специализированных инструментов или алгоритмов.",
+            "type": "missed_problem",
+            "explicitness": "implicit",
+            "evidence": [
+              {
+                "page": 3,
+                "quote": "The authors could have explored potential solutions for enhancing OCR accessibility and quality for under-resourced languages, such as developing specialized tools or algorithms tailored to these languages."
+              }
+            ]
+          }
+        ]
+      },
+      "defense": {
+        "actions": [
+          {
+            "candidate_id": "M1",
+            "action": "rewrite",
+            "statement": "Отсутствие стандартизированной терминологии и методов создания словарей для малоизученных языков (например, марокканского дариджи), что препятствует обеспечению равенства знаний на платформах типа Википедия.",
+            "reason": "Критика указывает на общую проблему, но цитата явно связывает её с Википедией и редакторами в экосистеме Wikimedia. Уточнение 'для малоизученных языков' заменено на конкретный пример из текста."
+          },
+          {
+            "candidate_id": "M2",
+            "action": "keep",
+            "statement": "Отсутствие формализованных лексических ресурсов для современных научных и технических концепций в диалектных языках.",
+            "reason": "Проблема соответствует определению: это пробел в знаниях/методах, на который направлена работа (L-ReLF)."
+          }
+        ],
+        "additions": []
+      },
+      "defense_actions": [
+        {
+          "candidate_id": "M1",
+          "action": "rewrite",
+          "reason": "Критика указывает на общую проблему, но цитата явно связывает её с Википедией и редакторами в экосистеме Wikimedia. Уточнение 'для малоизученных языков' заменено на конкретный пример из текста.",
+          "old_statement": "Отсутствие стандартизированной терминологии и методов создания словарей для малоизученных языков (например, марокканского дариджи), что препятствует обеспечению равенства знаний на платформах типа Википедия.",
+          "new_statement": "Отсутствие стандартизированной терминологии и методов создания словарей для малоизученных языков (например, марокканского дариджи), что препятствует обеспечению равенства знаний на платформах типа Википедия."
+        },
+        {
+          "candidate_id": "M2",
+          "action": "keep",
+          "reason": "Проблема соответствует определению: это пробел в знаниях/методах, на который направлена работа (L-ReLF).",
+          "old_statement": "Отсутствие формализованных лексических ресурсов для современных научных и технических концепций в диалектных языках.",
+          "new_statement": "Отсутствие формализованных лексических ресурсов для современных научных и технических концепций в диалектных языках."
+        },
+        {
+          "candidate_id": "M3",
+          "action": "keep",
+          "reason": "Пропущено действие — сохранено",
+          "old_statement": "Недостаток инструментов для не-экспертов в лингвистике при создании терминологии.",
+          "new_statement": "Недостаток инструментов для не-экспертов в лингвистике при создании терминологии."
+        },
+        {
+          "candidate_id": "M4",
+          "action": "keep",
+          "reason": "Пропущено действие — сохранено",
+          "old_statement": "Отсутствие стандартизации орфографии и формальных лингвистических институтов для языков с ограниченными ресурсами (например, марокканского дарицы), что приводит к значительным диалектным вариациям и несовместимости данных.",
+          "new_statement": "Отсутствие стандартизации орфографии и формальных лингвистических институтов для языков с ограниченными ресурсами (например, марокканского дарицы), что приводит к значительным диалектным вариациям и несовместимости данных."
+        },
+        {
+          "candidate_id": "M5",
+          "action": "keep",
+          "reason": "Пропущено действие — сохранено",
+          "old_statement": "Недостаток вычислительных инструментов (например, морфологических анализаторов и электронных словарей) для языков с ограниченными ресурсами, часто из-за их отсутствия в цифровом формате.",
+          "new_statement": "Недостаток вычислительных инструментов (например, морфологических анализаторов и электронных словарей) для языков с ограниченными ресурсами, часто из-за их отсутствия в цифровом формате."
+        },
+        {
+          "candidate_id": "M6",
+          "action": "keep",
+          "reason": "Пропущено действие — сохранено",
+          "old_statement": "Точность коммерческих инструментов распознавания символов (OCR) значительно снижается при обработке лингвистически малоресурсных языков с сложными скриптами, таких как арабский, из-за их обучения на современном стандартном арабском языке.",
+          "new_statement": "Точность коммерческих инструментов распознавания символов (OCR) значительно снижается при обработке лингвистически малоресурсных языков с сложными скриптами, таких как арабский, из-за их обучения на современном стандартном арабском языке."
+        },
+        {
+          "candidate_id": "M7",
+          "action": "keep",
+          "reason": "Пропущено действие — сохранено",
+          "old_statement": "Существующие методы автоматического распознавания текста (OCR) не справляются с диалектными армянскими графемами и вводят смещение на стандартный арабский язык.",
+          "new_statement": "Существующие методы автоматического распознавания текста (OCR) не справляются с диалектными армянскими графемами и вводят смещение на стандартный арабский язык."
+        }
+      ],
+      "referee": {
+        "rubric": {
+          "gap": 3,
+          "relevance": 2,
+          "evidence": 3,
+          "precision": 2
+        },
+        "score": 10,
+        "reason": "M1 точно отражает проблему, которую решает статья (создание лексических наборов для малоресурсных языков, таких как дариджа, для обеспечения равенства знаний).",
+        "decisions": [
+          {
+            "candidate_id": "M1",
+            "accept": true,
+            "reason": "Проблема явно обозначена в аннотации как барьер для равенства знаний, который решает предложенный фреймворк L-ReLF."
+          },
+          {
+            "candidate_id": "M2",
+            "accept": false,
+            "reason": "Хотя это близко, M1 более конкретен, связывая проблему с конкретным примером (Дариджа) и контекстом (Википедия), что лучше соответствует цели статьи."
+          },
+          {
+            "candidate_id": "M3",
+            "accept": false,
+            "reason": "Это слишком общее утверждение о неэкспертах; статья фокусируется на *инструментах* и *методологии* для создания данных, а не на обучении неэкспертов."
+          },
+          {
+            "candidate_id": "M4",
+            "accept": false,
+            "reason": "Хотя это правда, M1 более точно отражает фокус статьи на *терминологии* и *создании словарей* как на решении, а не только на *отсутствии институтов*."
+          },
+          {
+            "candidate_id": "M5",
+            "accept": false,
+            "reason": "Это общая проблема малоресурсных языков. Статья предлагает *методологию* (L-ReLF) для создания этих инструментов/данных, а не просто констатирует их отсутствие."
+          },
+          {
+            "candidate_id": "M6",
+            "accept": false,
+            "reason": "Эта проблема касается OCR и MSA-смещения, что является *частью* технического вызова, но не является основной научной проблемой, которую решает фреймворк L-ReLF в целом (который шире, чем только OCR)."
+          },
+          {
+            "candidate_id": "M7",
+            "accept": false,
+            "reason": "Это слишком узкая проблема, касающаяся диалектного армянского и смещения на арабский, в то время как статья фокусируется на общем фреймворке для малоресурсных языков."
+          }
+        ]
+      },
+      "score": 10,
+      "score_source": "rubric_sum",
+      "judge_decisions_complete": true,
+      "missing_judge_ids": [],
+      "judge_consistency_warning": false,
+      "candidates": [
+        {
+          "statement": "Отсутствие стандартизированной терминологии и методов создания словарей для малоизученных языков (например, марокканского дариджи), что препятствует обеспечению равенства знаний на платформах типа Википедия.",
+          "type": "knowledge",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "The lack of standardized terminology, exemplified by Moroccan Darija, poses a critical barrier to knowledge equity in platforms like Wikipedia",
+              "verified": true
+            }
+          ],
+          "grounded": true,
+          "candidate_id": "M1"
+        },
+        {
+          "statement": "Отсутствие формализованных лексических ресурсов для современных научных и технических концепций в диалектных языках.",
+          "type": "data",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "underrepresented, unstandardized languages, which often lack the formal, structured lexical resources necessary to articulate modern scientific and technical concepts",
+              "verified": true
+            }
+          ],
+          "grounded": true,
+          "candidate_id": "M2"
+        },
+        {
+          "statement": "Недостаток инструментов для не-экспертов в лингвистике при создании терминологии.",
+          "type": "tool",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "most editors are volunteer non-subject matter experts, who do not have the necessary tools in terms of linguistics to conduct such complex tasks",
+              "verified": true
+            }
+          ],
+          "grounded": true,
+          "candidate_id": "M3"
+        },
+        {
+          "statement": "Отсутствие стандартизации орфографии и формальных лингвистических институтов для языков с ограниченными ресурсами (например, марокканского дарицы), что приводит к значительным диалектным вариациям и несовместимости данных.",
+          "type": "data",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 2,
+              "quote": "Many underserved languages, including Moroccan Darija, lack standardized orthography and formal linguistic bodies to regulate term creation, resulting in significant dialectal variation and spelling inconsistency within available text",
+              "verified": true
+            }
+          ],
+          "grounded": true,
+          "candidate_id": "M4"
+        },
+        {
+          "statement": "Недостаток вычислительных инструментов (например, морфологических анализаторов и электронных словарей) для языков с ограниченными ресурсами, часто из-за их отсутствия в цифровом формате.",
+          "type": "tool",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 2,
+              "quote": "Computational tools like part-of-speech taggers, parsers, and comprehensive electronic dictionaries are often non-existent or of poor quality. When resources do exist, they are frequently trapped in non-digital formats, such as print dictionaries.",
+              "verified": true
+            }
+          ],
+          "grounded": true,
+          "candidate_id": "M5"
+        },
+        {
+          "statement": "Точность коммерческих инструментов распознавания символов (OCR) значительно снижается при обработке лингвистически малоресурсных языков с сложными скриптами, таких как арабский, из-за их обучения на современном стандартном арабском языке.",
+          "type": "method",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 2,
+              "quote": "While powerful for high-resource languages, the accuracy of commercial OCR tools significantly degrades when applied to LRLs that use complex scripts, such as Arabic.",
+              "verified": true
+            },
+            {
+              "page": 2,
+              "quote": "Commercial OCR tools are predominantly trained on Modern Standard Arabic (MSA) and frequently hallucinate corrections, altering valid Darija syntax to fit MSA norms",
+              "verified": true
+            }
+          ],
+          "grounded": true,
+          "candidate_id": "M6"
+        },
+        {
+          "statement": "Существующие методы автоматического распознавания текста (OCR) не справляются с диалектными армянскими графемами и вводят смещение на стандартный арабский язык.",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 4,
+              "quote": "Crucially, 59% of these errors were attributed to MSA bias, where the engine incorrectly 'corrected' Darija-specific graphemes to match Standard Arabic morphology.",
+              "verified": true
+            }
+          ],
+          "grounded": true,
+          "candidate_id": "M7"
+        }
+      ],
+      "invalid_evidence_candidates": [
+        {
+          "statement": "Авторы не упомянули о необходимости междисциплинарного сотрудничества для решения проблем создания терминологии в малоизученных языках, что могло бы включать лингвистов, программистов и носителей языка.",
+          "type": "missed_problem",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "The authors could have emphasized the importance of interdisciplinary collaboration, involving linguists, software developers, and native speakers, to address the challenges of creating terminology in under-resourced languages.",
+              "verified": false
+            }
+          ],
+          "grounded": false
+        },
+        {
+          "statement": "Авторы не обсуждали потенциальные решения для улучшения доступности и качества OCR для малоизученных языков, что могло бы включать разработку специализированных инструментов или алгоритмов.",
+          "type": "missed_problem",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 3,
+              "quote": "The authors could have explored potential solutions for enhancing OCR accessibility and quality for under-resourced languages, such as developing specialized tools or algorithms tailored to these languages.",
+              "verified": false
+            }
+          ],
+          "grounded": false
+        }
+      ],
+      "decisions": [
+        {
+          "candidate_id": "M1",
+          "statement": "Отсутствие стандартизированной терминологии и методов создания словарей для малоизученных языков (например, марокканского дариджи), что препятствует обеспечению равенства знаний на платформах типа Википедия.",
+          "status": "accepted",
+          "reason": "Проблема явно обозначена в аннотации как барьер для равенства знаний, который решает предложенный фреймворк L-ReLF.",
+          "grounded": true,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "The lack of standardized terminology, exemplified by Moroccan Darija, poses a critical barrier to knowledge equity in platforms like Wikipedia",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "candidate_id": "M2",
+          "statement": "Отсутствие формализованных лексических ресурсов для современных научных и технических концепций в диалектных языках.",
+          "status": "rejected",
+          "reason": "Хотя это близко, M1 более конкретен, связывая проблему с конкретным примером (Дариджа) и контекстом (Википедия), что лучше соответствует цели статьи.",
+          "grounded": true,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "underrepresented, unstandardized languages, which often lack the formal, structured lexical resources necessary to articulate modern scientific and technical concepts",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "candidate_id": "M3",
+          "statement": "Недостаток инструментов для не-экспертов в лингвистике при создании терминологии.",
+          "status": "rejected",
+          "reason": "Это слишком общее утверждение о неэкспертах; статья фокусируется на *инструментах* и *методологии* для создания данных, а не на обучении неэкспертов.",
+          "grounded": true,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "most editors are volunteer non-subject matter experts, who do not have the necessary tools in terms of linguistics to conduct such complex tasks",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "candidate_id": "M4",
+          "statement": "Отсутствие стандартизации орфографии и формальных лингвистических институтов для языков с ограниченными ресурсами (например, марокканского дарицы), что приводит к значительным диалектным вариациям и несовместимости данных.",
+          "status": "rejected",
+          "reason": "Хотя это правда, M1 более точно отражает фокус статьи на *терминологии* и *создании словарей* как на решении, а не только на *отсутствии институтов*.",
+          "grounded": true,
+          "evidence": [
+            {
+              "page": 2,
+              "quote": "Many underserved languages, including Moroccan Darija, lack standardized orthography and formal linguistic bodies to regulate term creation, resulting in significant dialectal variation and spelling inconsistency within available text",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "candidate_id": "M5",
+          "statement": "Недостаток вычислительных инструментов (например, морфологических анализаторов и электронных словарей) для языков с ограниченными ресурсами, часто из-за их отсутствия в цифровом формате.",
+          "status": "rejected",
+          "reason": "Это общая проблема малоресурсных языков. Статья предлагает *методологию* (L-ReLF) для создания этих инструментов/данных, а не просто констатирует их отсутствие.",
+          "grounded": true,
+          "evidence": [
+            {
+              "page": 2,
+              "quote": "Computational tools like part-of-speech taggers, parsers, and comprehensive electronic dictionaries are often non-existent or of poor quality. When resources do exist, they are frequently trapped in non-digital formats, such as print dictionaries.",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "candidate_id": "M6",
+          "statement": "Точность коммерческих инструментов распознавания символов (OCR) значительно снижается при обработке лингвистически малоресурсных языков с сложными скриптами, таких как арабский, из-за их обучения на современном стандартном арабском языке.",
+          "status": "rejected",
+          "reason": "Эта проблема касается OCR и MSA-смещения, что является *частью* технического вызова, но не является основной научной проблемой, которую решает фреймворк L-ReLF в целом (который шире, чем только OCR).",
+          "grounded": true,
+          "evidence": [
+            {
+              "page": 2,
+              "quote": "While powerful for high-resource languages, the accuracy of commercial OCR tools significantly degrades when applied to LRLs that use complex scripts, such as Arabic.",
+              "verified": true
+            },
+            {
+              "page": 2,
+              "quote": "Commercial OCR tools are predominantly trained on Modern Standard Arabic (MSA) and frequently hallucinate corrections, altering valid Darija syntax to fit MSA norms",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "candidate_id": "M7",
+          "statement": "Существующие методы автоматического распознавания текста (OCR) не справляются с диалектными армянскими графемами и вводят смещение на стандартный арабский язык.",
+          "status": "rejected",
+          "reason": "Это слишком узкая проблема, касающаяся диалектного армянского и смещения на арабский, в то время как статья фокусируется на общем фреймворке для малоресурсных языков.",
+          "grounded": true,
+          "evidence": [
+            {
+              "page": 4,
+              "quote": "Crucially, 59% of these errors were attributed to MSA bias, where the engine incorrectly 'corrected' Darija-specific graphemes to match Standard Arabic morphology.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "accepted": [
+        {
+          "statement": "Отсутствие стандартизированной терминологии и методов создания словарей для малоизученных языков (например, марокканского дариджи), что препятствует обеспечению равенства знаний на платформах типа Википедия.",
+          "type": "knowledge",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "The lack of standardized terminology, exemplified by Moroccan Darija, poses a critical barrier to knowledge equity in platforms like Wikipedia",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": [
+        {
+          "request_id": "2603.29346v1__rep1:r1:critic",
+          "role": "critic",
+          "model": "phi4-mini:3.8b-fp16",
+          "attempt": 0,
+          "success": true,
+          "retried": false,
+          "num_predict": 1600,
+          "num_ctx": 6144,
+          "temperature": 0,
+          "repeat_penalty": null,
+          "repeat_last_n": null,
+          "recovery_mode": null,
+          "seed": 42,
+          "done_reason": "stop",
+          "wall_seconds": 88.98332560000017,
+          "load_seconds": 42.8376872,
+          "prompt_eval_seconds": 1.060044,
+          "eval_seconds": 44.939409,
+          "total_server_seconds": 88.8637678,
+          "prompt_tokens": 1334,
+          "generated_tokens": 406,
+          "tokens_per_second": 9.03,
+          "prompt_tokens_per_second": 1258.44,
+          "hardware": {
+            "samples": 75,
+            "max_system_ram_used_bytes": 17416998912,
+            "mean_system_ram_used_bytes": 13933945924.266666,
+            "max_system_ram_percent": 50.8,
+            "mean_system_ram_percent": 40.66,
+            "max_cpu_percent": 57.3,
+            "mean_cpu_percent": 32.36533333333333,
+            "max_python_process_rss_bytes": 79048704,
+            "mean_python_process_rss_bytes": 79048485.54666667,
+            "max_ollama_process_rss_bytes": 148094976,
+            "mean_ollama_process_rss_bytes": 147539339.94666666,
+            "max_gpu_mem_mb": 7115.0,
+            "mean_gpu_mem_mb": 6534.506666666667,
+            "max_gpu_util_percent": 90.0,
+            "mean_gpu_util_percent": 20.666666666666668,
+            "max_gpu_temperature_c": 55.3,
+            "mean_gpu_temperature_c": 52.096,
+            "max_gpu_power_w": 71.23,
+            "mean_gpu_power_w": 46.13213333333333,
+            "estimated_gpu_joules": 4104.329767694473
+          }
+        },
+        {
+          "request_id": "2603.29346v1__rep1:r1:defense",
+          "role": "proposer_defense",
+          "model": "qwen3.5:4b-bf16",
+          "attempt": 0,
+          "success": true,
+          "retried": false,
+          "num_predict": 2200,
+          "num_ctx": 6144,
+          "temperature": 0,
+          "repeat_penalty": null,
+          "repeat_last_n": null,
+          "recovery_mode": null,
+          "seed": 42,
+          "done_reason": "stop",
+          "wall_seconds": 38.32300260000011,
+          "load_seconds": 7.0278323,
+          "prompt_eval_seconds": 4.437267,
+          "eval_seconds": 26.716716,
+          "total_server_seconds": 38.2022927,
+          "prompt_tokens": 1893,
+          "generated_tokens": 198,
+          "tokens_per_second": 7.41,
+          "prompt_tokens_per_second": 426.61,
+          "hardware": {
+            "samples": 32,
+            "max_system_ram_used_bytes": 15480274944,
+            "mean_system_ram_used_bytes": 14883633152.0,
+            "max_system_ram_percent": 45.2,
+            "mean_system_ram_percent": 43.40625,
+            "max_cpu_percent": 60.4,
+            "mean_cpu_percent": 46.159375,
+            "max_python_process_rss_bytes": 79306752,
+            "mean_python_process_rss_bytes": 79282048.0,
+            "max_ollama_process_rss_bytes": 148570112,
+            "mean_ollama_process_rss_bytes": 147746816.0,
+            "max_gpu_mem_mb": 6831.0,
+            "mean_gpu_mem_mb": 6240.59375,
+            "max_gpu_util_percent": 99.0,
+            "mean_gpu_util_percent": 32.53125,
+            "max_gpu_temperature_c": 58.7,
+            "mean_gpu_temperature_c": 55.10625,
+            "max_gpu_power_w": 99.72,
+            "mean_gpu_power_w": 62.3996875,
+            "estimated_gpu_joules": 2327.8820131015777
+          }
+        },
+        {
+          "request_id": "2603.29346v1__rep1:r1:referee",
+          "role": "referee",
+          "model": "gemma4:e4b-it-bf16",
+          "attempt": 0,
+          "success": true,
+          "retried": false,
+          "num_predict": 1700,
+          "num_ctx": 4096,
+          "temperature": 0,
+          "repeat_penalty": null,
+          "repeat_last_n": null,
+          "recovery_mode": null,
+          "seed": 42,
+          "done_reason": "stop",
+          "wall_seconds": 178.39274039999964,
+          "load_seconds": 65.4961812,
+          "prompt_eval_seconds": 8.226751,
+          "eval_seconds": 104.386729,
+          "total_server_seconds": 178.1268829,
+          "prompt_tokens": 1586,
+          "generated_tokens": 628,
+          "tokens_per_second": 6.02,
+          "prompt_tokens_per_second": 192.79,
+          "hardware": {
+            "samples": 151,
+            "max_system_ram_used_bytes": 16680947712,
+            "mean_system_ram_used_bytes": 16092263512.158941,
+            "max_system_ram_percent": 48.7,
+            "mean_system_ram_percent": 46.96622516556291,
+            "max_cpu_percent": 57.4,
+            "mean_cpu_percent": 36.12516556291391,
+            "max_python_process_rss_bytes": 79306752,
+            "mean_python_process_rss_bytes": 79306643.49668874,
+            "max_ollama_process_rss_bytes": 148836352,
+            "mean_ollama_process_rss_bytes": 147663404.0794702,
+            "max_gpu_mem_mb": 6957.0,
+            "mean_gpu_mem_mb": 6646.3708609271525,
+            "max_gpu_util_percent": 81.0,
+            "mean_gpu_util_percent": 17.70860927152318,
+            "max_gpu_temperature_c": 54.2,
+            "mean_gpu_temperature_c": 50.648344370860926,
+            "max_gpu_power_w": 98.88,
+            "mean_gpu_power_w": 45.292119205298015,
+            "estimated_gpu_joules": 8086.986570987701
+          }
+        }
+      ]
+    }
+  ],
+  "seconds_debate": 305.7200901999995,
+  "seconds_end_to_end": 614.1528553999997,
+  "resumed_from_saved_single": false,
+  "repetition": 1,
+  "paper_sha256": "41962f642e239027578db8da5890bbafeba0f86fb15cdbe3ada148b34cce7c04"
+}

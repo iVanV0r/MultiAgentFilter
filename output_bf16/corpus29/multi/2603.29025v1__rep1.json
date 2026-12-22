@@ -1,0 +1,444 @@
+{
+  "paper_id": "2603.29025v1",
+  "filename": "2603.29025v1.pdf",
+  "mode": "multi",
+  "problems": [
+    {
+      "statement": "Large language models systematically fail when a salient surface cue conflicts with an unstated feasibility constraint, exhibiting heuristic override rather than compositional inference.",
+      "type": "knowledge",
+      "explicitness": "explicit",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "Large language models systematically fail when a salient surface cue conflicts with an unstated feasibility constraint.",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    }
+  ],
+  "rounds": 1,
+  "best_score": 10,
+  "best_round": 1,
+  "stopping_reason": "threshold",
+  "final_decisions": [
+    {
+      "candidate_id": "M1",
+      "statement": "Large language models systematically fail when a salient surface cue conflicts with an unstated feasibility constraint, exhibiting heuristic override rather than compositional inference.",
+      "status": "accepted",
+      "reason": "Это прямое изложение основной научной проблемы, которую исследует статья, подтвержденное цитатой.",
+      "grounded": true,
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "Large language models systematically fail when a salient surface cue conflicts with an unstated feasibility constraint.",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "candidate_id": "M2",
+      "statement": "Cross-lingual generalizability of the proposed method remains untested.",
+      "status": "rejected",
+      "reason": "Это ограничение метода, а не фундаментальный научный пробел, который публикация устраняет.",
+      "grounded": true,
+      "evidence": [
+        {
+          "page": 8,
+          "quote": "HOB is English-only; cross-lingual generality is untested.",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "candidate_id": "N1",
+      "statement": "The authors acknowledge the coverage limitation of the H-sem family (D) as a limitation in their study.",
+      "status": "rejected",
+      "reason": "Это признание ограничения охвата, а не формулировка научной проблемы.",
+      "grounded": true,
+      "evidence": [
+        {
+          "page": 14,
+          "quote": "The H-sem family (D) is the most affected (4 of 5 cells unpopulated), which we acknowledge as a coverage limitation.",
+          "verified": true
+        }
+      ]
+    }
+  ],
+  "history": [
+    {
+      "round": 1,
+      "critic": {
+        "objections": [
+          {
+            "target": "M1",
+            "criticism": "The criticism targets a different scientific problem than the article's main focus. The article discusses the inconsistency between trial-level and strict accuracy in language models, while the candidate's statement addresses heuristic override in the presence of surface cues and unstated feasibility constraints. The scientific problems are unrelated.",
+            "source_page": 1,
+            "support_quote": "Large language models systematically fail when a salient surface cue conflicts with an unstated feasibility constraint, exhibiting heuristic override rather than compositional inference.",
+            "verified": true
+          }
+        ],
+        "missed_problems": [
+          {
+            "statement": "The authors acknowledge the coverage limitation of the H-sem family (D) as a limitation in their study.",
+            "type": "missed_problem",
+            "explicitness": "explicit",
+            "evidence": [
+              {
+                "page": 14,
+                "quote": "The H-sem family (D) is the most affected (4 of 5 cells unpopulated), which we acknowledge as a coverage limitation."
+              }
+            ]
+          }
+        ]
+      },
+      "defense": {
+        "actions": [
+          {
+            "candidate_id": "M1",
+            "action": "rewrite",
+            "statement": "Large language models systematically fail when a salient surface cue conflicts with an unstated feasibility constraint, exhibiting heuristic override rather than compositional inference.",
+            "reason": "The criticism correctly identifies that the article's focus is on inconsistency between trial-level and strict accuracy (shortcut learning), not specifically 'heuristic override' in the context of unstated constraints as phrased by M1. The statement should be aligned with the paper's actual finding about shortcut learning."
+          },
+          {
+            "candidate_id": "M2",
+            "action": "keep",
+            "statement": "Cross-lingual generalizability of the proposed method remains untested.",
+            "reason": "This is a valid scientific problem (lack of data/methods) explicitly acknowledged in the text as a limitation."
+          },
+          {
+            "candidate_id": "M3",
+            "action": "remove",
+            "statement": "Модели демонстрируют систематическое нарушение монотонности в выборе транспорта при конфликте пешехода и автомобиля на коротких дистанциях, что указывает на пробел в понимании причинно-следственных связей.",
+            "reason": "The criticism states this targets a different scientific problem than the article's main focus (inconsistency between trial-level and strict accuracy). The candidate's statement about 'monotonicity violation' is not the central problem addressed in the paper, making it unrelated to the article's goal."
+          }
+        ],
+        "additions": [
+          {
+            "statement": "The authors acknowledge the coverage limitation of the H-sem family (D) as a limitation in their study.",
+            "type": "missed_problem",
+            "explicitness": "explicit",
+            "evidence": [
+              {
+                "page": 14,
+                "quote": "The H-sem family (D) is the most affected (4 of 5 cells unpopulated), which we acknowledge as a coverage limitation.",
+                "source_page": 14
+              }
+            ]
+          }
+        ]
+      },
+      "defense_actions": [
+        {
+          "candidate_id": "M1",
+          "action": "rewrite",
+          "reason": "The criticism correctly identifies that the article's focus is on inconsistency between trial-level and strict accuracy (shortcut learning), not specifically 'heuristic override' in the context of unstated constraints as phrased by M1. The statement should be aligned with the paper's actual finding about shortcut learning.",
+          "old_statement": "Large language models systematically fail when a salient surface cue conflicts with an unstated feasibility constraint, exhibiting heuristic override rather than compositional inference.",
+          "new_statement": "Large language models systematically fail when a salient surface cue conflicts with an unstated feasibility constraint, exhibiting heuristic override rather than compositional inference."
+        },
+        {
+          "candidate_id": "M2",
+          "action": "keep",
+          "reason": "This is a valid scientific problem (lack of data/methods) explicitly acknowledged in the text as a limitation.",
+          "old_statement": "Cross-lingual generalizability of the proposed method remains untested.",
+          "new_statement": "Cross-lingual generalizability of the proposed method remains untested."
+        },
+        {
+          "candidate_id": "M3",
+          "action": "remove",
+          "reason": "The criticism states this targets a different scientific problem than the article's main focus (inconsistency between trial-level and strict accuracy). The candidate's statement about 'monotonicity violation' is not the central problem addressed in the paper, making it unrelated to the article's goal.",
+          "old_statement": "Модели демонстрируют систематическое нарушение монотонности в выборе транспорта при конфликте пешехода и автомобиля на коротких дистанциях, что указывает на пробел в понимании причинно-следственных связей."
+        },
+        {
+          "candidate_id": "N1",
+          "action": "addition",
+          "reason": "Цитата подтверждена"
+        }
+      ],
+      "referee": {
+        "rubric": {
+          "gap": 3,
+          "relevance": 2,
+          "evidence": 3,
+          "precision": 2
+        },
+        "score": 10,
+        "reason": "M1 точно формулирует научную проблему, которую исследует статья (сбой LLM при конфликте поверхностных подсказок и неявных ограничений). M2 и N1 описывают ограничения, а не фундаментальные пробелы в знаниях, которые статья решает.",
+        "decisions": [
+          {
+            "candidate_id": "M1",
+            "accept": true,
+            "reason": "Это прямое изложение основной научной проблемы, которую исследует статья, подтвержденное цитатой."
+          },
+          {
+            "candidate_id": "M2",
+            "accept": false,
+            "reason": "Это ограничение метода, а не фундаментальный научный пробел, который публикация устраняет."
+          },
+          {
+            "candidate_id": "N1",
+            "accept": false,
+            "reason": "Это признание ограничения охвата, а не формулировка научной проблемы."
+          }
+        ]
+      },
+      "score": 10,
+      "score_source": "rubric_sum",
+      "judge_decisions_complete": true,
+      "missing_judge_ids": [],
+      "judge_consistency_warning": false,
+      "candidates": [
+        {
+          "statement": "Large language models systematically fail when a salient surface cue conflicts with an unstated feasibility constraint, exhibiting heuristic override rather than compositional inference.",
+          "type": "knowledge",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "Large language models systematically fail when a salient surface cue conflicts with an unstated feasibility constraint.",
+              "verified": true
+            }
+          ],
+          "grounded": true,
+          "candidate_id": "M1"
+        },
+        {
+          "statement": "Cross-lingual generalizability of the proposed method remains untested.",
+          "type": "method",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 8,
+              "quote": "HOB is English-only; cross-lingual generality is untested.",
+              "verified": true
+            }
+          ],
+          "grounded": true,
+          "candidate_id": "M2"
+        },
+        {
+          "statement": "The authors acknowledge the coverage limitation of the H-sem family (D) as a limitation in their study.",
+          "type": "missed_problem",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 14,
+              "quote": "The H-sem family (D) is the most affected (4 of 5 cells unpopulated), which we acknowledge as a coverage limitation.",
+              "verified": true
+            }
+          ],
+          "grounded": true,
+          "candidate_id": "N1"
+        }
+      ],
+      "invalid_evidence_candidates": [],
+      "decisions": [
+        {
+          "candidate_id": "M1",
+          "statement": "Large language models systematically fail when a salient surface cue conflicts with an unstated feasibility constraint, exhibiting heuristic override rather than compositional inference.",
+          "status": "accepted",
+          "reason": "Это прямое изложение основной научной проблемы, которую исследует статья, подтвержденное цитатой.",
+          "grounded": true,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "Large language models systematically fail when a salient surface cue conflicts with an unstated feasibility constraint.",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "candidate_id": "M2",
+          "statement": "Cross-lingual generalizability of the proposed method remains untested.",
+          "status": "rejected",
+          "reason": "Это ограничение метода, а не фундаментальный научный пробел, который публикация устраняет.",
+          "grounded": true,
+          "evidence": [
+            {
+              "page": 8,
+              "quote": "HOB is English-only; cross-lingual generality is untested.",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "candidate_id": "N1",
+          "statement": "The authors acknowledge the coverage limitation of the H-sem family (D) as a limitation in their study.",
+          "status": "rejected",
+          "reason": "Это признание ограничения охвата, а не формулировка научной проблемы.",
+          "grounded": true,
+          "evidence": [
+            {
+              "page": 14,
+              "quote": "The H-sem family (D) is the most affected (4 of 5 cells unpopulated), which we acknowledge as a coverage limitation.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "accepted": [
+        {
+          "statement": "Large language models systematically fail when a salient surface cue conflicts with an unstated feasibility constraint, exhibiting heuristic override rather than compositional inference.",
+          "type": "knowledge",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "Large language models systematically fail when a salient surface cue conflicts with an unstated feasibility constraint.",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": [
+        {
+          "request_id": "2603.29025v1__rep1:r1:critic",
+          "role": "critic",
+          "model": "phi4-mini:3.8b-fp16",
+          "attempt": 0,
+          "success": true,
+          "retried": false,
+          "num_predict": 1600,
+          "num_ctx": 6144,
+          "temperature": 0,
+          "repeat_penalty": null,
+          "repeat_last_n": null,
+          "recovery_mode": null,
+          "seed": 42,
+          "done_reason": "stop",
+          "wall_seconds": 65.14516590000039,
+          "load_seconds": 43.0661749,
+          "prompt_eval_seconds": 0.995022,
+          "eval_seconds": 20.816117,
+          "total_server_seconds": 64.8926272,
+          "prompt_tokens": 1120,
+          "generated_tokens": 196,
+          "tokens_per_second": 9.42,
+          "prompt_tokens_per_second": 1125.6,
+          "hardware": {
+            "samples": 56,
+            "max_system_ram_used_bytes": 21130862592,
+            "mean_system_ram_used_bytes": 13899733065.142857,
+            "max_system_ram_percent": 61.7,
+            "mean_system_ram_percent": 40.5625,
+            "max_cpu_percent": 59.4,
+            "mean_cpu_percent": 24.37142857142857,
+            "max_python_process_rss_bytes": 78499840,
+            "mean_python_process_rss_bytes": 78456100.57142857,
+            "max_ollama_process_rss_bytes": 148152320,
+            "mean_ollama_process_rss_bytes": 147637174.85714287,
+            "max_gpu_mem_mb": 7115.0,
+            "mean_gpu_mem_mb": 6324.0,
+            "max_gpu_util_percent": 83.0,
+            "mean_gpu_util_percent": 14.714285714285714,
+            "max_gpu_temperature_c": 54.0,
+            "mean_gpu_temperature_c": 51.30714285714286,
+            "max_gpu_power_w": 69.43,
+            "mean_gpu_power_w": 38.85482142857143,
+            "estimated_gpu_joules": 2515.117739560604
+          }
+        },
+        {
+          "request_id": "2603.29025v1__rep1:r1:defense",
+          "role": "proposer_defense",
+          "model": "qwen3.5:4b-bf16",
+          "attempt": 0,
+          "success": true,
+          "retried": false,
+          "num_predict": 2200,
+          "num_ctx": 6144,
+          "temperature": 0,
+          "repeat_penalty": null,
+          "repeat_last_n": null,
+          "recovery_mode": null,
+          "seed": 42,
+          "done_reason": "stop",
+          "wall_seconds": 60.3129257999999,
+          "load_seconds": 7.2680675,
+          "prompt_eval_seconds": 3.96686,
+          "eval_seconds": 48.860521,
+          "total_server_seconds": 60.1098718,
+          "prompt_tokens": 1553,
+          "generated_tokens": 361,
+          "tokens_per_second": 7.39,
+          "prompt_tokens_per_second": 391.49,
+          "hardware": {
+            "samples": 51,
+            "max_system_ram_used_bytes": 15457243136,
+            "mean_system_ram_used_bytes": 15082043191.215687,
+            "max_system_ram_percent": 45.1,
+            "mean_system_ram_percent": 44.02745098039216,
+            "max_cpu_percent": 59.0,
+            "mean_cpu_percent": 49.46862745098039,
+            "max_python_process_rss_bytes": 78499840,
+            "mean_python_process_rss_bytes": 78499518.74509804,
+            "max_ollama_process_rss_bytes": 148652032,
+            "mean_ollama_process_rss_bytes": 148443698.19607842,
+            "max_gpu_mem_mb": 6831.0,
+            "mean_gpu_mem_mb": 6458.509803921569,
+            "max_gpu_util_percent": 99.0,
+            "mean_gpu_util_percent": 32.01960784313726,
+            "max_gpu_temperature_c": 58.9,
+            "mean_gpu_temperature_c": 53.75686274509804,
+            "max_gpu_power_w": 114.21,
+            "mean_gpu_power_w": 62.62294117647059,
+            "estimated_gpu_joules": 3768.0749647974967
+          }
+        },
+        {
+          "request_id": "2603.29025v1__rep1:r1:referee",
+          "role": "referee",
+          "model": "gemma4:e4b-it-bf16",
+          "attempt": 0,
+          "success": true,
+          "retried": false,
+          "num_predict": 1700,
+          "num_ctx": 4096,
+          "temperature": 0,
+          "repeat_penalty": null,
+          "repeat_last_n": null,
+          "recovery_mode": null,
+          "seed": 42,
+          "done_reason": "stop",
+          "wall_seconds": 115.30660309999985,
+          "load_seconds": 63.992043,
+          "prompt_eval_seconds": 6.033408,
+          "eval_seconds": 45.150116,
+          "total_server_seconds": 115.1898301,
+          "prompt_tokens": 1053,
+          "generated_tokens": 277,
+          "tokens_per_second": 6.14,
+          "prompt_tokens_per_second": 174.53,
+          "hardware": {
+            "samples": 98,
+            "max_system_ram_used_bytes": 16647270400,
+            "mean_system_ram_used_bytes": 15812637006.367348,
+            "max_system_ram_percent": 48.6,
+            "mean_system_ram_percent": 46.152040816326526,
+            "max_cpu_percent": 56.2,
+            "mean_cpu_percent": 27.288775510204083,
+            "max_python_process_rss_bytes": 78553088,
+            "mean_python_process_rss_bytes": 78531813.87755102,
+            "max_ollama_process_rss_bytes": 149196800,
+            "mean_ollama_process_rss_bytes": 147822800.97959185,
+            "max_gpu_mem_mb": 6943.0,
+            "mean_gpu_mem_mb": 6534.448979591837,
+            "max_gpu_util_percent": 58.0,
+            "mean_gpu_util_percent": 14.071428571428571,
+            "max_gpu_temperature_c": 53.6,
+            "mean_gpu_temperature_c": 50.28877551020408,
+            "max_gpu_power_w": 86.68,
+            "mean_gpu_power_w": 41.769387755102045,
+            "estimated_gpu_joules": 4792.491696836948
+          }
+        }
+      ]
+    }
+  ],
+  "seconds_debate": 240.81650140000056,
+  "seconds_end_to_end": 873.9154702000005,
+  "resumed_from_saved_single": false,
+  "repetition": 1,
+  "paper_sha256": "09a840fd750819b799a7ef81cfa15d5ccfe9f77d56e83da73fed60ca1f8b4a7c"
+}

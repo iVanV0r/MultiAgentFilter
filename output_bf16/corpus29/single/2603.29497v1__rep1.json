@@ -1,0 +1,1512 @@
+{
+  "paper_id": "2603.29497v1",
+  "filename": "2603.29497v1.pdf",
+  "mode": "single",
+  "problems": [
+    {
+      "statement": "Отсутствие единого определения приватности и контекстуальной природы данных затрудняет формализацию оценки приватности текстов.",
+      "type": "knowledge",
+      "explicitness": "explicit",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "Quantifying privacy in textual data remains an open challenge due to the absence of a unified definition and the inherently contextual nature of privacy",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    },
+    {
+      "statement": "Существующие методы оценки приватности (например, дифференциальная приватность) охватывают узкие модели угроз и не отражают широкое человеческое восприятие чувствительного контента.",
+      "type": "method",
+      "explicitness": "implicit",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "these approaches capture specific, welldefined threat models rather than the broader, human-perceived notion of what constitutes sensitive content",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    },
+    {
+      "statement": "Существенный дисбаланс классов в данных (46% безобидных текстов против 6% наиболее чувствительных), что может затруднить обучение моделей оценки приватности.",
+      "type": "data",
+      "explicitness": "explicit",
+      "evidence": [
+        {
+          "page": 3,
+          "quote": "nearly half of the texts (46%) are rated as harmless, while the most sensitive category accounts for only about 6% of samples",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    },
+    {
+      "statement": "Оценка способности дистиллированных моделей кодировщиков сохранять согласованность с человеческими суждениями о приватности.",
+      "type": "method",
+      "explicitness": "explicit",
+      "evidence": [
+        {
+          "page": 3,
+          "quote": "We evaluate whether distilled encoder models can (1) learn the LLM-defined privacy task, and (2) preserve alignment with human privacy judgments.",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    }
+  ],
+  "seconds_to_single": 623.036853900001,
+  "chunk_events": [
+    {
+      "chunk": "C0000",
+      "section": "abstract",
+      "pages": [
+        1
+      ],
+      "generated": 1,
+      "grounded": 0,
+      "raw": [
+        {
+          "statement": "Высокая вычислительная стоимость и непрактичность больших языковых моделей (LLM) для оценки приватности текстовых данных в масштабе.",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [],
+          "grounded": false
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.29497v1__rep1:C0000",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 60.39184849999947,
+        "load_seconds": 52.1424668,
+        "prompt_eval_seconds": 1.376047,
+        "eval_seconds": 6.753943,
+        "total_server_seconds": 60.2781112,
+        "prompt_tokens": 472,
+        "generated_tokens": 54,
+        "tokens_per_second": 8.0,
+        "prompt_tokens_per_second": 343.01,
+        "hardware": {
+          "samples": 52,
+          "max_system_ram_used_bytes": 16612352000,
+          "mean_system_ram_used_bytes": 14401395003.076923,
+          "max_system_ram_percent": 48.5,
+          "mean_system_ram_percent": 42.02884615384615,
+          "max_cpu_percent": 56.6,
+          "mean_cpu_percent": 14.3,
+          "max_python_process_rss_bytes": 78921728,
+          "mean_python_process_rss_bytes": 78921412.92307693,
+          "max_ollama_process_rss_bytes": 148467712,
+          "mean_ollama_process_rss_bytes": 147840315.07692307,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6180.711538461538,
+          "max_gpu_util_percent": 94.0,
+          "mean_gpu_util_percent": 8.711538461538462,
+          "max_gpu_temperature_c": 56.0,
+          "mean_gpu_temperature_c": 52.267307692307696,
+          "max_gpu_power_w": 83.62,
+          "mean_gpu_power_w": 31.208846153846153,
+          "estimated_gpu_joules": 1844.0476960372923
+        }
+      }
+    },
+    {
+      "chunk": "C0001",
+      "section": "introduction",
+      "pages": [
+        1
+      ],
+      "generated": 3,
+      "grounded": 2,
+      "raw": [
+        {
+          "statement": "Отсутствие единого определения приватности и контекстуальной природы данных затрудняет формализацию оценки приватности текстов.",
+          "type": "knowledge",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "Quantifying privacy in textual data remains an open challenge due to the absence of a unified definition and the inherently contextual nature of privacy",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        },
+        {
+          "statement": "Существующие методы оценки приватности (например, дифференциальная приватность) охватывают узкие модели угроз и не отражают широкое человеческое восприятие чувствительного контента.",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "these approaches capture specific, welldefined threat models rather than the broader, human-perceived notion of what constitutes sensitive content",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        },
+        {
+          "statement": "Использование внешних API для оценки конфиденциальных текстов создает парадокс компрометации приватности данных при их анализе.",
+          "type": "tool",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "evaluating sensitive text through thirdparty APIs introduces additional privacy concerns, as the very data being assessed may not be share- able",
+              "verified": false
+            }
+          ],
+          "grounded": false
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.29497v1__rep1:C0001",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 36.102121899999474,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 2.472844,
+        "eval_seconds": 33.473063,
+        "total_server_seconds": 35.9889958,
+        "prompt_tokens": 993,
+        "generated_tokens": 249,
+        "tokens_per_second": 7.44,
+        "prompt_tokens_per_second": 401.56,
+        "hardware": {
+          "samples": 30,
+          "max_system_ram_used_bytes": 15530688512,
+          "mean_system_ram_used_bytes": 15510271590.4,
+          "max_system_ram_percent": 45.3,
+          "mean_system_ram_percent": 45.266666666666666,
+          "max_cpu_percent": 57.4,
+          "mean_cpu_percent": 53.906666666666666,
+          "max_python_process_rss_bytes": 78921728,
+          "mean_python_process_rss_bytes": 78921181.86666666,
+          "max_ollama_process_rss_bytes": 147353600,
+          "mean_ollama_process_rss_bytes": 147353600.0,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 97.0,
+          "mean_gpu_util_percent": 34.333333333333336,
+          "max_gpu_temperature_c": 59.8,
+          "mean_gpu_temperature_c": 54.63333333333333,
+          "max_gpu_power_w": 113.67,
+          "mean_gpu_power_w": 63.842333333333336,
+          "estimated_gpu_joules": 2223.540114798546
+        }
+      }
+    },
+    {
+      "chunk": "C0002",
+      "section": "introduction",
+      "pages": [
+        2
+      ],
+      "generated": 1,
+      "grounded": 0,
+      "raw": [
+        {
+          "statement": "Существующие методы оценки приватности не достигают эффективности локального вывода и превосходят человеческую калибровку.",
+          "type": "method",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "surpassing the teacher model's own human alignment (α = 0.716), while enabling efficient and fully local inference.",
+              "verified": false
+            }
+          ],
+          "grounded": false
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.29497v1__rep1:C0002",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 11.63092719999986,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 1.279855,
+        "eval_seconds": 10.201692,
+        "total_server_seconds": 11.5275539,
+        "prompt_tokens": 428,
+        "generated_tokens": 80,
+        "tokens_per_second": 7.84,
+        "prompt_tokens_per_second": 334.41,
+        "hardware": {
+          "samples": 10,
+          "max_system_ram_used_bytes": 15666630656,
+          "mean_system_ram_used_bytes": 15644551987.2,
+          "max_system_ram_percent": 45.7,
+          "mean_system_ram_percent": 45.65,
+          "max_cpu_percent": 56.2,
+          "mean_cpu_percent": 48.43,
+          "max_python_process_rss_bytes": 78921728,
+          "mean_python_process_rss_bytes": 78920089.6,
+          "max_ollama_process_rss_bytes": 147439616,
+          "mean_ollama_process_rss_bytes": 147431014.4,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 96.0,
+          "mean_gpu_util_percent": 34.4,
+          "max_gpu_temperature_c": 57.0,
+          "mean_gpu_temperature_c": 53.739999999999995,
+          "max_gpu_power_w": 113.96,
+          "mean_gpu_power_w": 66.05499999999999,
+          "estimated_gpu_joules": 726.87423722744
+        }
+      }
+    },
+    {
+      "chunk": "C0003",
+      "section": "related_work",
+      "pages": [
+        2
+      ],
+      "generated": 1,
+      "grounded": 0,
+      "raw": [
+        {
+          "statement": "Существующие метрики оценки приватности в NLP (например, ре-идентификация) не отражают восприятие человеком чувствительности текста.",
+          "type": "knowledge",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "they do not directly reflect how humans perceive the sensitivity of a text",
+              "verified": false
+            }
+          ],
+          "grounded": false
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.29497v1__rep1:C0003",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 11.676472099999955,
+        "load_seconds": 0.0023639,
+        "prompt_eval_seconds": 1.955007,
+        "eval_seconds": 9.563956,
+        "total_server_seconds": 11.5728292,
+        "prompt_tokens": 672,
+        "generated_tokens": 75,
+        "tokens_per_second": 7.84,
+        "prompt_tokens_per_second": 343.73,
+        "hardware": {
+          "samples": 10,
+          "max_system_ram_used_bytes": 15845548032,
+          "mean_system_ram_used_bytes": 15819005952.0,
+          "max_system_ram_percent": 46.2,
+          "mean_system_ram_percent": 46.13,
+          "max_cpu_percent": 57.1,
+          "mean_cpu_percent": 53.17999999999999,
+          "max_python_process_rss_bytes": 78921728,
+          "mean_python_process_rss_bytes": 78920089.6,
+          "max_ollama_process_rss_bytes": 147443712,
+          "mean_ollama_process_rss_bytes": 147443712.0,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 55.0,
+          "mean_gpu_util_percent": 31.2,
+          "max_gpu_temperature_c": 56.2,
+          "mean_gpu_temperature_c": 53.470000000000006,
+          "max_gpu_power_w": 84.91,
+          "mean_gpu_power_w": 62.028,
+          "estimated_gpu_joules": 680.6794510769844
+        }
+      }
+    },
+    {
+      "chunk": "C0004",
+      "section": "methods",
+      "pages": [
+        2
+      ],
+      "generated": 1,
+      "grounded": 0,
+      "raw": [
+        {
+          "statement": "Отсутствие публично доступных данных для обучения и валидации моделей на основе пятибалльной шкалы чувствительности приватности Meisenbacher et al. (2025).",
+          "type": "data",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "The scale was previously validated through a large-scale human annotation study, and the resulting survey data were publicly released",
+              "verified": false
+            }
+          ],
+          "grounded": false
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.29497v1__rep1:C0004",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 13.179790700000012,
+        "load_seconds": 0.0022895,
+        "prompt_eval_seconds": 1.423889,
+        "eval_seconds": 11.612839,
+        "total_server_seconds": 13.0770071,
+        "prompt_tokens": 670,
+        "generated_tokens": 90,
+        "tokens_per_second": 7.75,
+        "prompt_tokens_per_second": 470.54,
+        "hardware": {
+          "samples": 11,
+          "max_system_ram_used_bytes": 16032198656,
+          "mean_system_ram_used_bytes": 16005432413.09091,
+          "max_system_ram_percent": 46.8,
+          "mean_system_ram_percent": 46.71818181818182,
+          "max_cpu_percent": 58.9,
+          "mean_cpu_percent": 53.53636363636363,
+          "max_python_process_rss_bytes": 78921728,
+          "mean_python_process_rss_bytes": 78920238.54545455,
+          "max_ollama_process_rss_bytes": 147542016,
+          "mean_ollama_process_rss_bytes": 147533079.27272728,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 81.0,
+          "mean_gpu_util_percent": 34.09090909090909,
+          "max_gpu_temperature_c": 57.8,
+          "mean_gpu_temperature_c": 53.42727272727273,
+          "max_gpu_power_w": 102.2,
+          "mean_gpu_power_w": 60.95454545454545,
+          "estimated_gpu_joules": 741.2647193837166
+        }
+      }
+    },
+    {
+      "chunk": "C0005",
+      "section": "methods",
+      "pages": [
+        3
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Существенный дисбаланс классов в данных (46% безобидных текстов против 6% наиболее чувствительных), что может затруднить обучение моделей оценки приватности.",
+          "type": "data",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 3,
+              "quote": "nearly half of the texts (46%) are rated as harmless, while the most sensitive category accounts for only about 6% of samples",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.29497v1__rep1:C0005",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 14.878990999999587,
+        "load_seconds": 0.0024421,
+        "prompt_eval_seconds": 2.065414,
+        "eval_seconds": 12.66972,
+        "total_server_seconds": 14.7758579,
+        "prompt_tokens": 927,
+        "generated_tokens": 97,
+        "tokens_per_second": 7.66,
+        "prompt_tokens_per_second": 448.82,
+        "hardware": {
+          "samples": 13,
+          "max_system_ram_used_bytes": 16217817088,
+          "mean_system_ram_used_bytes": 16189988864.0,
+          "max_system_ram_percent": 47.3,
+          "mean_system_ram_percent": 47.24615384615384,
+          "max_cpu_percent": 59.6,
+          "mean_cpu_percent": 49.66923076923077,
+          "max_python_process_rss_bytes": 78921728,
+          "mean_python_process_rss_bytes": 78920467.6923077,
+          "max_ollama_process_rss_bytes": 147673088,
+          "mean_ollama_process_rss_bytes": 147651662.76923078,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 97.0,
+          "mean_gpu_util_percent": 37.84615384615385,
+          "max_gpu_temperature_c": 55.6,
+          "mean_gpu_temperature_c": 52.93076923076923,
+          "max_gpu_power_w": 85.01,
+          "mean_gpu_power_w": 62.54,
+          "estimated_gpu_joules": 896.1301602005959
+        }
+      }
+    },
+    {
+      "chunk": "C0006",
+      "section": "results",
+      "pages": [
+        3
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Оценка способности дистиллированных моделей кодировщиков сохранять согласованность с человеческими суждениями о приватности.",
+          "type": "method",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 3,
+              "quote": "We evaluate whether distilled encoder models can (1) learn the LLM-defined privacy task, and (2) preserve alignment with human privacy judgments.",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.29497v1__rep1:C0006",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 13.069545599999401,
+        "load_seconds": 0.0023196,
+        "prompt_eval_seconds": 1.976162,
+        "eval_seconds": 10.945052,
+        "total_server_seconds": 12.965761,
+        "prompt_tokens": 812,
+        "generated_tokens": 84,
+        "tokens_per_second": 7.67,
+        "prompt_tokens_per_second": 410.9,
+        "hardware": {
+          "samples": 11,
+          "max_system_ram_used_bytes": 16398237696,
+          "mean_system_ram_used_bytes": 16366053934.545454,
+          "max_system_ram_percent": 47.8,
+          "mean_system_ram_percent": 47.74545454545454,
+          "max_cpu_percent": 61.0,
+          "mean_cpu_percent": 53.4,
+          "max_python_process_rss_bytes": 78921728,
+          "mean_python_process_rss_bytes": 78920238.54545455,
+          "max_ollama_process_rss_bytes": 147656704,
+          "mean_ollama_process_rss_bytes": 147656704.0,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 91.0,
+          "mean_gpu_util_percent": 38.18181818181818,
+          "max_gpu_temperature_c": 55.2,
+          "mean_gpu_temperature_c": 52.81818181818182,
+          "max_gpu_power_w": 85.43,
+          "mean_gpu_power_w": 60.78818181818181,
+          "estimated_gpu_joules": 738.7285966205596
+        }
+      }
+    },
+    {
+      "chunk": "C0007",
+      "section": "results",
+      "pages": [
+        4
+      ],
+      "generated": 0,
+      "grounded": 0,
+      "raw": [],
+      "metrics": {
+        "request_id": "2603.29497v1__rep1:C0007",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 4.029982000000018,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 3.391118,
+        "eval_seconds": 0.471797,
+        "total_server_seconds": 3.927299,
+        "prompt_tokens": 1546,
+        "generated_tokens": 5,
+        "tokens_per_second": 10.6,
+        "prompt_tokens_per_second": 455.9,
+        "hardware": {
+          "samples": 4,
+          "max_system_ram_used_bytes": 16564166656,
+          "mean_system_ram_used_bytes": 16481401856.0,
+          "max_system_ram_percent": 48.3,
+          "mean_system_ram_percent": 48.075,
+          "max_cpu_percent": 48.7,
+          "mean_cpu_percent": 32.7,
+          "max_python_process_rss_bytes": 78921728,
+          "mean_python_process_rss_bytes": 78917632.0,
+          "max_ollama_process_rss_bytes": 147730432,
+          "mean_ollama_process_rss_bytes": 147712000.0,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 99.0,
+          "mean_gpu_util_percent": 79.25,
+          "max_gpu_temperature_c": 57.2,
+          "mean_gpu_temperature_c": 54.85,
+          "max_gpu_power_w": 114.12,
+          "mean_gpu_power_w": 79.97500000000001,
+          "estimated_gpu_joules": 308.1740085411072
+        }
+      }
+    },
+    {
+      "chunk": "C0008",
+      "section": "results",
+      "pages": [
+        5
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Существующие методы маскирования (например, случайная замена токенов) могут нарушать связность текста и неэффективно снижать воспринимаемую приватность, в то время как специализированные схемы требуют экспертной разметки.",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 5,
+              "quote": "Rather than reducing privacy, random masking increases the mean privacy score ( ̄S = 3.56, ∆= −0.31). This occurs because uninformed redaction disrupts coherence while preserving identifying content.",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.29497v1__rep1:C0008",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 19.194594500000676,
+        "load_seconds": 0.0022478,
+        "prompt_eval_seconds": 2.378809,
+        "eval_seconds": 16.647651,
+        "total_server_seconds": 19.0839632,
+        "prompt_tokens": 1129,
+        "generated_tokens": 125,
+        "tokens_per_second": 7.51,
+        "prompt_tokens_per_second": 474.61,
+        "hardware": {
+          "samples": 16,
+          "max_system_ram_used_bytes": 16807546880,
+          "mean_system_ram_used_bytes": 16772043520.0,
+          "max_system_ram_percent": 49.0,
+          "mean_system_ram_percent": 48.93125,
+          "max_cpu_percent": 60.1,
+          "mean_cpu_percent": 50.8625,
+          "max_python_process_rss_bytes": 78921728,
+          "mean_python_process_rss_bytes": 78920704.0,
+          "max_ollama_process_rss_bytes": 147763200,
+          "mean_ollama_process_rss_bytes": 147761152.0,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 97.0,
+          "mean_gpu_util_percent": 38.0,
+          "max_gpu_temperature_c": 56.2,
+          "mean_gpu_temperature_c": 52.80625,
+          "max_gpu_power_w": 113.62,
+          "mean_gpu_power_w": 63.211875,
+          "estimated_gpu_joules": 1148.9841103887559
+        }
+      }
+    },
+    {
+      "chunk": "C0009",
+      "section": "conclusion",
+      "pages": [
+        5
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Недостаток легких моделей для оценки приватности на основе суждений LLM",
+          "type": "method",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 5,
+              "quote": "Responding to calls for lightweight privacy evaluation models",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.29497v1__rep1:C0009",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 7.979926600000908,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 0.9243,
+        "eval_seconds": 6.903766,
+        "total_server_seconds": 7.8743522,
+        "prompt_tokens": 380,
+        "generated_tokens": 55,
+        "tokens_per_second": 7.97,
+        "prompt_tokens_per_second": 411.12,
+        "hardware": {
+          "samples": 7,
+          "max_system_ram_used_bytes": 17018368000,
+          "mean_system_ram_used_bytes": 16983369435.428572,
+          "max_system_ram_percent": 49.7,
+          "mean_system_ram_percent": 49.57142857142857,
+          "max_cpu_percent": 55.8,
+          "mean_cpu_percent": 46.471428571428575,
+          "max_python_process_rss_bytes": 78921728,
+          "mean_python_process_rss_bytes": 78919387.42857143,
+          "max_ollama_process_rss_bytes": 147795968,
+          "mean_ollama_process_rss_bytes": 147791286.85714287,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 74.0,
+          "mean_gpu_util_percent": 33.0,
+          "max_gpu_temperature_c": 53.0,
+          "mean_gpu_temperature_c": 52.44285714285714,
+          "max_gpu_power_w": 69.41,
+          "mean_gpu_power_w": 59.32285714285714,
+          "estimated_gpu_joules": 434.82859219312667
+        }
+      }
+    },
+    {
+      "chunk": "C0010",
+      "section": "limitations",
+      "pages": [
+        5
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Модели, обученные на данных учителя LLM, наследуют его приватность и предвзятость, что может быть недостаточным для обеспечения полной конфиденциальности.",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 5,
+              "quote": "Our models inherit the privacy notion and potential biases of the teacher LLM: privacy is compressed",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.29497v1__rep1:C0010",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 11.802240199998778,
+        "load_seconds": 0.002426,
+        "prompt_eval_seconds": 0.744862,
+        "eval_seconds": 10.940137,
+        "total_server_seconds": 11.6921463,
+        "prompt_tokens": 280,
+        "generated_tokens": 85,
+        "tokens_per_second": 7.77,
+        "prompt_tokens_per_second": 375.91,
+        "hardware": {
+          "samples": 10,
+          "max_system_ram_used_bytes": 17018736640,
+          "mean_system_ram_used_bytes": 17016252825.6,
+          "max_system_ram_percent": 49.7,
+          "mean_system_ram_percent": 49.68,
+          "max_cpu_percent": 60.3,
+          "mean_cpu_percent": 49.96,
+          "max_python_process_rss_bytes": 78921728,
+          "mean_python_process_rss_bytes": 78920089.6,
+          "max_ollama_process_rss_bytes": 147861504,
+          "mean_ollama_process_rss_bytes": 147854950.4,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 63.0,
+          "mean_gpu_util_percent": 30.3,
+          "max_gpu_temperature_c": 53.2,
+          "mean_gpu_temperature_c": 52.3,
+          "max_gpu_power_w": 69.38,
+          "mean_gpu_power_w": 61.952,
+          "estimated_gpu_joules": 680.8923283720017
+        }
+      }
+    },
+    {
+      "chunk": "C0011",
+      "section": "limitations",
+      "pages": [
+        6
+      ],
+      "generated": 3,
+      "grounded": 3,
+      "raw": [
+        {
+          "statement": "Слияние нескольких измерений (идентифицируемость и тематическая чувствительность) в единый балл чувствительности может исказить оценку приватности.",
+          "type": "method",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 6,
+              "quote": "into a single 1–5 sensitivity score, which may conflate multiple dimensions such as identifiability and topic sensitivity.",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        },
+        {
+          "statement": "Отсутствие тестирования переноса модели на многоязычные данные ограничивает применимость метода.",
+          "type": "data",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 6,
+              "quote": "The training data is English-only; multilingual transfer remains untested.",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        },
+        {
+          "statement": "Оценка текстов в изоляции без учета контекста аудитории, цели или ситуации делает проверку приватности ситуативной и неполной.",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 6,
+              "quote": "yet the classifier evaluates texts largely in isolation without explicit information about audience, purpose, or setting.",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.29497v1__rep1:C0011",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 32.900045399999726,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 2.929068,
+        "eval_seconds": 29.852921,
+        "total_server_seconds": 32.7930557,
+        "prompt_tokens": 1269,
+        "generated_tokens": 221,
+        "tokens_per_second": 7.4,
+        "prompt_tokens_per_second": 433.24,
+        "hardware": {
+          "samples": 28,
+          "max_system_ram_used_bytes": 17063792640,
+          "mean_system_ram_used_bytes": 17045148379.428572,
+          "max_system_ram_percent": 49.8,
+          "mean_system_ram_percent": 49.753571428571426,
+          "max_cpu_percent": 58.7,
+          "mean_cpu_percent": 53.90714285714286,
+          "max_python_process_rss_bytes": 78921728,
+          "mean_python_process_rss_bytes": 78921142.85714285,
+          "max_ollama_process_rss_bytes": 147861504,
+          "mean_ollama_process_rss_bytes": 147861504.0,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 97.0,
+          "mean_gpu_util_percent": 32.857142857142854,
+          "max_gpu_temperature_c": 56.9,
+          "mean_gpu_temperature_c": 52.771428571428565,
+          "max_gpu_power_w": 114.06,
+          "mean_gpu_power_w": 64.2325,
+          "estimated_gpu_joules": 2098.2444292378427
+        }
+      }
+    },
+    {
+      "chunk": "C0012",
+      "section": "limitations",
+      "pages": [
+        7
+      ],
+      "generated": 1,
+      "grounded": 0,
+      "raw": [
+        {
+          "statement": "Отсутствие единого стандарта для оценки приватности в текстах с использованием LLM-оценщиков.",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [],
+          "grounded": false
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.29497v1__rep1:C0012",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 8.91476209999928,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 3.382962,
+        "eval_seconds": 5.370893,
+        "total_server_seconds": 8.8099611,
+        "prompt_tokens": 1555,
+        "generated_tokens": 43,
+        "tokens_per_second": 8.01,
+        "prompt_tokens_per_second": 459.66,
+        "hardware": {
+          "samples": 8,
+          "max_system_ram_used_bytes": 17265127424,
+          "mean_system_ram_used_bytes": 17208462336.0,
+          "max_system_ram_percent": 50.4,
+          "mean_system_ram_percent": 50.225,
+          "max_cpu_percent": 60.6,
+          "mean_cpu_percent": 44.65,
+          "max_python_process_rss_bytes": 78921728,
+          "mean_python_process_rss_bytes": 78919680.0,
+          "max_ollama_process_rss_bytes": 147886080,
+          "mean_ollama_process_rss_bytes": 147883008.0,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 99.0,
+          "mean_gpu_util_percent": 47.125,
+          "max_gpu_temperature_c": 57.3,
+          "mean_gpu_temperature_c": 54.2125,
+          "max_gpu_power_w": 102.06,
+          "mean_gpu_power_w": 71.70875,
+          "estimated_gpu_joules": 596.7880773544312
+        }
+      }
+    },
+    {
+      "chunk": "C0013",
+      "section": "limitations",
+      "pages": [
+        8
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Отсутствие единого открытого набора данных для оценки приватности в различных жанрах и контекстах, включая блогинг, корпоративную переписку, медицинские вопросы и форумы.",
+          "type": "data",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 8,
+              "quote": "To construct a diverse and coherent valid privacy corpus, we aggregate user-written texts from ten publicly available datasets spanning blogs, emails, health-related forums, legal advice, reviews, microblogs, and online discussions.",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.29497v1__rep1:C0013",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 17.068662100000438,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 2.248451,
+        "eval_seconds": 14.560392,
+        "total_server_seconds": 16.8513696,
+        "prompt_tokens": 1029,
+        "generated_tokens": 110,
+        "tokens_per_second": 7.55,
+        "prompt_tokens_per_second": 457.65,
+        "hardware": {
+          "samples": 15,
+          "max_system_ram_used_bytes": 17480728576,
+          "mean_system_ram_used_bytes": 17454638694.4,
+          "max_system_ram_percent": 51.0,
+          "mean_system_ram_percent": 50.940000000000005,
+          "max_cpu_percent": 61.4,
+          "mean_cpu_percent": 53.70666666666667,
+          "max_python_process_rss_bytes": 78921728,
+          "mean_python_process_rss_bytes": 78920635.73333333,
+          "max_ollama_process_rss_bytes": 147886080,
+          "mean_ollama_process_rss_bytes": 147886080.0,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 98.0,
+          "mean_gpu_util_percent": 38.06666666666667,
+          "max_gpu_temperature_c": 56.1,
+          "mean_gpu_temperature_c": 53.306666666666665,
+          "max_gpu_power_w": 84.76,
+          "mean_gpu_power_w": 63.116,
+          "estimated_gpu_joules": 1060.0769148111344
+        }
+      }
+    },
+    {
+      "chunk": "C0014",
+      "section": "limitations",
+      "pages": [
+        9
+      ],
+      "generated": 3,
+      "grounded": 2,
+      "raw": [
+        {
+          "statement": "Недостаток данных о приватности в неформальных и специфических по жанру онлайн-сообщениях (например, юридические советы, психическое здоровье).",
+          "type": "data",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 9,
+              "quote": "Reddit Legal Advice (RLA) contains nearly 100k informal legal help-seeking posts",
+              "verified": false
+            }
+          ],
+          "grounded": false
+        },
+        {
+          "statement": "Недостаток данных о приватности в сжатых текстовых форматах микроблогирования, где идентификаторы могут быть контекстуальными.",
+          "type": "data",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 9,
+              "quote": "Including Twitter ensures the corpus captures privacy signals in highly compressed text",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        },
+        {
+          "statement": "Отсутствие инструментов для автоматической оценки уровня приватности в текстах с использованием единой дискретной шкалы от 1 до 5.",
+          "type": "tool",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 9,
+              "quote": "We use a structured prompt that enforces the discrete 1–5 privacy scale",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.29497v1__rep1:C0014",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 32.95573379999951,
+        "load_seconds": 0.0023341,
+        "prompt_eval_seconds": 2.386435,
+        "eval_seconds": 30.41702,
+        "total_server_seconds": 32.8442066,
+        "prompt_tokens": 1089,
+        "generated_tokens": 226,
+        "tokens_per_second": 7.43,
+        "prompt_tokens_per_second": 456.33,
+        "hardware": {
+          "samples": 28,
+          "max_system_ram_used_bytes": 17674735616,
+          "mean_system_ram_used_bytes": 17658990738.285713,
+          "max_system_ram_percent": 51.6,
+          "mean_system_ram_percent": 51.557142857142864,
+          "max_cpu_percent": 62.4,
+          "mean_cpu_percent": 52.35,
+          "max_python_process_rss_bytes": 78921728,
+          "mean_python_process_rss_bytes": 78921142.85714285,
+          "max_ollama_process_rss_bytes": 148094976,
+          "mean_ollama_process_rss_bytes": 147978825.14285713,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 97.0,
+          "mean_gpu_util_percent": 34.17857142857143,
+          "max_gpu_temperature_c": 56.8,
+          "mean_gpu_temperature_c": 53.525,
+          "max_gpu_power_w": 113.78,
+          "mean_gpu_power_w": 62.62714285714286,
+          "estimated_gpu_joules": 2042.740620827675
+        }
+      }
+    }
+  ],
+  "merge_metrics": [
+    {
+      "request_id": "2603.29497v1__rep1:merge:0:0",
+      "role": "proposer_merge",
+      "model": "qwen3.5:4b-bf16",
+      "attempt": 0,
+      "success": true,
+      "retried": false,
+      "num_predict": 1800,
+      "num_ctx": 6144,
+      "temperature": 0,
+      "repeat_penalty": null,
+      "repeat_last_n": null,
+      "recovery_mode": null,
+      "seed": 42,
+      "done_reason": "stop",
+      "wall_seconds": 65.35205099999985,
+      "load_seconds": 0.0022196,
+      "prompt_eval_seconds": 2.04208,
+      "eval_seconds": 63.168822,
+      "total_server_seconds": 65.2494167,
+      "prompt_tokens": 760,
+      "generated_tokens": 466,
+      "tokens_per_second": 7.38,
+      "prompt_tokens_per_second": 372.17,
+      "hardware": {
+        "samples": 55,
+        "max_system_ram_used_bytes": 17874710528,
+        "mean_system_ram_used_bytes": 17863378832.29091,
+        "max_system_ram_percent": 52.2,
+        "mean_system_ram_percent": 52.10727272727273,
+        "max_cpu_percent": 60.5,
+        "mean_cpu_percent": 54.42181818181818,
+        "max_python_process_rss_bytes": 78921728,
+        "mean_python_process_rss_bytes": 78921430.10909091,
+        "max_ollama_process_rss_bytes": 148381696,
+        "mean_ollama_process_rss_bytes": 148375738.1818182,
+        "max_gpu_mem_mb": 6825.0,
+        "mean_gpu_mem_mb": 6825.0,
+        "max_gpu_util_percent": 97.0,
+        "mean_gpu_util_percent": 31.727272727272727,
+        "max_gpu_temperature_c": 56.5,
+        "mean_gpu_temperature_c": 53.88909090909091,
+        "max_gpu_power_w": 96.6,
+        "mean_gpu_power_w": 62.401636363636364,
+        "estimated_gpu_joules": 4073.6838683223723
+      }
+    },
+    {
+      "request_id": "2603.29497v1__rep1:merge:0:1",
+      "role": "proposer_merge",
+      "model": "qwen3.5:4b-bf16",
+      "attempt": 0,
+      "success": true,
+      "retried": false,
+      "num_predict": 1800,
+      "num_ctx": 6144,
+      "temperature": 0,
+      "repeat_penalty": null,
+      "repeat_last_n": null,
+      "recovery_mode": null,
+      "seed": 42,
+      "done_reason": "stop",
+      "wall_seconds": 49.14765809999881,
+      "load_seconds": 0.0,
+      "prompt_eval_seconds": 1.249854,
+      "eval_seconds": 47.753916,
+      "total_server_seconds": 49.0432395,
+      "prompt_tokens": 648,
+      "generated_tokens": 354,
+      "tokens_per_second": 7.41,
+      "prompt_tokens_per_second": 518.46,
+      "hardware": {
+        "samples": 41,
+        "max_system_ram_used_bytes": 18084106240,
+        "mean_system_ram_used_bytes": 18068137334.634148,
+        "max_system_ram_percent": 52.8,
+        "mean_system_ram_percent": 52.70000000000001,
+        "max_cpu_percent": 62.9,
+        "mean_cpu_percent": 53.71707317073171,
+        "max_python_process_rss_bytes": 78921728,
+        "mean_python_process_rss_bytes": 78921328.3902439,
+        "max_ollama_process_rss_bytes": 148402176,
+        "mean_ollama_process_rss_bytes": 148355521.5609756,
+        "max_gpu_mem_mb": 6825.0,
+        "mean_gpu_mem_mb": 6825.0,
+        "max_gpu_util_percent": 99.0,
+        "mean_gpu_util_percent": 30.70731707317073,
+        "max_gpu_temperature_c": 56.1,
+        "mean_gpu_temperature_c": 54.31707317073171,
+        "max_gpu_power_w": 69.6,
+        "mean_gpu_power_w": 61.04682926829268,
+        "estimated_gpu_joules": 2942.200290710926
+      }
+    },
+    {
+      "request_id": "2603.29497v1__rep1:merge:0:2",
+      "role": "proposer_merge",
+      "model": "qwen3.5:4b-bf16",
+      "attempt": 0,
+      "success": true,
+      "retried": false,
+      "num_predict": 1800,
+      "num_ctx": 6144,
+      "temperature": 0,
+      "repeat_penalty": null,
+      "repeat_last_n": null,
+      "recovery_mode": null,
+      "seed": 42,
+      "done_reason": "stop",
+      "wall_seconds": 25.121284100001503,
+      "load_seconds": 0.0,
+      "prompt_eval_seconds": 1.080609,
+      "eval_seconds": 23.893429,
+      "total_server_seconds": 25.0151834,
+      "prompt_tokens": 530,
+      "generated_tokens": 180,
+      "tokens_per_second": 7.53,
+      "prompt_tokens_per_second": 490.46,
+      "hardware": {
+        "samples": 21,
+        "max_system_ram_used_bytes": 18269335552,
+        "mean_system_ram_used_bytes": 18255065088.0,
+        "max_system_ram_percent": 53.3,
+        "mean_system_ram_percent": 53.266666666666666,
+        "max_cpu_percent": 60.3,
+        "mean_cpu_percent": 52.285714285714285,
+        "max_python_process_rss_bytes": 78921728,
+        "mean_python_process_rss_bytes": 78920947.8095238,
+        "max_ollama_process_rss_bytes": 148353024,
+        "mean_ollama_process_rss_bytes": 148351853.7142857,
+        "max_gpu_mem_mb": 6825.0,
+        "mean_gpu_mem_mb": 6825.0,
+        "max_gpu_util_percent": 39.0,
+        "mean_gpu_util_percent": 29.142857142857142,
+        "max_gpu_temperature_c": 55.9,
+        "mean_gpu_temperature_c": 54.46190476190476,
+        "max_gpu_power_w": 70.18,
+        "mean_gpu_power_w": 55.74285714285714,
+        "estimated_gpu_joules": 1345.3133848762513
+      }
+    },
+    {
+      "request_id": "2603.29497v1__rep1:merge:1:0",
+      "role": "proposer_merge",
+      "model": "qwen3.5:4b-bf16",
+      "attempt": 0,
+      "success": true,
+      "retried": false,
+      "num_predict": 1800,
+      "num_ctx": 6144,
+      "temperature": 0,
+      "repeat_penalty": null,
+      "repeat_last_n": null,
+      "recovery_mode": null,
+      "seed": 42,
+      "done_reason": "stop",
+      "wall_seconds": 63.883931099999245,
+      "load_seconds": 0.0,
+      "prompt_eval_seconds": 0.233353,
+      "eval_seconds": 63.474811,
+      "total_server_seconds": 63.7828697,
+      "prompt_tokens": 760,
+      "generated_tokens": 466,
+      "tokens_per_second": 7.34,
+      "prompt_tokens_per_second": 3256.87,
+      "hardware": {
+        "samples": 53,
+        "max_system_ram_used_bytes": 18266181632,
+        "mean_system_ram_used_bytes": 18246140135.849056,
+        "max_system_ram_percent": 53.3,
+        "mean_system_ram_percent": 53.22830188679245,
+        "max_cpu_percent": 60.0,
+        "mean_cpu_percent": 53.9,
+        "max_python_process_rss_bytes": 78921728,
+        "mean_python_process_rss_bytes": 78921418.86792453,
+        "max_ollama_process_rss_bytes": 148353024,
+        "mean_ollama_process_rss_bytes": 148331693.88679245,
+        "max_gpu_mem_mb": 6825.0,
+        "mean_gpu_mem_mb": 6825.0,
+        "max_gpu_util_percent": 33.0,
+        "mean_gpu_util_percent": 29.9811320754717,
+        "max_gpu_temperature_c": 55.0,
+        "mean_gpu_temperature_c": 54.43962264150944,
+        "max_gpu_power_w": 69.32,
+        "mean_gpu_power_w": 61.5622641509434,
+        "estimated_gpu_joules": 3851.696869471073
+      }
+    },
+    {
+      "request_id": "2603.29497v1__rep1:merge:1:1",
+      "role": "proposer_merge",
+      "model": "qwen3.5:4b-bf16",
+      "attempt": 0,
+      "success": true,
+      "retried": false,
+      "num_predict": 1800,
+      "num_ctx": 6144,
+      "temperature": 0,
+      "repeat_penalty": null,
+      "repeat_last_n": null,
+      "recovery_mode": null,
+      "seed": 42,
+      "done_reason": "stop",
+      "wall_seconds": 48.45684839999922,
+      "load_seconds": 0.0,
+      "prompt_eval_seconds": 0.243699,
+      "eval_seconds": 48.047547,
+      "total_server_seconds": 48.340923,
+      "prompt_tokens": 648,
+      "generated_tokens": 354,
+      "tokens_per_second": 7.37,
+      "prompt_tokens_per_second": 2659.02,
+      "hardware": {
+        "samples": 41,
+        "max_system_ram_used_bytes": 18259718144,
+        "mean_system_ram_used_bytes": 18248787118.82927,
+        "max_system_ram_percent": 53.3,
+        "mean_system_ram_percent": 53.25609756097561,
+        "max_cpu_percent": 59.2,
+        "mean_cpu_percent": 53.760975609756095,
+        "max_python_process_rss_bytes": 78921728,
+        "mean_python_process_rss_bytes": 78921328.3902439,
+        "max_ollama_process_rss_bytes": 148258816,
+        "mean_ollama_process_rss_bytes": 148258816.0,
+        "max_gpu_mem_mb": 6825.0,
+        "mean_gpu_mem_mb": 6825.0,
+        "max_gpu_util_percent": 32.0,
+        "mean_gpu_util_percent": 29.51219512195122,
+        "max_gpu_temperature_c": 54.9,
+        "mean_gpu_temperature_c": 54.36585365853659,
+        "max_gpu_power_w": 69.42,
+        "mean_gpu_power_w": 60.4909756097561,
+        "estimated_gpu_joules": 2906.6604735040664
+      }
+    },
+    {
+      "request_id": "2603.29497v1__rep1:merge:1:2",
+      "role": "proposer_merge",
+      "model": "qwen3.5:4b-bf16",
+      "attempt": 0,
+      "success": true,
+      "retried": false,
+      "num_predict": 1800,
+      "num_ctx": 6144,
+      "temperature": 0,
+      "repeat_penalty": null,
+      "repeat_last_n": null,
+      "recovery_mode": null,
+      "seed": 42,
+      "done_reason": "stop",
+      "wall_seconds": 24.907968899999105,
+      "load_seconds": 0.0,
+      "prompt_eval_seconds": 0.93421,
+      "eval_seconds": 23.824283,
+      "total_server_seconds": 24.8037567,
+      "prompt_tokens": 453,
+      "generated_tokens": 180,
+      "tokens_per_second": 7.56,
+      "prompt_tokens_per_second": 484.9,
+      "hardware": {
+        "samples": 21,
+        "max_system_ram_used_bytes": 18266058752,
+        "mean_system_ram_used_bytes": 18260612242.285713,
+        "max_system_ram_percent": 53.3,
+        "mean_system_ram_percent": 53.290476190476184,
+        "max_cpu_percent": 58.8,
+        "mean_cpu_percent": 52.18095238095238,
+        "max_python_process_rss_bytes": 78921728,
+        "mean_python_process_rss_bytes": 78920947.8095238,
+        "max_ollama_process_rss_bytes": 148258816,
+        "mean_ollama_process_rss_bytes": 148258816.0,
+        "max_gpu_mem_mb": 6825.0,
+        "mean_gpu_mem_mb": 6825.0,
+        "max_gpu_util_percent": 71.0,
+        "mean_gpu_util_percent": 30.80952380952381,
+        "max_gpu_temperature_c": 55.4,
+        "mean_gpu_temperature_c": 54.523809523809526,
+        "max_gpu_power_w": 69.19,
+        "mean_gpu_power_w": 62.472857142857144,
+        "estimated_gpu_joules": 1493.7704700136185
+      }
+    },
+    {
+      "request_id": "2603.29497v1__rep1:final",
+      "role": "proposer_final",
+      "model": "qwen3.5:4b-bf16",
+      "attempt": 0,
+      "success": true,
+      "retried": false,
+      "num_predict": 1800,
+      "num_ctx": 6144,
+      "temperature": 0,
+      "repeat_penalty": null,
+      "repeat_last_n": null,
+      "recovery_mode": null,
+      "seed": 42,
+      "done_reason": "stop",
+      "wall_seconds": 50.353210899998885,
+      "load_seconds": 0.0,
+      "prompt_eval_seconds": 3.391313,
+      "eval_seconds": 46.824373,
+      "total_server_seconds": 50.251407,
+      "prompt_tokens": 1348,
+      "generated_tokens": 344,
+      "tokens_per_second": 7.35,
+      "prompt_tokens_per_second": 397.49,
+      "hardware": {
+        "samples": 42,
+        "max_system_ram_used_bytes": 18453676032,
+        "mean_system_ram_used_bytes": 18434921618.285713,
+        "max_system_ram_percent": 53.8,
+        "mean_system_ram_percent": 53.773809523809526,
+        "max_cpu_percent": 59.3,
+        "mean_cpu_percent": 52.95238095238095,
+        "max_python_process_rss_bytes": 78921728,
+        "mean_python_process_rss_bytes": 78921337.90476191,
+        "max_ollama_process_rss_bytes": 148258816,
+        "mean_ollama_process_rss_bytes": 148102875.42857143,
+        "max_gpu_mem_mb": 6825.0,
+        "mean_gpu_mem_mb": 6825.0,
+        "max_gpu_util_percent": 99.0,
+        "mean_gpu_util_percent": 34.38095238095238,
+        "max_gpu_temperature_c": 59.0,
+        "mean_gpu_temperature_c": 53.99047619047619,
+        "max_gpu_power_w": 114.01,
+        "mean_gpu_power_w": 63.32142857142857,
+        "estimated_gpu_joules": 3118.7319664239885
+      }
+    }
+  ],
+  "repetition": 1,
+  "paper_sha256": "88ee699b08da6e6eb8c690c9ac6449cb5f4678bdf3fc412f01d2c1e2b7c2b6d2"
+}

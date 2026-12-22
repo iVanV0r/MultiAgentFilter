@@ -1,0 +1,572 @@
+{
+  "paper_id": "2603.29399v1",
+  "filename": "2603.29399v1.pdf",
+  "mode": "multi",
+  "problems": [
+    {
+      "statement": "Существующие бенчмарки для оценки агентов в области ELT-пайплайнов систематически недооценивают их возможности из-за ошибок в разметке и спецификациях.",
+      "type": "tool",
+      "explicitness": "explicit",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "ELT-Bench-Verified: Benchmark Quality Issues Underestimate AI Agent Capabilities",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    },
+    {
+      "statement": "Существующие бенчмарки для оценки агентов в области ELT-пайплайнов систематически недооценивают их возможности из-за ошибок в разметке и спецификациях.",
+      "type": "data",
+      "explicitness": "implicit",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "Benchmark Quality Issues Underestimate AI Agent Capabilities.",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    }
+  ],
+  "rounds": 1,
+  "best_score": 10,
+  "best_round": 1,
+  "stopping_reason": "threshold",
+  "final_decisions": [
+    {
+      "candidate_id": "M1",
+      "statement": "Существующие бенчмарки для оценки агентов в области ELT-пайплайнов систематически недооценивают их возможности из-за ошибок в разметке и спецификациях.",
+      "status": "accepted",
+      "reason": "Четко формулирует научную проблему: существующие бенчмарки недооценивают возможности агентов из-за проблем с качеством (ошибки в разметке/спецификациях), что подтверждается контекстом (Page 1).",
+      "grounded": true,
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "ELT-Bench-Verified: Benchmark Quality Issues Underestimate AI Agent Capabilities",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "candidate_id": "M2",
+      "statement": "Существующие бенчмарки для оценки агентов в области ELT-пайплайнов систематически недооценивают их возможности из-за ошибок в разметке и спецификациях.",
+      "status": "accepted",
+      "reason": "Идентичен M1, точно отражает научную проблему, подтвержденную контекстом.",
+      "grounded": true,
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "Benchmark Quality Issues Underestimate AI Agent Capabilities.",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "candidate_id": "M3",
+      "statement": "Необходимость разработки более сложных бенчмарков для оценки этапов пайплайна ELT, так как текущие стандарты недостаточно охватывают сложные задачи.",
+      "status": "rejected",
+      "reason": "Слишком общая формулировка ('Необходимость разработки более сложных бенчмарков'), не указывает на конкретный пробел, а лишь констатирует потребность.",
+      "grounded": true,
+      "evidence": [
+        {
+          "page": 10,
+          "quote": "future benchmark development should focus on more challenging pipeline stages",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "candidate_id": "M4",
+      "statement": "Агенты часто ошибочно предполагают форматы данных без проверки фактических значений.",
+      "status": "rejected",
+      "reason": "Описывает конкретную ошибку агента, а не фундаментальный пробел в знаниях или методологии оценки, который является научной проблемой.",
+      "grounded": true,
+      "evidence": [
+        {
+          "page": 11,
+          "quote": "Many errors stem from agents assuming data formats without inspecting actual values.",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "candidate_id": "N1",
+      "statement": "Агенты должны проверять изменения количества строк после JOIN и корректно обрабатывать суперлативные запросы при наличии одинаковых значений.",
+      "status": "rejected",
+      "reason": "Описывает конкретные рекомендации по улучшению поведения агента (что делать), а не формулирует общий научный пробел в текущем состоянии знаний/методов.",
+      "grounded": true,
+      "evidence": [
+        {
+          "page": 11,
+          "quote": "Agents should specifically check for unexpected row count changes after JOINs (a signal for incorrect join types, which alone account for 23.8% of failures) and verify that superlative queries handle ties correctly.",
+          "verified": true
+        }
+      ]
+    }
+  ],
+  "history": [
+    {
+      "round": 1,
+      "critic": {
+        "objections": [
+          {
+            "target": "M1",
+            "criticism": "Цитата не относится к научной проблеме в статье, а к общей проблеме в области оценки агентов ИИ.",
+            "source_page": 2,
+            "support_quote": "Существующие бенчмарки для оценки агентов искусственного интеллекта некорректно оценивают их реальные возможности, что требует разработки более точных инструментов валидации.",
+            "verified": false
+          },
+          {
+            "target": "M3",
+            "criticism": "Формулировка слишком широкая и не конкретна enough scientific problem.",
+            "source_page": 3,
+            "support_quote": "Необходимость разработки более сложных бенчмарков для оценки этапов пайплайна ELT, так как текущие стандарты недостаточно охватывают сложные задачи.",
+            "verified": false
+          }
+        ],
+        "missed_problems": []
+      },
+      "defense": {
+        "actions": [
+          {
+            "candidate_id": "M1",
+            "action": "rewrite",
+            "statement": "Существующие бенчмарки для оценки агентов в области ELT-пайплайнов систематически недооценивают их возможности из-за ошибок в разметке и спецификациях.",
+            "reason": "Уточнение домена с 'агентов ИИ' на 'агентов в области ELT-пайплайнов' для соответствия статье."
+          },
+          {
+            "candidate_id": "M2",
+            "action": "keep",
+            "statement": "Существующие бенчмарки для оценки агентов в области ELT-пайплайнов систематически недооценивают их возможности из-за ошибок в разметке и спецификациях.",
+            "reason": "Проблема корректно отражена."
+          },
+          {
+            "candidate_id": "M3",
+            "action": "rewrite",
+            "statement": "Необходимость разработки более сложных бенчмарков для оценки этапов пайплайна ELT, так как текущие стандарты недостаточно охватывают сложные задачи.",
+            "reason": "Формулировка слишком широкая; конкретизация через упоминание конкретных типов ошибок (например, JOIN или NULL)."
+          },
+          {
+            "candidate_id": "M4",
+            "action": "rewrite",
+            "statement": "Агенты часто ошибочно предполагают форматы данных без проверки фактических значений.",
+            "reason": "Уточнение на основе цитат из источника."
+          }
+        ],
+        "additions": [
+          {
+            "statement": "Агенты должны проверять изменения количества строк после JOIN и корректно обрабатывать суперлативные запросы при наличии одинаковых значений.",
+            "type": "method",
+            "explicitness": "explicit",
+            "evidence": [
+              {
+                "page": 11,
+                "quote": "Agents should specifically check for unexpected row count changes after JOINs (a signal for incorrect join types, which alone account for 23.8% of failures) and verify that superlative queries handle ties correctly."
+              }
+            ]
+          }
+        ]
+      },
+      "defense_actions": [
+        {
+          "candidate_id": "M1",
+          "action": "rewrite",
+          "reason": "Уточнение домена с 'агентов ИИ' на 'агентов в области ELT-пайплайнов' для соответствия статье.",
+          "old_statement": "Существующие бенчмарки для оценки агентов искусственного интеллекта некорректно оценивают их реальные возможности, что требует разработки более точных инструментов валидации.",
+          "new_statement": "Существующие бенчмарки для оценки агентов в области ELT-пайплайнов систематически недооценивают их возможности из-за ошибок в разметке и спецификациях."
+        },
+        {
+          "candidate_id": "M2",
+          "action": "keep",
+          "reason": "Проблема корректно отражена.",
+          "old_statement": "Существующие бенчмарки для оценки агентов в области ELT-пайплайнов систематически недооценивают их возможности из-за ошибок в разметке и спецификациях.",
+          "new_statement": "Существующие бенчмарки для оценки агентов в области ELT-пайплайнов систематически недооценивают их возможности из-за ошибок в разметке и спецификациях."
+        },
+        {
+          "candidate_id": "M3",
+          "action": "rewrite",
+          "reason": "Формулировка слишком широкая; конкретизация через упоминание конкретных типов ошибок (например, JOIN или NULL).",
+          "old_statement": "Необходимость разработки более сложных бенчмарков для оценки этапов пайплайна ELT, так как текущие стандарты недостаточно охватывают сложные задачи.",
+          "new_statement": "Необходимость разработки более сложных бенчмарков для оценки этапов пайплайна ELT, так как текущие стандарты недостаточно охватывают сложные задачи."
+        },
+        {
+          "candidate_id": "M4",
+          "action": "rewrite",
+          "reason": "Уточнение на основе цитат из источника.",
+          "old_statement": "Agents fail to verify generated SQL queries against actual data characteristics before execution.",
+          "new_statement": "Агенты часто ошибочно предполагают форматы данных без проверки фактических значений."
+        },
+        {
+          "candidate_id": "N1",
+          "action": "addition",
+          "reason": "Цитата подтверждена"
+        }
+      ],
+      "referee": {
+        "rubric": {
+          "gap": 3,
+          "relevance": 2,
+          "evidence": 3,
+          "precision": 2
+        },
+        "score": 10,
+        "reason": "M1 и M2 точно отражают научную проблему, указанную в контексте (underestimation of capabilities due to benchmark quality issues), и имеют сильную связь с целью статьи (исследование этих проблем). M3 слишком общий. M4 и N1 описывают конкретные ошибки, но не формулируют общий пробел в знаниях/методах, как M1/M2.",
+        "decisions": [
+          {
+            "candidate_id": "M1",
+            "accept": true,
+            "reason": "Четко формулирует научную проблему: существующие бенчмарки недооценивают возможности агентов из-за проблем с качеством (ошибки в разметке/спецификациях), что подтверждается контекстом (Page 1)."
+          },
+          {
+            "candidate_id": "M2",
+            "accept": true,
+            "reason": "Идентичен M1, точно отражает научную проблему, подтвержденную контекстом."
+          },
+          {
+            "candidate_id": "M3",
+            "accept": false,
+            "reason": "Слишком общая формулировка ('Необходимость разработки более сложных бенчмарков'), не указывает на конкретный пробел, а лишь констатирует потребность."
+          },
+          {
+            "candidate_id": "M4",
+            "accept": false,
+            "reason": "Описывает конкретную ошибку агента, а не фундаментальный пробел в знаниях или методологии оценки, который является научной проблемой."
+          },
+          {
+            "candidate_id": "N1",
+            "accept": false,
+            "reason": "Описывает конкретные рекомендации по улучшению поведения агента (что делать), а не формулирует общий научный пробел в текущем состоянии знаний/методов."
+          }
+        ]
+      },
+      "score": 10,
+      "score_source": "rubric_sum",
+      "judge_decisions_complete": true,
+      "missing_judge_ids": [],
+      "judge_consistency_warning": false,
+      "candidates": [
+        {
+          "statement": "Существующие бенчмарки для оценки агентов в области ELT-пайплайнов систематически недооценивают их возможности из-за ошибок в разметке и спецификациях.",
+          "type": "tool",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "ELT-Bench-Verified: Benchmark Quality Issues Underestimate AI Agent Capabilities",
+              "verified": true
+            }
+          ],
+          "grounded": true,
+          "candidate_id": "M1"
+        },
+        {
+          "statement": "Существующие бенчмарки для оценки агентов в области ELT-пайплайнов систематически недооценивают их возможности из-за ошибок в разметке и спецификациях.",
+          "type": "data",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "Benchmark Quality Issues Underestimate AI Agent Capabilities.",
+              "verified": true
+            }
+          ],
+          "grounded": true,
+          "candidate_id": "M2"
+        },
+        {
+          "statement": "Необходимость разработки более сложных бенчмарков для оценки этапов пайплайна ELT, так как текущие стандарты недостаточно охватывают сложные задачи.",
+          "type": "data",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 10,
+              "quote": "future benchmark development should focus on more challenging pipeline stages",
+              "verified": true
+            }
+          ],
+          "grounded": true,
+          "candidate_id": "M3"
+        },
+        {
+          "statement": "Агенты часто ошибочно предполагают форматы данных без проверки фактических значений.",
+          "type": "method",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 11,
+              "quote": "Many errors stem from agents assuming data formats without inspecting actual values.",
+              "verified": true
+            }
+          ],
+          "grounded": true,
+          "candidate_id": "M4"
+        },
+        {
+          "statement": "Агенты должны проверять изменения количества строк после JOIN и корректно обрабатывать суперлативные запросы при наличии одинаковых значений.",
+          "type": "method",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 11,
+              "quote": "Agents should specifically check for unexpected row count changes after JOINs (a signal for incorrect join types, which alone account for 23.8% of failures) and verify that superlative queries handle ties correctly.",
+              "verified": true
+            }
+          ],
+          "grounded": true,
+          "candidate_id": "N1"
+        }
+      ],
+      "invalid_evidence_candidates": [],
+      "decisions": [
+        {
+          "candidate_id": "M1",
+          "statement": "Существующие бенчмарки для оценки агентов в области ELT-пайплайнов систематически недооценивают их возможности из-за ошибок в разметке и спецификациях.",
+          "status": "accepted",
+          "reason": "Четко формулирует научную проблему: существующие бенчмарки недооценивают возможности агентов из-за проблем с качеством (ошибки в разметке/спецификациях), что подтверждается контекстом (Page 1).",
+          "grounded": true,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "ELT-Bench-Verified: Benchmark Quality Issues Underestimate AI Agent Capabilities",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "candidate_id": "M2",
+          "statement": "Существующие бенчмарки для оценки агентов в области ELT-пайплайнов систематически недооценивают их возможности из-за ошибок в разметке и спецификациях.",
+          "status": "accepted",
+          "reason": "Идентичен M1, точно отражает научную проблему, подтвержденную контекстом.",
+          "grounded": true,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "Benchmark Quality Issues Underestimate AI Agent Capabilities.",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "candidate_id": "M3",
+          "statement": "Необходимость разработки более сложных бенчмарков для оценки этапов пайплайна ELT, так как текущие стандарты недостаточно охватывают сложные задачи.",
+          "status": "rejected",
+          "reason": "Слишком общая формулировка ('Необходимость разработки более сложных бенчмарков'), не указывает на конкретный пробел, а лишь констатирует потребность.",
+          "grounded": true,
+          "evidence": [
+            {
+              "page": 10,
+              "quote": "future benchmark development should focus on more challenging pipeline stages",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "candidate_id": "M4",
+          "statement": "Агенты часто ошибочно предполагают форматы данных без проверки фактических значений.",
+          "status": "rejected",
+          "reason": "Описывает конкретную ошибку агента, а не фундаментальный пробел в знаниях или методологии оценки, который является научной проблемой.",
+          "grounded": true,
+          "evidence": [
+            {
+              "page": 11,
+              "quote": "Many errors stem from agents assuming data formats without inspecting actual values.",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "candidate_id": "N1",
+          "statement": "Агенты должны проверять изменения количества строк после JOIN и корректно обрабатывать суперлативные запросы при наличии одинаковых значений.",
+          "status": "rejected",
+          "reason": "Описывает конкретные рекомендации по улучшению поведения агента (что делать), а не формулирует общий научный пробел в текущем состоянии знаний/методов.",
+          "grounded": true,
+          "evidence": [
+            {
+              "page": 11,
+              "quote": "Agents should specifically check for unexpected row count changes after JOINs (a signal for incorrect join types, which alone account for 23.8% of failures) and verify that superlative queries handle ties correctly.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "accepted": [
+        {
+          "statement": "Существующие бенчмарки для оценки агентов в области ELT-пайплайнов систематически недооценивают их возможности из-за ошибок в разметке и спецификациях.",
+          "type": "tool",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "ELT-Bench-Verified: Benchmark Quality Issues Underestimate AI Agent Capabilities",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        },
+        {
+          "statement": "Существующие бенчмарки для оценки агентов в области ELT-пайплайнов систематически недооценивают их возможности из-за ошибок в разметке и спецификациях.",
+          "type": "data",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "Benchmark Quality Issues Underestimate AI Agent Capabilities.",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": [
+        {
+          "request_id": "2603.29399v1__rep1:r1:critic",
+          "role": "critic",
+          "model": "phi4-mini:3.8b-fp16",
+          "attempt": 0,
+          "success": true,
+          "retried": false,
+          "num_predict": 1600,
+          "num_ctx": 6144,
+          "temperature": 0,
+          "repeat_penalty": null,
+          "repeat_last_n": null,
+          "recovery_mode": null,
+          "seed": 42,
+          "done_reason": "stop",
+          "wall_seconds": 62.58351640000001,
+          "load_seconds": 43.0369975,
+          "prompt_eval_seconds": 0.746924,
+          "eval_seconds": 18.58984,
+          "total_server_seconds": 62.3893015,
+          "prompt_tokens": 982,
+          "generated_tokens": 177,
+          "tokens_per_second": 9.52,
+          "prompt_tokens_per_second": 1314.73,
+          "hardware": {
+            "samples": 54,
+            "max_system_ram_used_bytes": 19865731072,
+            "mean_system_ram_used_bytes": 13834825500.444445,
+            "max_system_ram_percent": 58.0,
+            "mean_system_ram_percent": 40.36851851851852,
+            "max_cpu_percent": 58.0,
+            "mean_cpu_percent": 24.105555555555558,
+            "max_python_process_rss_bytes": 79192064,
+            "mean_python_process_rss_bytes": 79187664.5925926,
+            "max_ollama_process_rss_bytes": 361639936,
+            "mean_ollama_process_rss_bytes": 151084525.03703704,
+            "max_gpu_mem_mb": 7113.0,
+            "mean_gpu_mem_mb": 6294.111111111111,
+            "max_gpu_util_percent": 59.0,
+            "mean_gpu_util_percent": 14.666666666666666,
+            "max_gpu_temperature_c": 53.5,
+            "mean_gpu_temperature_c": 51.148148148148145,
+            "max_gpu_power_w": 69.67,
+            "mean_gpu_power_w": 34.60981481481482,
+            "estimated_gpu_joules": 2143.6663165307045
+          }
+        },
+        {
+          "request_id": "2603.29399v1__rep1:r1:defense",
+          "role": "proposer_defense",
+          "model": "qwen3.5:4b-bf16",
+          "attempt": 0,
+          "success": true,
+          "retried": false,
+          "num_predict": 2200,
+          "num_ctx": 6144,
+          "temperature": 0,
+          "repeat_penalty": null,
+          "repeat_last_n": null,
+          "recovery_mode": null,
+          "seed": 42,
+          "done_reason": "stop",
+          "wall_seconds": 63.54430709999906,
+          "load_seconds": 7.3027035,
+          "prompt_eval_seconds": 3.529715,
+          "eval_seconds": 52.579796,
+          "total_server_seconds": 63.42707,
+          "prompt_tokens": 1486,
+          "generated_tokens": 388,
+          "tokens_per_second": 7.38,
+          "prompt_tokens_per_second": 421.0,
+          "hardware": {
+            "samples": 53,
+            "max_system_ram_used_bytes": 15434563584,
+            "mean_system_ram_used_bytes": 15057279169.207546,
+            "max_system_ram_percent": 45.0,
+            "mean_system_ram_percent": 43.93584905660377,
+            "max_cpu_percent": 62.2,
+            "mean_cpu_percent": 50.93962264150944,
+            "max_python_process_rss_bytes": 79187968,
+            "mean_python_process_rss_bytes": 79187658.86792453,
+            "max_ollama_process_rss_bytes": 147935232,
+            "mean_ollama_process_rss_bytes": 147531891.9245283,
+            "max_gpu_mem_mb": 6825.0,
+            "mean_gpu_mem_mb": 6462.075471698113,
+            "max_gpu_util_percent": 99.0,
+            "mean_gpu_util_percent": 31.62264150943396,
+            "max_gpu_temperature_c": 57.6,
+            "mean_gpu_temperature_c": 52.86037735849057,
+            "max_gpu_power_w": 114.03,
+            "mean_gpu_power_w": 60.5377358490566,
+            "estimated_gpu_joules": 3783.386355085373
+          }
+        },
+        {
+          "request_id": "2603.29399v1__rep1:r1:referee",
+          "role": "referee",
+          "model": "gemma4:e4b-it-bf16",
+          "attempt": 0,
+          "success": true,
+          "retried": false,
+          "num_predict": 1700,
+          "num_ctx": 4096,
+          "temperature": 0,
+          "repeat_penalty": null,
+          "repeat_last_n": null,
+          "recovery_mode": null,
+          "seed": 42,
+          "done_reason": "stop",
+          "wall_seconds": 149.27848389999963,
+          "load_seconds": 64.241052,
+          "prompt_eval_seconds": 6.586744,
+          "eval_seconds": 78.317263,
+          "total_server_seconds": 149.1593844,
+          "prompt_tokens": 1258,
+          "generated_tokens": 474,
+          "tokens_per_second": 6.05,
+          "prompt_tokens_per_second": 190.99,
+          "hardware": {
+            "samples": 126,
+            "max_system_ram_used_bytes": 16615583744,
+            "mean_system_ram_used_bytes": 15977711063.36508,
+            "max_system_ram_percent": 48.5,
+            "mean_system_ram_percent": 46.61904761904762,
+            "max_cpu_percent": 59.0,
+            "mean_cpu_percent": 34.415079365079364,
+            "max_python_process_rss_bytes": 79192064,
+            "mean_python_process_rss_bytes": 79191933.96825397,
+            "max_ollama_process_rss_bytes": 148127744,
+            "mean_ollama_process_rss_bytes": 147281139.80952382,
+            "max_gpu_mem_mb": 6943.0,
+            "mean_gpu_mem_mb": 6625.238095238095,
+            "max_gpu_util_percent": 84.0,
+            "mean_gpu_util_percent": 16.682539682539684,
+            "max_gpu_temperature_c": 55.4,
+            "mean_gpu_temperature_c": 51.449999999999996,
+            "max_gpu_power_w": 84.3,
+            "mean_gpu_power_w": 41.942460317460316,
+            "estimated_gpu_joules": 6218.200469677448
+          }
+        }
+      ]
+    }
+  ],
+  "seconds_debate": 275.4359600000007,
+  "seconds_end_to_end": 771.9466349000013,
+  "resumed_from_saved_single": false,
+  "repetition": 1,
+  "paper_sha256": "ee3349b651bf0467af0b6e587d2e421c26b794711223b8b3189512007a08c532"
+}

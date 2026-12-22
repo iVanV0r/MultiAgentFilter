@@ -1,0 +1,1422 @@
+{
+  "paper_id": "2603.29541v1",
+  "filename": "2603.29541v1.pdf",
+  "mode": "single",
+  "problems": [
+    {
+      "statement": "underexplored performance of LLMs in low-resource linguistically grounded tasks like spoken dialect identification",
+      "type": "knowledge",
+      "explicitness": "explicit",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "However, their performance in low-resource and linguistically grounded tasks, such as spoken dialect identification, remains underexplored.",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    },
+    {
+      "statement": "Due to the scarcity of labeled dialectal speech, audio dialect classification is a challenging task for most languages, including Swiss German.",
+      "type": "data",
+      "explicitness": "explicit",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "Due to the scarcity of labeled dialectal speech, audio dialect classification is a challenging task for most languages, including Swiss German.",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    },
+    {
+      "statement": "These contributions shed light on the limits of LLMs in dialect identification and how far current models approximate human experts when grounded in phonetic representations.",
+      "type": "knowledge",
+      "explicitness": "explicit",
+      "evidence": [
+        {
+          "page": 2,
+          "quote": "These contributions shed light on the limits of LLMs in dialect identification and how far current models approximate human experts when grounded in phonetic representations.",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    },
+    {
+      "statement": "Previous work such as Fischbach et al. (2025b) excluded dialect transition areas and predicted the traditional German dialect regions using a Wiesinger-based map...",
+      "type": "method",
+      "explicitness": "implicit",
+      "evidence": [
+        {
+          "page": 3,
+          "quote": "Previous work such as Fischbach et al. (2025b) excluded dialect transition areas and predicted the traditional German dialect regions using a Wiesinger-based map...",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    },
+    {
+      "statement": "The reported phone error rate (PER) for zero-shot transcription without an LLM is 33.3%",
+      "type": "method",
+      "explicitness": "implicit",
+      "evidence": [
+        {
+          "page": 4,
+          "quote": "The reported phone error rate (PER) for zero-shot transcription without an LLM is 33.3%",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    },
+    {
+      "statement": "However, when the additional vowel & consonant and specialized features nodes are added to the setup, accuracy improves to 58% on average",
+      "type": "method",
+      "explicitness": "implicit",
+      "evidence": [
+        {
+          "page": 6,
+          "quote": "However, when the additional vowel & consonant and specialized features nodes are added to the setup, accuracy improves to 58% on average",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    },
+    {
+      "statement": "it would need more supervision to show human-level capabilities",
+      "type": "data",
+      "explicitness": "implicit",
+      "evidence": [
+        {
+          "page": 8,
+          "quote": "it would need more supervision to show human-level capabilities",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    }
+  ],
+  "seconds_to_single": 460.71370789999855,
+  "chunk_events": [
+    {
+      "chunk": "C0000",
+      "section": "front_matter",
+      "pages": [
+        1
+      ],
+      "generated": 0,
+      "grounded": 0,
+      "raw": [],
+      "metrics": {
+        "request_id": "2603.29541v1__rep1:C0000",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 22.911003200000778,
+        "load_seconds": 21.2379568,
+        "prompt_eval_seconds": 1.09689,
+        "eval_seconds": 0.448438,
+        "total_server_seconds": 22.7881571,
+        "prompt_tokens": 310,
+        "generated_tokens": 5,
+        "tokens_per_second": 11.15,
+        "prompt_tokens_per_second": 282.62,
+        "hardware": {
+          "samples": 20,
+          "max_system_ram_used_bytes": 16603123712,
+          "mean_system_ram_used_bytes": 14050897100.8,
+          "max_system_ram_percent": 48.4,
+          "mean_system_ram_percent": 41.005,
+          "max_cpu_percent": 37.4,
+          "mean_cpu_percent": 14.375,
+          "max_python_process_rss_bytes": 78925824,
+          "mean_python_process_rss_bytes": 78925004.8,
+          "max_ollama_process_rss_bytes": 149286912,
+          "mean_ollama_process_rss_bytes": 148967424.0,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 5602.7,
+          "max_gpu_util_percent": 79.0,
+          "mean_gpu_util_percent": 11.65,
+          "max_gpu_temperature_c": 55.8,
+          "mean_gpu_temperature_c": 52.975,
+          "max_gpu_power_w": 69.81,
+          "mean_gpu_power_w": 41.963,
+          "estimated_gpu_joules": 902.4801139616966
+        }
+      }
+    },
+    {
+      "chunk": "C0001",
+      "section": "introduction",
+      "pages": [
+        1
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "underexplored performance of LLMs in low-resource linguistically grounded tasks like spoken dialect identification",
+          "type": "knowledge",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "However, their performance in low-resource and linguistically grounded tasks, such as spoken dialect identification, remains underexplored.",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.29541v1__rep1:C0001",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 11.222666699999536,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 1.957137,
+        "eval_seconds": 9.139307,
+        "total_server_seconds": 11.1062619,
+        "prompt_tokens": 745,
+        "generated_tokens": 71,
+        "tokens_per_second": 7.77,
+        "prompt_tokens_per_second": 380.66,
+        "hardware": {
+          "samples": 10,
+          "max_system_ram_used_bytes": 15446994944,
+          "mean_system_ram_used_bytes": 15422511923.2,
+          "max_system_ram_percent": 45.1,
+          "mean_system_ram_percent": 45.0,
+          "max_cpu_percent": 60.7,
+          "mean_cpu_percent": 48.65,
+          "max_python_process_rss_bytes": 78925824,
+          "mean_python_process_rss_bytes": 78924185.6,
+          "max_ollama_process_rss_bytes": 147918848,
+          "mean_ollama_process_rss_bytes": 147917209.6,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 79.0,
+          "mean_gpu_util_percent": 35.8,
+          "max_gpu_temperature_c": 57.6,
+          "mean_gpu_temperature_c": 55.120000000000005,
+          "max_gpu_power_w": 85.56,
+          "mean_gpu_power_w": 66.401,
+          "estimated_gpu_joules": 737.6576685881614
+        }
+      }
+    },
+    {
+      "chunk": "C0002",
+      "section": "abstract",
+      "pages": [
+        1
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Недостаток размеченных данных для аудиоклассификации диалектов, что делает задачу сложной для большинства языков, включая швейцарский немецкий.",
+          "type": "data",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "Due to the scarcity of labeled dialectal speech, audio dialect classification is a challenging task for most languages, including Swiss German.",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.29541v1__rep1:C0002",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 13.141022600000724,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 1.22956,
+        "eval_seconds": 11.761415,
+        "total_server_seconds": 13.0357894,
+        "prompt_tokens": 615,
+        "generated_tokens": 91,
+        "tokens_per_second": 7.74,
+        "prompt_tokens_per_second": 500.18,
+        "hardware": {
+          "samples": 11,
+          "max_system_ram_used_bytes": 15609466880,
+          "mean_system_ram_used_bytes": 15580572206.545454,
+          "max_system_ram_percent": 45.5,
+          "mean_system_ram_percent": 45.43636363636364,
+          "max_cpu_percent": 58.9,
+          "mean_cpu_percent": 49.4,
+          "max_python_process_rss_bytes": 78925824,
+          "mean_python_process_rss_bytes": 78924334.54545455,
+          "max_ollama_process_rss_bytes": 147918848,
+          "mean_ollama_process_rss_bytes": 147918848.0,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 37.0,
+          "mean_gpu_util_percent": 28.0,
+          "max_gpu_temperature_c": 56.1,
+          "mean_gpu_temperature_c": 54.49090909090909,
+          "max_gpu_power_w": 69.34,
+          "mean_gpu_power_w": 59.52363636363636,
+          "estimated_gpu_joules": 722.6202935743332
+        }
+      }
+    },
+    {
+      "chunk": "C0003",
+      "section": "abstract",
+      "pages": [
+        2
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Определение пределов возможностей языковых моделей (LLM) в идентификации диалектов и оценка их приближения к экспертам при использовании фонетических представлений.",
+          "type": "knowledge",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 2,
+              "quote": "These contributions shed light on the limits of LLMs in dialect identification and how far current models approximate human experts when grounded in phonetic representations.",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.29541v1__rep1:C0003",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 12.748977599998398,
+        "load_seconds": 0.002428,
+        "prompt_eval_seconds": 0.748245,
+        "eval_seconds": 11.858246,
+        "total_server_seconds": 12.6426992,
+        "prompt_tokens": 302,
+        "generated_tokens": 92,
+        "tokens_per_second": 7.76,
+        "prompt_tokens_per_second": 403.61,
+        "hardware": {
+          "samples": 11,
+          "max_system_ram_used_bytes": 15801823232,
+          "mean_system_ram_used_bytes": 15778570612.363636,
+          "max_system_ram_percent": 46.1,
+          "mean_system_ram_percent": 46.03636363636364,
+          "max_cpu_percent": 60.3,
+          "mean_cpu_percent": 50.372727272727275,
+          "max_python_process_rss_bytes": 78925824,
+          "mean_python_process_rss_bytes": 78924334.54545455,
+          "max_ollama_process_rss_bytes": 147918848,
+          "mean_ollama_process_rss_bytes": 147918848.0,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 54.0,
+          "mean_gpu_util_percent": 29.545454545454547,
+          "max_gpu_temperature_c": 54.9,
+          "mean_gpu_temperature_c": 54.027272727272724,
+          "max_gpu_power_w": 69.36,
+          "mean_gpu_power_w": 57.158181818181816,
+          "estimated_gpu_joules": 680.4467747354507
+        }
+      }
+    },
+    {
+      "chunk": "C0004",
+      "section": "related_work",
+      "pages": [
+        2
+      ],
+      "generated": 1,
+      "grounded": 0,
+      "raw": [
+        {
+          "statement": "Отсутствие систематического исследования возможностей языковых моделей (LLM) в контексте идентификации разговорных диалектов.",
+          "type": "knowledge",
+          "explicitness": "implicit",
+          "evidence": [],
+          "grounded": false
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.29541v1__rep1:C0004",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 8.861063400001512,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 2.993296,
+        "eval_seconds": 5.746873,
+        "total_server_seconds": 8.7551791,
+        "prompt_tokens": 1357,
+        "generated_tokens": 46,
+        "tokens_per_second": 8.0,
+        "prompt_tokens_per_second": 453.35,
+        "hardware": {
+          "samples": 8,
+          "max_system_ram_used_bytes": 15851380736,
+          "mean_system_ram_used_bytes": 15820505088.0,
+          "max_system_ram_percent": 46.3,
+          "mean_system_ram_percent": 46.175,
+          "max_cpu_percent": 55.3,
+          "mean_cpu_percent": 44.4875,
+          "max_python_process_rss_bytes": 78925824,
+          "mean_python_process_rss_bytes": 78923776.0,
+          "max_ollama_process_rss_bytes": 147984384,
+          "mean_ollama_process_rss_bytes": 147976192.0,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 99.0,
+          "mean_gpu_util_percent": 41.0,
+          "max_gpu_temperature_c": 58.5,
+          "mean_gpu_temperature_c": 54.9875,
+          "max_gpu_power_w": 102.2,
+          "mean_gpu_power_w": 67.7925,
+          "estimated_gpu_joules": 581.3581340384483
+        }
+      }
+    },
+    {
+      "chunk": "C0005",
+      "section": "related_work",
+      "pages": [
+        3
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Существующие методы классификации диалектов часто исключают переходные зоны или используют устаревшие карты для определения регионов, что приводит к низкой точности на сложных задачах.",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 3,
+              "quote": "Previous work such as Fischbach et al. (2025b) excluded dialect transition areas and predicted the traditional German dialect regions using a Wiesinger-based map...",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.29541v1__rep1:C0005",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 16.46906940000008,
+        "load_seconds": 0.0023286,
+        "prompt_eval_seconds": 2.881245,
+        "eval_seconds": 13.43283,
+        "total_server_seconds": 16.3561321,
+        "prompt_tokens": 1294,
+        "generated_tokens": 102,
+        "tokens_per_second": 7.59,
+        "prompt_tokens_per_second": 449.11,
+        "hardware": {
+          "samples": 14,
+          "max_system_ram_used_bytes": 16054718464,
+          "mean_system_ram_used_bytes": 16023596763.428572,
+          "max_system_ram_percent": 46.8,
+          "mean_system_ram_percent": 46.721428571428575,
+          "max_cpu_percent": 58.5,
+          "mean_cpu_percent": 49.521428571428565,
+          "max_python_process_rss_bytes": 78925824,
+          "mean_python_process_rss_bytes": 78924653.71428572,
+          "max_ollama_process_rss_bytes": 148283392,
+          "mean_ollama_process_rss_bytes": 148262034.2857143,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 99.0,
+          "mean_gpu_util_percent": 40.857142857142854,
+          "max_gpu_temperature_c": 58.5,
+          "mean_gpu_temperature_c": 54.221428571428575,
+          "max_gpu_power_w": 113.86,
+          "mean_gpu_power_w": 66.35357142857143,
+          "estimated_gpu_joules": 1052.0324782896041
+        }
+      }
+    },
+    {
+      "chunk": "C0006",
+      "section": "related_work",
+      "pages": [
+        4
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Недостаток данных для создания сбалансированных наборов обучающих данных по классам Швейцарских диалектов.",
+          "type": "data",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 4,
+              "quote": "All 2-class datasets have an equal number of segments for High and Highest Alemannic",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.29541v1__rep1:C0006",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 11.01310729999932,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 1.294505,
+        "eval_seconds": 9.565792,
+        "total_server_seconds": 10.8998884,
+        "prompt_tokens": 625,
+        "generated_tokens": 75,
+        "tokens_per_second": 7.84,
+        "prompt_tokens_per_second": 482.81,
+        "hardware": {
+          "samples": 10,
+          "max_system_ram_used_bytes": 16260288512,
+          "mean_system_ram_used_bytes": 16227027353.6,
+          "max_system_ram_percent": 47.4,
+          "mean_system_ram_percent": 47.32,
+          "max_cpu_percent": 60.5,
+          "mean_cpu_percent": 49.089999999999996,
+          "max_python_process_rss_bytes": 78925824,
+          "mean_python_process_rss_bytes": 78924185.6,
+          "max_ollama_process_rss_bytes": 148291584,
+          "mean_ollama_process_rss_bytes": 148290764.8,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 46.0,
+          "mean_gpu_util_percent": 27.8,
+          "max_gpu_temperature_c": 56.5,
+          "mean_gpu_temperature_c": 53.720000000000006,
+          "max_gpu_power_w": 114.08,
+          "mean_gpu_power_w": 63.823,
+          "estimated_gpu_joules": 697.112859826088
+        }
+      }
+    },
+    {
+      "chunk": "C0007",
+      "section": "methods",
+      "pages": [
+        4
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Существующие модели автоматического распознавания речи (ASR) демонстрируют высокую ошибку транскрипции фонем (33.3%), что требует интеграции с лингвистическими агентами для корректной классификации диалектов.",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 4,
+              "quote": "The reported phone error rate (PER) for zero-shot transcription without an LLM is 33.3%",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.29541v1__rep1:C0007",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 15.599716900000203,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 1.384025,
+        "eval_seconds": 14.075716,
+        "total_server_seconds": 15.4938201,
+        "prompt_tokens": 730,
+        "generated_tokens": 108,
+        "tokens_per_second": 7.67,
+        "prompt_tokens_per_second": 527.45,
+        "hardware": {
+          "samples": 13,
+          "max_system_ram_used_bytes": 16442363904,
+          "mean_system_ram_used_bytes": 16415932100.923077,
+          "max_system_ram_percent": 48.0,
+          "mean_system_ram_percent": 47.92307692307692,
+          "max_cpu_percent": 59.1,
+          "mean_cpu_percent": 49.92307692307692,
+          "max_python_process_rss_bytes": 78925824,
+          "mean_python_process_rss_bytes": 78924563.6923077,
+          "max_ollama_process_rss_bytes": 148299776,
+          "mean_ollama_process_rss_bytes": 148299145.84615386,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 88.0,
+          "mean_gpu_util_percent": 34.30769230769231,
+          "max_gpu_temperature_c": 57.9,
+          "mean_gpu_temperature_c": 53.607692307692304,
+          "max_gpu_power_w": 113.83,
+          "mean_gpu_power_w": 62.37230769230769,
+          "estimated_gpu_joules": 898.201782503128
+        }
+      }
+    },
+    {
+      "chunk": "C0008",
+      "section": "methods",
+      "pages": [
+        5
+      ],
+      "generated": 1,
+      "grounded": 0,
+      "raw": [
+        {
+          "statement": "Недостаток данных о лингвистической информации для улучшения точности классификации диалектов в LLM",
+          "type": "data",
+          "explicitness": "implicit",
+          "evidence": [],
+          "grounded": false
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.29541v1__rep1:C0008",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 8.62427800000114,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 2.373001,
+        "eval_seconds": 5.9895,
+        "total_server_seconds": 8.399762,
+        "prompt_tokens": 1142,
+        "generated_tokens": 48,
+        "tokens_per_second": 8.01,
+        "prompt_tokens_per_second": 481.25,
+        "hardware": {
+          "samples": 8,
+          "max_system_ram_used_bytes": 16630071296,
+          "mean_system_ram_used_bytes": 16583331840.0,
+          "max_system_ram_percent": 48.5,
+          "mean_system_ram_percent": 48.375,
+          "max_cpu_percent": 58.4,
+          "mean_cpu_percent": 51.4875,
+          "max_python_process_rss_bytes": 78925824,
+          "mean_python_process_rss_bytes": 78923776.0,
+          "max_ollama_process_rss_bytes": 148541440,
+          "mean_ollama_process_rss_bytes": 148520448.0,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 97.0,
+          "mean_gpu_util_percent": 44.875,
+          "max_gpu_temperature_c": 56.6,
+          "mean_gpu_temperature_c": 53.875,
+          "max_gpu_power_w": 84.19,
+          "mean_gpu_power_w": 63.3525,
+          "estimated_gpu_joules": 529.3811893463135
+        }
+      }
+    },
+    {
+      "chunk": "C0009",
+      "section": "methods",
+      "pages": [
+        6
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Недостаточная эффективность базовых промптов по сравнению с конфигурациями, включающими узловые операции для анализа фонем.",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 6,
+              "quote": "However, when the additional vowel & consonant and specialized features nodes are added to the setup, accuracy improves to 58% on average",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.29541v1__rep1:C0009",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 13.383610000000772,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 2.282815,
+        "eval_seconds": 10.883594,
+        "total_server_seconds": 13.204701,
+        "prompt_tokens": 1105,
+        "generated_tokens": 84,
+        "tokens_per_second": 7.72,
+        "prompt_tokens_per_second": 484.05,
+        "hardware": {
+          "samples": 12,
+          "max_system_ram_used_bytes": 16811708416,
+          "mean_system_ram_used_bytes": 16788278272.0,
+          "max_system_ram_percent": 49.1,
+          "mean_system_ram_percent": 48.98333333333333,
+          "max_cpu_percent": 59.4,
+          "mean_cpu_percent": 48.49166666666667,
+          "max_python_process_rss_bytes": 78925824,
+          "mean_python_process_rss_bytes": 78924458.66666667,
+          "max_ollama_process_rss_bytes": 148541440,
+          "mean_ollama_process_rss_bytes": 148541440.0,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 84.0,
+          "mean_gpu_util_percent": 33.166666666666664,
+          "max_gpu_temperature_c": 56.3,
+          "mean_gpu_temperature_c": 53.5,
+          "max_gpu_power_w": 83.38,
+          "mean_gpu_power_w": 63.03333333333333,
+          "estimated_gpu_joules": 823.5084811306
+        }
+      }
+    },
+    {
+      "chunk": "C0010",
+      "section": "methods",
+      "pages": [
+        7
+      ],
+      "generated": 1,
+      "grounded": 0,
+      "raw": [
+        {
+          "statement": "LLM-based approaches demonstrate inadequate previous knowledge for phonetic transcription alignment tasks, resulting in accuracy around 50% compared to human performance.",
+          "type": "knowledge",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 7,
+              "quote": "The LLM baseline shows results around 50%, suggesting it does not have adequate previous knowledge for this task.",
+              "verified": false
+            }
+          ],
+          "grounded": false
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.29541v1__rep1:C0010",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 12.438571200000297,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 2.189741,
+        "eval_seconds": 10.089656,
+        "total_server_seconds": 12.3286072,
+        "prompt_tokens": 1021,
+        "generated_tokens": 78,
+        "tokens_per_second": 7.73,
+        "prompt_tokens_per_second": 466.27,
+        "hardware": {
+          "samples": 11,
+          "max_system_ram_used_bytes": 17009242112,
+          "mean_system_ram_used_bytes": 16981209832.727272,
+          "max_system_ram_percent": 49.6,
+          "mean_system_ram_percent": 49.527272727272724,
+          "max_cpu_percent": 57.0,
+          "mean_cpu_percent": 48.054545454545455,
+          "max_python_process_rss_bytes": 78925824,
+          "mean_python_process_rss_bytes": 78924334.54545455,
+          "max_ollama_process_rss_bytes": 148561920,
+          "mean_ollama_process_rss_bytes": 148553355.63636363,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 99.0,
+          "mean_gpu_util_percent": 39.36363636363637,
+          "max_gpu_temperature_c": 56.1,
+          "mean_gpu_temperature_c": 53.58181818181818,
+          "max_gpu_power_w": 84.96,
+          "mean_gpu_power_w": 63.73909090909091,
+          "estimated_gpu_joules": 778.9746379828453
+        }
+      }
+    },
+    {
+      "chunk": "C0011",
+      "section": "methods",
+      "pages": [
+        8
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Human experts struggle to conceive certain linguistic patterns that are challenging for humans even in normal cases.",
+          "type": "knowledge",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 8,
+              "quote": "that are difficult to conceive for a human, even in normal cases",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.29541v1__rep1:C0011",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 8.29243359999964,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 0.850099,
+        "eval_seconds": 7.290331,
+        "total_server_seconds": 8.1863746,
+        "prompt_tokens": 423,
+        "generated_tokens": 58,
+        "tokens_per_second": 7.96,
+        "prompt_tokens_per_second": 497.59,
+        "hardware": {
+          "samples": 7,
+          "max_system_ram_used_bytes": 17199570944,
+          "mean_system_ram_used_bytes": 17160681764.571428,
+          "max_system_ram_percent": 50.2,
+          "mean_system_ram_percent": 50.057142857142864,
+          "max_cpu_percent": 59.4,
+          "mean_cpu_percent": 47.371428571428574,
+          "max_python_process_rss_bytes": 78925824,
+          "mean_python_process_rss_bytes": 78923483.42857143,
+          "max_ollama_process_rss_bytes": 148570112,
+          "mean_ollama_process_rss_bytes": 148570112.0,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 70.0,
+          "mean_gpu_util_percent": 33.142857142857146,
+          "max_gpu_temperature_c": 53.9,
+          "mean_gpu_temperature_c": 53.385714285714286,
+          "max_gpu_power_w": 68.15,
+          "mean_gpu_power_w": 57.93714285714286,
+          "estimated_gpu_joules": 428.9060963082313
+        }
+      }
+    },
+    {
+      "chunk": "C0012",
+      "section": "conclusion",
+      "pages": [
+        8
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Недостаточное количество надзора для достижения человеческих возможностей в анализе диалектов из-за сложности задачи и качества моделей распознавания речи (ASR).",
+          "type": "data",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 8,
+              "quote": "it would need more supervision to show human-level capabilities",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.29541v1__rep1:C0012",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 10.40070039999955,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 0.950574,
+        "eval_seconds": 9.328288,
+        "total_server_seconds": 10.2865929,
+        "prompt_tokens": 480,
+        "generated_tokens": 73,
+        "tokens_per_second": 7.83,
+        "prompt_tokens_per_second": 504.96,
+        "hardware": {
+          "samples": 9,
+          "max_system_ram_used_bytes": 17196916736,
+          "mean_system_ram_used_bytes": 17193575765.333332,
+          "max_system_ram_percent": 50.2,
+          "mean_system_ram_percent": 50.1888888888889,
+          "max_cpu_percent": 61.3,
+          "mean_cpu_percent": 49.400000000000006,
+          "max_python_process_rss_bytes": 78925824,
+          "mean_python_process_rss_bytes": 78924003.55555555,
+          "max_ollama_process_rss_bytes": 148574208,
+          "mean_ollama_process_rss_bytes": 148570112.0,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 57.0,
+          "mean_gpu_util_percent": 30.0,
+          "max_gpu_temperature_c": 54.0,
+          "mean_gpu_temperature_c": 53.34444444444445,
+          "max_gpu_power_w": 69.28,
+          "mean_gpu_power_w": 62.78888888888889,
+          "estimated_gpu_joules": 616.4619831299782
+        }
+      }
+    },
+    {
+      "chunk": "C0013",
+      "section": "limitations",
+      "pages": [
+        8
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Недостаточная эффективность использования инструментов агентом требует более глубокого исследования в области промпт-инжиниринга для улучшения фреймворка.",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 8,
+              "quote": "ineffective tool use of the agent necessitated more focus on prompt engineering, something that can be investigated more for an improved framework",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.29541v1__rep1:C0013",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 13.238035000000309,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 1.980289,
+        "eval_seconds": 11.112736,
+        "total_server_seconds": 13.1309328,
+        "prompt_tokens": 881,
+        "generated_tokens": 86,
+        "tokens_per_second": 7.74,
+        "prompt_tokens_per_second": 444.88,
+        "hardware": {
+          "samples": 11,
+          "max_system_ram_used_bytes": 17368571904,
+          "mean_system_ram_used_bytes": 17343701364.363636,
+          "max_system_ram_percent": 50.7,
+          "mean_system_ram_percent": 50.627272727272725,
+          "max_cpu_percent": 55.5,
+          "mean_cpu_percent": 48.25454545454545,
+          "max_python_process_rss_bytes": 78925824,
+          "mean_python_process_rss_bytes": 78924334.54545455,
+          "max_ollama_process_rss_bytes": 148557824,
+          "mean_ollama_process_rss_bytes": 148479627.63636363,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 97.0,
+          "mean_gpu_util_percent": 37.90909090909091,
+          "max_gpu_temperature_c": 56.1,
+          "mean_gpu_temperature_c": 53.654545454545456,
+          "max_gpu_power_w": 97.16,
+          "mean_gpu_power_w": 63.222727272727276,
+          "estimated_gpu_joules": 754.9363235640526
+        }
+      }
+    },
+    {
+      "chunk": "C0014",
+      "section": "limitations",
+      "pages": [
+        9
+      ],
+      "generated": 0,
+      "grounded": 0,
+      "raw": [],
+      "metrics": {
+        "request_id": "2603.29541v1__rep1:C0014",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 3.946465299999545,
+        "load_seconds": 0.0024726,
+        "prompt_eval_seconds": 3.303873,
+        "eval_seconds": 0.484796,
+        "total_server_seconds": 3.8396063,
+        "prompt_tokens": 1568,
+        "generated_tokens": 5,
+        "tokens_per_second": 10.31,
+        "prompt_tokens_per_second": 474.59,
+        "hardware": {
+          "samples": 4,
+          "max_system_ram_used_bytes": 17544814592,
+          "mean_system_ram_used_bytes": 17463124992.0,
+          "max_system_ram_percent": 51.2,
+          "mean_system_ram_percent": 50.95,
+          "max_cpu_percent": 53.3,
+          "mean_cpu_percent": 34.325,
+          "max_python_process_rss_bytes": 78925824,
+          "mean_python_process_rss_bytes": 78921728.0,
+          "max_ollama_process_rss_bytes": 148385792,
+          "mean_ollama_process_rss_bytes": 148127744.0,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 99.0,
+          "mean_gpu_util_percent": 78.5,
+          "max_gpu_temperature_c": 58.0,
+          "mean_gpu_temperature_c": 55.6,
+          "max_gpu_power_w": 113.91,
+          "mean_gpu_power_w": 79.465,
+          "estimated_gpu_joules": 307.22597344636915
+        }
+      }
+    },
+    {
+      "chunk": "C0015",
+      "section": "limitations",
+      "pages": [
+        10
+      ],
+      "generated": 0,
+      "grounded": 0,
+      "raw": [],
+      "metrics": {
+        "request_id": "2603.29541v1__rep1:C0015",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 1.9026775999991514,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 1.274023,
+        "eval_seconds": 0.444595,
+        "total_server_seconds": 1.7906938,
+        "prompt_tokens": 738,
+        "generated_tokens": 5,
+        "tokens_per_second": 11.25,
+        "prompt_tokens_per_second": 579.27,
+        "hardware": {
+          "samples": 2,
+          "max_system_ram_used_bytes": 17552969728,
+          "mean_system_ram_used_bytes": 17533820928.0,
+          "max_system_ram_percent": 51.2,
+          "mean_system_ram_percent": 51.150000000000006,
+          "max_cpu_percent": 47.1,
+          "mean_cpu_percent": 23.55,
+          "max_python_process_rss_bytes": 78925824,
+          "mean_python_process_rss_bytes": 78917632.0,
+          "max_ollama_process_rss_bytes": 148041728,
+          "mean_ollama_process_rss_bytes": 148041728.0,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 94.0,
+          "mean_gpu_util_percent": 63.0,
+          "max_gpu_temperature_c": 57.5,
+          "mean_gpu_temperature_c": 56.35,
+          "max_gpu_power_w": 113.49,
+          "mean_gpu_power_w": 83.37,
+          "estimated_gpu_joules": 62.80190563201904
+        }
+      }
+    }
+  ],
+  "merge_metrics": [
+    {
+      "request_id": "2603.29541v1__rep1:merge:0:0",
+      "role": "proposer_merge",
+      "model": "qwen3.5:4b-bf16",
+      "attempt": 0,
+      "success": true,
+      "retried": false,
+      "num_predict": 1800,
+      "num_ctx": 6144,
+      "temperature": 0,
+      "repeat_penalty": null,
+      "repeat_last_n": null,
+      "recovery_mode": null,
+      "seed": 42,
+      "done_reason": "stop",
+      "wall_seconds": 48.246348200000284,
+      "load_seconds": 0.0021853,
+      "prompt_eval_seconds": 1.948652,
+      "eval_seconds": 46.156027,
+      "total_server_seconds": 48.1328213,
+      "prompt_tokens": 711,
+      "generated_tokens": 343,
+      "tokens_per_second": 7.43,
+      "prompt_tokens_per_second": 364.87,
+      "hardware": {
+        "samples": 40,
+        "max_system_ram_used_bytes": 17770618880,
+        "mean_system_ram_used_bytes": 17753860915.2,
+        "max_system_ram_percent": 51.9,
+        "mean_system_ram_percent": 51.7875,
+        "max_cpu_percent": 62.6,
+        "mean_cpu_percent": 53.575,
+        "max_python_process_rss_bytes": 78925824,
+        "mean_python_process_rss_bytes": 78925414.4,
+        "max_ollama_process_rss_bytes": 148041728,
+        "mean_ollama_process_rss_bytes": 148040806.4,
+        "max_gpu_mem_mb": 6825.0,
+        "mean_gpu_mem_mb": 6825.0,
+        "max_gpu_util_percent": 97.0,
+        "mean_gpu_util_percent": 33.475,
+        "max_gpu_temperature_c": 56.6,
+        "mean_gpu_temperature_c": 53.6225,
+        "max_gpu_power_w": 84.84,
+        "mean_gpu_power_w": 61.909749999999995,
+        "estimated_gpu_joules": 2927.6524007987978
+      }
+    },
+    {
+      "request_id": "2603.29541v1__rep1:merge:0:1",
+      "role": "proposer_merge",
+      "model": "qwen3.5:4b-bf16",
+      "attempt": 0,
+      "success": true,
+      "retried": false,
+      "num_predict": 1800,
+      "num_ctx": 6144,
+      "temperature": 0,
+      "repeat_penalty": null,
+      "repeat_last_n": null,
+      "recovery_mode": null,
+      "seed": 42,
+      "done_reason": "stop",
+      "wall_seconds": 54.27220379999926,
+      "load_seconds": 0.0022732,
+      "prompt_eval_seconds": 1.407208,
+      "eval_seconds": 52.714309,
+      "total_server_seconds": 54.1661502,
+      "prompt_tokens": 690,
+      "generated_tokens": 393,
+      "tokens_per_second": 7.46,
+      "prompt_tokens_per_second": 490.33,
+      "hardware": {
+        "samples": 45,
+        "max_system_ram_used_bytes": 17958699008,
+        "mean_system_ram_used_bytes": 17943129110.755554,
+        "max_system_ram_percent": 52.4,
+        "mean_system_ram_percent": 52.38222222222222,
+        "max_cpu_percent": 58.9,
+        "mean_cpu_percent": 53.49555555555556,
+        "max_python_process_rss_bytes": 78925824,
+        "mean_python_process_rss_bytes": 78925459.91111112,
+        "max_ollama_process_rss_bytes": 148037632,
+        "mean_ollama_process_rss_bytes": 148037632.0,
+        "max_gpu_mem_mb": 6825.0,
+        "mean_gpu_mem_mb": 6825.0,
+        "max_gpu_util_percent": 36.0,
+        "mean_gpu_util_percent": 29.533333333333335,
+        "max_gpu_temperature_c": 58.1,
+        "mean_gpu_temperature_c": 53.48666666666667,
+        "max_gpu_power_w": 113.88,
+        "mean_gpu_power_w": 62.48533333333334,
+        "estimated_gpu_joules": 3314.330178041458
+      }
+    },
+    {
+      "request_id": "2603.29541v1__rep1:merge:1:0",
+      "role": "proposer_merge",
+      "model": "qwen3.5:4b-bf16",
+      "attempt": 0,
+      "success": true,
+      "retried": false,
+      "num_predict": 1800,
+      "num_ctx": 6144,
+      "temperature": 0,
+      "repeat_penalty": null,
+      "repeat_last_n": null,
+      "recovery_mode": null,
+      "seed": 42,
+      "done_reason": "stop",
+      "wall_seconds": 62.13672470000165,
+      "load_seconds": 0.0,
+      "prompt_eval_seconds": 1.709275,
+      "eval_seconds": 60.259161,
+      "total_server_seconds": 62.0307577,
+      "prompt_tokens": 744,
+      "generated_tokens": 447,
+      "tokens_per_second": 7.42,
+      "prompt_tokens_per_second": 435.27,
+      "hardware": {
+        "samples": 52,
+        "max_system_ram_used_bytes": 18027659264,
+        "mean_system_ram_used_bytes": 18013083726.76923,
+        "max_system_ram_percent": 52.6,
+        "mean_system_ram_percent": 52.56923076923077,
+        "max_cpu_percent": 59.0,
+        "mean_cpu_percent": 53.73846153846154,
+        "max_python_process_rss_bytes": 78925824,
+        "mean_python_process_rss_bytes": 78925508.92307693,
+        "max_ollama_process_rss_bytes": 148058112,
+        "mean_ollama_process_rss_bytes": 148056536.6153846,
+        "max_gpu_mem_mb": 6825.0,
+        "mean_gpu_mem_mb": 6825.0,
+        "max_gpu_util_percent": 43.0,
+        "mean_gpu_util_percent": 29.865384615384617,
+        "max_gpu_temperature_c": 57.5,
+        "mean_gpu_temperature_c": 53.86538461538461,
+        "max_gpu_power_w": 98.66,
+        "mean_gpu_power_w": 60.707884615384614,
+        "estimated_gpu_joules": 3760.7415267658234
+      }
+    },
+    {
+      "request_id": "2603.29541v1__rep1:merge:1:1",
+      "role": "proposer_merge",
+      "model": "qwen3.5:4b-bf16",
+      "attempt": 0,
+      "success": true,
+      "retried": false,
+      "num_predict": 1800,
+      "num_ctx": 6144,
+      "temperature": 0,
+      "repeat_penalty": null,
+      "repeat_last_n": null,
+      "recovery_mode": null,
+      "seed": 42,
+      "done_reason": "stop",
+      "wall_seconds": 39.82352189999983,
+      "load_seconds": 0.0,
+      "prompt_eval_seconds": 1.194963,
+      "eval_seconds": 38.479437,
+      "total_server_seconds": 39.721521,
+      "prompt_tokens": 578,
+      "generated_tokens": 289,
+      "tokens_per_second": 7.51,
+      "prompt_tokens_per_second": 483.7,
+      "hardware": {
+        "samples": 33,
+        "max_system_ram_used_bytes": 18203049984,
+        "mean_system_ram_used_bytes": 18190992601.21212,
+        "max_system_ram_percent": 53.1,
+        "mean_system_ram_percent": 53.07575757575758,
+        "max_cpu_percent": 59.8,
+        "mean_cpu_percent": 53.08787878787879,
+        "max_python_process_rss_bytes": 78925824,
+        "mean_python_process_rss_bytes": 78925327.51515152,
+        "max_ollama_process_rss_bytes": 148062208,
+        "mean_ollama_process_rss_bytes": 148062208.0,
+        "max_gpu_mem_mb": 6825.0,
+        "mean_gpu_mem_mb": 6825.0,
+        "max_gpu_util_percent": 61.0,
+        "mean_gpu_util_percent": 31.060606060606062,
+        "max_gpu_temperature_c": 55.8,
+        "mean_gpu_temperature_c": 54.130303030303025,
+        "max_gpu_power_w": 69.31,
+        "mean_gpu_power_w": 61.957878787878784,
+        "estimated_gpu_joules": 2405.5345769786836
+      }
+    },
+    {
+      "request_id": "2603.29541v1__rep1:final",
+      "role": "proposer_final",
+      "model": "qwen3.5:4b-bf16",
+      "attempt": 0,
+      "success": true,
+      "retried": false,
+      "num_predict": 1800,
+      "num_ctx": 6144,
+      "temperature": 0,
+      "repeat_penalty": null,
+      "repeat_last_n": null,
+      "recovery_mode": null,
+      "seed": 42,
+      "done_reason": "stop",
+      "wall_seconds": 72.01037720000022,
+      "load_seconds": 0.002562,
+      "prompt_eval_seconds": 2.900878,
+      "eval_seconds": 68.958423,
+      "total_server_seconds": 71.908008,
+      "prompt_tokens": 1070,
+      "generated_tokens": 508,
+      "tokens_per_second": 7.37,
+      "prompt_tokens_per_second": 368.85,
+      "hardware": {
+        "samples": 60,
+        "max_system_ram_used_bytes": 18406453248,
+        "mean_system_ram_used_bytes": 18386893550.933334,
+        "max_system_ram_percent": 53.7,
+        "mean_system_ram_percent": 53.67166666666667,
+        "max_cpu_percent": 60.9,
+        "mean_cpu_percent": 54.55333333333333,
+        "max_python_process_rss_bytes": 79052800,
+        "mean_python_process_rss_bytes": 79048294.4,
+        "max_ollama_process_rss_bytes": 148115456,
+        "mean_ollama_process_rss_bytes": 148113954.13333333,
+        "max_gpu_mem_mb": 6825.0,
+        "mean_gpu_mem_mb": 6825.0,
+        "max_gpu_util_percent": 97.0,
+        "mean_gpu_util_percent": 32.56666666666667,
+        "max_gpu_temperature_c": 59.1,
+        "mean_gpu_temperature_c": 53.791666666666664,
+        "max_gpu_power_w": 113.86,
+        "mean_gpu_power_w": 62.49766666666667,
+        "estimated_gpu_joules": 4455.430805768967
+      }
+    }
+  ],
+  "repetition": 1,
+  "paper_sha256": "929f80ec6a8f491750b280ccd780239adc327080de8cb9dc3534036f86b1e62a"
+}

@@ -1,0 +1,2245 @@
+{
+  "paper_id": "2603.29997v1(2)",
+  "filename": "2603.29997v1(2).pdf",
+  "mode": "single",
+  "problems": [
+    {
+      "statement": "Улучшение структурного картирования с использованием абстракций, полученных от LLM, для аналогического рассуждения в нарративах",
+      "type": "method",
+      "explicitness": "explicit",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "ENHANCING STRUCTURAL MAPPING WITH LLM-DERIVED ABSTRACTIONS FOR ANALOGICAL REASONING IN NARRATIVES",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    },
+    {
+      "statement": "Разработка методов улучшения аналогического рассуждения в нарративах за счет использования абстракций, полученных от LLM, вместо предвытянутых сущностей.",
+      "type": "method",
+      "explicitness": "explicit",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "Cognitive engines for structural mapping are not directly applicable, as they assume pre-extracted entities, whereas LLMs' performance is sensitive to prompt format and the degree of surface similarity between narratives.",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    },
+    {
+      "statement": "Существующие семантические парсеры не способны генерировать контекстно-зависимые нарративные абстракции, необходимые для анализа историй.",
+      "type": "method",
+      "explicitness": "explicit",
+      "evidence": [
+        {
+          "page": 8,
+          "quote": "We use LLM prompting instead of existing semantic parsers [59, 60, 61] because they cannot produce context-dependent narrative abstractions.",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    },
+    {
+      "statement": "Существующие бенчмарки для оценки аналогического рассуждения могут позволять выбор правильного ответа на основе грамматической или поверхностной схожести, а не структурного сопоставления.",
+      "type": "method",
+      "explicitness": "explicit",
+      "evidence": [
+        {
+          "page": 14,
+          "quote": "in MCQ, the correct answer can often be selected based on grammatical similarity rather than structural reasoning.",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    },
+    {
+      "statement": "Сложность извлечения и работы с абстракциями высокого уровня в нарративах для эффективного обнаружения аналогий.",
+      "type": "method",
+      "explicitness": "implicit",
+      "evidence": [
+        {
+          "page": 15,
+          "quote": "capturing high-level narrative meaning proved difficult when deriving abstractions from graph structures",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    },
+    {
+      "statement": "Ограниченность существующих бенчмарков, не позволяющая оценить структурный уровень аналогического рассуждения.",
+      "type": "data",
+      "explicitness": "explicit",
+      "evidence": [
+        {
+          "page": 15,
+          "quote": "current datasets lack fine-grained annotations of relational alignments and mappings, making it difficult to evaluate analogical reasoning at a structural level",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    },
+    {
+      "statement": "Отсутствие существующих наборов данных для аналогического рассуждения, необходимых для тонкой настройки языковых моделей (LLM) и оценки их производительности.",
+      "type": "data",
+      "explicitness": "explicit",
+      "evidence": [
+        {
+          "page": 15,
+          "quote": "However, no dataset currently exists for analogical reasoning to enable such fine-tuning.",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    }
+  ],
+  "seconds_to_single": 593.6226657000007,
+  "chunk_events": [
+    {
+      "chunk": "C0000",
+      "section": "front_matter",
+      "pages": [
+        1
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Улучшение структурного картирования с использованием абстракций, полученных от LLM, для аналогического рассуждения в нарративах",
+          "type": "method",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "ENHANCING STRUCTURAL MAPPING WITH LLM-DERIVED ABSTRACTIONS FOR ANALOGICAL REASONING IN NARRATIVES",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.29997v1(2)__rep1:C0000",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 35.88537130000077,
+        "load_seconds": 22.9082531,
+        "prompt_eval_seconds": 1.161686,
+        "eval_seconds": 11.689535,
+        "total_server_seconds": 35.7644261,
+        "prompt_tokens": 381,
+        "generated_tokens": 90,
+        "tokens_per_second": 7.7,
+        "prompt_tokens_per_second": 327.97,
+        "hardware": {
+          "samples": 31,
+          "max_system_ram_used_bytes": 16656928768,
+          "mean_system_ram_used_bytes": 14546443891.612904,
+          "max_system_ram_percent": 48.6,
+          "mean_system_ram_percent": 42.45483870967742,
+          "max_cpu_percent": 61.4,
+          "mean_cpu_percent": 27.448387096774194,
+          "max_python_process_rss_bytes": 79065088,
+          "mean_python_process_rss_bytes": 79064559.48387097,
+          "max_ollama_process_rss_bytes": 147972096,
+          "mean_ollama_process_rss_bytes": 147955447.7419355,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6076.903225806452,
+          "max_gpu_util_percent": 77.0,
+          "mean_gpu_util_percent": 16.225806451612904,
+          "max_gpu_temperature_c": 55.6,
+          "mean_gpu_temperature_c": 52.73225806451613,
+          "max_gpu_power_w": 73.06,
+          "mean_gpu_power_w": 43.766129032258064,
+          "estimated_gpu_joules": 1553.407584941387
+        }
+      }
+    },
+    {
+      "chunk": "C0001",
+      "section": "introduction",
+      "pages": [
+        1
+      ],
+      "generated": 0,
+      "grounded": 0,
+      "raw": [],
+      "metrics": {
+        "request_id": "2603.29997v1(2)__rep1:C0001",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 1.9150698999983433,
+        "load_seconds": 0.0031546,
+        "prompt_eval_seconds": 1.35751,
+        "eval_seconds": 0.443693,
+        "total_server_seconds": 1.8099925,
+        "prompt_tokens": 493,
+        "generated_tokens": 5,
+        "tokens_per_second": 11.27,
+        "prompt_tokens_per_second": 363.16,
+        "hardware": {
+          "samples": 2,
+          "max_system_ram_used_bytes": 15406608384,
+          "mean_system_ram_used_bytes": 15386294272.0,
+          "max_system_ram_percent": 45.0,
+          "mean_system_ram_percent": 44.9,
+          "max_cpu_percent": 48.5,
+          "mean_cpu_percent": 24.25,
+          "max_python_process_rss_bytes": 79065088,
+          "mean_python_process_rss_bytes": 79056896.0,
+          "max_ollama_process_rss_bytes": 147972096,
+          "mean_ollama_process_rss_bytes": 147972096.0,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 88.0,
+          "mean_gpu_util_percent": 59.5,
+          "max_gpu_temperature_c": 59.5,
+          "mean_gpu_temperature_c": 56.9,
+          "max_gpu_power_w": 114.06,
+          "mean_gpu_power_w": 83.755,
+          "estimated_gpu_joules": 62.22778069972992
+        }
+      }
+    },
+    {
+      "chunk": "C0002",
+      "section": "abstract",
+      "pages": [
+        1
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Разработка методов улучшения аналогического рассуждения в нарративах за счет использования абстракций, полученных от LLM, вместо предвытянутых сущностей.",
+          "type": "method",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "Cognitive engines for structural mapping are not directly applicable, as they assume pre-extracted entities, whereas LLMs' performance is sensitive to prompt format and the degree of surface similarity between narratives.",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.29997v1(2)__rep1:C0002",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 15.535461800000121,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 1.771015,
+        "eval_seconds": 13.645152,
+        "total_server_seconds": 15.4247866,
+        "prompt_tokens": 615,
+        "generated_tokens": 105,
+        "tokens_per_second": 7.7,
+        "prompt_tokens_per_second": 347.26,
+        "hardware": {
+          "samples": 13,
+          "max_system_ram_used_bytes": 15472992256,
+          "mean_system_ram_used_bytes": 15457227382.153847,
+          "max_system_ram_percent": 45.1,
+          "mean_system_ram_percent": 45.06923076923077,
+          "max_cpu_percent": 58.9,
+          "mean_cpu_percent": 49.80769230769231,
+          "max_python_process_rss_bytes": 79065088,
+          "mean_python_process_rss_bytes": 79063827.6923077,
+          "max_ollama_process_rss_bytes": 147972096,
+          "mean_ollama_process_rss_bytes": 147972096.0,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 96.0,
+          "mean_gpu_util_percent": 36.76923076923077,
+          "max_gpu_temperature_c": 58.9,
+          "mean_gpu_temperature_c": 55.08461538461539,
+          "max_gpu_power_w": 98.43,
+          "mean_gpu_power_w": 60.30384615384616,
+          "estimated_gpu_joules": 873.1062220191956
+        }
+      }
+    },
+    {
+      "chunk": "C0003",
+      "section": "abstract",
+      "pages": [
+        2
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Существующие когнитивные рамки для структурного картирования предполагают структурированные входные данные и не могут быть применены напрямую к неструктурированным нарративам без дополнительных шагов построения представления.",
+          "type": "method",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 2,
+              "quote": "First, existing cognitive frameworks assume structured inputs and therefore cannot be applied directly to unstructured narratives without an additional step to build a representation.",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.29997v1(2)__rep1:C0003",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 16.261792900000728,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 2.876731,
+        "eval_seconds": 13.231946,
+        "total_server_seconds": 16.1581736,
+        "prompt_tokens": 1189,
+        "generated_tokens": 101,
+        "tokens_per_second": 7.63,
+        "prompt_tokens_per_second": 413.32,
+        "hardware": {
+          "samples": 14,
+          "max_system_ram_used_bytes": 15663677440,
+          "mean_system_ram_used_bytes": 15627389220.571428,
+          "max_system_ram_percent": 45.7,
+          "mean_system_ram_percent": 45.607142857142854,
+          "max_cpu_percent": 56.8,
+          "mean_cpu_percent": 53.58571428571429,
+          "max_python_process_rss_bytes": 79065088,
+          "mean_python_process_rss_bytes": 79063917.71428572,
+          "max_ollama_process_rss_bytes": 147972096,
+          "mean_ollama_process_rss_bytes": 147971218.2857143,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 99.0,
+          "mean_gpu_util_percent": 40.142857142857146,
+          "max_gpu_temperature_c": 59.0,
+          "mean_gpu_temperature_c": 54.385714285714286,
+          "max_gpu_power_w": 113.62,
+          "mean_gpu_power_w": 68.07571428571428,
+          "estimated_gpu_joules": 1072.8050527119638
+        }
+      }
+    },
+    {
+      "chunk": "C0004",
+      "section": "abstract",
+      "pages": [
+        3
+      ],
+      "generated": 1,
+      "grounded": 0,
+      "raw": [
+        {
+          "statement": "Отсутствие эффективных методов для систематического экспериментирования с аналогическим рассуждением в нарративах.",
+          "type": "method",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "A PREPRINT - APRIL 1, 2026 extraction with a structure mapping component for analogical reasoning in narratives (Figure 2).",
+              "verified": false
+            }
+          ],
+          "grounded": false
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.29997v1(2)__rep1:C0004",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 12.476317700000436,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 1.378791,
+        "eval_seconds": 10.953155,
+        "total_server_seconds": 12.3708845,
+        "prompt_tokens": 571,
+        "generated_tokens": 85,
+        "tokens_per_second": 7.76,
+        "prompt_tokens_per_second": 414.13,
+        "hardware": {
+          "samples": 11,
+          "max_system_ram_used_bytes": 15856574464,
+          "mean_system_ram_used_bytes": 15827388602.181818,
+          "max_system_ram_percent": 46.3,
+          "mean_system_ram_percent": 46.209090909090904,
+          "max_cpu_percent": 56.5,
+          "mean_cpu_percent": 49.16363636363636,
+          "max_python_process_rss_bytes": 79065088,
+          "mean_python_process_rss_bytes": 79063598.54545455,
+          "max_ollama_process_rss_bytes": 147959808,
+          "mean_ollama_process_rss_bytes": 147959808.0,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 86.0,
+          "mean_gpu_util_percent": 35.18181818181818,
+          "max_gpu_temperature_c": 58.0,
+          "mean_gpu_temperature_c": 53.54545454545455,
+          "max_gpu_power_w": 113.82,
+          "mean_gpu_power_w": 66.08181818181818,
+          "estimated_gpu_joules": 789.0597863769532
+        }
+      }
+    },
+    {
+      "chunk": "C0005",
+      "section": "related_work",
+      "pages": [
+        3
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Существующие когнитивные движки не могут обрабатывать неструктурированные тексты, такие как нарративы напрямую.",
+          "type": "tool",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 3,
+              "quote": "A common limitation of these cognitive engines is their inability to process unstructured texts, such as narratives, directly.",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.29997v1(2)__rep1:C0005",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 12.754963900000803,
+        "load_seconds": 0.0022326,
+        "prompt_eval_seconds": 2.265705,
+        "eval_seconds": 10.34917,
+        "total_server_seconds": 12.6484321,
+        "prompt_tokens": 958,
+        "generated_tokens": 80,
+        "tokens_per_second": 7.73,
+        "prompt_tokens_per_second": 422.83,
+        "hardware": {
+          "samples": 11,
+          "max_system_ram_used_bytes": 16030830592,
+          "mean_system_ram_used_bytes": 16001894958.545454,
+          "max_system_ram_percent": 46.8,
+          "mean_system_ram_percent": 46.72727272727273,
+          "max_cpu_percent": 59.1,
+          "mean_cpu_percent": 52.40909090909091,
+          "max_python_process_rss_bytes": 79065088,
+          "mean_python_process_rss_bytes": 79063598.54545455,
+          "max_ollama_process_rss_bytes": 147959808,
+          "mean_ollama_process_rss_bytes": 147959808.0,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 98.0,
+          "mean_gpu_util_percent": 39.90909090909091,
+          "max_gpu_temperature_c": 56.2,
+          "mean_gpu_temperature_c": 53.08181818181818,
+          "max_gpu_power_w": 84.41,
+          "mean_gpu_power_w": 62.190000000000005,
+          "estimated_gpu_joules": 755.6543938994407
+        }
+      }
+    },
+    {
+      "chunk": "C0006",
+      "section": "related_work",
+      "pages": [
+        4
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Отсутствие единого концептуального и вычислительного метода для абстрагирования поверхностных форм при сохранении структуры нарратива.",
+          "type": "method",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 4,
+              "quote": "we note the lack of a unified conceptual and computational method for abstracting surface forms while preserving narrative structure.",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.29997v1(2)__rep1:C0006",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 12.125471700001071,
+        "load_seconds": 0.002425,
+        "prompt_eval_seconds": 1.808568,
+        "eval_seconds": 10.172442,
+        "total_server_seconds": 12.0192225,
+        "prompt_tokens": 706,
+        "generated_tokens": 79,
+        "tokens_per_second": 7.77,
+        "prompt_tokens_per_second": 390.36,
+        "hardware": {
+          "samples": 10,
+          "max_system_ram_used_bytes": 16226353152,
+          "mean_system_ram_used_bytes": 16193907916.8,
+          "max_system_ram_percent": 47.3,
+          "mean_system_ram_percent": 47.22,
+          "max_cpu_percent": 59.8,
+          "mean_cpu_percent": 48.6,
+          "max_python_process_rss_bytes": 79065088,
+          "mean_python_process_rss_bytes": 79063449.6,
+          "max_ollama_process_rss_bytes": 147959808,
+          "mean_ollama_process_rss_bytes": 147959808.0,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 48.0,
+          "mean_gpu_util_percent": 30.6,
+          "max_gpu_temperature_c": 56.0,
+          "mean_gpu_temperature_c": 52.779999999999994,
+          "max_gpu_power_w": 98.3,
+          "mean_gpu_power_w": 62.087,
+          "estimated_gpu_joules": 683.056015572548
+        }
+      }
+    },
+    {
+      "chunk": "C0007",
+      "section": "methods",
+      "pages": [
+        4
+      ],
+      "generated": 1,
+      "grounded": 0,
+      "raw": [
+        {
+          "statement": "Отсутствие методов для семантического выравнивания историй на уровне абстракций, выходящих за рамки поверхностных различий.",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [],
+          "grounded": false
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.29997v1(2)__rep1:C0007",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 7.380180299998756,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 1.271854,
+        "eval_seconds": 5.917576,
+        "total_server_seconds": 7.2231232,
+        "prompt_tokens": 591,
+        "generated_tokens": 48,
+        "tokens_per_second": 8.11,
+        "prompt_tokens_per_second": 464.68,
+        "hardware": {
+          "samples": 7,
+          "max_system_ram_used_bytes": 16415477760,
+          "mean_system_ram_used_bytes": 16371260269.714285,
+          "max_system_ram_percent": 47.9,
+          "mean_system_ram_percent": 47.800000000000004,
+          "max_cpu_percent": 56.6,
+          "mean_cpu_percent": 46.1,
+          "max_python_process_rss_bytes": 79065088,
+          "mean_python_process_rss_bytes": 79062747.42857143,
+          "max_ollama_process_rss_bytes": 147959808,
+          "mean_ollama_process_rss_bytes": 147959808.0,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 47.0,
+          "mean_gpu_util_percent": 27.428571428571427,
+          "max_gpu_temperature_c": 54.9,
+          "mean_gpu_temperature_c": 52.42857142857143,
+          "max_gpu_power_w": 101.0,
+          "mean_gpu_power_w": 66.08428571428571,
+          "estimated_gpu_joules": 486.6498901915551
+        }
+      }
+    },
+    {
+      "chunk": "C0008",
+      "section": "methods",
+      "pages": [
+        5
+      ],
+      "generated": 0,
+      "grounded": 0,
+      "raw": [],
+      "metrics": {
+        "request_id": "2603.29997v1(2)__rep1:C0008",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 1.389154000000417,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 0.725695,
+        "eval_seconds": 0.469027,
+        "total_server_seconds": 1.2295811,
+        "prompt_tokens": 326,
+        "generated_tokens": 5,
+        "tokens_per_second": 10.66,
+        "prompt_tokens_per_second": 449.22,
+        "hardware": {
+          "samples": 2,
+          "max_system_ram_used_bytes": 16564117504,
+          "mean_system_ram_used_bytes": 16483893248.0,
+          "max_system_ram_percent": 48.3,
+          "mean_system_ram_percent": 48.099999999999994,
+          "max_cpu_percent": 52.4,
+          "mean_cpu_percent": 26.2,
+          "max_python_process_rss_bytes": 79065088,
+          "mean_python_process_rss_bytes": 79056896.0,
+          "max_ollama_process_rss_bytes": 147959808,
+          "mean_ollama_process_rss_bytes": 147959808.0,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 62.0,
+          "mean_gpu_util_percent": 45.0,
+          "max_gpu_temperature_c": 52.5,
+          "mean_gpu_temperature_c": 52.15,
+          "max_gpu_power_w": 55.32,
+          "mean_gpu_power_w": 54.405,
+          "estimated_gpu_joules": 62.83735678911209
+        }
+      }
+    },
+    {
+      "chunk": "C0009",
+      "section": "conclusion",
+      "pages": [
+        5
+      ],
+      "generated": 0,
+      "grounded": 0,
+      "raw": [],
+      "metrics": {
+        "request_id": "2603.29997v1(2)__rep1:C0009",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 1.353777700000137,
+        "load_seconds": 0.0023324,
+        "prompt_eval_seconds": 0.672853,
+        "eval_seconds": 0.457177,
+        "total_server_seconds": 1.1364937,
+        "prompt_tokens": 274,
+        "generated_tokens": 5,
+        "tokens_per_second": 10.94,
+        "prompt_tokens_per_second": 407.22,
+        "hardware": {
+          "samples": 2,
+          "max_system_ram_used_bytes": 16576860160,
+          "mean_system_ram_used_bytes": 16574963712.0,
+          "max_system_ram_percent": 48.4,
+          "mean_system_ram_percent": 48.4,
+          "max_cpu_percent": 57.3,
+          "mean_cpu_percent": 50.55,
+          "max_python_process_rss_bytes": 79065088,
+          "mean_python_process_rss_bytes": 79056896.0,
+          "max_ollama_process_rss_bytes": 147959808,
+          "mean_ollama_process_rss_bytes": 147959808.0,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 62.0,
+          "mean_gpu_util_percent": 57.0,
+          "max_gpu_temperature_c": 52.5,
+          "mean_gpu_temperature_c": 52.35,
+          "max_gpu_power_w": 67.95,
+          "mean_gpu_power_w": 60.71,
+          "estimated_gpu_joules": 62.16474684000015
+        }
+      }
+    },
+    {
+      "chunk": "C0010",
+      "section": "conclusion",
+      "pages": [
+        5
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Event phrases alone are insufficient for structural mapping because they retain surface details and represent events in isolation, without capturing their general meaning or roles within the story, which are essential for analogical reasoning.",
+          "type": "method",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 5,
+              "quote": "Event phrases alone are insufficient for structural mapping because they retain surface details (e.g., names and domain terms) and they represent events in isolation, without capturing their general meaning or roles within the story, which are essential for analogical reasoning",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.29997v1(2)__rep1:C0010",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 17.54874810000001,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 2.622315,
+        "eval_seconds": 14.805844,
+        "total_server_seconds": 17.443389,
+        "prompt_tokens": 1231,
+        "generated_tokens": 112,
+        "tokens_per_second": 7.56,
+        "prompt_tokens_per_second": 469.43,
+        "hardware": {
+          "samples": 15,
+          "max_system_ram_used_bytes": 16640434176,
+          "mean_system_ram_used_bytes": 16620645853.866667,
+          "max_system_ram_percent": 48.6,
+          "mean_system_ram_percent": 48.49333333333333,
+          "max_cpu_percent": 59.6,
+          "mean_cpu_percent": 52.99333333333333,
+          "max_python_process_rss_bytes": 79065088,
+          "mean_python_process_rss_bytes": 79063995.73333333,
+          "max_ollama_process_rss_bytes": 147959808,
+          "mean_ollama_process_rss_bytes": 147803067.73333332,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 96.0,
+          "mean_gpu_util_percent": 35.0,
+          "max_gpu_temperature_c": 56.8,
+          "mean_gpu_temperature_c": 52.36666666666667,
+          "max_gpu_power_w": 113.81,
+          "mean_gpu_power_w": 65.824,
+          "estimated_gpu_joules": 1112.6360418868064
+        }
+      }
+    },
+    {
+      "chunk": "C0011",
+      "section": "conclusion",
+      "pages": [
+        6
+      ],
+      "generated": 2,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Разработка формального подхода к извлечению иерархии концептуальных абстракций для семантического анализа событий в историях",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [],
+          "grounded": false
+        },
+        {
+          "statement": "Недостаточная четкость определения причинно-следственных связей в предыдущих работах по анализу нарративов",
+          "type": "knowledge",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 6,
+              "quote": "which remains challenging and inconsistently defined in prior work",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.29997v1(2)__rep1:C0011",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 17.466058100000737,
+        "load_seconds": 0.0026191,
+        "prompt_eval_seconds": 2.280419,
+        "eval_seconds": 15.007449,
+        "total_server_seconds": 17.341317,
+        "prompt_tokens": 1074,
+        "generated_tokens": 113,
+        "tokens_per_second": 7.53,
+        "prompt_tokens_per_second": 470.97,
+        "hardware": {
+          "samples": 15,
+          "max_system_ram_used_bytes": 16983568384,
+          "mean_system_ram_used_bytes": 16865387588.266666,
+          "max_system_ram_percent": 49.6,
+          "mean_system_ram_percent": 49.2,
+          "max_cpu_percent": 62.2,
+          "mean_cpu_percent": 52.28,
+          "max_python_process_rss_bytes": 79065088,
+          "mean_python_process_rss_bytes": 79063995.73333333,
+          "max_ollama_process_rss_bytes": 147795968,
+          "mean_ollama_process_rss_bytes": 147781768.53333333,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 97.0,
+          "mean_gpu_util_percent": 37.8,
+          "max_gpu_temperature_c": 54.7,
+          "mean_gpu_temperature_c": 51.74666666666667,
+          "max_gpu_power_w": 82.5,
+          "mean_gpu_power_w": 59.04533333333334,
+          "estimated_gpu_joules": 994.6529509139061
+        }
+      }
+    },
+    {
+      "chunk": "C0012",
+      "section": "conclusion",
+      "pages": [
+        7
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Существующие методы структурного сопоставления историй не учитывают иерархическую природу абстракций, ограничиваясь сравнением только единиц (units), что снижает точность выявления аналогий на уровне более высоких уровней абстракции.",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 7,
+              "quote": "Since we expect that structural information is already captured in the abstraction layers, we use the unit pairs and their abstractions directly to compute similarity.",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.29997v1(2)__rep1:C0012",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 17.324064700000235,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 2.494682,
+        "eval_seconds": 14.681754,
+        "total_server_seconds": 17.2132258,
+        "prompt_tokens": 1191,
+        "generated_tokens": 111,
+        "tokens_per_second": 7.56,
+        "prompt_tokens_per_second": 477.42,
+        "hardware": {
+          "samples": 15,
+          "max_system_ram_used_bytes": 17061089280,
+          "mean_system_ram_used_bytes": 17032986897.066668,
+          "max_system_ram_percent": 49.8,
+          "mean_system_ram_percent": 49.72,
+          "max_cpu_percent": 59.7,
+          "mean_cpu_percent": 50.13333333333333,
+          "max_python_process_rss_bytes": 79065088,
+          "mean_python_process_rss_bytes": 79063995.73333333,
+          "max_ollama_process_rss_bytes": 147820544,
+          "mean_ollama_process_rss_bytes": 147817813.33333334,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 97.0,
+          "mean_gpu_util_percent": 34.13333333333333,
+          "max_gpu_temperature_c": 56.3,
+          "mean_gpu_temperature_c": 51.980000000000004,
+          "max_gpu_power_w": 113.68,
+          "mean_gpu_power_w": 62.93,
+          "estimated_gpu_joules": 1065.7490054607392
+        }
+      }
+    },
+    {
+      "chunk": "C0013",
+      "section": "conclusion",
+      "pages": [
+        8
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Существующие семантические парсеры не способны генерировать контекстно-зависимые нарративные абстракции, необходимые для анализа историй.",
+          "type": "method",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 8,
+              "quote": "We use LLM prompting instead of existing semantic parsers [59, 60, 61] because they cannot produce context-dependent narrative abstractions.",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.29997v1(2)__rep1:C0013",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 16.12113970000064,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 3.12501,
+        "eval_seconds": 12.832107,
+        "total_server_seconds": 16.0103278,
+        "prompt_tokens": 1357,
+        "generated_tokens": 97,
+        "tokens_per_second": 7.56,
+        "prompt_tokens_per_second": 434.24,
+        "hardware": {
+          "samples": 14,
+          "max_system_ram_used_bytes": 17255825408,
+          "mean_system_ram_used_bytes": 17223467885.714287,
+          "max_system_ram_percent": 50.4,
+          "mean_system_ram_percent": 50.25,
+          "max_cpu_percent": 59.6,
+          "mean_cpu_percent": 49.464285714285715,
+          "max_python_process_rss_bytes": 79065088,
+          "mean_python_process_rss_bytes": 79063917.71428572,
+          "max_ollama_process_rss_bytes": 147820544,
+          "mean_ollama_process_rss_bytes": 147820544.0,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 97.0,
+          "mean_gpu_util_percent": 36.57142857142857,
+          "max_gpu_temperature_c": 56.1,
+          "mean_gpu_temperature_c": 52.042857142857144,
+          "max_gpu_power_w": 113.9,
+          "mean_gpu_power_w": 63.262857142857136,
+          "estimated_gpu_joules": 996.635517206192
+        }
+      }
+    },
+    {
+      "chunk": "C0014",
+      "section": "conclusion",
+      "pages": [
+        9
+      ],
+      "generated": 1,
+      "grounded": 0,
+      "raw": [
+        {
+          "statement": "Отсутствие эффективных методов для автоматического извлечения и сопоставления структурных абстракций в длинных нарративах.",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [],
+          "grounded": false
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.29997v1(2)__rep1:C0014",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 9.027646299999105,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 2.744608,
+        "eval_seconds": 6.122706,
+        "total_server_seconds": 8.9196647,
+        "prompt_tokens": 1234,
+        "generated_tokens": 49,
+        "tokens_per_second": 8.0,
+        "prompt_tokens_per_second": 449.61,
+        "hardware": {
+          "samples": 8,
+          "max_system_ram_used_bytes": 17453883392,
+          "mean_system_ram_used_bytes": 17402948608.0,
+          "max_system_ram_percent": 50.9,
+          "mean_system_ram_percent": 50.7625,
+          "max_cpu_percent": 59.5,
+          "mean_cpu_percent": 45.4875,
+          "max_python_process_rss_bytes": 79065088,
+          "mean_python_process_rss_bytes": 79063040.0,
+          "max_ollama_process_rss_bytes": 147939328,
+          "mean_ollama_process_rss_bytes": 147924480.0,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 80.0,
+          "mean_gpu_util_percent": 36.125,
+          "max_gpu_temperature_c": 56.2,
+          "mean_gpu_temperature_c": 52.8625,
+          "max_gpu_power_w": 114.09,
+          "mean_gpu_power_w": 71.97,
+          "estimated_gpu_joules": 622.0780883169174
+        }
+      }
+    },
+    {
+      "chunk": "C0015",
+      "section": "results",
+      "pages": [
+        9
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Недостаточность данных о несовместимости аналогического рассуждения в промпт-ориентированных LLM при использовании различных промптов и единиц ввода",
+          "type": "data",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 9,
+              "quote": "we demonstrate the inconsistency in prompt-based LLM analogical reasoning across different prompts and input units",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.29997v1(2)__rep1:C0015",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 11.70898760000091,
+        "load_seconds": 0.0023842,
+        "prompt_eval_seconds": 0.749839,
+        "eval_seconds": 10.796193,
+        "total_server_seconds": 11.5922506,
+        "prompt_tokens": 318,
+        "generated_tokens": 84,
+        "tokens_per_second": 7.78,
+        "prompt_tokens_per_second": 424.09,
+        "hardware": {
+          "samples": 10,
+          "max_system_ram_used_bytes": 17650470912,
+          "mean_system_ram_used_bytes": 17627438694.4,
+          "max_system_ram_percent": 51.5,
+          "mean_system_ram_percent": 51.44,
+          "max_cpu_percent": 56.0,
+          "mean_cpu_percent": 54.02,
+          "max_python_process_rss_bytes": 79065088,
+          "mean_python_process_rss_bytes": 79063449.6,
+          "max_ollama_process_rss_bytes": 147939328,
+          "mean_ollama_process_rss_bytes": 147939328.0,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 41.0,
+          "mean_gpu_util_percent": 28.5,
+          "max_gpu_temperature_c": 52.5,
+          "mean_gpu_temperature_c": 51.54,
+          "max_gpu_power_w": 69.26,
+          "mean_gpu_power_w": 60.951,
+          "estimated_gpu_joules": 654.1089512634277
+        }
+      }
+    },
+    {
+      "chunk": "C0016",
+      "section": "results",
+      "pages": [
+        10
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Distributional embeddings used in structural mapping fail to capture deeper aspects like functional roles and causal structure, leading to poor performance below random baseline.",
+          "type": "method",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 10,
+              "quote": "distributional embeddings mainly capture surface-level semantics and often miss deeper aspects such as functional roles, causal structure, or logical relations like negation and contradiction",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.29997v1(2)__rep1:C0016",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 14.206148600000233,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 3.182522,
+        "eval_seconds": 10.90421,
+        "total_server_seconds": 14.0969268,
+        "prompt_tokens": 1430,
+        "generated_tokens": 84,
+        "tokens_per_second": 7.7,
+        "prompt_tokens_per_second": 449.33,
+        "hardware": {
+          "samples": 12,
+          "max_system_ram_used_bytes": 17713410048,
+          "mean_system_ram_used_bytes": 17684182357.333332,
+          "max_system_ram_percent": 51.7,
+          "mean_system_ram_percent": 51.63333333333333,
+          "max_cpu_percent": 56.3,
+          "mean_cpu_percent": 48.18333333333334,
+          "max_python_process_rss_bytes": 79065088,
+          "mean_python_process_rss_bytes": 79063722.66666667,
+          "max_ollama_process_rss_bytes": 147939328,
+          "mean_ollama_process_rss_bytes": 147939328.0,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 99.0,
+          "mean_gpu_util_percent": 42.25,
+          "max_gpu_temperature_c": 56.4,
+          "mean_gpu_temperature_c": 52.458333333333336,
+          "max_gpu_power_w": 113.74,
+          "mean_gpu_power_w": 65.4425,
+          "estimated_gpu_joules": 872.0005519461632
+        }
+      }
+    },
+    {
+      "chunk": "C0017",
+      "section": "results",
+      "pages": [
+        11
+      ],
+      "generated": 1,
+      "grounded": 0,
+      "raw": [
+        {
+          "statement": "Существующие методы структурного картирования и абстракции не справляются с задачами «далеко-близко» (far-near), где производительность остается ниже случайного уровня.",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "performance remains below the 50% random baseline across all settings. This suggests that either the abstraction hierarchy is still insufficient or that structural mapping with embedding and cosine similarity alone cannot handle far-near cases.",
+              "verified": false
+            }
+          ],
+          "grounded": false
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.29997v1(2)__rep1:C0017",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 17.121444899999915,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 2.450187,
+        "eval_seconds": 14.460396,
+        "total_server_seconds": 16.9618365,
+        "prompt_tokens": 1199,
+        "generated_tokens": 110,
+        "tokens_per_second": 7.61,
+        "prompt_tokens_per_second": 489.35,
+        "hardware": {
+          "samples": 15,
+          "max_system_ram_used_bytes": 17917288448,
+          "mean_system_ram_used_bytes": 17886890666.666668,
+          "max_system_ram_percent": 52.3,
+          "mean_system_ram_percent": 52.22,
+          "max_cpu_percent": 56.8,
+          "mean_cpu_percent": 49.78666666666666,
+          "max_python_process_rss_bytes": 79065088,
+          "mean_python_process_rss_bytes": 79063995.73333333,
+          "max_ollama_process_rss_bytes": 147939328,
+          "mean_ollama_process_rss_bytes": 147939328.0,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 97.0,
+          "mean_gpu_util_percent": 34.13333333333333,
+          "max_gpu_temperature_c": 56.6,
+          "mean_gpu_temperature_c": 52.54666666666667,
+          "max_gpu_power_w": 113.94,
+          "mean_gpu_power_w": 64.954,
+          "estimated_gpu_joules": 1107.7538163089753
+        }
+      }
+    },
+    {
+      "chunk": "C0018",
+      "section": "results",
+      "pages": [
+        12
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Различия в эффективности абстракции на разных уровнях иерархии в зависимости от типа аналогии (близкие vs далекие).",
+          "type": "method",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 12,
+              "quote": "Lower-level abstraction (Astg,0) benefits near analogies by preserving some surface detail, while higher-level abstraction (Astg,1) improves performance on far analogies",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.29997v1(2)__rep1:C0018",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 13.987341199999719,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 1.601513,
+        "eval_seconds": 12.230954,
+        "total_server_seconds": 13.8791129,
+        "prompt_tokens": 721,
+        "generated_tokens": 94,
+        "tokens_per_second": 7.69,
+        "prompt_tokens_per_second": 450.2,
+        "hardware": {
+          "samples": 12,
+          "max_system_ram_used_bytes": 18121666560,
+          "mean_system_ram_used_bytes": 18083965269.333332,
+          "max_system_ram_percent": 52.9,
+          "mean_system_ram_percent": 52.75,
+          "max_cpu_percent": 56.0,
+          "mean_cpu_percent": 53.083333333333336,
+          "max_python_process_rss_bytes": 79065088,
+          "mean_python_process_rss_bytes": 79063722.66666667,
+          "max_ollama_process_rss_bytes": 147939328,
+          "mean_ollama_process_rss_bytes": 147939328.0,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 93.0,
+          "mean_gpu_util_percent": 34.916666666666664,
+          "max_gpu_temperature_c": 56.5,
+          "mean_gpu_temperature_c": 52.64166666666667,
+          "max_gpu_power_w": 113.73,
+          "mean_gpu_power_w": 62.98083333333333,
+          "estimated_gpu_joules": 842.8133828687668
+        }
+      }
+    },
+    {
+      "chunk": "C0019",
+      "section": "results",
+      "pages": [
+        13
+      ],
+      "generated": 1,
+      "grounded": 0,
+      "raw": [
+        {
+          "statement": "Существующие методы анализа причинно-следственных связей в текстах часто не способны корректно определять роль событий в нарративе и их полярность без контекста.",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 13,
+              "quote": "misinterpreting causal cues: evaluative and narrative arc abstractions require identifying whether an event is a state or an outcome and whether it is positive or negative... models frequently misclassify such roles, revealing persistent weaknesses in causal reasoning",
+              "verified": false
+            }
+          ],
+          "grounded": false
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.29997v1(2)__rep1:C0019",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 18.00284239999928,
+        "load_seconds": 0.0027077,
+        "prompt_eval_seconds": 3.095772,
+        "eval_seconds": 14.743136,
+        "total_server_seconds": 17.8897646,
+        "prompt_tokens": 1407,
+        "generated_tokens": 112,
+        "tokens_per_second": 7.6,
+        "prompt_tokens_per_second": 454.49,
+        "hardware": {
+          "samples": 15,
+          "max_system_ram_used_bytes": 18301739008,
+          "mean_system_ram_used_bytes": 18267594205.866665,
+          "max_system_ram_percent": 53.4,
+          "mean_system_ram_percent": 53.32,
+          "max_cpu_percent": 58.2,
+          "mean_cpu_percent": 49.919999999999995,
+          "max_python_process_rss_bytes": 79065088,
+          "mean_python_process_rss_bytes": 79063995.73333333,
+          "max_ollama_process_rss_bytes": 147939328,
+          "mean_ollama_process_rss_bytes": 147939328.0,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 99.0,
+          "mean_gpu_util_percent": 39.4,
+          "max_gpu_temperature_c": 57.0,
+          "mean_gpu_temperature_c": 53.019999999999996,
+          "max_gpu_power_w": 113.76,
+          "mean_gpu_power_w": 65.16933333333333,
+          "estimated_gpu_joules": 1112.001684112549
+        }
+      }
+    },
+    {
+      "chunk": "C0020",
+      "section": "results",
+      "pages": [
+        13
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Модели языковых великостей (LLM) демонстрируют устойчивые недостатки в причинно-следственном рассуждении и ошибочно классифицируют нарративные роли.",
+          "type": "knowledge",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 13,
+              "quote": "Despite careful prompting, models frequently misclassify such roles, revealing persistent weaknesses in causal reasoning.",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.29997v1(2)__rep1:C0020",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 12.343107599999712,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 1.048981,
+        "eval_seconds": 11.142758,
+        "total_server_seconds": 12.2347551,
+        "prompt_tokens": 519,
+        "generated_tokens": 86,
+        "tokens_per_second": 7.72,
+        "prompt_tokens_per_second": 494.77,
+        "hardware": {
+          "samples": 11,
+          "max_system_ram_used_bytes": 18507796480,
+          "mean_system_ram_used_bytes": 18481290891.636364,
+          "max_system_ram_percent": 54.0,
+          "mean_system_ram_percent": 53.93636363636363,
+          "max_cpu_percent": 62.3,
+          "mean_cpu_percent": 50.13636363636363,
+          "max_python_process_rss_bytes": 79073280,
+          "mean_python_process_rss_bytes": 79071790.54545455,
+          "max_ollama_process_rss_bytes": 147939328,
+          "mean_ollama_process_rss_bytes": 147939328.0,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 75.0,
+          "mean_gpu_util_percent": 32.72727272727273,
+          "max_gpu_temperature_c": 53.9,
+          "mean_gpu_temperature_c": 52.872727272727275,
+          "max_gpu_power_w": 69.09,
+          "mean_gpu_power_w": 57.126363636363635,
+          "estimated_gpu_joules": 677.679768884182
+        }
+      }
+    },
+    {
+      "chunk": "C0021",
+      "section": "results",
+      "pages": [
+        14
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Существующие бенчмарки для оценки аналогического рассуждения могут позволять выбор правильного ответа на основе грамматической или поверхностной схожести, а не структурного сопоставления.",
+          "type": "method",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 14,
+              "quote": "in MCQ, the correct answer can often be selected based on grammatical similarity rather than structural reasoning.",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.29997v1(2)__rep1:C0021",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 14.455233299999236,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 2.393196,
+        "eval_seconds": 11.916513,
+        "total_server_seconds": 14.3476086,
+        "prompt_tokens": 1159,
+        "generated_tokens": 91,
+        "tokens_per_second": 7.64,
+        "prompt_tokens_per_second": 484.29,
+        "hardware": {
+          "samples": 12,
+          "max_system_ram_used_bytes": 18681982976,
+          "mean_system_ram_used_bytes": 18652158634.666668,
+          "max_system_ram_percent": 54.5,
+          "mean_system_ram_percent": 54.416666666666664,
+          "max_cpu_percent": 57.2,
+          "mean_cpu_percent": 52.23333333333333,
+          "max_python_process_rss_bytes": 79073280,
+          "mean_python_process_rss_bytes": 79071914.66666667,
+          "max_ollama_process_rss_bytes": 147980288,
+          "mean_ollama_process_rss_bytes": 147976874.66666666,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 98.0,
+          "mean_gpu_util_percent": 35.25,
+          "max_gpu_temperature_c": 56.4,
+          "mean_gpu_temperature_c": 53.40833333333333,
+          "max_gpu_power_w": 98.38,
+          "mean_gpu_power_w": 62.32666666666666,
+          "estimated_gpu_joules": 816.9808669114113
+        }
+      }
+    },
+    {
+      "chunk": "C0022",
+      "section": "results",
+      "pages": [
+        15
+      ],
+      "generated": 3,
+      "grounded": 2,
+      "raw": [
+        {
+          "statement": "Сложность извлечения и работы с абстракциями высокого уровня в нарративах для эффективного обнаружения аналогий.",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 15,
+              "quote": "capturing high-level narrative meaning proved difficult when deriving abstractions from graph structures",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        },
+        {
+          "statement": "Недостаток формализованных методов для выявления и моделирования моральных аспектов в историях.",
+          "type": "data",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 15,
+              "quote": "morality remains underexplored... no dedicated abstraction layer captures it in YARN",
+              "verified": false
+            }
+          ],
+          "grounded": false
+        },
+        {
+          "statement": "Ограниченность существующих бенчмарков, не позволяющая оценить структурный уровень аналогического рассуждения.",
+          "type": "data",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 15,
+              "quote": "current datasets lack fine-grained annotations of relational alignments and mappings, making it difficult to evaluate analogical reasoning at a structural level",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.29997v1(2)__rep1:C0022",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 31.0754407000004,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 2.781906,
+        "eval_seconds": 28.134063,
+        "total_server_seconds": 30.9649856,
+        "prompt_tokens": 1258,
+        "generated_tokens": 209,
+        "tokens_per_second": 7.43,
+        "prompt_tokens_per_second": 452.21,
+        "hardware": {
+          "samples": 26,
+          "max_system_ram_used_bytes": 18876825600,
+          "mean_system_ram_used_bytes": 18859616571.076923,
+          "max_system_ram_percent": 55.1,
+          "mean_system_ram_percent": 55.05384615384616,
+          "max_cpu_percent": 59.4,
+          "mean_cpu_percent": 52.215384615384615,
+          "max_python_process_rss_bytes": 79073280,
+          "mean_python_process_rss_bytes": 79072649.84615384,
+          "max_ollama_process_rss_bytes": 147980288,
+          "mean_ollama_process_rss_bytes": 147980288.0,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 99.0,
+          "mean_gpu_util_percent": 34.34615384615385,
+          "max_gpu_temperature_c": 57.7,
+          "mean_gpu_temperature_c": 53.37307692307692,
+          "max_gpu_power_w": 113.87,
+          "mean_gpu_power_w": 63.7173076923077,
+          "estimated_gpu_joules": 1933.3609783506395
+        }
+      }
+    },
+    {
+      "chunk": "C0023",
+      "section": "results",
+      "pages": [
+        15
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Отсутствие существующих наборов данных для аналогического рассуждения, необходимых для тонкой настройки языковых моделей (LLM) и оценки их производительности.",
+          "type": "data",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 15,
+              "quote": "However, no dataset currently exists for analogical reasoning to enable such fine-tuning.",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.29997v1(2)__rep1:C0023",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 11.152349299998605,
+        "load_seconds": 0.0023229,
+        "prompt_eval_seconds": 0.940715,
+        "eval_seconds": 10.066041,
+        "total_server_seconds": 11.0457518,
+        "prompt_tokens": 407,
+        "generated_tokens": 79,
+        "tokens_per_second": 7.85,
+        "prompt_tokens_per_second": 432.65,
+        "hardware": {
+          "samples": 10,
+          "max_system_ram_used_bytes": 19083005952,
+          "mean_system_ram_used_bytes": 19058255872.0,
+          "max_system_ram_percent": 55.7,
+          "mean_system_ram_percent": 55.63000000000001,
+          "max_cpu_percent": 56.7,
+          "mean_cpu_percent": 49.28,
+          "max_python_process_rss_bytes": 79073280,
+          "mean_python_process_rss_bytes": 79071641.6,
+          "max_ollama_process_rss_bytes": 147980288,
+          "mean_ollama_process_rss_bytes": 147980288.0,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 45.0,
+          "mean_gpu_util_percent": 28.7,
+          "max_gpu_temperature_c": 53.9,
+          "mean_gpu_temperature_c": 53.02,
+          "max_gpu_power_w": 69.09,
+          "mean_gpu_power_w": 62.448,
+          "estimated_gpu_joules": 673.0884330797195
+        }
+      }
+    },
+    {
+      "chunk": "C0024",
+      "section": "results",
+      "pages": [
+        16
+      ],
+      "generated": 0,
+      "grounded": 0,
+      "raw": [],
+      "metrics": {
+        "request_id": "2603.29997v1(2)__rep1:C0024",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 1.3624517999996897,
+        "load_seconds": 0.0023505,
+        "prompt_eval_seconds": 0.739131,
+        "eval_seconds": 0.466912,
+        "total_server_seconds": 1.2128169,
+        "prompt_tokens": 279,
+        "generated_tokens": 5,
+        "tokens_per_second": 10.71,
+        "prompt_tokens_per_second": 377.47,
+        "hardware": {
+          "samples": 2,
+          "max_system_ram_used_bytes": 19079532544,
+          "mean_system_ram_used_bytes": 19077275648.0,
+          "max_system_ram_percent": 55.7,
+          "mean_system_ram_percent": 55.7,
+          "max_cpu_percent": 54.6,
+          "mean_cpu_percent": 27.3,
+          "max_python_process_rss_bytes": 79073280,
+          "mean_python_process_rss_bytes": 79065088.0,
+          "max_ollama_process_rss_bytes": 147980288,
+          "mean_ollama_process_rss_bytes": 147980288.0,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 47.0,
+          "mean_gpu_util_percent": 39.0,
+          "max_gpu_temperature_c": 53.6,
+          "mean_gpu_temperature_c": 53.2,
+          "max_gpu_power_w": 67.43,
+          "mean_gpu_power_w": 60.175000000000004,
+          "estimated_gpu_joules": 60.81108201026917
+        }
+      }
+    },
+    {
+      "chunk": "C0025",
+      "section": "conclusion",
+      "pages": [
+        16
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "LLMs are unreliable for analogical reasoning due to inconsistency across different unit granularities and instructions.",
+          "type": "method",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 16,
+              "quote": "We observed that LLMs are inconsistent across different unit granularities and instructions, making them unreliable for analogical reasoning.",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.29997v1(2)__rep1:C0025",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 10.596696700000393,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 1.19759,
+        "eval_seconds": 9.285112,
+        "total_server_seconds": 10.4913411,
+        "prompt_tokens": 640,
+        "generated_tokens": 73,
+        "tokens_per_second": 7.86,
+        "prompt_tokens_per_second": 534.41,
+        "hardware": {
+          "samples": 9,
+          "max_system_ram_used_bytes": 19093475328,
+          "mean_system_ram_used_bytes": 19086298225.77778,
+          "max_system_ram_percent": 55.7,
+          "mean_system_ram_percent": 55.7,
+          "max_cpu_percent": 56.8,
+          "mean_cpu_percent": 48.166666666666664,
+          "max_python_process_rss_bytes": 79073280,
+          "mean_python_process_rss_bytes": 79071459.55555555,
+          "max_ollama_process_rss_bytes": 147980288,
+          "mean_ollama_process_rss_bytes": 147980288.0,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 83.0,
+          "mean_gpu_util_percent": 35.44444444444444,
+          "max_gpu_temperature_c": 54.8,
+          "mean_gpu_temperature_c": 53.34444444444444,
+          "max_gpu_power_w": 70.37,
+          "mean_gpu_power_w": 61.70333333333334,
+          "estimated_gpu_joules": 588.1883817315102
+        }
+      }
+    }
+  ],
+  "merge_metrics": [
+    {
+      "request_id": "2603.29997v1(2)__rep1:merge:0:0",
+      "role": "proposer_merge",
+      "model": "qwen3.5:4b-bf16",
+      "attempt": 0,
+      "success": true,
+      "retried": false,
+      "num_predict": 1800,
+      "num_ctx": 6144,
+      "temperature": 0,
+      "repeat_penalty": null,
+      "repeat_last_n": null,
+      "recovery_mode": null,
+      "seed": 42,
+      "done_reason": "stop",
+      "wall_seconds": 27.421011799999178,
+      "load_seconds": 0.0,
+      "prompt_eval_seconds": 1.804469,
+      "eval_seconds": 25.456736,
+      "total_server_seconds": 27.3133043,
+      "prompt_tokens": 732,
+      "generated_tokens": 191,
+      "tokens_per_second": 7.5,
+      "prompt_tokens_per_second": 405.66,
+      "hardware": {
+        "samples": 23,
+        "max_system_ram_used_bytes": 19278864384,
+        "mean_system_ram_used_bytes": 19256085103.304348,
+        "max_system_ram_percent": 56.3,
+        "mean_system_ram_percent": 56.17391304347826,
+        "max_cpu_percent": 60.1,
+        "mean_cpu_percent": 52.45652173913044,
+        "max_python_process_rss_bytes": 79073280,
+        "mean_python_process_rss_bytes": 79072567.6521739,
+        "max_ollama_process_rss_bytes": 147980288,
+        "mean_ollama_process_rss_bytes": 147980288.0,
+        "max_gpu_mem_mb": 6825.0,
+        "mean_gpu_mem_mb": 6825.0,
+        "max_gpu_util_percent": 46.0,
+        "mean_gpu_util_percent": 30.347826086956523,
+        "max_gpu_temperature_c": 56.8,
+        "mean_gpu_temperature_c": 53.47826086956522,
+        "max_gpu_power_w": 85.39,
+        "mean_gpu_power_w": 60.466521739130435,
+        "estimated_gpu_joules": 1613.3730975103379
+      }
+    },
+    {
+      "request_id": "2603.29997v1(2)__rep1:merge:0:1",
+      "role": "proposer_merge",
+      "model": "qwen3.5:4b-bf16",
+      "attempt": 0,
+      "success": true,
+      "retried": false,
+      "num_predict": 1800,
+      "num_ctx": 6144,
+      "temperature": 0,
+      "repeat_penalty": null,
+      "repeat_last_n": null,
+      "recovery_mode": null,
+      "seed": 42,
+      "done_reason": "stop",
+      "wall_seconds": 68.38754460000018,
+      "load_seconds": 0.0,
+      "prompt_eval_seconds": 1.612342,
+      "eval_seconds": 66.630416,
+      "total_server_seconds": 68.2813772,
+      "prompt_tokens": 749,
+      "generated_tokens": 493,
+      "tokens_per_second": 7.4,
+      "prompt_tokens_per_second": 464.54,
+      "hardware": {
+        "samples": 57,
+        "max_system_ram_used_bytes": 19458166784,
+        "mean_system_ram_used_bytes": 19444800601.824562,
+        "max_system_ram_percent": 56.8,
+        "mean_system_ram_percent": 56.74736842105263,
+        "max_cpu_percent": 59.1,
+        "mean_cpu_percent": 54.53508771929825,
+        "max_python_process_rss_bytes": 79073280,
+        "mean_python_process_rss_bytes": 79072992.56140351,
+        "max_ollama_process_rss_bytes": 147980288,
+        "mean_ollama_process_rss_bytes": 147980288.0,
+        "max_gpu_mem_mb": 6825.0,
+        "mean_gpu_mem_mb": 6825.0,
+        "max_gpu_util_percent": 90.0,
+        "mean_gpu_util_percent": 30.789473684210527,
+        "max_gpu_temperature_c": 57.9,
+        "mean_gpu_temperature_c": 53.33684210526315,
+        "max_gpu_power_w": 113.79,
+        "mean_gpu_power_w": 59.42649122807018,
+        "estimated_gpu_joules": 4023.616154344082
+      }
+    },
+    {
+      "request_id": "2603.29997v1(2)__rep1:merge:0:2",
+      "role": "proposer_merge",
+      "model": "qwen3.5:4b-bf16",
+      "attempt": 0,
+      "success": true,
+      "retried": false,
+      "num_predict": 1800,
+      "num_ctx": 6144,
+      "temperature": 0,
+      "repeat_penalty": null,
+      "repeat_last_n": null,
+      "recovery_mode": null,
+      "seed": 42,
+      "done_reason": "stop",
+      "wall_seconds": 54.907420400000774,
+      "load_seconds": 0.0023879,
+      "prompt_eval_seconds": 1.377359,
+      "eval_seconds": 53.379472,
+      "total_server_seconds": 54.802397,
+      "prompt_tokens": 706,
+      "generated_tokens": 409,
+      "tokens_per_second": 7.66,
+      "prompt_tokens_per_second": 512.58,
+      "hardware": {
+        "samples": 46,
+        "max_system_ram_used_bytes": 19726360576,
+        "mean_system_ram_used_bytes": 19653851670.260868,
+        "max_system_ram_percent": 57.6,
+        "mean_system_ram_percent": 57.339130434782604,
+        "max_cpu_percent": 65.3,
+        "mean_cpu_percent": 54.143478260869564,
+        "max_python_process_rss_bytes": 79073280,
+        "mean_python_process_rss_bytes": 79072923.82608695,
+        "max_ollama_process_rss_bytes": 147980288,
+        "mean_ollama_process_rss_bytes": 147856339.47826087,
+        "max_gpu_mem_mb": 6825.0,
+        "mean_gpu_mem_mb": 6825.0,
+        "max_gpu_util_percent": 40.0,
+        "mean_gpu_util_percent": 26.630434782608695,
+        "max_gpu_temperature_c": 58.0,
+        "mean_gpu_temperature_c": 53.77391304347826,
+        "max_gpu_power_w": 113.81,
+        "mean_gpu_power_w": 62.22195652173913,
+        "estimated_gpu_joules": 3384.5802329015733
+      }
+    },
+    {
+      "request_id": "2603.29997v1(2)__rep1:merge:0:3",
+      "role": "proposer_merge",
+      "model": "qwen3.5:4b-bf16",
+      "attempt": 0,
+      "success": true,
+      "retried": false,
+      "num_predict": 1800,
+      "num_ctx": 6144,
+      "temperature": 0,
+      "repeat_penalty": null,
+      "repeat_last_n": null,
+      "recovery_mode": null,
+      "seed": 42,
+      "done_reason": "stop",
+      "wall_seconds": 18.835697900000014,
+      "load_seconds": 0.0,
+      "prompt_eval_seconds": 0.987248,
+      "eval_seconds": 17.694392,
+      "total_server_seconds": 18.7250588,
+      "prompt_tokens": 502,
+      "generated_tokens": 154,
+      "tokens_per_second": 8.7,
+      "prompt_tokens_per_second": 508.48,
+      "hardware": {
+        "samples": 16,
+        "max_system_ram_used_bytes": 19932483584,
+        "mean_system_ram_used_bytes": 19908099584.0,
+        "max_system_ram_percent": 58.2,
+        "mean_system_ram_percent": 58.075,
+        "max_cpu_percent": 59.5,
+        "mean_cpu_percent": 54.40625,
+        "max_python_process_rss_bytes": 79073280,
+        "mean_python_process_rss_bytes": 79072256.0,
+        "max_ollama_process_rss_bytes": 147267584,
+        "mean_ollama_process_rss_bytes": 147267584.0,
+        "max_gpu_mem_mb": 6825.0,
+        "mean_gpu_mem_mb": 6825.0,
+        "max_gpu_util_percent": 69.0,
+        "mean_gpu_util_percent": 21.5625,
+        "max_gpu_temperature_c": 55.1,
+        "mean_gpu_temperature_c": 54.41875,
+        "max_gpu_power_w": 68.45,
+        "mean_gpu_power_w": 63.856875,
+        "estimated_gpu_joules": 1173.1948844718934
+      }
+    },
+    {
+      "request_id": "2603.29997v1(2)__rep1:merge:1:0",
+      "role": "proposer_merge",
+      "model": "qwen3.5:4b-bf16",
+      "attempt": 0,
+      "success": true,
+      "retried": false,
+      "num_predict": 1800,
+      "num_ctx": 6144,
+      "temperature": 0,
+      "repeat_penalty": null,
+      "repeat_last_n": null,
+      "recovery_mode": null,
+      "seed": 42,
+      "done_reason": "stop",
+      "wall_seconds": 23.88671769999928,
+      "load_seconds": 0.0,
+      "prompt_eval_seconds": 1.66315,
+      "eval_seconds": 22.058651,
+      "total_server_seconds": 23.7783423,
+      "prompt_tokens": 763,
+      "generated_tokens": 191,
+      "tokens_per_second": 8.66,
+      "prompt_tokens_per_second": 458.77,
+      "hardware": {
+        "samples": 20,
+        "max_system_ram_used_bytes": 19984445440,
+        "mean_system_ram_used_bytes": 19965637222.4,
+        "max_system_ram_percent": 58.3,
+        "mean_system_ram_percent": 58.279999999999994,
+        "max_cpu_percent": 59.0,
+        "mean_cpu_percent": 55.15,
+        "max_python_process_rss_bytes": 79073280,
+        "mean_python_process_rss_bytes": 79072460.8,
+        "max_ollama_process_rss_bytes": 147345408,
+        "mean_ollama_process_rss_bytes": 147341516.8,
+        "max_gpu_mem_mb": 6825.0,
+        "mean_gpu_mem_mb": 6825.0,
+        "max_gpu_util_percent": 64.0,
+        "mean_gpu_util_percent": 21.85,
+        "max_gpu_temperature_c": 58.2,
+        "mean_gpu_temperature_c": 54.565,
+        "max_gpu_power_w": 113.95,
+        "mean_gpu_power_w": 66.47,
+        "estimated_gpu_joules": 1535.53698346138
+      }
+    },
+    {
+      "request_id": "2603.29997v1(2)__rep1:merge:1:1",
+      "role": "proposer_merge",
+      "model": "qwen3.5:4b-bf16",
+      "attempt": 0,
+      "success": true,
+      "retried": false,
+      "num_predict": 1800,
+      "num_ctx": 6144,
+      "temperature": 0,
+      "repeat_penalty": null,
+      "repeat_last_n": null,
+      "recovery_mode": null,
+      "seed": 42,
+      "done_reason": "stop",
+      "wall_seconds": 12.68884160000016,
+      "load_seconds": 0.0,
+      "prompt_eval_seconds": 1.276282,
+      "eval_seconds": 11.26036,
+      "total_server_seconds": 12.5753225,
+      "prompt_tokens": 724,
+      "generated_tokens": 97,
+      "tokens_per_second": 8.61,
+      "prompt_tokens_per_second": 567.27,
+      "hardware": {
+        "samples": 11,
+        "max_system_ram_used_bytes": 20170764288,
+        "mean_system_ram_used_bytes": 20138893312.0,
+        "max_system_ram_percent": 58.9,
+        "mean_system_ram_percent": 58.74545454545454,
+        "max_cpu_percent": 60.7,
+        "mean_cpu_percent": 51.1,
+        "max_python_process_rss_bytes": 79073280,
+        "mean_python_process_rss_bytes": 79071790.54545455,
+        "max_ollama_process_rss_bytes": 147456000,
+        "mean_ollama_process_rss_bytes": 147445946.1818182,
+        "max_gpu_mem_mb": 6825.0,
+        "mean_gpu_mem_mb": 6802.090909090909,
+        "max_gpu_util_percent": 34.0,
+        "mean_gpu_util_percent": 19.454545454545453,
+        "max_gpu_temperature_c": 56.8,
+        "mean_gpu_temperature_c": 54.56363636363637,
+        "max_gpu_power_w": 97.78,
+        "mean_gpu_power_w": 67.26636363636364,
+        "estimated_gpu_joules": 821.4007340240479
+      }
+    },
+    {
+      "request_id": "2603.29997v1(2)__rep1:merge:1:2",
+      "role": "proposer_merge",
+      "model": "qwen3.5:4b-bf16",
+      "attempt": 0,
+      "success": true,
+      "retried": false,
+      "num_predict": 1800,
+      "num_ctx": 6144,
+      "temperature": 0,
+      "repeat_penalty": null,
+      "repeat_last_n": null,
+      "recovery_mode": null,
+      "seed": 42,
+      "done_reason": "stop",
+      "wall_seconds": 36.86723139999958,
+      "load_seconds": 0.0021838,
+      "prompt_eval_seconds": 1.072209,
+      "eval_seconds": 35.566773,
+      "total_server_seconds": 36.6759328,
+      "prompt_tokens": 596,
+      "generated_tokens": 308,
+      "tokens_per_second": 8.66,
+      "prompt_tokens_per_second": 555.86,
+      "hardware": {
+        "samples": 31,
+        "max_system_ram_used_bytes": 20352937984,
+        "mean_system_ram_used_bytes": 20335366672.51613,
+        "max_system_ram_percent": 59.4,
+        "mean_system_ram_percent": 59.3258064516129,
+        "max_cpu_percent": 60.5,
+        "mean_cpu_percent": 53.270967741935486,
+        "max_python_process_rss_bytes": 79073280,
+        "mean_python_process_rss_bytes": 79072751.48387097,
+        "max_ollama_process_rss_bytes": 147456000,
+        "mean_ollama_process_rss_bytes": 147456000.0,
+        "max_gpu_mem_mb": 6789.0,
+        "mean_gpu_mem_mb": 6789.0,
+        "max_gpu_util_percent": 65.0,
+        "mean_gpu_util_percent": 19.806451612903224,
+        "max_gpu_temperature_c": 55.3,
+        "mean_gpu_temperature_c": 54.20967741935484,
+        "max_gpu_power_w": 69.38,
+        "mean_gpu_power_w": 63.972258064516126,
+        "estimated_gpu_joules": 2341.684920628071
+      }
+    }
+  ],
+  "repetition": 1,
+  "paper_sha256": "85f0bf8bfc83d0973f55d2a987443a6d037850f463bff29a0e3d56d179e3aa33"
+}

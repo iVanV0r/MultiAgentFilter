@@ -1,0 +1,760 @@
+{
+  "paper_id": "2603.29244v1",
+  "filename": "2603.29244v1.pdf",
+  "mode": "multi",
+  "problems": [
+    {
+      "statement": "Существующие мультимодальные ресурсы для африканских языков ограничены текстовыми модальностями или фокусируются на хорошо изученных языках, что создает пробел в данных.",
+      "type": "data",
+      "explicitness": "implicit",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "Evaluation benchmarks have grown faster than training data, and many existing datasets cover only text modalities or focus on languages already well-served by international NLP programs.",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    },
+    {
+      "statement": "Отсутствуют крупные мультимодальные корпуса с обученными базовыми моделями для языков Восточной Африки.",
+      "type": "data",
+      "explicitness": "explicit",
+      "evidence": [
+        {
+          "page": 2,
+          "quote": "The Thiomi Dataset is the only resource providing integrated text+audio with trained baselines for East African languages.",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    },
+    {
+      "statement": "Языки, не входящие в инвентарь NLLB (Maasai, Kipsigis, Wolof, Fulani), требуют обучения моделей машинного перевода с нуля.",
+      "type": "tool",
+      "explicitness": "explicit",
+      "evidence": [
+        {
+          "page": 5,
+          "quote": "Maasai, Kipsigis, Wolof, and Fulani are not in NLLB's language inventory and require from-scratch MT training (planned for future work).",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    },
+    {
+      "statement": "Отсутствие поддержки языков, не входящих в инвентарь NLLB (Маasai, Kipsigis, Wolof, Fulani), требует обучения с нуля.",
+      "type": "method",
+      "explicitness": "explicit",
+      "evidence": [
+        {
+          "page": 5,
+          "quote": "Maasai, Kipsigis, Wolof, and Fulani are not in NLLB's language inventory and require from-scratch MT training (planned for future work).",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    }
+  ],
+  "rounds": 1,
+  "best_score": 10,
+  "best_round": 1,
+  "stopping_reason": "threshold",
+  "final_decisions": [
+    {
+      "candidate_id": "M1",
+      "statement": "Существующие мультимодальные ресурсы для африканских языков ограничены текстовыми модальностями или фокусируются на хорошо изученных языках, что создает пробел в данных.",
+      "status": "accepted",
+      "reason": "Четко обозначает пробел в существующих мультимодальных ресурсах для африканских языков, что соответствует цели статьи по созданию такого ресурса.",
+      "grounded": true,
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "Evaluation benchmarks have grown faster than training data, and many existing datasets cover only text modalities or focus on languages already well-served by international NLP programs.",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "candidate_id": "M2",
+      "statement": "Существующие оценочные наборы данных не являются обучающими корпусами для африканских языков.",
+      "status": "rejected",
+      "reason": "Утверждение слишком общее и не фокусируется на конкретном пробеле, который устраняет данная работа.",
+      "grounded": true,
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "While invaluable for evaluation, FLORES is not a training corpus.",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "candidate_id": "M3",
+      "statement": "Отсутствуют крупные мультимодальные корпуса с обученными базовыми моделями для языков Восточной Африки.",
+      "status": "accepted",
+      "reason": "Конкретно указывает на отсутствие крупных мультимодальных корпусов с обученными базовыми моделями для Восточной Африки, что является ключевым моментом, который решает Thiomi Dataset.",
+      "grounded": true,
+      "evidence": [
+        {
+          "page": 2,
+          "quote": "The Thiomi Dataset is the only resource providing integrated text+audio with trained baselines for East African languages.",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "candidate_id": "M4",
+      "statement": "Сбор аудио данных для некоторых языков (Fulani, Maasai, Kipsigis) находится на ранней стадии или не начат.",
+      "status": "rejected",
+      "reason": "Это описание текущего статуса сбора данных, а не фундаментальный научный пробел, который статья решает, а скорее описывает ограничения проекта.",
+      "grounded": true,
+      "evidence": [
+        {
+          "page": 4,
+          "quote": "Audio recording is ongoing for Fulani, Maasai, and Kipsigis.",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "candidate_id": "M5",
+      "statement": "Языки, не входящие в инвентарь NLLB (Maasai, Kipsigis, Wolof, Fulani), требуют обучения моделей машинного перевода с нуля.",
+      "status": "accepted",
+      "reason": "Обозначает пробел в поддержке языков, не входящих в NLLB, что является мотивирующим фактором для создания нового ресурса.",
+      "grounded": true,
+      "evidence": [
+        {
+          "page": 5,
+          "quote": "Maasai, Kipsigis, Wolof, and Fulani are not in NLLB's language inventory and require from-scratch MT training (planned for future work).",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "candidate_id": "M6",
+      "statement": "Недостаток данных для тонкой настройки моделей ASR в африканских языках, включая необходимость аннотации тонов.",
+      "status": "rejected",
+      "reason": "Это указание на будущие работы (future work), а не на проблему, которую решает текущая публикация.",
+      "grounded": true,
+      "evidence": [
+        {
+          "page": 5,
+          "quote": "Key areas for future work include tone annotation, language extension to Oromo, Amharic, Hausa, Yoruba, and Igbo",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "candidate_id": "N1",
+      "statement": "Отсутствие поддержки языков, не входящих в инвентарь NLLB (Маasai, Kipsigis, Wolof, Fulani), требует обучения с нуля.",
+      "status": "accepted",
+      "reason": "Повторяет M5, четко обозначая пробел в поддержке языков в NLLB, что является научной проблемой, которую данная работа косвенно решает, предоставляя альтернативный ресурс.",
+      "grounded": true,
+      "evidence": [
+        {
+          "page": 5,
+          "quote": "Maasai, Kipsigis, Wolof, and Fulani are not in NLLB's language inventory and require from-scratch MT training (planned for future work).",
+          "verified": true
+        }
+      ]
+    }
+  ],
+  "history": [
+    {
+      "round": 1,
+      "critic": {
+        "objections": [
+          {
+            "target": "M1",
+            "criticism": "Объект слишком широк",
+            "source_page": 1,
+            "support_quote": "фрагмент или пусто"
+          },
+          {
+            "objections": [
+              {
+                "target": "M2",
+                "criticism": "Проблема не относится к статье",
+                "source_page": 0,
+                "support_quote": "фрагмент или пусто"
+              }
+            ],
+            "missed_problems": [
+              {
+                "statement": "Отсутствие поддержки языков, не входящих в инвентарь NLLB (Маasai, Kipsigis, Wolof, Fulani), требует обучения с нуля.",
+                "type": "missed_problem",
+                "explicitness": "explicit",
+                "evidence": [
+                  {
+                    "page": 5,
+                    "quote": "Maasai, Kipsigis, Wolof, and Fulani are not in NLLB's language inventory and require from-scratch MT training (planned for future work).",
+                    "verified": true
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "missed_problems": []
+      },
+      "defense": {
+        "actions": [
+          {
+            "candidate_id": "M1",
+            "action": "rewrite",
+            "statement": "Существующие мультимодальные ресурсы для африканских языков ограничены текстовыми модальностями или фокусируются на хорошо изученных языках, что создает пробел в данных.",
+            "reason": "Уточнение формулировки проблемы с акцентом на отсутствие мультимодальных ресурсов, согласно цитате."
+          },
+          {
+            "candidate_id": "M2",
+            "action": "rewrite",
+            "statement": "Существующие оценочные наборы данных не являются обучающими корпусами для африканских языков.",
+            "reason": "Корректировка: проблема заключается в отсутствии обучающих корпусов, а не только в статусе FLORES как оценочного набора."
+          },
+          {
+            "candidate_id": "M3",
+            "action": "rewrite",
+            "statement": "Отсутствуют крупные мультимодальные корпуса с обученными базовыми моделями для языков Восточной Африки.",
+            "reason": "Уточнение: Thiomi Dataset является единственным известным ресурсом, предоставляющим интегрированные данные text+audio с обученными базисными моделями."
+          },
+          {
+            "candidate_id": "M4",
+            "action": "rewrite",
+            "statement": "Сбор аудио данных для некоторых языков (Fulani, Maasai, Kipsigis) находится на ранней стадии или не начат.",
+            "reason": "Корректировка: вместо «низкой скорости» указано фактическое состояние сбора данных согласно тексту."
+          },
+          {
+            "candidate_id": "M5",
+            "action": "rewrite",
+            "statement": "Языки, не входящие в инвентарь NLLB (Maasai, Kipsigis, Wolof, Fulani), требуют обучения моделей машинного перевода с нуля.",
+            "reason": "Уточнение: проблема заключается в необходимости обучения с нуля из-за отсутствия языков в инвентаре NLLB."
+          },
+          {
+            "candidate_id": "M6",
+            "action": "rewrite",
+            "statement": "Недостаток данных для тонкой настройки моделей ASR в африканских языках, включая необходимость аннотации тонов.",
+            "reason": "Добавление контекста о необходимости тоновой аннотации для повышения точности ASR."
+          }
+        ],
+        "additions": [
+          {
+            "statement": "Отсутствие поддержки языков, не входящих в инвентарь NLLB (Маasai, Kipsigis, Wolof, Fulani), требует обучения с нуля.",
+            "type": "method",
+            "explicitness": "explicit",
+            "evidence": [
+              {
+                "page": 5,
+                "quote": "Maasai, Kipsigis, Wolof, and Fulani are not in NLLB's language inventory and require from-scratch MT training (planned for future work)."
+              }
+            ]
+          }
+        ]
+      },
+      "defense_actions": [
+        {
+          "candidate_id": "M1",
+          "action": "rewrite",
+          "reason": "Уточнение формулировки проблемы с акцентом на отсутствие мультимодальных ресурсов, согласно цитате.",
+          "old_statement": "Недостаток мультимодальных ресурсов для африканских языков, так как существующие наборы данных часто охватывают только текстовые модальности или фокусируются на уже хорошо изученных языках.",
+          "new_statement": "Существующие мультимодальные ресурсы для африканских языков ограничены текстовыми модальностями или фокусируются на хорошо изученных языках, что создает пробел в данных."
+        },
+        {
+          "candidate_id": "M2",
+          "action": "rewrite",
+          "reason": "Корректировка: проблема заключается в отсутствии обучающих корпусов, а не только в статусе FLORES как оценочного набора.",
+          "old_statement": "Отсутствие крупных обучающих корпусов для африканских языков в отличие от оценочных наборов данных.",
+          "new_statement": "Существующие оценочные наборы данных не являются обучающими корпусами для африканских языков."
+        },
+        {
+          "candidate_id": "M3",
+          "action": "rewrite",
+          "reason": "Уточнение: Thiomi Dataset является единственным известным ресурсом, предоставляющим интегрированные данные text+audio с обученными базисными моделями.",
+          "old_statement": "Отсутствие крупных мультимодальных корпусов с обученными базовыми моделями для языков Восточной Африки.",
+          "new_statement": "Отсутствуют крупные мультимодальные корпуса с обученными базовыми моделями для языков Восточной Африки."
+        },
+        {
+          "candidate_id": "M4",
+          "action": "rewrite",
+          "reason": "Корректировка: вместо «низкой скорости» указано фактическое состояние сбора данных согласно тексту.",
+          "old_statement": "Низкая скорость сбора аудио для некоторых языков, таких как Fulani, Maasai и Kipsigis, где процент утвержденных записей составляет 0% или значительно ниже.",
+          "new_statement": "Сбор аудио данных для некоторых языков (Fulani, Maasai, Kipsigis) находится на ранней стадии или не начат."
+        },
+        {
+          "candidate_id": "M5",
+          "action": "rewrite",
+          "reason": "Уточнение: проблема заключается в необходимости обучения с нуля из-за отсутствия языков в инвентаре NLLB.",
+          "old_statement": "Отсутствие поддержки языков, не входящих в инвентарь NLLB (Маasai, Kipsigis, Wolof, Fulani), требует обучения с нуля.",
+          "new_statement": "Языки, не входящие в инвентарь NLLB (Maasai, Kipsigis, Wolof, Fulani), требуют обучения моделей машинного перевода с нуля."
+        },
+        {
+          "candidate_id": "M6",
+          "action": "rewrite",
+          "reason": "Добавление контекста о необходимости тоновой аннотации для повышения точности ASR.",
+          "old_statement": "недостаток данных для тонкой настройки моделей ASR в африканских языках",
+          "new_statement": "Недостаток данных для тонкой настройки моделей ASR в африканских языках, включая необходимость аннотации тонов."
+        },
+        {
+          "candidate_id": "N1",
+          "action": "addition",
+          "reason": "Цитата подтверждена"
+        }
+      ],
+      "referee": {
+        "rubric": {
+          "gap": 3,
+          "relevance": 2,
+          "evidence": 3,
+          "precision": 2
+        },
+        "score": 10,
+        "reason": "M1 точно описывает пробел в мультимодальных ресурсах для африканских языков, что является центральной темой статьи (Thiomi Dataset).",
+        "decisions": [
+          {
+            "candidate_id": "M1",
+            "accept": true,
+            "reason": "Четко обозначает пробел в существующих мультимодальных ресурсах для африканских языков, что соответствует цели статьи по созданию такого ресурса."
+          },
+          {
+            "candidate_id": "M2",
+            "accept": false,
+            "reason": "Утверждение слишком общее и не фокусируется на конкретном пробеле, который устраняет данная работа."
+          },
+          {
+            "candidate_id": "M3",
+            "accept": true,
+            "reason": "Конкретно указывает на отсутствие крупных мультимодальных корпусов с обученными базовыми моделями для Восточной Африки, что является ключевым моментом, который решает Thiomi Dataset."
+          },
+          {
+            "candidate_id": "M4",
+            "accept": false,
+            "reason": "Это описание текущего статуса сбора данных, а не фундаментальный научный пробел, который статья решает, а скорее описывает ограничения проекта."
+          },
+          {
+            "candidate_id": "M5",
+            "accept": true,
+            "reason": "Обозначает пробел в поддержке языков, не входящих в NLLB, что является мотивирующим фактором для создания нового ресурса."
+          },
+          {
+            "candidate_id": "M6",
+            "accept": false,
+            "reason": "Это указание на будущие работы (future work), а не на проблему, которую решает текущая публикация."
+          },
+          {
+            "candidate_id": "N1",
+            "accept": true,
+            "reason": "Повторяет M5, четко обозначая пробел в поддержке языков в NLLB, что является научной проблемой, которую данная работа косвенно решает, предоставляя альтернативный ресурс."
+          }
+        ]
+      },
+      "score": 10,
+      "score_source": "rubric_sum",
+      "judge_decisions_complete": true,
+      "missing_judge_ids": [],
+      "judge_consistency_warning": false,
+      "candidates": [
+        {
+          "statement": "Существующие мультимодальные ресурсы для африканских языков ограничены текстовыми модальностями или фокусируются на хорошо изученных языках, что создает пробел в данных.",
+          "type": "data",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "Evaluation benchmarks have grown faster than training data, and many existing datasets cover only text modalities or focus on languages already well-served by international NLP programs.",
+              "verified": true
+            }
+          ],
+          "grounded": true,
+          "candidate_id": "M1"
+        },
+        {
+          "statement": "Существующие оценочные наборы данных не являются обучающими корпусами для африканских языков.",
+          "type": "data",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "While invaluable for evaluation, FLORES is not a training corpus.",
+              "verified": true
+            }
+          ],
+          "grounded": true,
+          "candidate_id": "M2"
+        },
+        {
+          "statement": "Отсутствуют крупные мультимодальные корпуса с обученными базовыми моделями для языков Восточной Африки.",
+          "type": "data",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 2,
+              "quote": "The Thiomi Dataset is the only resource providing integrated text+audio with trained baselines for East African languages.",
+              "verified": true
+            }
+          ],
+          "grounded": true,
+          "candidate_id": "M3"
+        },
+        {
+          "statement": "Сбор аудио данных для некоторых языков (Fulani, Maasai, Kipsigis) находится на ранней стадии или не начат.",
+          "type": "data",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 4,
+              "quote": "Audio recording is ongoing for Fulani, Maasai, and Kipsigis.",
+              "verified": true
+            }
+          ],
+          "grounded": true,
+          "candidate_id": "M4"
+        },
+        {
+          "statement": "Языки, не входящие в инвентарь NLLB (Maasai, Kipsigis, Wolof, Fulani), требуют обучения моделей машинного перевода с нуля.",
+          "type": "tool",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 5,
+              "quote": "Maasai, Kipsigis, Wolof, and Fulani are not in NLLB's language inventory and require from-scratch MT training (planned for future work).",
+              "verified": true
+            }
+          ],
+          "grounded": true,
+          "candidate_id": "M5"
+        },
+        {
+          "statement": "Недостаток данных для тонкой настройки моделей ASR в африканских языках, включая необходимость аннотации тонов.",
+          "type": "data",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 5,
+              "quote": "Key areas for future work include tone annotation, language extension to Oromo, Amharic, Hausa, Yoruba, and Igbo",
+              "verified": true
+            }
+          ],
+          "grounded": true,
+          "candidate_id": "M6"
+        },
+        {
+          "statement": "Отсутствие поддержки языков, не входящих в инвентарь NLLB (Маasai, Kipsigis, Wolof, Fulani), требует обучения с нуля.",
+          "type": "method",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 5,
+              "quote": "Maasai, Kipsigis, Wolof, and Fulani are not in NLLB's language inventory and require from-scratch MT training (planned for future work).",
+              "verified": true
+            }
+          ],
+          "grounded": true,
+          "candidate_id": "N1"
+        }
+      ],
+      "invalid_evidence_candidates": [],
+      "decisions": [
+        {
+          "candidate_id": "M1",
+          "statement": "Существующие мультимодальные ресурсы для африканских языков ограничены текстовыми модальностями или фокусируются на хорошо изученных языках, что создает пробел в данных.",
+          "status": "accepted",
+          "reason": "Четко обозначает пробел в существующих мультимодальных ресурсах для африканских языков, что соответствует цели статьи по созданию такого ресурса.",
+          "grounded": true,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "Evaluation benchmarks have grown faster than training data, and many existing datasets cover only text modalities or focus on languages already well-served by international NLP programs.",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "candidate_id": "M2",
+          "statement": "Существующие оценочные наборы данных не являются обучающими корпусами для африканских языков.",
+          "status": "rejected",
+          "reason": "Утверждение слишком общее и не фокусируется на конкретном пробеле, который устраняет данная работа.",
+          "grounded": true,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "While invaluable for evaluation, FLORES is not a training corpus.",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "candidate_id": "M3",
+          "statement": "Отсутствуют крупные мультимодальные корпуса с обученными базовыми моделями для языков Восточной Африки.",
+          "status": "accepted",
+          "reason": "Конкретно указывает на отсутствие крупных мультимодальных корпусов с обученными базовыми моделями для Восточной Африки, что является ключевым моментом, который решает Thiomi Dataset.",
+          "grounded": true,
+          "evidence": [
+            {
+              "page": 2,
+              "quote": "The Thiomi Dataset is the only resource providing integrated text+audio with trained baselines for East African languages.",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "candidate_id": "M4",
+          "statement": "Сбор аудио данных для некоторых языков (Fulani, Maasai, Kipsigis) находится на ранней стадии или не начат.",
+          "status": "rejected",
+          "reason": "Это описание текущего статуса сбора данных, а не фундаментальный научный пробел, который статья решает, а скорее описывает ограничения проекта.",
+          "grounded": true,
+          "evidence": [
+            {
+              "page": 4,
+              "quote": "Audio recording is ongoing for Fulani, Maasai, and Kipsigis.",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "candidate_id": "M5",
+          "statement": "Языки, не входящие в инвентарь NLLB (Maasai, Kipsigis, Wolof, Fulani), требуют обучения моделей машинного перевода с нуля.",
+          "status": "accepted",
+          "reason": "Обозначает пробел в поддержке языков, не входящих в NLLB, что является мотивирующим фактором для создания нового ресурса.",
+          "grounded": true,
+          "evidence": [
+            {
+              "page": 5,
+              "quote": "Maasai, Kipsigis, Wolof, and Fulani are not in NLLB's language inventory and require from-scratch MT training (planned for future work).",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "candidate_id": "M6",
+          "statement": "Недостаток данных для тонкой настройки моделей ASR в африканских языках, включая необходимость аннотации тонов.",
+          "status": "rejected",
+          "reason": "Это указание на будущие работы (future work), а не на проблему, которую решает текущая публикация.",
+          "grounded": true,
+          "evidence": [
+            {
+              "page": 5,
+              "quote": "Key areas for future work include tone annotation, language extension to Oromo, Amharic, Hausa, Yoruba, and Igbo",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "candidate_id": "N1",
+          "statement": "Отсутствие поддержки языков, не входящих в инвентарь NLLB (Маasai, Kipsigis, Wolof, Fulani), требует обучения с нуля.",
+          "status": "accepted",
+          "reason": "Повторяет M5, четко обозначая пробел в поддержке языков в NLLB, что является научной проблемой, которую данная работа косвенно решает, предоставляя альтернативный ресурс.",
+          "grounded": true,
+          "evidence": [
+            {
+              "page": 5,
+              "quote": "Maasai, Kipsigis, Wolof, and Fulani are not in NLLB's language inventory and require from-scratch MT training (planned for future work).",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "accepted": [
+        {
+          "statement": "Существующие мультимодальные ресурсы для африканских языков ограничены текстовыми модальностями или фокусируются на хорошо изученных языках, что создает пробел в данных.",
+          "type": "data",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "Evaluation benchmarks have grown faster than training data, and many existing datasets cover only text modalities or focus on languages already well-served by international NLP programs.",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        },
+        {
+          "statement": "Отсутствуют крупные мультимодальные корпуса с обученными базовыми моделями для языков Восточной Африки.",
+          "type": "data",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 2,
+              "quote": "The Thiomi Dataset is the only resource providing integrated text+audio with trained baselines for East African languages.",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        },
+        {
+          "statement": "Языки, не входящие в инвентарь NLLB (Maasai, Kipsigis, Wolof, Fulani), требуют обучения моделей машинного перевода с нуля.",
+          "type": "tool",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 5,
+              "quote": "Maasai, Kipsigis, Wolof, and Fulani are not in NLLB's language inventory and require from-scratch MT training (planned for future work).",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        },
+        {
+          "statement": "Отсутствие поддержки языков, не входящих в инвентарь NLLB (Маasai, Kipsigis, Wolof, Fulani), требует обучения с нуля.",
+          "type": "method",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 5,
+              "quote": "Maasai, Kipsigis, Wolof, and Fulani are not in NLLB's language inventory and require from-scratch MT training (planned for future work).",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": [
+        {
+          "request_id": "2603.29244v1__rep1:r1:critic",
+          "role": "critic",
+          "model": "phi4-mini:3.8b-fp16",
+          "attempt": 0,
+          "success": true,
+          "retried": false,
+          "num_predict": 1600,
+          "num_ctx": 6144,
+          "temperature": 0,
+          "repeat_penalty": null,
+          "repeat_last_n": null,
+          "recovery_mode": null,
+          "seed": 42,
+          "done_reason": "stop",
+          "wall_seconds": 64.05918680000013,
+          "load_seconds": 42.763083,
+          "prompt_eval_seconds": 0.753693,
+          "eval_seconds": 20.302049,
+          "total_server_seconds": 63.8323201,
+          "prompt_tokens": 901,
+          "generated_tokens": 191,
+          "tokens_per_second": 9.41,
+          "prompt_tokens_per_second": 1195.45,
+          "hardware": {
+            "samples": 55,
+            "max_system_ram_used_bytes": 16870924288,
+            "mean_system_ram_used_bytes": 13844605039.709091,
+            "max_system_ram_percent": 49.2,
+            "mean_system_ram_percent": 40.39272727272727,
+            "max_cpu_percent": 56.6,
+            "mean_cpu_percent": 24.010909090909088,
+            "max_python_process_rss_bytes": 78737408,
+            "mean_python_process_rss_bytes": 78726534.98181818,
+            "max_ollama_process_rss_bytes": 148238336,
+            "mean_ollama_process_rss_bytes": 147670332.5090909,
+            "max_gpu_mem_mb": 7113.0,
+            "mean_gpu_mem_mb": 6324.0,
+            "max_gpu_util_percent": 37.0,
+            "mean_gpu_util_percent": 14.145454545454545,
+            "max_gpu_temperature_c": 51.6,
+            "mean_gpu_temperature_c": 48.99636363636364,
+            "max_gpu_power_w": 89.77,
+            "mean_gpu_power_w": 39.626363636363635,
+            "estimated_gpu_joules": 2537.0658556747435
+          }
+        },
+        {
+          "request_id": "2603.29244v1__rep1:r1:defense",
+          "role": "proposer_defense",
+          "model": "qwen3.5:4b-bf16",
+          "attempt": 0,
+          "success": true,
+          "retried": false,
+          "num_predict": 2200,
+          "num_ctx": 6144,
+          "temperature": 0,
+          "repeat_penalty": null,
+          "repeat_last_n": null,
+          "recovery_mode": null,
+          "seed": 42,
+          "done_reason": "stop",
+          "wall_seconds": 88.24459100000058,
+          "load_seconds": 7.0443607,
+          "prompt_eval_seconds": 5.458186,
+          "eval_seconds": 75.587644,
+          "total_server_seconds": 88.1248458,
+          "prompt_tokens": 2331,
+          "generated_tokens": 547,
+          "tokens_per_second": 7.24,
+          "prompt_tokens_per_second": 427.06,
+          "hardware": {
+            "samples": 74,
+            "max_system_ram_used_bytes": 15461654528,
+            "mean_system_ram_used_bytes": 15191041881.945946,
+            "max_system_ram_percent": 45.1,
+            "mean_system_ram_percent": 44.339189189189185,
+            "max_cpu_percent": 57.8,
+            "mean_cpu_percent": 50.9527027027027,
+            "max_python_process_rss_bytes": 78770176,
+            "mean_python_process_rss_bytes": 78769954.5945946,
+            "max_ollama_process_rss_bytes": 147795968,
+            "mean_ollama_process_rss_bytes": 147781521.2972973,
+            "max_gpu_mem_mb": 6831.0,
+            "mean_gpu_mem_mb": 6575.689189189189,
+            "max_gpu_util_percent": 99.0,
+            "mean_gpu_util_percent": 31.635135135135137,
+            "max_gpu_temperature_c": 55.7,
+            "mean_gpu_temperature_c": 52.53648648648648,
+            "max_gpu_power_w": 96.31,
+            "mean_gpu_power_w": 60.02081081081081,
+            "estimated_gpu_joules": 5274.831291623115
+          }
+        },
+        {
+          "request_id": "2603.29244v1__rep1:r1:referee",
+          "role": "referee",
+          "model": "gemma4:e4b-it-bf16",
+          "attempt": 0,
+          "success": true,
+          "retried": false,
+          "num_predict": 1700,
+          "num_ctx": 4096,
+          "temperature": 0,
+          "repeat_penalty": null,
+          "repeat_last_n": null,
+          "recovery_mode": null,
+          "seed": 42,
+          "done_reason": "stop",
+          "wall_seconds": 164.2713321000001,
+          "load_seconds": 64.1967709,
+          "prompt_eval_seconds": 7.331153,
+          "eval_seconds": 92.612883,
+          "total_server_seconds": 164.1552212,
+          "prompt_tokens": 1741,
+          "generated_tokens": 546,
+          "tokens_per_second": 5.9,
+          "prompt_tokens_per_second": 237.48,
+          "hardware": {
+            "samples": 138,
+            "max_system_ram_used_bytes": 17466490880,
+            "mean_system_ram_used_bytes": 16136925480.811594,
+            "max_system_ram_percent": 51.0,
+            "mean_system_ram_percent": 47.085507246376814,
+            "max_cpu_percent": 72.7,
+            "mean_cpu_percent": 36.55724637681159,
+            "max_python_process_rss_bytes": 78753792,
+            "mean_python_process_rss_bytes": 78531836.28985508,
+            "max_ollama_process_rss_bytes": 148885504,
+            "mean_ollama_process_rss_bytes": 147377018.4347826,
+            "max_gpu_mem_mb": 6957.0,
+            "mean_gpu_mem_mb": 6661.471014492754,
+            "max_gpu_util_percent": 72.0,
+            "mean_gpu_util_percent": 17.60144927536232,
+            "max_gpu_temperature_c": 55.9,
+            "mean_gpu_temperature_c": 52.48115942028985,
+            "max_gpu_power_w": 85.56,
+            "mean_gpu_power_w": 47.28934782608696,
+            "estimated_gpu_joules": 7776.799617640972
+          }
+        }
+      ]
+    }
+  ],
+  "seconds_debate": 316.59475079999993,
+  "seconds_end_to_end": 450.35609770000065,
+  "resumed_from_saved_single": false,
+  "repetition": 1,
+  "paper_sha256": "cb7395d6581149cf1dcf7ce2cd3aa2409903a63dcd1f9982c673cfecc6fbd0c9"
+}

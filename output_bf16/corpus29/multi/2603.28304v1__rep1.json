@@ -1,0 +1,380 @@
+{
+  "paper_id": "2603.28304v1",
+  "filename": "2603.28304v1.pdf",
+  "mode": "multi",
+  "problems": [
+    {
+      "statement": "Недостаток принципов выбора конфигураций температуры при оценке с помощью LLM-судей, так как текущие подходы являются эмпирическими и не учитывают задачу-зависимость.",
+      "type": "method",
+      "explicitness": "implicit",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "a convention that is largely empirical rather than principled",
+          "verified": true
+        },
+        {
+          "page": 1,
+          "quote": "does temperature influence judge performance in LLMcentric evaluation?",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    }
+  ],
+  "rounds": 1,
+  "best_score": 10,
+  "best_round": 1,
+  "stopping_reason": "threshold",
+  "final_decisions": [
+    {
+      "candidate_id": "M1",
+      "statement": "Недостаток принципов выбора конфигураций температуры при оценке с помощью LLM-судей, так как текущие подходы являются эмпирическими и не учитывают задачу-зависимость.",
+      "status": "accepted",
+      "reason": "Указана проблема: выбор конфигураций температуры является 'largely empirical rather than principled', что является явным пробелом в знаниях, который статья стремится устранить, исследуя зависимость от задачи.",
+      "grounded": true,
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "a convention that is largely empirical rather than principled",
+          "verified": true
+        },
+        {
+          "page": 1,
+          "quote": "does temperature influence judge performance in LLMcentric evaluation?",
+          "verified": true
+        }
+      ]
+    }
+  ],
+  "history": [
+    {
+      "round": 1,
+      "critic": {
+        "objections": [
+          {
+            "target": "M1",
+            "criticism": "Обозначение проблемы слишком широкое, не уточняя конкретные аспекты принципов выбора конфигураций температуры.",
+            "source_page": 1,
+            "support_quote": "a convention that is largely empirical rather than principled",
+            "verified": true
+          },
+          {
+            "target": "M2",
+            "criticism": "Проблема не относится к статье, так как статья не обсуждает методы оценки стабильности и ошибок моделей при изменении температуры отбора (T).",
+            "source_page": 0,
+            "support_quote": "Проблема не относится к статье, так как статья не обсуждает методы оценки стабильности и ошибок моделей при изменении температуры отбора (T).",
+            "verified": false
+          },
+          {
+            "target": "M3",
+            "criticism": "Проблема не является научной, так как это предложение решения, а не проблема.",
+            "source_page": 0,
+            "support_quote": "Разработка методов снижения ошибок судей при высоких температурах для улучшения согласованности.",
+            "verified": false
+          }
+        ],
+        "missed_problems": [
+          {
+            "statement": "Автор не предоставил систематический анализ влияния температуры на "
+          },
+          {
+            "type": "explicitness",
+            "explicitness": "implicit"
+          }
+        ],
+        "https://example.com/source_page2{": -1,
+        "quote": "however, recent researches suggest that LLM performance exhibits non-trivial sensitivity to temperature settings, that lower temperatures do not universally yield optimal outcomes, and that such effects are highly task-dependent."
+      },
+      "defense": {
+        "actions": [
+          {
+            "candidate_id": "M1",
+            "action": "rewrite",
+            "statement": "Недостаток принципов выбора конфигураций температуры при оценке с помощью LLM-судей, так как текущие подходы являются эмпирическими и не учитывают задачу-зависимость.",
+            "reason": "Уточнено формулировку проблемы на основе контекста статьи о чувствительности к температуре и зависимости от задачи."
+          },
+          {
+            "candidate_id": "M2",
+            "action": "remove",
+            "statement": "Существующие методы оценки стабильности и ошибок моделей при изменении температуры отбора (T) не учитывают различия в поведении малых моделей, которые могут демонстрировать случайный выбор вместо систематических паттернов.",
+            "reason": "Проблема не относится к статье, так как статья не обсуждает методы оценки стабильности и ошибок моделей при изменении температуры отбора (T)."
+          },
+          {
+            "candidate_id": "M3",
+            "action": "remove",
+            "statement": "Разработка методов снижения ошибок судей при высоких температурах для улучшения согласованности.",
+            "reason": "Проблема не является научной, так как это предложение решения, а не проблема."
+          }
+        ],
+        "additions": []
+      },
+      "defense_actions": [
+        {
+          "candidate_id": "M1",
+          "action": "rewrite",
+          "reason": "Уточнено формулировку проблемы на основе контекста статьи о чувствительности к температуре и зависимости от задачи.",
+          "old_statement": "Недостаток принципов выбора конфигураций температуры при оценке с помощью LLM-судей, так как текущие подходы являются эмпирическими и не учитывают задачу-зависимость.",
+          "new_statement": "Недостаток принципов выбора конфигураций температуры при оценке с помощью LLM-судей, так как текущие подходы являются эмпирическими и не учитывают задачу-зависимость."
+        },
+        {
+          "candidate_id": "M2",
+          "action": "remove",
+          "reason": "Проблема не относится к статье, так как статья не обсуждает методы оценки стабильности и ошибок моделей при изменении температуры отбора (T).",
+          "old_statement": "Существующие методы оценки стабильности и ошибок моделей при изменении температуры отбора (T) не учитывают различия в поведении малых моделей, которые могут демонстрировать случайный выбор вместо систематических паттернов."
+        },
+        {
+          "candidate_id": "M3",
+          "action": "remove",
+          "reason": "Проблема не является научной, так как это предложение решения, а не проблема.",
+          "old_statement": "Разработка методов снижения ошибок судей при высоких температурах для улучшения согласованности."
+        }
+      ],
+      "referee": {
+        "rubric": {
+          "gap": 3,
+          "relevance": 2,
+          "evidence": 3,
+          "precision": 2
+        },
+        "score": 10,
+        "reason": "Проблема четко обозначена как эмпирическая природа выбора температуры, что соответствует пробелу в знаниях. Работа направлена на изучение этой зависимости, что подтверждается текстом.",
+        "decisions": [
+          {
+            "candidate_id": "M1",
+            "accept": true,
+            "reason": "Указана проблема: выбор конфигураций температуры является 'largely empirical rather than principled', что является явным пробелом в знаниях, который статья стремится устранить, исследуя зависимость от задачи."
+          }
+        ]
+      },
+      "score": 10,
+      "score_source": "rubric_sum",
+      "judge_decisions_complete": true,
+      "missing_judge_ids": [],
+      "judge_consistency_warning": false,
+      "candidates": [
+        {
+          "statement": "Недостаток принципов выбора конфигураций температуры при оценке с помощью LLM-судей, так как текущие подходы являются эмпирическими и не учитывают задачу-зависимость.",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "a convention that is largely empirical rather than principled",
+              "verified": true
+            },
+            {
+              "page": 1,
+              "quote": "does temperature influence judge performance in LLMcentric evaluation?",
+              "verified": true
+            }
+          ],
+          "grounded": true,
+          "candidate_id": "M1"
+        }
+      ],
+      "invalid_evidence_candidates": [
+        {
+          "statement": "Автор не предоставил систематический анализ влияния температуры на ",
+          "evidence": [],
+          "grounded": false
+        },
+        {
+          "type": "explicitness",
+          "explicitness": "implicit",
+          "evidence": [],
+          "grounded": false
+        }
+      ],
+      "decisions": [
+        {
+          "candidate_id": "M1",
+          "statement": "Недостаток принципов выбора конфигураций температуры при оценке с помощью LLM-судей, так как текущие подходы являются эмпирическими и не учитывают задачу-зависимость.",
+          "status": "accepted",
+          "reason": "Указана проблема: выбор конфигураций температуры является 'largely empirical rather than principled', что является явным пробелом в знаниях, который статья стремится устранить, исследуя зависимость от задачи.",
+          "grounded": true,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "a convention that is largely empirical rather than principled",
+              "verified": true
+            },
+            {
+              "page": 1,
+              "quote": "does temperature influence judge performance in LLMcentric evaluation?",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "accepted": [
+        {
+          "statement": "Недостаток принципов выбора конфигураций температуры при оценке с помощью LLM-судей, так как текущие подходы являются эмпирическими и не учитывают задачу-зависимость.",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "a convention that is largely empirical rather than principled",
+              "verified": true
+            },
+            {
+              "page": 1,
+              "quote": "does temperature influence judge performance in LLMcentric evaluation?",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": [
+        {
+          "request_id": "2603.28304v1__rep1:r1:critic",
+          "role": "critic",
+          "model": "phi4-mini:3.8b-fp16",
+          "attempt": 0,
+          "success": true,
+          "retried": false,
+          "num_predict": 1600,
+          "num_ctx": 6144,
+          "temperature": 0,
+          "repeat_penalty": null,
+          "repeat_last_n": null,
+          "recovery_mode": null,
+          "seed": 42,
+          "done_reason": "stop",
+          "wall_seconds": 66.25282919999995,
+          "load_seconds": 37.7589289,
+          "prompt_eval_seconds": 0.770724,
+          "eval_seconds": 27.556336,
+          "total_server_seconds": 66.1174456,
+          "prompt_tokens": 956,
+          "generated_tokens": 296,
+          "tokens_per_second": 10.74,
+          "prompt_tokens_per_second": 1240.39,
+          "hardware": {
+            "samples": 55,
+            "max_system_ram_used_bytes": 19564638208,
+            "mean_system_ram_used_bytes": 14079576622.545454,
+            "max_system_ram_percent": 57.1,
+            "mean_system_ram_percent": 41.08363636363636,
+            "max_cpu_percent": 64.1,
+            "mean_cpu_percent": 30.76909090909091,
+            "max_python_process_rss_bytes": 77844480,
+            "mean_python_process_rss_bytes": 77823329.74545455,
+            "max_ollama_process_rss_bytes": 334266368,
+            "mean_ollama_process_rss_bytes": 149972061.0909091,
+            "max_gpu_mem_mb": 7113.0,
+            "mean_gpu_mem_mb": 6520.963636363636,
+            "max_gpu_util_percent": 31.0,
+            "mean_gpu_util_percent": 10.709090909090909,
+            "max_gpu_temperature_c": 53.6,
+            "mean_gpu_temperature_c": 52.19818181818182,
+            "max_gpu_power_w": 68.64,
+            "mean_gpu_power_w": 59.82490909090909,
+            "estimated_gpu_joules": 3899.3632153940202
+          }
+        },
+        {
+          "request_id": "2603.28304v1__rep1:r1:defense",
+          "role": "proposer_defense",
+          "model": "qwen3.5:4b-bf16",
+          "attempt": 0,
+          "success": true,
+          "retried": false,
+          "num_predict": 2200,
+          "num_ctx": 6144,
+          "temperature": 0,
+          "repeat_penalty": null,
+          "repeat_last_n": null,
+          "recovery_mode": null,
+          "seed": 42,
+          "done_reason": "stop",
+          "wall_seconds": 38.91606550000006,
+          "load_seconds": 6.7692455,
+          "prompt_eval_seconds": 3.704351,
+          "eval_seconds": 28.279157,
+          "total_server_seconds": 38.7697143,
+          "prompt_tokens": 1552,
+          "generated_tokens": 241,
+          "tokens_per_second": 8.52,
+          "prompt_tokens_per_second": 418.97,
+          "hardware": {
+            "samples": 32,
+            "max_system_ram_used_bytes": 15565881344,
+            "mean_system_ram_used_bytes": 14991340416.0,
+            "max_system_ram_percent": 45.4,
+            "mean_system_ram_percent": 43.75625,
+            "max_cpu_percent": 62.5,
+            "mean_cpu_percent": 47.4875,
+            "max_python_process_rss_bytes": 77811712,
+            "mean_python_process_rss_bytes": 77811200.0,
+            "max_ollama_process_rss_bytes": 147386368,
+            "mean_ollama_process_rss_bytes": 146735744.0,
+            "max_gpu_mem_mb": 6831.0,
+            "mean_gpu_mem_mb": 6249.34375,
+            "max_gpu_util_percent": 98.0,
+            "mean_gpu_util_percent": 24.875,
+            "max_gpu_temperature_c": 56.5,
+            "mean_gpu_temperature_c": 53.49375,
+            "max_gpu_power_w": 86.41,
+            "mean_gpu_power_w": 63.0425,
+            "estimated_gpu_joules": 2411.6178833961485
+          }
+        },
+        {
+          "request_id": "2603.28304v1__rep1:r1:referee",
+          "role": "referee",
+          "model": "gemma4:e4b-it-bf16",
+          "attempt": 0,
+          "success": true,
+          "retried": false,
+          "num_predict": 1700,
+          "num_ctx": 4096,
+          "temperature": 0,
+          "repeat_penalty": null,
+          "repeat_last_n": null,
+          "recovery_mode": null,
+          "seed": 42,
+          "done_reason": "stop",
+          "wall_seconds": 110.25244859999998,
+          "load_seconds": 71.4644521,
+          "prompt_eval_seconds": 12.571272,
+          "eval_seconds": 26.063378,
+          "total_server_seconds": 110.1196215,
+          "prompt_tokens": 1009,
+          "generated_tokens": 182,
+          "tokens_per_second": 6.98,
+          "prompt_tokens_per_second": 80.26,
+          "hardware": {
+            "samples": 94,
+            "max_system_ram_used_bytes": 16881520640,
+            "mean_system_ram_used_bytes": 15712121964.93617,
+            "max_system_ram_percent": 49.3,
+            "mean_system_ram_percent": 45.84893617021277,
+            "max_cpu_percent": 57.7,
+            "mean_cpu_percent": 21.556382978723402,
+            "max_python_process_rss_bytes": 77848576,
+            "mean_python_process_rss_bytes": 77826875.91489361,
+            "max_ollama_process_rss_bytes": 147185664,
+            "mean_ollama_process_rss_bytes": 146659807.31914893,
+            "max_gpu_mem_mb": 6943.0,
+            "mean_gpu_mem_mb": 6407.691489361702,
+            "max_gpu_util_percent": 66.0,
+            "mean_gpu_util_percent": 5.957446808510638,
+            "max_gpu_temperature_c": 55.5,
+            "mean_gpu_temperature_c": 52.68404255319149,
+            "max_gpu_power_w": 85.87,
+            "mean_gpu_power_w": 56.86021276595744,
+            "estimated_gpu_joules": 6266.64669025898
+          }
+        }
+      ]
+    }
+  ],
+  "seconds_debate": 215.46945140000003,
+  "seconds_end_to_end": 594.1641414000001,
+  "resumed_from_saved_single": false,
+  "repetition": 1,
+  "paper_sha256": "377d2331bb2949538e66c1b933ba43656d0ac407db97289f353d219002272f49"
+}

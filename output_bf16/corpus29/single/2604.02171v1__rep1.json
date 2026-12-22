@@ -1,0 +1,1526 @@
+{
+  "paper_id": "2604.02171v1",
+  "filename": "2604.02171v1.pdf",
+  "mode": "single",
+  "problems": [
+    {
+      "statement": "Влияние шума в упоминаниях на деградацию лексических и контекстных систем разрешения кореференции различается",
+      "type": "method",
+      "explicitness": "explicit",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "Do Lexical and Contextual Coreference Resolution Systems Degrade Differently under Mention Noise?",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    },
+    {
+      "statement": "Отсутствие официальной валидационной выборки для тонкой настройки гиперпараметра порога связности (θ) и эмпирический характер выбора порога кластеризации (δ).",
+      "type": "method",
+      "explicitness": "implicit",
+      "evidence": [
+        {
+          "page": 5,
+          "quote": "Since no development set is provided by the shared task, we use the full training set for this purpose.",
+          "verified": true
+        },
+        {
+          "page": 5,
+          "quote": "which was set empirically without formal tuning.",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    },
+    {
+      "statement": "Оценка эффективности простых методов поверхностного сопоставления для извлечения упоминаний программного обеспечения в контексте высокой лексической регулярности цепочек.",
+      "type": "method",
+      "explicitness": "explicit",
+      "evidence": [
+        {
+          "page": 5,
+          "quote": "the high lexical regularity of software mention chains (avg. intra-cluster similarity of 0.881; see Table 1) implies that even a simple surface-matching approach constitutes a strong baseline for this task.",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    },
+    {
+      "statement": "Необходимость ускорения вычислений для методов с высокой дисперсией (CAR) за счет аппаратного обеспечения, так как текущая реализация на CPU приводит к нестабильности времени вывода.",
+      "type": "tool",
+      "explicitness": "implicit",
+      "evidence": [
+        {
+          "page": 8,
+          "quote": "GPU acceleration would reduce both.",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    },
+    {
+      "statement": "Существующие методы не обеспечивают документо-уровневых представлений, которые были бы действительно разделены от содержимого строк упоминаний.",
+      "type": "tool",
+      "explicitness": "implicit",
+      "evidence": [
+        {
+          "page": 8,
+          "quote": "Future work would benefit from document-level representations genuinely decoupled from mention string content.",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    },
+    {
+      "statement": "FM's robustness results represent an optimistic upper bound because the threshold θ was re-tuned at each noise level.",
+      "type": "method",
+      "explicitness": "explicit",
+      "evidence": [
+        {
+          "page": 8,
+          "quote": "First, FM's threshold θ was re-tuned at each noise level, so robustness results represent an optimistic upper bound.",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    },
+    {
+      "statement": "Недостаток методов оценки устойчивости систем к шуму в задачах разрешения упоминаний программного обеспечения.",
+      "type": "method",
+      "explicitness": "implicit",
+      "evidence": [
+        {
+          "page": 8,
+          "quote": "noise-injection protocol introduced here serves as a reusable, robustness-evaluation framework for this underexplored task",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    }
+  ],
+  "seconds_to_single": 388.9294308000026,
+  "chunk_events": [
+    {
+      "chunk": "C0000",
+      "section": "front_matter",
+      "pages": [
+        1
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Влияние шума в упоминаниях на деградацию лексических и контекстных систем разрешения кореференции различается",
+          "type": "method",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "Do Lexical and Contextual Coreference Resolution Systems Degrade Differently under Mention Noise?",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "2604.02171v1__rep1:C0000",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 61.09152170000016,
+        "load_seconds": 50.3480413,
+        "prompt_eval_seconds": 1.159355,
+        "eval_seconds": 9.332424,
+        "total_server_seconds": 60.8448454,
+        "prompt_tokens": 334,
+        "generated_tokens": 74,
+        "tokens_per_second": 7.93,
+        "prompt_tokens_per_second": 288.09,
+        "hardware": {
+          "samples": 53,
+          "max_system_ram_used_bytes": 16726724608,
+          "mean_system_ram_used_bytes": 14580123918.490566,
+          "max_system_ram_percent": 48.8,
+          "mean_system_ram_percent": 42.5433962264151,
+          "max_cpu_percent": 55.5,
+          "mean_cpu_percent": 16.983018867924528,
+          "max_python_process_rss_bytes": 79405056,
+          "mean_python_process_rss_bytes": 79404746.86792453,
+          "max_ollama_process_rss_bytes": 148025344,
+          "mean_ollama_process_rss_bytes": 147295019.4716981,
+          "max_gpu_mem_mb": 6789.0,
+          "mean_gpu_mem_mb": 6184.603773584906,
+          "max_gpu_util_percent": 73.0,
+          "mean_gpu_util_percent": 10.075471698113208,
+          "max_gpu_temperature_c": 57.5,
+          "mean_gpu_temperature_c": 51.907547169811316,
+          "max_gpu_power_w": 101.87,
+          "mean_gpu_power_w": 34.38,
+          "estimated_gpu_joules": 2062.524680430889
+        }
+      }
+    },
+    {
+      "chunk": "C0001",
+      "section": "introduction",
+      "pages": [
+        1
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Существующие методы не учитывают специфику номинальной природы упоминаний программного обеспечения в научных текстах (имена, аббревиатуры, версии, URL), в отличие от стандартных подходов к прореференцированию.",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "In the scientific domain, and particularly for software mentions, coreference is predominantly nominal, with mentions taking the form of proper names, abbreviations, version-qualified strings, or URL references rather than pronouns or definite descriptions.",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "2604.02171v1__rep1:C0001",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 18.06697989999884,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 1.969917,
+        "eval_seconds": 15.983586,
+        "total_server_seconds": 17.9620492,
+        "prompt_tokens": 668,
+        "generated_tokens": 123,
+        "tokens_per_second": 7.7,
+        "prompt_tokens_per_second": 339.1,
+        "hardware": {
+          "samples": 15,
+          "max_system_ram_used_bytes": 15529361408,
+          "mean_system_ram_used_bytes": 15516469111.466667,
+          "max_system_ram_percent": 45.3,
+          "mean_system_ram_percent": 45.273333333333326,
+          "max_cpu_percent": 59.4,
+          "mean_cpu_percent": 50.46,
+          "max_python_process_rss_bytes": 79405056,
+          "mean_python_process_rss_bytes": 79403963.73333333,
+          "max_ollama_process_rss_bytes": 147066880,
+          "mean_ollama_process_rss_bytes": 147066880.0,
+          "max_gpu_mem_mb": 6789.0,
+          "mean_gpu_mem_mb": 6789.0,
+          "max_gpu_util_percent": 97.0,
+          "mean_gpu_util_percent": 35.13333333333333,
+          "max_gpu_temperature_c": 57.6,
+          "mean_gpu_temperature_c": 54.693333333333335,
+          "max_gpu_power_w": 85.78,
+          "mean_gpu_power_w": 66.49600000000001,
+          "estimated_gpu_joules": 1121.1418748879432
+        }
+      }
+    },
+    {
+      "chunk": "C0002",
+      "section": "abstract",
+      "pages": [
+        1
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Отсутствие специализированных методов для разрешения упоминаний программного обеспечения в кросс-документальных задачах из-за их уникальной природы (версии, сокращения).",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "Software mentions, with their particular mix of proper names, versioned identifiers, and abbreviations, constitute a distinct entity type that has received no dedicated coreference treatment.",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "2604.02171v1__rep1:C0002",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 15.356375899998966,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 1.978891,
+        "eval_seconds": 13.230814,
+        "total_server_seconds": 15.250546,
+        "prompt_tokens": 848,
+        "generated_tokens": 102,
+        "tokens_per_second": 7.71,
+        "prompt_tokens_per_second": 428.52,
+        "hardware": {
+          "samples": 13,
+          "max_system_ram_used_bytes": 15730495488,
+          "mean_system_ram_used_bytes": 15699020878.76923,
+          "max_system_ram_percent": 45.9,
+          "mean_system_ram_percent": 45.82307692307692,
+          "max_cpu_percent": 61.7,
+          "mean_cpu_percent": 50.315384615384616,
+          "max_python_process_rss_bytes": 79405056,
+          "mean_python_process_rss_bytes": 79403795.6923077,
+          "max_ollama_process_rss_bytes": 147066880,
+          "mean_ollama_process_rss_bytes": 147066880.0,
+          "max_gpu_mem_mb": 6789.0,
+          "mean_gpu_mem_mb": 6789.0,
+          "max_gpu_util_percent": 97.0,
+          "mean_gpu_util_percent": 37.38461538461539,
+          "max_gpu_temperature_c": 56.9,
+          "mean_gpu_temperature_c": 53.97692307692308,
+          "max_gpu_power_w": 97.71,
+          "mean_gpu_power_w": 68.95461538461538,
+          "estimated_gpu_joules": 992.7408057260513
+        }
+      }
+    },
+    {
+      "chunk": "C0003",
+      "section": "abstract",
+      "pages": [
+        2
+      ],
+      "generated": 2,
+      "grounded": 0,
+      "raw": [
+        {
+          "statement": "Сравнение методов контекстного встраивания и подходов на основе размытого совпадения строк для разрешения ссылочной связи программного кода.",
+          "type": "method",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "compete with a contextual embedding approach on cross-document software coreference?",
+              "verified": false
+            }
+          ],
+          "grounded": false
+        },
+        {
+          "statement": "Изучение устойчивости методов к шуму в аннотациях.",
+          "type": "data",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "How robust are these approaches to different types and levels of annotation noise?",
+              "verified": false
+            }
+          ],
+          "grounded": false
+        }
+      ],
+      "metrics": {
+        "request_id": "2604.02171v1__rep1:C0003",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 17.793044400001236,
+        "load_seconds": 0.0022975,
+        "prompt_eval_seconds": 1.289613,
+        "eval_seconds": 16.362475,
+        "total_server_seconds": 17.6889237,
+        "prompt_tokens": 585,
+        "generated_tokens": 126,
+        "tokens_per_second": 7.7,
+        "prompt_tokens_per_second": 453.62,
+        "hardware": {
+          "samples": 15,
+          "max_system_ram_used_bytes": 15923109888,
+          "mean_system_ram_used_bytes": 15899579460.266666,
+          "max_system_ram_percent": 46.5,
+          "mean_system_ram_percent": 46.38666666666666,
+          "max_cpu_percent": 59.6,
+          "mean_cpu_percent": 51.0,
+          "max_python_process_rss_bytes": 79405056,
+          "mean_python_process_rss_bytes": 79403963.73333333,
+          "max_ollama_process_rss_bytes": 147066880,
+          "mean_ollama_process_rss_bytes": 147066880.0,
+          "max_gpu_mem_mb": 6789.0,
+          "mean_gpu_mem_mb": 6789.0,
+          "max_gpu_util_percent": 80.0,
+          "mean_gpu_util_percent": 33.733333333333334,
+          "max_gpu_temperature_c": 57.9,
+          "mean_gpu_temperature_c": 53.28,
+          "max_gpu_power_w": 114.08,
+          "mean_gpu_power_w": 65.12266666666667,
+          "estimated_gpu_joules": 1103.2506815981865
+        }
+      }
+    },
+    {
+      "chunk": "C0004",
+      "section": "related_work",
+      "pages": [
+        2
+      ],
+      "generated": 1,
+      "grounded": 0,
+      "raw": [
+        {
+          "statement": "Существующие методы и корпуса сосредоточены на уровне извлечения упоминаний, в то время как междокументальная дисамбигуация и разрешение анафоры для программного обеспечения остаются недостаточно изученными.",
+          "type": "knowledge",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "Across these efforts, the focus has consistently remained on mention-level extraction; crossdocument disambiguation and coreference resolution have received less dedicated treatment",
+              "verified": false
+            }
+          ],
+          "grounded": false
+        }
+      ],
+      "metrics": {
+        "request_id": "2604.02171v1__rep1:C0004",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 16.201250800000707,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 2.453556,
+        "eval_seconds": 13.610444,
+        "total_server_seconds": 16.097474,
+        "prompt_tokens": 1121,
+        "generated_tokens": 105,
+        "tokens_per_second": 7.71,
+        "prompt_tokens_per_second": 456.89,
+        "hardware": {
+          "samples": 14,
+          "max_system_ram_used_bytes": 16102117376,
+          "mean_system_ram_used_bytes": 16072835364.571428,
+          "max_system_ram_percent": 47.0,
+          "mean_system_ram_percent": 46.92142857142857,
+          "max_cpu_percent": 56.1,
+          "mean_cpu_percent": 49.65714285714286,
+          "max_python_process_rss_bytes": 79405056,
+          "mean_python_process_rss_bytes": 79403885.71428572,
+          "max_ollama_process_rss_bytes": 147140608,
+          "mean_ollama_process_rss_bytes": 147131830.85714287,
+          "max_gpu_mem_mb": 6789.0,
+          "mean_gpu_mem_mb": 6789.0,
+          "max_gpu_util_percent": 98.0,
+          "mean_gpu_util_percent": 39.285714285714285,
+          "max_gpu_temperature_c": 57.4,
+          "mean_gpu_temperature_c": 53.107142857142854,
+          "max_gpu_power_w": 113.84,
+          "mean_gpu_power_w": 64.77857142857142,
+          "estimated_gpu_joules": 1014.6322887659072
+        }
+      }
+    },
+    {
+      "chunk": "C0005",
+      "section": "related_work",
+      "pages": [
+        3
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Existing coreference resolution methods are designed for pronominal anaphora and nominal expressions with high lexical diversity, whereas the SOMD 2026 task focuses exclusively on explicit software name mentions characterized by high surface form similarity.",
+          "type": "method",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 3,
+              "quote": "Existing systems typically target pronominal anaphora and nominal expressions with high lexical diversity, whereas the annotation scheme adopted by the SOMD 2026 organisers focuses exclusively on explicit software name mentions",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "2604.02171v1__rep1:C0005",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 17.949612500000512,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 2.983719,
+        "eval_seconds": 14.819779,
+        "total_server_seconds": 17.8478699,
+        "prompt_tokens": 1287,
+        "generated_tokens": 113,
+        "tokens_per_second": 7.62,
+        "prompt_tokens_per_second": 431.34,
+        "hardware": {
+          "samples": 15,
+          "max_system_ram_used_bytes": 16298885120,
+          "mean_system_ram_used_bytes": 16266150707.2,
+          "max_system_ram_percent": 47.6,
+          "mean_system_ram_percent": 47.45333333333333,
+          "max_cpu_percent": 57.0,
+          "mean_cpu_percent": 50.080000000000005,
+          "max_python_process_rss_bytes": 79405056,
+          "mean_python_process_rss_bytes": 79403963.73333333,
+          "max_ollama_process_rss_bytes": 147140608,
+          "mean_ollama_process_rss_bytes": 147140608.0,
+          "max_gpu_mem_mb": 6789.0,
+          "mean_gpu_mem_mb": 6789.0,
+          "max_gpu_util_percent": 99.0,
+          "mean_gpu_util_percent": 40.333333333333336,
+          "max_gpu_temperature_c": 57.2,
+          "mean_gpu_temperature_c": 52.88666666666666,
+          "max_gpu_power_w": 113.81,
+          "mean_gpu_power_w": 63.984,
+          "estimated_gpu_joules": 1085.8033080673217
+        }
+      }
+    },
+    {
+      "chunk": "C0006",
+      "section": "related_work",
+      "pages": [
+        4
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Отсутствие количественной оценки уровня шума, вносимого детектором выше по потоку, что ограничивает понимание деградации систем при снижении качества входных данных.",
+          "type": "data",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 4,
+              "quote": "noise introduced by the upstream detector in Subtasks 2 and 3 is inherently mild and unquantified",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "2604.02171v1__rep1:C0006",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 14.271096299999044,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 3.10633,
+        "eval_seconds": 11.012185,
+        "total_server_seconds": 14.1655184,
+        "prompt_tokens": 1356,
+        "generated_tokens": 85,
+        "tokens_per_second": 7.72,
+        "prompt_tokens_per_second": 436.53,
+        "hardware": {
+          "samples": 12,
+          "max_system_ram_used_bytes": 16490487808,
+          "mean_system_ram_used_bytes": 16451092138.666666,
+          "max_system_ram_percent": 48.1,
+          "mean_system_ram_percent": 48.0,
+          "max_cpu_percent": 59.3,
+          "mean_cpu_percent": 48.59166666666667,
+          "max_python_process_rss_bytes": 79405056,
+          "mean_python_process_rss_bytes": 79403690.66666667,
+          "max_ollama_process_rss_bytes": 147218432,
+          "mean_ollama_process_rss_bytes": 147211946.66666666,
+          "max_gpu_mem_mb": 6789.0,
+          "mean_gpu_mem_mb": 6789.0,
+          "max_gpu_util_percent": 99.0,
+          "mean_gpu_util_percent": 44.333333333333336,
+          "max_gpu_temperature_c": 56.9,
+          "mean_gpu_temperature_c": 52.80833333333334,
+          "max_gpu_power_w": 114.19,
+          "mean_gpu_power_w": 64.24666666666667,
+          "estimated_gpu_joules": 839.3683631801605
+        }
+      }
+    },
+    {
+      "chunk": "C0007",
+      "section": "related_work",
+      "pages": [
+        5
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Отсутствие официальной валидационной выборки для тонкой настройки гиперпараметра порога связности (θ) и эмпирический характер выбора порога кластеризации (δ).",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 5,
+              "quote": "Since no development set is provided by the shared task, we use the full training set for this purpose.",
+              "verified": true
+            },
+            {
+              "page": 5,
+              "quote": "which was set empirically without formal tuning.",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "2604.02171v1__rep1:C0007",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 17.104715900000883,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 2.472178,
+        "eval_seconds": 14.485474,
+        "total_server_seconds": 16.9998506,
+        "prompt_tokens": 1144,
+        "generated_tokens": 110,
+        "tokens_per_second": 7.59,
+        "prompt_tokens_per_second": 462.75,
+        "hardware": {
+          "samples": 15,
+          "max_system_ram_used_bytes": 16703225856,
+          "mean_system_ram_used_bytes": 16667915332.266666,
+          "max_system_ram_percent": 48.7,
+          "mean_system_ram_percent": 48.62666666666667,
+          "max_cpu_percent": 59.8,
+          "mean_cpu_percent": 53.086666666666666,
+          "max_python_process_rss_bytes": 79405056,
+          "mean_python_process_rss_bytes": 79403963.73333333,
+          "max_ollama_process_rss_bytes": 147341312,
+          "mean_ollama_process_rss_bytes": 147333393.06666666,
+          "max_gpu_mem_mb": 6789.0,
+          "mean_gpu_mem_mb": 6789.0,
+          "max_gpu_util_percent": 98.0,
+          "mean_gpu_util_percent": 38.86666666666667,
+          "max_gpu_temperature_c": 57.1,
+          "mean_gpu_temperature_c": 52.513333333333335,
+          "max_gpu_power_w": 113.71,
+          "mean_gpu_power_w": 64.882,
+          "estimated_gpu_joules": 1091.8930264019966
+        }
+      }
+    },
+    {
+      "chunk": "C0008",
+      "section": "results",
+      "pages": [
+        5
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Оценка эффективности простых методов поверхностного сопоставления для извлечения упоминаний программного обеспечения в контексте высокой лексической регулярности цепочек.",
+          "type": "method",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 5,
+              "quote": "the high lexical regularity of software mention chains (avg. intra-cluster similarity of 0.881; see Table 1) implies that even a simple surface-matching approach constitutes a strong baseline for this task.",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "2604.02171v1__rep1:C0008",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 14.680838600001152,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 1.090107,
+        "eval_seconds": 13.395304,
+        "total_server_seconds": 14.526937,
+        "prompt_tokens": 420,
+        "generated_tokens": 104,
+        "tokens_per_second": 7.76,
+        "prompt_tokens_per_second": 385.28,
+        "hardware": {
+          "samples": 13,
+          "max_system_ram_used_bytes": 16900108288,
+          "mean_system_ram_used_bytes": 16879898308.923077,
+          "max_system_ram_percent": 49.3,
+          "mean_system_ram_percent": 49.24615384615384,
+          "max_cpu_percent": 59.4,
+          "mean_cpu_percent": 50.56153846153846,
+          "max_python_process_rss_bytes": 79405056,
+          "mean_python_process_rss_bytes": 79403795.6923077,
+          "max_ollama_process_rss_bytes": 147361792,
+          "mean_ollama_process_rss_bytes": 147360846.76923078,
+          "max_gpu_mem_mb": 6789.0,
+          "mean_gpu_mem_mb": 6789.0,
+          "max_gpu_util_percent": 65.0,
+          "mean_gpu_util_percent": 33.15384615384615,
+          "max_gpu_temperature_c": 53.1,
+          "mean_gpu_temperature_c": 51.73846153846154,
+          "max_gpu_power_w": 69.48,
+          "mean_gpu_power_w": 61.00769230769231,
+          "estimated_gpu_joules": 873.7618059134483
+        }
+      }
+    },
+    {
+      "chunk": "C0009",
+      "section": "results",
+      "pages": [
+        6
+      ],
+      "generated": 1,
+      "grounded": 0,
+      "raw": [
+        {
+          "statement": "Существующие методы оценки качества ко-референсирования, такие как MUC, склонны переоценивать результаты за счет фокуса на полноте, игнорируя точность кластеризации.",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 6,
+              "quote": "CEAFe... is therefore a more sensitive indicator of clustering quality than MUC, which is known to favour recall.",
+              "verified": false
+            }
+          ],
+          "grounded": false
+        }
+      ],
+      "metrics": {
+        "request_id": "2604.02171v1__rep1:C0009",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 15.906701500000054,
+        "load_seconds": 0.0024674,
+        "prompt_eval_seconds": 3.085619,
+        "eval_seconds": 12.67372,
+        "total_server_seconds": 15.7927201,
+        "prompt_tokens": 1350,
+        "generated_tokens": 97,
+        "tokens_per_second": 7.65,
+        "prompt_tokens_per_second": 437.51,
+        "hardware": {
+          "samples": 14,
+          "max_system_ram_used_bytes": 17072480256,
+          "mean_system_ram_used_bytes": 17039650230.857143,
+          "max_system_ram_percent": 49.8,
+          "mean_system_ram_percent": 49.721428571428575,
+          "max_cpu_percent": 60.1,
+          "mean_cpu_percent": 49.542857142857144,
+          "max_python_process_rss_bytes": 79405056,
+          "mean_python_process_rss_bytes": 79403885.71428572,
+          "max_ollama_process_rss_bytes": 147382272,
+          "mean_ollama_process_rss_bytes": 147380809.14285713,
+          "max_gpu_mem_mb": 6789.0,
+          "mean_gpu_mem_mb": 6789.0,
+          "max_gpu_util_percent": 99.0,
+          "mean_gpu_util_percent": 41.92857142857143,
+          "max_gpu_temperature_c": 56.6,
+          "mean_gpu_temperature_c": 52.635714285714286,
+          "max_gpu_power_w": 113.74,
+          "mean_gpu_power_w": 62.62785714285714,
+          "estimated_gpu_joules": 991.4223707866669
+        }
+      }
+    },
+    {
+      "chunk": "C0010",
+      "section": "results",
+      "pages": [
+        7
+      ],
+      "generated": 1,
+      "grounded": 0,
+      "raw": [
+        {
+          "statement": "FM демонстрирует худшую масштабируемость по сравнению с CAR при увеличении объема данных (субзадача 2), несмотря на свою простоту и эффективность на малых данных.",
+          "type": "method",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 7,
+              "quote": "At large scale (Subtask 2, n ≈21,500 mentions), the picture reverses: the input size increases 29× relative to Subtask 1, but FM's inference time increases 78× (0.60s →47.06s) while CAR's increases only 10× (4.45 →45.39s)",
+              "verified": false
+            }
+          ],
+          "grounded": false
+        }
+      ],
+      "metrics": {
+        "request_id": "2604.02171v1__rep1:C0010",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 23.66583140000148,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 3.292273,
+        "eval_seconds": 20.21626,
+        "total_server_seconds": 23.5599136,
+        "prompt_tokens": 1463,
+        "generated_tokens": 152,
+        "tokens_per_second": 7.52,
+        "prompt_tokens_per_second": 444.37,
+        "hardware": {
+          "samples": 20,
+          "max_system_ram_used_bytes": 17273167872,
+          "mean_system_ram_used_bytes": 17250935808.0,
+          "max_system_ram_percent": 50.4,
+          "mean_system_ram_percent": 50.339999999999996,
+          "max_cpu_percent": 59.6,
+          "mean_cpu_percent": 50.795,
+          "max_python_process_rss_bytes": 79405056,
+          "mean_python_process_rss_bytes": 79404236.8,
+          "max_ollama_process_rss_bytes": 147472384,
+          "mean_ollama_process_rss_bytes": 147467878.4,
+          "max_gpu_mem_mb": 6789.0,
+          "mean_gpu_mem_mb": 6789.0,
+          "max_gpu_util_percent": 97.0,
+          "mean_gpu_util_percent": 35.2,
+          "max_gpu_temperature_c": 56.7,
+          "mean_gpu_temperature_c": 52.58,
+          "max_gpu_power_w": 114.13,
+          "mean_gpu_power_w": 63.798500000000004,
+          "estimated_gpu_joules": 1464.7892602276802
+        }
+      }
+    },
+    {
+      "chunk": "C0011",
+      "section": "results",
+      "pages": [
+        8
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Необходимость ускорения вычислений для методов с высокой дисперсией (CAR) за счет аппаратного обеспечения, так как текущая реализация на CPU приводит к нестабильности времени вывода.",
+          "type": "tool",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 8,
+              "quote": "GPU acceleration would reduce both.",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "2604.02171v1__rep1:C0011",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 10.854436199999327,
+        "load_seconds": 0.0025165,
+        "prompt_eval_seconds": 0.929889,
+        "eval_seconds": 9.769202,
+        "total_server_seconds": 10.7510114,
+        "prompt_tokens": 370,
+        "generated_tokens": 77,
+        "tokens_per_second": 7.88,
+        "prompt_tokens_per_second": 397.9,
+        "hardware": {
+          "samples": 9,
+          "max_system_ram_used_bytes": 17485705216,
+          "mean_system_ram_used_bytes": 17459245511.11111,
+          "max_system_ram_percent": 51.0,
+          "mean_system_ram_percent": 50.93333333333333,
+          "max_cpu_percent": 60.4,
+          "mean_cpu_percent": 54.05555555555556,
+          "max_python_process_rss_bytes": 79405056,
+          "mean_python_process_rss_bytes": 79403235.55555555,
+          "max_ollama_process_rss_bytes": 147472384,
+          "mean_ollama_process_rss_bytes": 147472384.0,
+          "max_gpu_mem_mb": 6789.0,
+          "mean_gpu_mem_mb": 6789.0,
+          "max_gpu_util_percent": 69.0,
+          "mean_gpu_util_percent": 32.55555555555556,
+          "max_gpu_temperature_c": 52.8,
+          "mean_gpu_temperature_c": 52.266666666666666,
+          "max_gpu_power_w": 67.99,
+          "mean_gpu_power_w": 57.67222222222222,
+          "estimated_gpu_joules": 566.0970730638504
+        }
+      }
+    },
+    {
+      "chunk": "C0012",
+      "section": "discussion",
+      "pages": [
+        8
+      ],
+      "generated": 2,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "FM демонстрирует суперлинейное масштабирование времени вывода при увеличении размера корпуса, в то время как CAR имеет линейное поведение.",
+          "type": "method",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 8,
+              "quote": "FM's inference time increases 78x while CAR's increases only 10x",
+              "verified": false
+            }
+          ],
+          "grounded": false
+        },
+        {
+          "statement": "Существующие методы не обеспечивают документо-уровневых представлений, которые были бы действительно разделены от содержимого строк упоминаний.",
+          "type": "tool",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 8,
+              "quote": "Future work would benefit from document-level representations genuinely decoupled from mention string content.",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "2604.02171v1__rep1:C0012",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 20.65475470000092,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 1.287914,
+        "eval_seconds": 19.133194,
+        "total_server_seconds": 20.4292708,
+        "prompt_tokens": 579,
+        "generated_tokens": 147,
+        "tokens_per_second": 7.68,
+        "prompt_tokens_per_second": 449.56,
+        "hardware": {
+          "samples": 18,
+          "max_system_ram_used_bytes": 17491881984,
+          "mean_system_ram_used_bytes": 17481986503.11111,
+          "max_system_ram_percent": 51.0,
+          "mean_system_ram_percent": 50.99444444444444,
+          "max_cpu_percent": 57.1,
+          "mean_cpu_percent": 51.455555555555556,
+          "max_python_process_rss_bytes": 79405056,
+          "mean_python_process_rss_bytes": 79404145.77777778,
+          "max_ollama_process_rss_bytes": 147472384,
+          "mean_ollama_process_rss_bytes": 147472384.0,
+          "max_gpu_mem_mb": 6789.0,
+          "mean_gpu_mem_mb": 6789.0,
+          "max_gpu_util_percent": 90.0,
+          "mean_gpu_util_percent": 32.666666666666664,
+          "max_gpu_temperature_c": 54.2,
+          "mean_gpu_temperature_c": 52.47222222222222,
+          "max_gpu_power_w": 98.43,
+          "mean_gpu_power_w": 64.06388888888888,
+          "estimated_gpu_joules": 1322.70431507349
+        }
+      }
+    },
+    {
+      "chunk": "C0013",
+      "section": "limitations",
+      "pages": [
+        8
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "FM's robustness results represent an optimistic upper bound because the threshold θ was re-tuned at each noise level.",
+          "type": "method",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 8,
+              "quote": "First, FM's threshold θ was re-tuned at each noise level, so robustness results represent an optimistic upper bound.",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "2604.02171v1__rep1:C0013",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 10.74490700000024,
+        "load_seconds": 0.0026693,
+        "prompt_eval_seconds": 1.105459,
+        "eval_seconds": 9.492359,
+        "total_server_seconds": 10.6390176,
+        "prompt_tokens": 427,
+        "generated_tokens": 75,
+        "tokens_per_second": 7.9,
+        "prompt_tokens_per_second": 386.26,
+        "hardware": {
+          "samples": 9,
+          "max_system_ram_used_bytes": 17673723904,
+          "mean_system_ram_used_bytes": 17642593848.88889,
+          "max_system_ram_percent": 51.6,
+          "mean_system_ram_percent": 51.48888888888889,
+          "max_cpu_percent": 57.7,
+          "mean_cpu_percent": 48.3,
+          "max_python_process_rss_bytes": 79405056,
+          "mean_python_process_rss_bytes": 79403235.55555555,
+          "max_ollama_process_rss_bytes": 147505152,
+          "mean_ollama_process_rss_bytes": 147501511.1111111,
+          "max_gpu_mem_mb": 6789.0,
+          "mean_gpu_mem_mb": 6789.0,
+          "max_gpu_util_percent": 48.0,
+          "mean_gpu_util_percent": 29.11111111111111,
+          "max_gpu_temperature_c": 54.0,
+          "mean_gpu_temperature_c": 52.611111111111114,
+          "max_gpu_power_w": 69.4,
+          "mean_gpu_power_w": 59.45111111111112,
+          "estimated_gpu_joules": 578.2943112611771
+        }
+      }
+    },
+    {
+      "chunk": "C0014",
+      "section": "conclusion",
+      "pages": [
+        8
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Недостаток методов оценки устойчивости систем к шуму в задачах разрешения упоминаний программного обеспечения.",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 8,
+              "quote": "noise-injection protocol introduced here serves as a reusable, robustness-evaluation framework for this underexplored task",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "2604.02171v1__rep1:C0014",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 10.63221209999756,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 1.371599,
+        "eval_seconds": 9.118008,
+        "total_server_seconds": 10.5264838,
+        "prompt_tokens": 632,
+        "generated_tokens": 72,
+        "tokens_per_second": 7.9,
+        "prompt_tokens_per_second": 460.78,
+        "hardware": {
+          "samples": 9,
+          "max_system_ram_used_bytes": 17857708032,
+          "mean_system_ram_used_bytes": 17818266737.77778,
+          "max_system_ram_percent": 52.1,
+          "mean_system_ram_percent": 52.01111111111111,
+          "max_cpu_percent": 62.7,
+          "mean_cpu_percent": 48.21111111111111,
+          "max_python_process_rss_bytes": 79405056,
+          "mean_python_process_rss_bytes": 79403235.55555555,
+          "max_ollama_process_rss_bytes": 147505152,
+          "mean_ollama_process_rss_bytes": 147505152.0,
+          "max_gpu_mem_mb": 6789.0,
+          "mean_gpu_mem_mb": 6789.0,
+          "max_gpu_util_percent": 74.0,
+          "mean_gpu_util_percent": 36.0,
+          "max_gpu_temperature_c": 57.2,
+          "mean_gpu_temperature_c": 53.05555555555556,
+          "max_gpu_power_w": 102.12,
+          "mean_gpu_power_w": 66.34777777777778,
+          "estimated_gpu_joules": 632.4833750629425
+        }
+      }
+    },
+    {
+      "chunk": "C0015",
+      "section": "conclusion",
+      "pages": [
+        9
+      ],
+      "generated": 0,
+      "grounded": 0,
+      "raw": [],
+      "metrics": {
+        "request_id": "2604.02171v1__rep1:C0015",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 4.014596699998947,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 3.396405,
+        "eval_seconds": 0.466573,
+        "total_server_seconds": 3.9092445,
+        "prompt_tokens": 1541,
+        "generated_tokens": 5,
+        "tokens_per_second": 10.72,
+        "prompt_tokens_per_second": 453.72,
+        "hardware": {
+          "samples": 4,
+          "max_system_ram_used_bytes": 18007932928,
+          "mean_system_ram_used_bytes": 17932426240.0,
+          "max_system_ram_percent": 52.5,
+          "mean_system_ram_percent": 52.325,
+          "max_cpu_percent": 50.7,
+          "mean_cpu_percent": 33.25,
+          "max_python_process_rss_bytes": 79405056,
+          "mean_python_process_rss_bytes": 79400960.0,
+          "max_ollama_process_rss_bytes": 147509248,
+          "mean_ollama_process_rss_bytes": 147508224.0,
+          "max_gpu_mem_mb": 6789.0,
+          "mean_gpu_mem_mb": 6789.0,
+          "max_gpu_util_percent": 99.0,
+          "mean_gpu_util_percent": 65.75,
+          "max_gpu_temperature_c": 57.5,
+          "mean_gpu_temperature_c": 55.2,
+          "max_gpu_power_w": 113.93,
+          "mean_gpu_power_w": 76.31,
+          "estimated_gpu_joules": 289.9110223722458
+        }
+      }
+    },
+    {
+      "chunk": "C0016",
+      "section": "conclusion",
+      "pages": [
+        10
+      ],
+      "generated": 0,
+      "grounded": 0,
+      "raw": [],
+      "metrics": {
+        "request_id": "2604.02171v1__rep1:C0016",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 3.728962399996817,
+        "load_seconds": 0.0023398,
+        "prompt_eval_seconds": 3.060468,
+        "eval_seconds": 0.480073,
+        "total_server_seconds": 3.6192257,
+        "prompt_tokens": 1427,
+        "generated_tokens": 5,
+        "tokens_per_second": 10.42,
+        "prompt_tokens_per_second": 466.27,
+        "hardware": {
+          "samples": 4,
+          "max_system_ram_used_bytes": 18102595584,
+          "mean_system_ram_used_bytes": 18044260352.0,
+          "max_system_ram_percent": 52.8,
+          "mean_system_ram_percent": 52.65,
+          "max_cpu_percent": 48.1,
+          "mean_cpu_percent": 34.625,
+          "max_python_process_rss_bytes": 79405056,
+          "mean_python_process_rss_bytes": 79400960.0,
+          "max_ollama_process_rss_bytes": 147509248,
+          "mean_ollama_process_rss_bytes": 147509248.0,
+          "max_gpu_mem_mb": 6789.0,
+          "mean_gpu_mem_mb": 6789.0,
+          "max_gpu_util_percent": 99.0,
+          "mean_gpu_util_percent": 77.0,
+          "max_gpu_temperature_c": 57.4,
+          "mean_gpu_temperature_c": 55.4,
+          "max_gpu_power_w": 113.75,
+          "mean_gpu_power_w": 79.7,
+          "estimated_gpu_joules": 292.25270008563996
+        }
+      }
+    },
+    {
+      "chunk": "C0017",
+      "section": "conclusion",
+      "pages": [
+        11
+      ],
+      "generated": 1,
+      "grounded": 0,
+      "raw": [
+        {
+          "statement": "Сложность автоматического извлечения и разрешения упоминаний программного обеспечения в научных статьях из-за отсутствия четких правил и высокой вариативности контекста.",
+          "type": "knowledge",
+          "explicitness": "implicit",
+          "evidence": [],
+          "grounded": false
+        }
+      ],
+      "metrics": {
+        "request_id": "2604.02171v1__rep1:C0017",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 10.12246519999826,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 3.066753,
+        "eval_seconds": 6.904872,
+        "total_server_seconds": 10.0127706,
+        "prompt_tokens": 1395,
+        "generated_tokens": 55,
+        "tokens_per_second": 7.97,
+        "prompt_tokens_per_second": 454.88,
+        "hardware": {
+          "samples": 9,
+          "max_system_ram_used_bytes": 18314424320,
+          "mean_system_ram_used_bytes": 18270276721.77778,
+          "max_system_ram_percent": 53.4,
+          "mean_system_ram_percent": 53.28888888888889,
+          "max_cpu_percent": 56.2,
+          "mean_cpu_percent": 46.94444444444444,
+          "max_python_process_rss_bytes": 79405056,
+          "mean_python_process_rss_bytes": 79403235.55555555,
+          "max_ollama_process_rss_bytes": 147509248,
+          "mean_ollama_process_rss_bytes": 147509248.0,
+          "max_gpu_mem_mb": 6789.0,
+          "mean_gpu_mem_mb": 6789.0,
+          "max_gpu_util_percent": 99.0,
+          "mean_gpu_util_percent": 45.22222222222222,
+          "max_gpu_temperature_c": 57.0,
+          "mean_gpu_temperature_c": 54.333333333333336,
+          "max_gpu_power_w": 102.23,
+          "mean_gpu_power_w": 68.93444444444444,
+          "estimated_gpu_joules": 673.5327488636971
+        }
+      }
+    }
+  ],
+  "merge_metrics": [
+    {
+      "request_id": "2604.02171v1__rep1:merge:0:0",
+      "role": "proposer_merge",
+      "model": "qwen3.5:4b-bf16",
+      "attempt": 0,
+      "success": true,
+      "retried": false,
+      "num_predict": 1800,
+      "num_ctx": 6144,
+      "temperature": 0,
+      "repeat_penalty": null,
+      "repeat_last_n": null,
+      "recovery_mode": null,
+      "seed": 42,
+      "done_reason": "stop",
+      "wall_seconds": 11.828138599998056,
+      "load_seconds": 0.0026575,
+      "prompt_eval_seconds": 2.167574,
+      "eval_seconds": 9.503634,
+      "total_server_seconds": 11.7179688,
+      "prompt_tokens": 775,
+      "generated_tokens": 74,
+      "tokens_per_second": 7.79,
+      "prompt_tokens_per_second": 357.54,
+      "hardware": {
+        "samples": 10,
+        "max_system_ram_used_bytes": 18534203392,
+        "mean_system_ram_used_bytes": 18498899968.0,
+        "max_system_ram_percent": 54.1,
+        "mean_system_ram_percent": 53.989999999999995,
+        "max_cpu_percent": 62.0,
+        "mean_cpu_percent": 49.0,
+        "max_python_process_rss_bytes": 79405056,
+        "mean_python_process_rss_bytes": 79403417.6,
+        "max_ollama_process_rss_bytes": 147521536,
+        "mean_ollama_process_rss_bytes": 147520307.2,
+        "max_gpu_mem_mb": 6789.0,
+        "mean_gpu_mem_mb": 6789.0,
+        "max_gpu_util_percent": 68.0,
+        "mean_gpu_util_percent": 33.0,
+        "max_gpu_temperature_c": 56.0,
+        "mean_gpu_temperature_c": 53.35,
+        "max_gpu_power_w": 96.9,
+        "mean_gpu_power_w": 62.932,
+        "estimated_gpu_joules": 674.4288803935051
+      }
+    },
+    {
+      "request_id": "2604.02171v1__rep1:merge:0:1",
+      "role": "proposer_merge",
+      "model": "qwen3.5:4b-bf16",
+      "attempt": 0,
+      "success": true,
+      "retried": false,
+      "num_predict": 1800,
+      "num_ctx": 6144,
+      "temperature": 0,
+      "repeat_penalty": null,
+      "repeat_last_n": null,
+      "recovery_mode": null,
+      "seed": 42,
+      "done_reason": "stop",
+      "wall_seconds": 64.29786169999716,
+      "load_seconds": 0.0,
+      "prompt_eval_seconds": 2.009837,
+      "eval_seconds": 62.132674,
+      "total_server_seconds": 64.1950342,
+      "prompt_tokens": 721,
+      "generated_tokens": 465,
+      "tokens_per_second": 7.48,
+      "prompt_tokens_per_second": 358.74,
+      "hardware": {
+        "samples": 54,
+        "max_system_ram_used_bytes": 18721648640,
+        "mean_system_ram_used_bytes": 18705652167.11111,
+        "max_system_ram_percent": 54.6,
+        "mean_system_ram_percent": 54.58518518518518,
+        "max_cpu_percent": 58.7,
+        "mean_cpu_percent": 53.65,
+        "max_python_process_rss_bytes": 79405056,
+        "mean_python_process_rss_bytes": 79404752.5925926,
+        "max_ollama_process_rss_bytes": 147521536,
+        "mean_ollama_process_rss_bytes": 147521536.0,
+        "max_gpu_mem_mb": 6789.0,
+        "mean_gpu_mem_mb": 6789.0,
+        "max_gpu_util_percent": 97.0,
+        "mean_gpu_util_percent": 31.833333333333332,
+        "max_gpu_temperature_c": 55.6,
+        "mean_gpu_temperature_c": 52.1,
+        "max_gpu_power_w": 96.59,
+        "mean_gpu_power_w": 59.75666666666667,
+        "estimated_gpu_joules": 3809.213987696171
+      }
+    },
+    {
+      "request_id": "2604.02171v1__rep1:merge:0:2",
+      "role": "proposer_merge",
+      "model": "qwen3.5:4b-bf16",
+      "attempt": 0,
+      "success": true,
+      "retried": false,
+      "num_predict": 1800,
+      "num_ctx": 6144,
+      "temperature": 0,
+      "repeat_penalty": null,
+      "repeat_last_n": null,
+      "recovery_mode": null,
+      "seed": 42,
+      "done_reason": "stop",
+      "wall_seconds": 9.932736400001886,
+      "load_seconds": 0.0,
+      "prompt_eval_seconds": 0.725181,
+      "eval_seconds": 9.06941,
+      "total_server_seconds": 9.8306479,
+      "prompt_tokens": 337,
+      "generated_tokens": 72,
+      "tokens_per_second": 7.94,
+      "prompt_tokens_per_second": 464.71,
+      "hardware": {
+        "samples": 9,
+        "max_system_ram_used_bytes": 18903465984,
+        "mean_system_ram_used_bytes": 18876614883.555557,
+        "max_system_ram_percent": 55.2,
+        "mean_system_ram_percent": 55.111111111111114,
+        "max_cpu_percent": 58.8,
+        "mean_cpu_percent": 54.766666666666666,
+        "max_python_process_rss_bytes": 79405056,
+        "mean_python_process_rss_bytes": 79403235.55555555,
+        "max_ollama_process_rss_bytes": 147525632,
+        "mean_ollama_process_rss_bytes": 147525176.8888889,
+        "max_gpu_mem_mb": 6789.0,
+        "mean_gpu_mem_mb": 6789.0,
+        "max_gpu_util_percent": 63.0,
+        "mean_gpu_util_percent": 30.555555555555557,
+        "max_gpu_temperature_c": 52.4,
+        "mean_gpu_temperature_c": 51.922222222222224,
+        "max_gpu_power_w": 68.73,
+        "mean_gpu_power_w": 57.75333333333333,
+        "estimated_gpu_joules": 562.7070496034622
+      }
+    }
+  ],
+  "repetition": 1,
+  "paper_sha256": "5b534e50a45f152c9a5c9db5d0dd85268fff642950ec6983e0e1600ed868b8b6"
+}

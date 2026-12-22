@@ -1,0 +1,897 @@
+{
+  "paper_id": "ru_14_issledovanie-primenimosti-modeley-glubokogo-obucheniya-dlya-",
+  "filename": "ru_14_issledovanie-primenimosti-modeley-glubokogo-obucheniya-dlya-.pdf",
+  "mode": "single",
+  "problems": [
+    {
+      "statement": "Недостаточность существующих методов глубокого обучения для точного аспектного анализа тональности текстовых сообщений.",
+      "type": "method",
+      "explicitness": "implicit",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "Рассмотрена задача аспектного анализа тональности текстовых сообщений на естественном языке. Исследованы четыре нейросетевые модели, относящиеся к разделу глубокого обучения: сверточная нейронная сеть, рекуррентная нейронная сеть, сеть GRU, сеть LSTM.",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    },
+    {
+      "statement": "Недостаточная эффективность существующих методов обработки текстов при наличии значительной доли неизвестных токенов в тестовой выборке.",
+      "type": "method",
+      "explicitness": "implicit",
+      "evidence": [
+        {
+          "page": 9,
+          "quote": "тестовая выборка более чем на треть состояла из абсолютно неизвестных токенов",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    },
+    {
+      "statement": "Малый объем обучающей выборки (201 пример) недостаточен для обучения нейросетевой модели распознавания сложных семантических и синтаксических взаимосвязей русского языка.",
+      "type": "data",
+      "explicitness": "explicit",
+      "evidence": [
+        {
+          "page": 10,
+          "quote": "использованный в данной работе объем, составляющий 201 пример, является крайне малым для обучения достаточно хорошей нейросетевой модели",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    },
+    {
+      "statement": "Ограничение исследованных моделей однослойными нейросетями (без учета обучаемых векторных представлений) снижает их гибкость по сравнению с многослойными моделями.",
+      "type": "method",
+      "explicitness": "explicit",
+      "evidence": [
+        {
+          "page": 10,
+          "quote": "Все рассмотренные сети были однослойными (имели лишь один скрытый слой нейронов), не считая обучаемых векторных представлений",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    },
+    {
+      "statement": "Недостаточно изучено влияние увеличения объемов обучающих данных на показатели точности нейросетевых моделей для задач аспектного анализа тональности.",
+      "type": "knowledge",
+      "explicitness": "implicit",
+      "evidence": [
+        {
+          "page": 10,
+          "quote": "И вполне естественным является предположение, что увеличение объемов обучающих данных приведет к увеличению показателей точности",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    }
+  ],
+  "seconds_to_single": 264.1131309000011,
+  "chunk_events": [
+    {
+      "chunk": "C0000",
+      "section": "front_matter",
+      "pages": [
+        1
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Недостаточность существующих методов глубокого обучения для точного аспектного анализа тональности текстовых сообщений.",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "Рассмотрена задача аспектного анализа тональности текстовых сообщений на естественном языке. Исследованы четыре нейросетевые модели, относящиеся к разделу глубокого обучения: сверточная нейронная сеть, рекуррентная нейронная сеть, сеть GRU, сеть LSTM.",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "ru_14_issledovanie-primenimosti-modeley-glubokogo-obucheniya-dlya-__rep1:C0000",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 70.09854629999973,
+        "load_seconds": 51.6422932,
+        "prompt_eval_seconds": 2.98875,
+        "eval_seconds": 15.327773,
+        "total_server_seconds": 69.9729485,
+        "prompt_tokens": 1142,
+        "generated_tokens": 117,
+        "tokens_per_second": 7.63,
+        "prompt_tokens_per_second": 382.1,
+        "hardware": {
+          "samples": 60,
+          "max_system_ram_used_bytes": 17099567104,
+          "mean_system_ram_used_bytes": 15030367027.2,
+          "max_system_ram_percent": 49.9,
+          "mean_system_ram_percent": 43.861666666666665,
+          "max_cpu_percent": 56.5,
+          "mean_cpu_percent": 20.665000000000003,
+          "max_python_process_rss_bytes": 78852096,
+          "mean_python_process_rss_bytes": 78851822.93333334,
+          "max_ollama_process_rss_bytes": 148455424,
+          "mean_ollama_process_rss_bytes": 147861777.06666666,
+          "max_gpu_mem_mb": 6860.0,
+          "mean_gpu_mem_mb": 6284.766666666666,
+          "max_gpu_util_percent": 99.0,
+          "mean_gpu_util_percent": 14.183333333333334,
+          "max_gpu_temperature_c": 57.4,
+          "mean_gpu_temperature_c": 50.916666666666664,
+          "max_gpu_power_w": 114.07,
+          "mean_gpu_power_w": 33.99283333333333,
+          "estimated_gpu_joules": 2355.5739943075178
+        }
+      }
+    },
+    {
+      "chunk": "C0001",
+      "section": "front_matter",
+      "pages": [
+        2
+      ],
+      "generated": 1,
+      "grounded": 0,
+      "raw": [
+        {
+          "statement": "Системы классического анализа тональности (SA) дают неверные результаты на текстах с несколькими оценками разных аспектов, так как компенсируют позитивные и негативные составляющие.",
+          "type": "method",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "Серьезным практическим ограничением данной задачи является тот факт, что тексты на естественном языке зачастую содержат более одной тональной оценки.",
+              "verified": false
+            }
+          ],
+          "grounded": false
+        }
+      ],
+      "metrics": {
+        "request_id": "ru_14_issledovanie-primenimosti-modeley-glubokogo-obucheniya-dlya-__rep1:C0001",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 16.304559600001085,
+        "load_seconds": 0.0023318,
+        "prompt_eval_seconds": 2.988795,
+        "eval_seconds": 13.136228,
+        "total_server_seconds": 16.1949182,
+        "prompt_tokens": 1104,
+        "generated_tokens": 101,
+        "tokens_per_second": 7.69,
+        "prompt_tokens_per_second": 369.38,
+        "hardware": {
+          "samples": 14,
+          "max_system_ram_used_bytes": 16065376256,
+          "mean_system_ram_used_bytes": 16022140342.857143,
+          "max_system_ram_percent": 46.9,
+          "mean_system_ram_percent": 46.73571428571428,
+          "max_cpu_percent": 60.1,
+          "mean_cpu_percent": 52.378571428571426,
+          "max_python_process_rss_bytes": 78852096,
+          "mean_python_process_rss_bytes": 78850925.71428572,
+          "max_ollama_process_rss_bytes": 147750912,
+          "mean_ollama_process_rss_bytes": 147750912.0,
+          "max_gpu_mem_mb": 6860.0,
+          "mean_gpu_mem_mb": 6860.0,
+          "max_gpu_util_percent": 97.0,
+          "mean_gpu_util_percent": 36.142857142857146,
+          "max_gpu_temperature_c": 58.5,
+          "mean_gpu_temperature_c": 54.08571428571429,
+          "max_gpu_power_w": 114.11,
+          "mean_gpu_power_w": 63.94,
+          "estimated_gpu_joules": 1011.8230965161323
+        }
+      }
+    },
+    {
+      "chunk": "C0002",
+      "section": "front_matter",
+      "pages": [
+        3
+      ],
+      "generated": 1,
+      "grounded": 0,
+      "raw": [
+        {
+          "statement": "Недостаток методов для решения задачи аспектного анализа тональности текстовых данных на русском языке",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [],
+          "grounded": false
+        }
+      ],
+      "metrics": {
+        "request_id": "ru_14_issledovanie-primenimosti-modeley-glubokogo-obucheniya-dlya-__rep1:C0002",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 7.10094190000018,
+        "load_seconds": 0.0022954,
+        "prompt_eval_seconds": 2.031237,
+        "eval_seconds": 4.923577,
+        "total_server_seconds": 6.9946617,
+        "prompt_tokens": 713,
+        "generated_tokens": 41,
+        "tokens_per_second": 8.33,
+        "prompt_tokens_per_second": 351.02,
+        "hardware": {
+          "samples": 6,
+          "max_system_ram_used_bytes": 16251117568,
+          "mean_system_ram_used_bytes": 16199186432.0,
+          "max_system_ram_percent": 47.4,
+          "mean_system_ram_percent": 47.26666666666667,
+          "max_cpu_percent": 54.6,
+          "mean_cpu_percent": 48.31666666666666,
+          "max_python_process_rss_bytes": 78852096,
+          "mean_python_process_rss_bytes": 78849365.33333333,
+          "max_ollama_process_rss_bytes": 147750912,
+          "mean_ollama_process_rss_bytes": 147750912.0,
+          "max_gpu_mem_mb": 6860.0,
+          "mean_gpu_mem_mb": 6860.0,
+          "max_gpu_util_percent": 73.0,
+          "mean_gpu_util_percent": 34.333333333333336,
+          "max_gpu_temperature_c": 56.2,
+          "mean_gpu_temperature_c": 53.88333333333333,
+          "max_gpu_power_w": 96.84,
+          "mean_gpu_power_w": 66.105,
+          "estimated_gpu_joules": 406.02666342258453
+        }
+      }
+    },
+    {
+      "chunk": "C0003",
+      "section": "front_matter",
+      "pages": [
+        4
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Недостаток данных для обучения и тестирования моделей аспектного анализа тональности на русском языке.",
+          "type": "data",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 4,
+              "quote": "Корпус текстовых данных ресторанной тематики содержит 201 отзыв в обучающей выборке и 203 отзыва в тестовой.",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "ru_14_issledovanie-primenimosti-modeley-glubokogo-obucheniya-dlya-__rep1:C0003",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 12.38056129999677,
+        "load_seconds": 0.0025284,
+        "prompt_eval_seconds": 2.066637,
+        "eval_seconds": 10.160456,
+        "total_server_seconds": 12.2681375,
+        "prompt_tokens": 940,
+        "generated_tokens": 79,
+        "tokens_per_second": 7.78,
+        "prompt_tokens_per_second": 454.85,
+        "hardware": {
+          "samples": 11,
+          "max_system_ram_used_bytes": 16446001152,
+          "mean_system_ram_used_bytes": 16415013794.90909,
+          "max_system_ram_percent": 48.0,
+          "mean_system_ram_percent": 47.90909090909091,
+          "max_cpu_percent": 58.8,
+          "mean_cpu_percent": 48.82727272727273,
+          "max_python_process_rss_bytes": 78852096,
+          "mean_python_process_rss_bytes": 78850606.54545455,
+          "max_ollama_process_rss_bytes": 147750912,
+          "mean_ollama_process_rss_bytes": 147750912.0,
+          "max_gpu_mem_mb": 6860.0,
+          "mean_gpu_mem_mb": 6860.0,
+          "max_gpu_util_percent": 97.0,
+          "mean_gpu_util_percent": 37.72727272727273,
+          "max_gpu_temperature_c": 56.0,
+          "mean_gpu_temperature_c": 53.4,
+          "max_gpu_power_w": 97.43,
+          "mean_gpu_power_w": 60.76181818181818,
+          "estimated_gpu_joules": 736.663177716732
+        }
+      }
+    },
+    {
+      "chunk": "C0004",
+      "section": "front_matter",
+      "pages": [
+        5
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Недостаток данных о влиянии параметров w и c на точность моделей аспектного анализа тональности ресторанов",
+          "type": "data",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 5,
+              "quote": "Представленные распределения точности в зависимости от w и c не демонстрируют какихлибо четко выраженных закономерностей.",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "ru_14_issledovanie-primenimosti-modeley-glubokogo-obucheniya-dlya-__rep1:C0004",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 11.067055100000289,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 1.331067,
+        "eval_seconds": 9.587664,
+        "total_server_seconds": 10.957825,
+        "prompt_tokens": 676,
+        "generated_tokens": 75,
+        "tokens_per_second": 7.82,
+        "prompt_tokens_per_second": 507.86,
+        "hardware": {
+          "samples": 10,
+          "max_system_ram_used_bytes": 16635039744,
+          "mean_system_ram_used_bytes": 16601796198.4,
+          "max_system_ram_percent": 48.5,
+          "mean_system_ram_percent": 48.43,
+          "max_cpu_percent": 58.7,
+          "mean_cpu_percent": 52.6,
+          "max_python_process_rss_bytes": 78852096,
+          "mean_python_process_rss_bytes": 78850457.6,
+          "max_ollama_process_rss_bytes": 147750912,
+          "mean_ollama_process_rss_bytes": 147750912.0,
+          "max_gpu_mem_mb": 6860.0,
+          "mean_gpu_mem_mb": 6860.0,
+          "max_gpu_util_percent": 82.0,
+          "mean_gpu_util_percent": 34.7,
+          "max_gpu_temperature_c": 57.7,
+          "mean_gpu_temperature_c": 53.23,
+          "max_gpu_power_w": 113.8,
+          "mean_gpu_power_w": 63.857000000000006,
+          "estimated_gpu_joules": 696.2116895937919
+        }
+      }
+    },
+    {
+      "chunk": "C0005",
+      "section": "front_matter",
+      "pages": [
+        6
+      ],
+      "generated": 1,
+      "grounded": 0,
+      "raw": [
+        {
+          "statement": "Необходимость сравнения эффективности и времени обучения различных архитектур нейронных сетей (сверточных и рекуррентных) для задач анализа текстов.",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [],
+          "grounded": false
+        }
+      ],
+      "metrics": {
+        "request_id": "ru_14_issledovanie-primenimosti-modeley-glubokogo-obucheniya-dlya-__rep1:C0005",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 8.585237699997379,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 1.807106,
+        "eval_seconds": 6.574511,
+        "total_server_seconds": 8.4182537,
+        "prompt_tokens": 791,
+        "generated_tokens": 53,
+        "tokens_per_second": 8.06,
+        "prompt_tokens_per_second": 437.72,
+        "hardware": {
+          "samples": 8,
+          "max_system_ram_used_bytes": 16815656960,
+          "mean_system_ram_used_bytes": 16780104192.0,
+          "max_system_ram_percent": 49.1,
+          "mean_system_ram_percent": 48.9875,
+          "max_cpu_percent": 55.6,
+          "mean_cpu_percent": 50.4625,
+          "max_python_process_rss_bytes": 78852096,
+          "mean_python_process_rss_bytes": 78850048.0,
+          "max_ollama_process_rss_bytes": 147750912,
+          "mean_ollama_process_rss_bytes": 147750912.0,
+          "max_gpu_mem_mb": 6860.0,
+          "mean_gpu_mem_mb": 6860.0,
+          "max_gpu_util_percent": 83.0,
+          "mean_gpu_util_percent": 40.0,
+          "max_gpu_temperature_c": 56.1,
+          "mean_gpu_temperature_c": 53.075,
+          "max_gpu_power_w": 73.61,
+          "mean_gpu_power_w": 61.18875,
+          "estimated_gpu_joules": 519.2591643214225
+        }
+      }
+    },
+    {
+      "chunk": "C0006",
+      "section": "front_matter",
+      "pages": [
+        7
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Необходимость выявления момента остановки обучения для предотвращения переобучения и сохранения вычислительных ресурсов",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 7,
+              "quote": "после 900 мини-батчей нейросеть практически не обучается",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "ru_14_issledovanie-primenimosti-modeley-glubokogo-obucheniya-dlya-__rep1:C0006",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 10.001152199998614,
+        "load_seconds": 0.0023947,
+        "prompt_eval_seconds": 1.194846,
+        "eval_seconds": 8.661087,
+        "total_server_seconds": 9.8921157,
+        "prompt_tokens": 560,
+        "generated_tokens": 68,
+        "tokens_per_second": 7.85,
+        "prompt_tokens_per_second": 468.68,
+        "hardware": {
+          "samples": 9,
+          "max_system_ram_used_bytes": 16998371328,
+          "mean_system_ram_used_bytes": 16966581816.88889,
+          "max_system_ram_percent": 49.6,
+          "mean_system_ram_percent": 49.51111111111111,
+          "max_cpu_percent": 60.2,
+          "mean_cpu_percent": 51.733333333333334,
+          "max_python_process_rss_bytes": 78852096,
+          "mean_python_process_rss_bytes": 78850275.55555555,
+          "max_ollama_process_rss_bytes": 147750912,
+          "mean_ollama_process_rss_bytes": 147750912.0,
+          "max_gpu_mem_mb": 6860.0,
+          "mean_gpu_mem_mb": 6860.0,
+          "max_gpu_util_percent": 46.0,
+          "mean_gpu_util_percent": 28.11111111111111,
+          "max_gpu_temperature_c": 54.6,
+          "mean_gpu_temperature_c": 52.58888888888889,
+          "max_gpu_power_w": 68.64,
+          "mean_gpu_power_w": 56.15777777777778,
+          "estimated_gpu_joules": 548.785024049282
+        }
+      }
+    },
+    {
+      "chunk": "C0007",
+      "section": "front_matter",
+      "pages": [
+        8
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Риск переобучения модели (overfitting), приводящий к снижению обобщающей способности на тестовой выборке.",
+          "type": "data",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 8,
+              "quote": "На 22-й эпохе обучения модель полностью подстроилась под обучающую выборку, выдавая стопроцентную точность для всех аспектов.",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "ru_14_issledovanie-primenimosti-modeley-glubokogo-obucheniya-dlya-__rep1:C0007",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 12.753006099999766,
+        "load_seconds": 0.0026846,
+        "prompt_eval_seconds": 1.178172,
+        "eval_seconds": 11.431658,
+        "total_server_seconds": 12.645337,
+        "prompt_tokens": 536,
+        "generated_tokens": 89,
+        "tokens_per_second": 7.79,
+        "prompt_tokens_per_second": 454.94,
+        "hardware": {
+          "samples": 11,
+          "max_system_ram_used_bytes": 17182986240,
+          "mean_system_ram_used_bytes": 17157945902.545454,
+          "max_system_ram_percent": 50.1,
+          "mean_system_ram_percent": 50.04545454545455,
+          "max_cpu_percent": 59.2,
+          "mean_cpu_percent": 53.527272727272724,
+          "max_python_process_rss_bytes": 78852096,
+          "mean_python_process_rss_bytes": 78850606.54545455,
+          "max_ollama_process_rss_bytes": 147750912,
+          "mean_ollama_process_rss_bytes": 147750912.0,
+          "max_gpu_mem_mb": 6860.0,
+          "mean_gpu_mem_mb": 6860.0,
+          "max_gpu_util_percent": 49.0,
+          "mean_gpu_util_percent": 29.0,
+          "max_gpu_temperature_c": 53.9,
+          "mean_gpu_temperature_c": 52.36363636363637,
+          "max_gpu_power_w": 70.02,
+          "mean_gpu_power_w": 58.307272727272725,
+          "estimated_gpu_joules": 714.2001899957656
+        }
+      }
+    },
+    {
+      "chunk": "C0008",
+      "section": "front_matter",
+      "pages": [
+        9
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Недостаточная эффективность существующих методов обработки текстов при наличии значительной доли неизвестных токенов в тестовой выборке.",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 9,
+              "quote": "тестовая выборка более чем на треть состояла из абсолютно неизвестных токенов",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "ru_14_issledovanie-primenimosti-modeley-glubokogo-obucheniya-dlya-__rep1:C0008",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 13.466031399999338,
+        "load_seconds": 0.0023336,
+        "prompt_eval_seconds": 3.382172,
+        "eval_seconds": 9.830575,
+        "total_server_seconds": 13.2540478,
+        "prompt_tokens": 1563,
+        "generated_tokens": 76,
+        "tokens_per_second": 7.73,
+        "prompt_tokens_per_second": 462.13,
+        "hardware": {
+          "samples": 12,
+          "max_system_ram_used_bytes": 17356853248,
+          "mean_system_ram_used_bytes": 17318749866.666668,
+          "max_system_ram_percent": 50.6,
+          "mean_system_ram_percent": 50.51666666666667,
+          "max_cpu_percent": 59.3,
+          "mean_cpu_percent": 48.10833333333333,
+          "max_python_process_rss_bytes": 78852096,
+          "mean_python_process_rss_bytes": 78850730.66666667,
+          "max_ollama_process_rss_bytes": 147791872,
+          "mean_ollama_process_rss_bytes": 147785728.0,
+          "max_gpu_mem_mb": 6860.0,
+          "mean_gpu_mem_mb": 6860.0,
+          "max_gpu_util_percent": 99.0,
+          "mean_gpu_util_percent": 43.083333333333336,
+          "max_gpu_temperature_c": 57.1,
+          "mean_gpu_temperature_c": 53.28333333333333,
+          "max_gpu_power_w": 113.47,
+          "mean_gpu_power_w": 64.4875,
+          "estimated_gpu_joules": 848.6622106432915
+        }
+      }
+    },
+    {
+      "chunk": "C0009",
+      "section": "front_matter",
+      "pages": [
+        10
+      ],
+      "generated": 3,
+      "grounded": 3,
+      "raw": [
+        {
+          "statement": "Малый объем обучающей выборки (201 пример) недостаточен для обучения нейросетевой модели распознавания сложных семантических и синтаксических взаимосвязей русского языка.",
+          "type": "data",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 10,
+              "quote": "использованный в данной работе объем, составляющий 201 пример, является крайне малым для обучения достаточно хорошей нейросетевой модели",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        },
+        {
+          "statement": "Ограничение исследованных моделей однослойными нейросетями (без учета обучаемых векторных представлений) снижает их гибкость по сравнению с многослойными моделями.",
+          "type": "method",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 10,
+              "quote": "Все рассмотренные сети были однослойными (имели лишь один скрытый слой нейронов), не считая обучаемых векторных представлений",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        },
+        {
+          "statement": "Недостаточно изучено влияние увеличения объемов обучающих данных на показатели точности нейросетевых моделей для задач аспектного анализа тональности.",
+          "type": "knowledge",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 10,
+              "quote": "И вполне естественным является предположение, что увеличение объемов обучающих данных приведет к увеличению показателей точности",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "ru_14_issledovanie-primenimosti-modeley-glubokogo-obucheniya-dlya-__rep1:C0009",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 37.342144800000824,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 1.100073,
+        "eval_seconds": 36.087864,
+        "total_server_seconds": 37.2360934,
+        "prompt_tokens": 523,
+        "generated_tokens": 273,
+        "tokens_per_second": 7.56,
+        "prompt_tokens_per_second": 475.42,
+        "hardware": {
+          "samples": 31,
+          "max_system_ram_used_bytes": 17565048832,
+          "mean_system_ram_used_bytes": 17545313511.225807,
+          "max_system_ram_percent": 51.3,
+          "mean_system_ram_percent": 51.18064516129033,
+          "max_cpu_percent": 60.0,
+          "mean_cpu_percent": 53.148387096774194,
+          "max_python_process_rss_bytes": 78852096,
+          "mean_python_process_rss_bytes": 78851567.48387097,
+          "max_ollama_process_rss_bytes": 147841024,
+          "mean_ollama_process_rss_bytes": 147838909.93548387,
+          "max_gpu_mem_mb": 6860.0,
+          "mean_gpu_mem_mb": 6860.0,
+          "max_gpu_util_percent": 44.0,
+          "mean_gpu_util_percent": 29.06451612903226,
+          "max_gpu_temperature_c": 53.7,
+          "mean_gpu_temperature_c": 52.03548387096774,
+          "max_gpu_power_w": 67.91,
+          "mean_gpu_power_w": 55.83290322580645,
+          "estimated_gpu_joules": 2027.6971388936042
+        }
+      }
+    }
+  ],
+  "merge_metrics": [
+    {
+      "request_id": "ru_14_issledovanie-primenimosti-modeley-glubokogo-obucheniya-dlya-__rep1:merge:0:0",
+      "role": "proposer_merge",
+      "model": "qwen3.5:4b-bf16",
+      "attempt": 0,
+      "success": true,
+      "retried": false,
+      "num_predict": 1800,
+      "num_ctx": 6144,
+      "temperature": 0,
+      "repeat_penalty": null,
+      "repeat_last_n": null,
+      "recovery_mode": null,
+      "seed": 42,
+      "done_reason": "stop",
+      "wall_seconds": 17.66749709999931,
+      "load_seconds": 0.0027903,
+      "prompt_eval_seconds": 2.02257,
+      "eval_seconds": 15.503788,
+      "total_server_seconds": 17.5623673,
+      "prompt_tokens": 705,
+      "generated_tokens": 118,
+      "tokens_per_second": 7.61,
+      "prompt_tokens_per_second": 348.57,
+      "hardware": {
+        "samples": 15,
+        "max_system_ram_used_bytes": 17757118464,
+        "mean_system_ram_used_bytes": 17723318545.066666,
+        "max_system_ram_percent": 51.8,
+        "mean_system_ram_percent": 51.70666666666667,
+        "max_cpu_percent": 61.5,
+        "mean_cpu_percent": 51.45333333333333,
+        "max_python_process_rss_bytes": 79032320,
+        "mean_python_process_rss_bytes": 78993817.6,
+        "max_ollama_process_rss_bytes": 147918848,
+        "mean_ollama_process_rss_bytes": 147913659.73333332,
+        "max_gpu_mem_mb": 6860.0,
+        "mean_gpu_mem_mb": 6860.0,
+        "max_gpu_util_percent": 67.0,
+        "mean_gpu_util_percent": 31.4,
+        "max_gpu_temperature_c": 55.1,
+        "mean_gpu_temperature_c": 52.38666666666666,
+        "max_gpu_power_w": 85.33,
+        "mean_gpu_power_w": 58.602,
+        "estimated_gpu_joules": 997.9093342900277
+      }
+    },
+    {
+      "request_id": "ru_14_issledovanie-primenimosti-modeley-glubokogo-obucheniya-dlya-__rep1:merge:0:1",
+      "role": "proposer_merge",
+      "model": "qwen3.5:4b-bf16",
+      "attempt": 0,
+      "success": true,
+      "retried": false,
+      "num_predict": 1800,
+      "num_ctx": 6144,
+      "temperature": 0,
+      "repeat_penalty": null,
+      "repeat_last_n": null,
+      "recovery_mode": null,
+      "seed": 42,
+      "done_reason": "stop",
+      "wall_seconds": 47.330696400000306,
+      "load_seconds": 0.0026592,
+      "prompt_eval_seconds": 1.308037,
+      "eval_seconds": 45.87929,
+      "total_server_seconds": 47.2223909,
+      "prompt_tokens": 634,
+      "generated_tokens": 345,
+      "tokens_per_second": 7.52,
+      "prompt_tokens_per_second": 484.7,
+      "hardware": {
+        "samples": 40,
+        "max_system_ram_used_bytes": 17943461888,
+        "mean_system_ram_used_bytes": 17920247091.2,
+        "max_system_ram_percent": 52.4,
+        "mean_system_ram_percent": 52.269999999999996,
+        "max_cpu_percent": 57.3,
+        "mean_cpu_percent": 53.442499999999995,
+        "max_python_process_rss_bytes": 79032320,
+        "mean_python_process_rss_bytes": 79031910.4,
+        "max_ollama_process_rss_bytes": 147918848,
+        "mean_ollama_process_rss_bytes": 147918848.0,
+        "max_gpu_mem_mb": 6860.0,
+        "mean_gpu_mem_mb": 6860.0,
+        "max_gpu_util_percent": 74.0,
+        "mean_gpu_util_percent": 31.225,
+        "max_gpu_temperature_c": 54.3,
+        "mean_gpu_temperature_c": 52.467499999999994,
+        "max_gpu_power_w": 69.28,
+        "mean_gpu_power_w": 58.5715,
+        "estimated_gpu_joules": 2762.8242580485344
+      }
+    }
+  ],
+  "repetition": 1,
+  "paper_sha256": "69f67b00972f0d04964aadef309a998c34902eadae56f8899affaf9595ca2be9"
+}

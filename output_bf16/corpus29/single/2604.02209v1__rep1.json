@@ -1,0 +1,1011 @@
+{
+  "paper_id": "2604.02209v1",
+  "filename": "2604.02209v1.pdf",
+  "mode": "single",
+  "problems": [
+    {
+      "statement": "Недостаток аннотированных данных для задач распознавания названных сущностей (NER) в арабском языке из-за морфологической сложности и отсутствия коротких гласных.",
+      "type": "data",
+      "explicitness": "explicit",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "Arabic remains under-explored due to its morphological complexity, the absence of short vowels, and limited annotated resources.",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    },
+    {
+      "statement": "Недостаток данных и отсутствия стандартизированных бенчмарков для E2E NER в арабском языке из-за морфологической сложности.",
+      "type": "data",
+      "explicitness": "explicit",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "remain underexplored due to the limited availability of annotated datasets and standardized benchmarks",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    },
+    {
+      "statement": "Существующие модели ASR и NER показывают разную эффективность в зависимости от частотности сущностей, что требует исследования влияния этого фактора на итоговую производительность пайплайна.",
+      "type": "knowledge",
+      "explicitness": "implicit",
+      "evidence": [
+        {
+          "page": 6,
+          "quote": "performance drops sharply for low-frequency categories such as PRODUCT, LAW, and QUANTITY",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    },
+    {
+      "statement": "Существующие методы распознавания сущностей из речи неэффективны для редких типов сущностей.",
+      "type": "method",
+      "explicitness": "explicit",
+      "evidence": [
+        {
+          "page": 7,
+          "quote": "performance remains limited on low-frequency types such as LAW, PERCENT, and PRODUCT, which were completely missed or poorly predicted.",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    }
+  ],
+  "seconds_to_single": 255.07619759999943,
+  "chunk_events": [
+    {
+      "chunk": "C0000",
+      "section": "abstract",
+      "pages": [
+        1
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Недостаток аннотированных данных для задач распознавания названных сущностей (NER) в арабском языке из-за морфологической сложности и отсутствия коротких гласных.",
+          "type": "data",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "Arabic remains under-explored due to its morphological complexity, the absence of short vowels, and limited annotated resources.",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "2604.02209v1__rep1:C0000",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 37.4204467999989,
+        "load_seconds": 22.9131451,
+        "prompt_eval_seconds": 1.885588,
+        "eval_seconds": 12.489895,
+        "total_server_seconds": 37.2953088,
+        "prompt_tokens": 601,
+        "generated_tokens": 96,
+        "tokens_per_second": 7.69,
+        "prompt_tokens_per_second": 318.73,
+        "hardware": {
+          "samples": 32,
+          "max_system_ram_used_bytes": 16727179264,
+          "mean_system_ram_used_bytes": 14659289472.0,
+          "max_system_ram_percent": 48.8,
+          "mean_system_ram_percent": 42.771875,
+          "max_cpu_percent": 60.6,
+          "mean_cpu_percent": 27.9375,
+          "max_python_process_rss_bytes": 79405056,
+          "mean_python_process_rss_bytes": 79404544.0,
+          "max_ollama_process_rss_bytes": 147972096,
+          "mean_ollama_process_rss_bytes": 147862528.0,
+          "max_gpu_mem_mb": 6789.0,
+          "mean_gpu_mem_mb": 6064.28125,
+          "max_gpu_util_percent": 96.0,
+          "mean_gpu_util_percent": 18.5,
+          "max_gpu_temperature_c": 59.3,
+          "mean_gpu_temperature_c": 54.19375,
+          "max_gpu_power_w": 102.19,
+          "mean_gpu_power_w": 47.174375,
+          "estimated_gpu_joules": 1732.224895181656
+        }
+      }
+    },
+    {
+      "chunk": "C0001",
+      "section": "introduction",
+      "pages": [
+        1
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Недостаток данных и отсутствия стандартизированных бенчмарков для E2E NER в арабском языке из-за морфологической сложности.",
+          "type": "data",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "remain underexplored due to the limited availability of annotated datasets and standardized benchmarks",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "2604.02209v1__rep1:C0001",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 12.367765999999392,
+        "load_seconds": 0.0022142,
+        "prompt_eval_seconds": 2.251731,
+        "eval_seconds": 9.966515,
+        "total_server_seconds": 12.2607767,
+        "prompt_tokens": 947,
+        "generated_tokens": 77,
+        "tokens_per_second": 7.73,
+        "prompt_tokens_per_second": 420.57,
+        "hardware": {
+          "samples": 11,
+          "max_system_ram_used_bytes": 15737659392,
+          "mean_system_ram_used_bytes": 15706070667.636364,
+          "max_system_ram_percent": 45.9,
+          "mean_system_ram_percent": 45.82727272727272,
+          "max_cpu_percent": 62.8,
+          "mean_cpu_percent": 49.32727272727273,
+          "max_python_process_rss_bytes": 79405056,
+          "mean_python_process_rss_bytes": 79403566.54545455,
+          "max_ollama_process_rss_bytes": 147726336,
+          "mean_ollama_process_rss_bytes": 147726336.0,
+          "max_gpu_mem_mb": 6789.0,
+          "mean_gpu_mem_mb": 6789.0,
+          "max_gpu_util_percent": 97.0,
+          "mean_gpu_util_percent": 40.0,
+          "max_gpu_temperature_c": 57.8,
+          "mean_gpu_temperature_c": 54.845454545454544,
+          "max_gpu_power_w": 96.88,
+          "mean_gpu_power_w": 67.43545454545455,
+          "estimated_gpu_joules": 827.0487673974037
+        }
+      }
+    },
+    {
+      "chunk": "C0002",
+      "section": "introduction",
+      "pages": [
+        2
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Отсутствие крупномасштабного открытого датасета для распознавания именованных сущностей (NER) в арабском языке, который сочетал бы разнообразие речи Common Voice с детализированной семантической разметкой.",
+          "type": "data",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 2,
+              "quote": "unlike task-specific speech corpora, the diversity and general-domain nature of Common Voice make it particularly suitable for building realistic speech understanding benchmarks",
+              "verified": true
+            },
+            {
+              "page": 2,
+              "quote": "Wojood was therefore selected for CV-18 NER because its fine-grained schema enables more detailed semantic annotation while remaining compatible with both Modern Standard Arabic and dialectal varieties",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "2604.02209v1__rep1:C0002",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 23.254629199996998,
+        "load_seconds": 0.0023205,
+        "prompt_eval_seconds": 2.98431,
+        "eval_seconds": 20.054888,
+        "total_server_seconds": 23.0834744,
+        "prompt_tokens": 1236,
+        "generated_tokens": 150,
+        "tokens_per_second": 7.48,
+        "prompt_tokens_per_second": 414.17,
+        "hardware": {
+          "samples": 20,
+          "max_system_ram_used_bytes": 15930200064,
+          "mean_system_ram_used_bytes": 15901882572.8,
+          "max_system_ram_percent": 46.5,
+          "mean_system_ram_percent": 46.42,
+          "max_cpu_percent": 60.1,
+          "mean_cpu_percent": 53.96,
+          "max_python_process_rss_bytes": 79405056,
+          "mean_python_process_rss_bytes": 79404236.8,
+          "max_ollama_process_rss_bytes": 147726336,
+          "mean_ollama_process_rss_bytes": 147726336.0,
+          "max_gpu_mem_mb": 6789.0,
+          "mean_gpu_mem_mb": 6789.0,
+          "max_gpu_util_percent": 99.0,
+          "mean_gpu_util_percent": 37.35,
+          "max_gpu_temperature_c": 58.9,
+          "mean_gpu_temperature_c": 54.129999999999995,
+          "max_gpu_power_w": 113.96,
+          "mean_gpu_power_w": 63.837,
+          "estimated_gpu_joules": 1476.480385799408
+        }
+      }
+    },
+    {
+      "chunk": "C0003",
+      "section": "introduction",
+      "pages": [
+        3
+      ],
+      "generated": 1,
+      "grounded": 0,
+      "raw": [
+        {
+          "statement": "Недостаток данных для обучения моделей распознавания именованных сущностей в арабском языке из-за дисбаланса классов и редкости некоторых категорий.",
+          "type": "data",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 3,
+              "quote": "CV-18 NER dataset exhibits a highly imbalanced class distribution, with the PERS category dominating all splits, while several entity types such as LAW, CURR, PERCENT, and PRODUCT are only sparsely represented.",
+              "verified": false
+            }
+          ],
+          "grounded": false
+        }
+      ],
+      "metrics": {
+        "request_id": "2604.02209v1__rep1:C0003",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 16.917582900001435,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 2.465795,
+        "eval_seconds": 14.185204,
+        "total_server_seconds": 16.692242,
+        "prompt_tokens": 1065,
+        "generated_tokens": 108,
+        "tokens_per_second": 7.61,
+        "prompt_tokens_per_second": 431.91,
+        "hardware": {
+          "samples": 15,
+          "max_system_ram_used_bytes": 16136286208,
+          "mean_system_ram_used_bytes": 16105921194.666666,
+          "max_system_ram_percent": 47.1,
+          "mean_system_ram_percent": 47.026666666666664,
+          "max_cpu_percent": 62.6,
+          "mean_cpu_percent": 50.080000000000005,
+          "max_python_process_rss_bytes": 79405056,
+          "mean_python_process_rss_bytes": 79403963.73333333,
+          "max_ollama_process_rss_bytes": 147726336,
+          "mean_ollama_process_rss_bytes": 147726336.0,
+          "max_gpu_mem_mb": 6789.0,
+          "mean_gpu_mem_mb": 6789.0,
+          "max_gpu_util_percent": 98.0,
+          "mean_gpu_util_percent": 33.733333333333334,
+          "max_gpu_temperature_c": 57.7,
+          "mean_gpu_temperature_c": 53.55333333333333,
+          "max_gpu_power_w": 114.1,
+          "mean_gpu_power_w": 69.04666666666667,
+          "estimated_gpu_joules": 1154.3046416258812
+        }
+      }
+    },
+    {
+      "chunk": "C0004",
+      "section": "introduction",
+      "pages": [
+        4
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Оценка эффективности языко-специфичных самообучающихся представлений (AraBEST-RQ) по сравнению с общими слабо надзорными моделями (Whisper) для задач распознавания названных сущностей в арабском языке.",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 4,
+              "quote": "Comparing Whisper and AraBEST-RQ allows us to evaluate NER-from-speech performance across different representation paradigms: large-scale weakly supervised multilingual models on the one hand, and language-specific self-supervised representations on the other.",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "2604.02209v1__rep1:C0004",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 20.641954599999735,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 3.063962,
+        "eval_seconds": 17.429929,
+        "total_server_seconds": 20.5375289,
+        "prompt_tokens": 1272,
+        "generated_tokens": 131,
+        "tokens_per_second": 7.52,
+        "prompt_tokens_per_second": 415.15,
+        "hardware": {
+          "samples": 18,
+          "max_system_ram_used_bytes": 16328712192,
+          "mean_system_ram_used_bytes": 16298339441.777779,
+          "max_system_ram_percent": 47.6,
+          "mean_system_ram_percent": 47.53888888888889,
+          "max_cpu_percent": 62.6,
+          "mean_cpu_percent": 50.96111111111111,
+          "max_python_process_rss_bytes": 79405056,
+          "mean_python_process_rss_bytes": 79404145.77777778,
+          "max_ollama_process_rss_bytes": 147726336,
+          "mean_ollama_process_rss_bytes": 147726336.0,
+          "max_gpu_mem_mb": 6789.0,
+          "mean_gpu_mem_mb": 6789.0,
+          "max_gpu_util_percent": 99.0,
+          "mean_gpu_util_percent": 38.5,
+          "max_gpu_temperature_c": 57.4,
+          "mean_gpu_temperature_c": 52.922222222222224,
+          "max_gpu_power_w": 102.32,
+          "mean_gpu_power_w": 62.63722222222222,
+          "estimated_gpu_joules": 1283.9049445867538
+        }
+      }
+    },
+    {
+      "chunk": "C0005",
+      "section": "introduction",
+      "pages": [
+        5
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Speech-based Named Entity Recognition systems are evaluated using error-rate metrics (WER, CoER, CVER) because token-level comparison is unreliable due to transcription errors and alignment differences.",
+          "type": "method",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 5,
+              "quote": "For speech-based systems, transcription errors and alignment differences make token-level comparison unreliable. Therefore, speech NER systems are evaluated using error-rate metrics derived from speech recognition and spoken language understanding evaluation.",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "2604.02209v1__rep1:C0005",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 16.442195699997683,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 3.161267,
+        "eval_seconds": 13.13194,
+        "total_server_seconds": 16.3400269,
+        "prompt_tokens": 1308,
+        "generated_tokens": 100,
+        "tokens_per_second": 7.62,
+        "prompt_tokens_per_second": 413.76,
+        "hardware": {
+          "samples": 14,
+          "max_system_ram_used_bytes": 16536608768,
+          "mean_system_ram_used_bytes": 16498642358.857143,
+          "max_system_ram_percent": 48.3,
+          "mean_system_ram_percent": 48.12857142857143,
+          "max_cpu_percent": 58.9,
+          "mean_cpu_percent": 52.128571428571426,
+          "max_python_process_rss_bytes": 79405056,
+          "mean_python_process_rss_bytes": 79403885.71428572,
+          "max_ollama_process_rss_bytes": 147791872,
+          "mean_ollama_process_rss_bytes": 147787190.85714287,
+          "max_gpu_mem_mb": 6789.0,
+          "mean_gpu_mem_mb": 6789.0,
+          "max_gpu_util_percent": 97.0,
+          "mean_gpu_util_percent": 37.07142857142857,
+          "max_gpu_temperature_c": 56.9,
+          "mean_gpu_temperature_c": 52.67857142857143,
+          "max_gpu_power_w": 102.39,
+          "mean_gpu_power_w": 63.025,
+          "estimated_gpu_joules": 994.6592854857445
+        }
+      }
+    },
+    {
+      "chunk": "C0006",
+      "section": "introduction",
+      "pages": [
+        6
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Существующие модели ASR и NER показывают разную эффективность в зависимости от частотности сущностей, что требует исследования влияния этого фактора на итоговую производительность пайплайна.",
+          "type": "knowledge",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 6,
+              "quote": "performance drops sharply for low-frequency categories such as PRODUCT, LAW, and QUANTITY",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "2604.02209v1__rep1:C0006",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 15.567302100000234,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 3.98957,
+        "eval_seconds": 11.433756,
+        "total_server_seconds": 15.4645542,
+        "prompt_tokens": 1682,
+        "generated_tokens": 87,
+        "tokens_per_second": 7.61,
+        "prompt_tokens_per_second": 421.6,
+        "hardware": {
+          "samples": 13,
+          "max_system_ram_used_bytes": 16746541056,
+          "mean_system_ram_used_bytes": 16697650569.846153,
+          "max_system_ram_percent": 48.9,
+          "mean_system_ram_percent": 48.7,
+          "max_cpu_percent": 60.4,
+          "mean_cpu_percent": 48.11538461538461,
+          "max_python_process_rss_bytes": 79405056,
+          "mean_python_process_rss_bytes": 79403795.6923077,
+          "max_ollama_process_rss_bytes": 147931136,
+          "mean_ollama_process_rss_bytes": 147916327.3846154,
+          "max_gpu_mem_mb": 6803.0,
+          "mean_gpu_mem_mb": 6800.846153846154,
+          "max_gpu_util_percent": 98.0,
+          "mean_gpu_util_percent": 48.30769230769231,
+          "max_gpu_temperature_c": 56.6,
+          "mean_gpu_temperature_c": 52.815384615384616,
+          "max_gpu_power_w": 114.1,
+          "mean_gpu_power_w": 67.8923076923077,
+          "estimated_gpu_joules": 981.7958181786537
+        }
+      }
+    },
+    {
+      "chunk": "C0007",
+      "section": "introduction",
+      "pages": [
+        7
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Существующие методы распознавания сущностей из речи неэффективны для редких типов сущностей.",
+          "type": "method",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 7,
+              "quote": "performance remains limited on low-frequency types such as LAW, PERCENT, and PRODUCT, which were completely missed or poorly predicted.",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "2604.02209v1__rep1:C0007",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 12.891699399999197,
+        "load_seconds": 0.0026581,
+        "prompt_eval_seconds": 2.903934,
+        "eval_seconds": 9.833986,
+        "total_server_seconds": 12.78755,
+        "prompt_tokens": 1167,
+        "generated_tokens": 76,
+        "tokens_per_second": 7.73,
+        "prompt_tokens_per_second": 401.87,
+        "hardware": {
+          "samples": 11,
+          "max_system_ram_used_bytes": 16940535808,
+          "mean_system_ram_used_bytes": 16905264779.636364,
+          "max_system_ram_percent": 49.4,
+          "mean_system_ram_percent": 49.309090909090905,
+          "max_cpu_percent": 59.4,
+          "mean_cpu_percent": 48.309090909090905,
+          "max_python_process_rss_bytes": 79405056,
+          "mean_python_process_rss_bytes": 79403566.54545455,
+          "max_ollama_process_rss_bytes": 148021248,
+          "mean_ollama_process_rss_bytes": 148007470.54545453,
+          "max_gpu_mem_mb": 6803.0,
+          "mean_gpu_mem_mb": 6803.0,
+          "max_gpu_util_percent": 99.0,
+          "mean_gpu_util_percent": 37.54545454545455,
+          "max_gpu_temperature_c": 56.4,
+          "mean_gpu_temperature_c": 52.49090909090909,
+          "max_gpu_power_w": 113.96,
+          "mean_gpu_power_w": 69.00181818181818,
+          "estimated_gpu_joules": 837.3123535299301
+        }
+      }
+    },
+    {
+      "chunk": "C0008",
+      "section": "introduction",
+      "pages": [
+        8
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Существенное снижение производительности моделей на редкие категории сущностей (LAW, PRODUCT, QUANTITY) из-за дисбаланса данных и недостаточного количества обучающих примеров.",
+          "type": "data",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 8,
+              "quote": "Severe degradation on rare classes (LAW, PRODUCT, QUANTITY).",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "2604.02209v1__rep1:C0008",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 12.429306100002577,
+        "load_seconds": 0.0023087,
+        "prompt_eval_seconds": 1.640199,
+        "eval_seconds": 10.638406,
+        "total_server_seconds": 12.3249342,
+        "prompt_tokens": 614,
+        "generated_tokens": 83,
+        "tokens_per_second": 7.8,
+        "prompt_tokens_per_second": 374.34,
+        "hardware": {
+          "samples": 11,
+          "max_system_ram_used_bytes": 17151193088,
+          "mean_system_ram_used_bytes": 17118911767.272728,
+          "max_system_ram_percent": 50.0,
+          "mean_system_ram_percent": 49.92727272727273,
+          "max_cpu_percent": 60.1,
+          "mean_cpu_percent": 49.345454545454544,
+          "max_python_process_rss_bytes": 79405056,
+          "mean_python_process_rss_bytes": 79403566.54545455,
+          "max_ollama_process_rss_bytes": 148004864,
+          "mean_ollama_process_rss_bytes": 148004864.0,
+          "max_gpu_mem_mb": 6803.0,
+          "mean_gpu_mem_mb": 6803.0,
+          "max_gpu_util_percent": 89.0,
+          "mean_gpu_util_percent": 35.27272727272727,
+          "max_gpu_temperature_c": 55.8,
+          "mean_gpu_temperature_c": 51.73636363636364,
+          "max_gpu_power_w": 113.96,
+          "mean_gpu_power_w": 61.66363636363636,
+          "estimated_gpu_joules": 747.6183125567436
+        }
+      }
+    },
+    {
+      "chunk": "C0009",
+      "section": "conclusion",
+      "pages": [
+        8
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Отсутствие аннотированного датасета для распознавания названных сущностей в речи на арабском языке.",
+          "type": "data",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 8,
+              "quote": "we introduced CV-18 NER, the first annotated Arabic dataset for Speech Named Entity Recognition",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "2604.02209v1__rep1:C0009",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 11.457237099999475,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 1.940466,
+        "eval_seconds": 9.376358,
+        "total_server_seconds": 11.3562103,
+        "prompt_tokens": 778,
+        "generated_tokens": 73,
+        "tokens_per_second": 7.79,
+        "prompt_tokens_per_second": 400.93,
+        "hardware": {
+          "samples": 10,
+          "max_system_ram_used_bytes": 17309708288,
+          "mean_system_ram_used_bytes": 17284117708.8,
+          "max_system_ram_percent": 50.5,
+          "mean_system_ram_percent": 50.43,
+          "max_cpu_percent": 61.1,
+          "mean_cpu_percent": 49.07,
+          "max_python_process_rss_bytes": 79409152,
+          "mean_python_process_rss_bytes": 79407513.6,
+          "max_ollama_process_rss_bytes": 148004864,
+          "mean_ollama_process_rss_bytes": 148004864.0,
+          "max_gpu_mem_mb": 6803.0,
+          "mean_gpu_mem_mb": 6803.0,
+          "max_gpu_util_percent": 61.0,
+          "mean_gpu_util_percent": 31.5,
+          "max_gpu_temperature_c": 54.3,
+          "mean_gpu_temperature_c": 51.760000000000005,
+          "max_gpu_power_w": 96.72,
+          "mean_gpu_power_w": 61.997,
+          "estimated_gpu_joules": 676.1550451159477
+        }
+      }
+    },
+    {
+      "chunk": "C0010",
+      "section": "conclusion",
+      "pages": [
+        9
+      ],
+      "generated": 1,
+      "grounded": 0,
+      "raw": [
+        {
+          "statement": "Отсутствие эффективных методов обучения на малых данных для распознавания диалектов арабского языка.",
+          "type": "data",
+          "explicitness": "implicit",
+          "evidence": [],
+          "grounded": false
+        }
+      ],
+      "metrics": {
+        "request_id": "2604.02209v1__rep1:C0010",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 8.901503299999604,
+        "load_seconds": 0.0025726,
+        "prompt_eval_seconds": 3.573228,
+        "eval_seconds": 5.176154,
+        "total_server_seconds": 8.7982224,
+        "prompt_tokens": 1638,
+        "generated_tokens": 42,
+        "tokens_per_second": 8.11,
+        "prompt_tokens_per_second": 458.41,
+        "hardware": {
+          "samples": 8,
+          "max_system_ram_used_bytes": 17496444928,
+          "mean_system_ram_used_bytes": 17439332864.0,
+          "max_system_ram_percent": 51.1,
+          "mean_system_ram_percent": 50.875,
+          "max_cpu_percent": 55.5,
+          "mean_cpu_percent": 43.5125,
+          "max_python_process_rss_bytes": 79409152,
+          "mean_python_process_rss_bytes": 79407104.0,
+          "max_ollama_process_rss_bytes": 148004864,
+          "mean_ollama_process_rss_bytes": 147624960.0,
+          "max_gpu_mem_mb": 6803.0,
+          "mean_gpu_mem_mb": 6803.0,
+          "max_gpu_util_percent": 99.0,
+          "mean_gpu_util_percent": 56.0,
+          "max_gpu_temperature_c": 56.3,
+          "mean_gpu_temperature_c": 53.0,
+          "max_gpu_power_w": 113.89,
+          "mean_gpu_power_w": 75.57125,
+          "estimated_gpu_joules": 643.8978628778458
+        }
+      }
+    },
+    {
+      "chunk": "C0011",
+      "section": "appendix",
+      "pages": [
+        10
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Существенные ошибки в распознавании сущностей, особенно для сложных категорий (например, I-EVENT, I-NORP), указывают на пробелы в методах обработки разговорной речи.",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 10,
+              "quote": "Tables 7 and 8 present a breakdown by entity of error types for the two best-performing end-to-end NER-from-speech systems : Whisper-medium and AraBEST-RQ 300M 6k.",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "2604.02209v1__rep1:C0011",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 19.12721369999781,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 3.590407,
+        "eval_seconds": 15.351292,
+        "total_server_seconds": 19.0158262,
+        "prompt_tokens": 1586,
+        "generated_tokens": 116,
+        "tokens_per_second": 7.56,
+        "prompt_tokens_per_second": 441.73,
+        "hardware": {
+          "samples": 16,
+          "max_system_ram_used_bytes": 17594814464,
+          "mean_system_ram_used_bytes": 17569221120.0,
+          "max_system_ram_percent": 51.3,
+          "mean_system_ram_percent": 51.2375,
+          "max_cpu_percent": 57.5,
+          "mean_cpu_percent": 52.45625,
+          "max_python_process_rss_bytes": 79409152,
+          "mean_python_process_rss_bytes": 79408128.0,
+          "max_ollama_process_rss_bytes": 147570688,
+          "mean_ollama_process_rss_bytes": 147570688.0,
+          "max_gpu_mem_mb": 6803.0,
+          "mean_gpu_mem_mb": 6803.0,
+          "max_gpu_util_percent": 99.0,
+          "mean_gpu_util_percent": 42.6875,
+          "max_gpu_temperature_c": 56.6,
+          "mean_gpu_temperature_c": 52.55,
+          "max_gpu_power_w": 113.78,
+          "mean_gpu_power_w": 68.503125,
+          "estimated_gpu_joules": 1227.41458817482
+        }
+      }
+    }
+  ],
+  "merge_metrics": [
+    {
+      "request_id": "2604.02209v1__rep1:merge:0:0",
+      "role": "proposer_merge",
+      "model": "qwen3.5:4b-bf16",
+      "attempt": 0,
+      "success": true,
+      "retried": false,
+      "num_predict": 1800,
+      "num_ctx": 6144,
+      "temperature": 0,
+      "repeat_penalty": null,
+      "repeat_last_n": null,
+      "recovery_mode": null,
+      "seed": 42,
+      "done_reason": "stop",
+      "wall_seconds": 24.472765399998025,
+      "load_seconds": 0.0,
+      "prompt_eval_seconds": 2.046734,
+      "eval_seconds": 22.270103,
+      "total_server_seconds": 24.3673074,
+      "prompt_tokens": 835,
+      "generated_tokens": 168,
+      "tokens_per_second": 7.54,
+      "prompt_tokens_per_second": 407.97,
+      "hardware": {
+        "samples": 21,
+        "max_system_ram_used_bytes": 17815678976,
+        "mean_system_ram_used_bytes": 17787660385.52381,
+        "max_system_ram_percent": 52.0,
+        "mean_system_ram_percent": 51.904761904761905,
+        "max_cpu_percent": 59.4,
+        "mean_cpu_percent": 51.81904761904762,
+        "max_python_process_rss_bytes": 79409152,
+        "mean_python_process_rss_bytes": 79408371.8095238,
+        "max_ollama_process_rss_bytes": 147628032,
+        "mean_ollama_process_rss_bytes": 147624131.04761904,
+        "max_gpu_mem_mb": 6803.0,
+        "mean_gpu_mem_mb": 6803.0,
+        "max_gpu_util_percent": 97.0,
+        "mean_gpu_util_percent": 34.666666666666664,
+        "max_gpu_temperature_c": 54.7,
+        "mean_gpu_temperature_c": 51.80952380952381,
+        "max_gpu_power_w": 73.44,
+        "mean_gpu_power_w": 58.42380952380953,
+        "estimated_gpu_joules": 1413.3031798505783
+      }
+    },
+    {
+      "request_id": "2604.02209v1__rep1:merge:0:1",
+      "role": "proposer_merge",
+      "model": "qwen3.5:4b-bf16",
+      "attempt": 0,
+      "success": true,
+      "retried": false,
+      "num_predict": 1800,
+      "num_ctx": 6144,
+      "temperature": 0,
+      "repeat_penalty": null,
+      "repeat_last_n": null,
+      "recovery_mode": null,
+      "seed": 42,
+      "done_reason": "stop",
+      "wall_seconds": 23.1664552000002,
+      "load_seconds": 0.0,
+      "prompt_eval_seconds": 1.837324,
+      "eval_seconds": 21.024652,
+      "total_server_seconds": 22.9055214,
+      "prompt_tokens": 714,
+      "generated_tokens": 159,
+      "tokens_per_second": 7.56,
+      "prompt_tokens_per_second": 388.61,
+      "hardware": {
+        "samples": 20,
+        "max_system_ram_used_bytes": 18008719360,
+        "mean_system_ram_used_bytes": 17992494694.4,
+        "max_system_ram_percent": 52.5,
+        "mean_system_ram_percent": 52.46,
+        "max_cpu_percent": 60.2,
+        "mean_cpu_percent": 52.065,
+        "max_python_process_rss_bytes": 79409152,
+        "mean_python_process_rss_bytes": 79408332.8,
+        "max_ollama_process_rss_bytes": 147628032,
+        "mean_ollama_process_rss_bytes": 147628032.0,
+        "max_gpu_mem_mb": 6803.0,
+        "mean_gpu_mem_mb": 6803.0,
+        "max_gpu_util_percent": 96.0,
+        "mean_gpu_util_percent": 34.3,
+        "max_gpu_temperature_c": 55.0,
+        "mean_gpu_temperature_c": 52.05499999999999,
+        "max_gpu_power_w": 85.65,
+        "mean_gpu_power_w": 58.5855,
+        "estimated_gpu_joules": 1353.596719856262
+      }
+    }
+  ],
+  "repetition": 1,
+  "paper_sha256": "8921704fc771d8c8edafd1c167c23d3aa2c0a15373ad5fcb56d749f21d3f4d64"
+}

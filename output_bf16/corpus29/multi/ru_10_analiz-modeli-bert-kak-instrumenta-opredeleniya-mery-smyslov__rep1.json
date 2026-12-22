@@ -1,0 +1,1154 @@
+{
+  "paper_id": "ru_10_analiz-modeli-bert-kak-instrumenta-opredeleniya-mery-smyslov",
+  "filename": "ru_10_analiz-modeli-bert-kak-instrumenta-opredeleniya-mery-smyslov.pdf",
+  "mode": "multi",
+  "problems": [
+    {
+      "statement": "Недостатком модели является индивидуальное предсказание каждого скрытого слова, приводящее к потере информации о возможных связях между замаскированными словами.",
+      "type": "method",
+      "explicitness": "explicit",
+      "evidence": [
+        {
+          "page": 6,
+          "quote": "При попытке самостоятельного предсказания таких слов в контексте не будут учитываться взаимосвязи между ними.",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    }
+  ],
+  "rounds": 3,
+  "best_score": 7,
+  "best_round": 1,
+  "stopping_reason": "max_rounds",
+  "final_decisions": [
+    {
+      "candidate_id": "M1",
+      "statement": "Целью работы является анализ модели BERT как инструмента определения меры смысловой близости предложений ЕЯ.",
+      "status": "rejected",
+      "reason": "Указана цель работы, а не научная проблема (пробел в знаниях).",
+      "grounded": true,
+      "evidence": [
+        {
+          "page": 2,
+          "quote": "В число наиболее актуальных задач обработки ЕЯ входит разработка методов и алгоритмов установления и формального описания смысла сущностей ЕЯ и последующей численной оценки их попарной семантической близости",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "candidate_id": "M2",
+      "statement": "Недостаточное понимание точности и полноты использования семантического ресурса в зависимости от близости пар предложений ЕЯ",
+      "status": "rejected",
+      "reason": "Формулировка 'Недостаточное понимание' слишком общая и не указывает на конкретный, решаемый пробел в знаниях, который будет устранен данной работой.",
+      "grounded": true,
+      "evidence": [
+        {
+          "page": 3,
+          "quote": "от точности которой зависит полнота использования потенциальных возможностей семантического ресурса",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "candidate_id": "M4",
+      "statement": "Недостатком модели является индивидуальное предсказание каждого скрытого слова, приводящее к потере информации о возможных связях между замаскированными словами.",
+      "status": "accepted",
+      "reason": "Указан конкретный недостаток модели BERT ('индивидуальное предсказание каждого скрытого слова, приводящее к потере информации о возможных связях'), что является потенциальным научным пробелом, который может быть адресован в рамках анализа или улучшения модели.",
+      "grounded": true,
+      "evidence": [
+        {
+          "page": 6,
+          "quote": "При попытке самостоятельного предсказания таких слов в контексте не будут учитываться взаимосвязи между ними.",
+          "verified": true
+        }
+      ]
+    }
+  ],
+  "history": [
+    {
+      "round": 1,
+      "critic": {
+        "objections": [
+          {
+            "target": "M1",
+            "criticism": "Цель слишком широкая и не конкретна",
+            "source_page": 2,
+            "support_quote": "разработка методов формального описания и численной оценки смысловой близости естественных языковых сущностей"
+          },
+          {
+            "missed_problems": [
+              {
+                "statement": "Не указано, какие конкретные методы или подходы будут разработаны для формального описания и численной оценки смысловой близости сущностей ЕЯ.",
+                "type": "explicitness",
+                "explicitness": "implicit",
+                "evidence": [
+                  {
+                    "page": 2,
+                    "quote": "Цитата отсутствует"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "target": "M1",
+            "criticism": "Не указано, как будут оцениваться 'смысловая близость'",
+            "source_page": 2,
+            "support_quote": "Цитата отсутствует"
+          }
+        ]
+      },
+      "defense": {
+        "actions": [
+          {
+            "candidate_id": "M1",
+            "action": "rewrite",
+            "statement": "Целью работы является анализ модели BERT как инструмента определения меры смысловой близости предложений ЕЯ.",
+            "reason": "Сужение широкой цели до конкретной задачи статьи, подтвержденной цитатой на странице 3."
+          },
+          {
+            "candidate_id": "M2",
+            "action": "keep",
+            "statement": "Недостаточное понимание точности и полноты использования семантического ресурса в зависимости от близости пар предложений ЕЯ",
+            "reason": "Проблема соответствует цели статьи (анализ меры близости) и подтверждена цитатой на странице 3."
+          },
+          {
+            "candidate_id": "M3",
+            "action": "remove",
+            "statement": "Недостаток методов для обработки редких или маскированных слов в стандартных алгоритмах токенизации",
+            "reason": "Проблема не связана с целью статьи (анализ BERT для семантической близости), хотя упоминается в контексте трансформеров."
+          },
+          {
+            "candidate_id": "M4",
+            "action": "rewrite",
+            "statement": "Недостатком модели является индивидуальное предсказание каждого скрытого слова, приводящее к потере информации о возможных связях между замаскированными словами.",
+            "reason": "Формулировка изменена на описание конкретного недостатка BERT, подтвержденного цитатой на странице 6, вместо абстрактной проблемы."
+          }
+        ],
+        "additions": []
+      },
+      "defense_actions": [
+        {
+          "candidate_id": "M1",
+          "action": "rewrite",
+          "reason": "Сужение широкой цели до конкретной задачи статьи, подтвержденной цитатой на странице 3.",
+          "old_statement": "разработка методов формального описания и численной оценки смысловой близости естественных языковых сущностей",
+          "new_statement": "Целью работы является анализ модели BERT как инструмента определения меры смысловой близости предложений ЕЯ."
+        },
+        {
+          "candidate_id": "M2",
+          "action": "keep",
+          "reason": "Проблема соответствует цели статьи (анализ меры близости) и подтверждена цитатой на странице 3.",
+          "old_statement": "Недостаточное понимание точности и полноты использования семантического ресурса в зависимости от близости пар предложений ЕЯ",
+          "new_statement": "Недостаточное понимание точности и полноты использования семантического ресурса в зависимости от близости пар предложений ЕЯ"
+        },
+        {
+          "candidate_id": "M3",
+          "action": "remove",
+          "reason": "Проблема не связана с целью статьи (анализ BERT для семантической близости), хотя упоминается в контексте трансформеров.",
+          "old_statement": "Недостаток методов для обработки редких или маскированных слов в стандартных алгоритмах токенизации"
+        },
+        {
+          "candidate_id": "M4",
+          "action": "rewrite",
+          "reason": "Формулировка изменена на описание конкретного недостатка BERT, подтвержденного цитатой на странице 6, вместо абстрактной проблемы.",
+          "old_statement": "Недостаточность учета взаимосвязей между замаскированными словами при индивидуальном предсказании скрытых токенов в модели BERT.",
+          "new_statement": "Недостатком модели является индивидуальное предсказание каждого скрытого слова, приводящее к потере информации о возможных связях между замаскированными словами."
+        }
+      ],
+      "referee": {
+        "rubric": {
+          "gap": 2,
+          "relevance": 2,
+          "evidence": 2,
+          "precision": 1
+        },
+        "score": 7,
+        "reason": "M1 описывает цель, а не пробел. M2 указывает на недостаток понимания, что является потенциальным пробелом, но формулировка слабая. M4 указывает на конкретный недостаток модели (BERT), который может быть научным пробелом, если работа направлена на его устранение или обход.",
+        "decisions": [
+          {
+            "candidate_id": "M1",
+            "accept": false,
+            "reason": "Указана цель работы, а не научная проблема (пробел в знаниях)."
+          },
+          {
+            "candidate_id": "M2",
+            "accept": false,
+            "reason": "Формулировка 'Недостаточное понимание' слишком общая и не указывает на конкретный, решаемый пробел в знаниях, который будет устранен данной работой."
+          },
+          {
+            "candidate_id": "M4",
+            "accept": true,
+            "reason": "Указан конкретный недостаток модели BERT ('индивидуальное предсказание каждого скрытого слова, приводящее к потере информации о возможных связях'), что является потенциальным научным пробелом, который может быть адресован в рамках анализа или улучшения модели."
+          }
+        ]
+      },
+      "score": 7,
+      "score_source": "rubric_sum",
+      "judge_decisions_complete": true,
+      "missing_judge_ids": [],
+      "judge_consistency_warning": false,
+      "candidates": [
+        {
+          "statement": "Целью работы является анализ модели BERT как инструмента определения меры смысловой близости предложений ЕЯ.",
+          "type": "method",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 2,
+              "quote": "В число наиболее актуальных задач обработки ЕЯ входит разработка методов и алгоритмов установления и формального описания смысла сущностей ЕЯ и последующей численной оценки их попарной семантической близости",
+              "verified": true
+            }
+          ],
+          "grounded": true,
+          "candidate_id": "M1"
+        },
+        {
+          "statement": "Недостаточное понимание точности и полноты использования семантического ресурса в зависимости от близости пар предложений ЕЯ",
+          "type": "data",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 3,
+              "quote": "от точности которой зависит полнота использования потенциальных возможностей семантического ресурса",
+              "verified": true
+            }
+          ],
+          "grounded": true,
+          "candidate_id": "M2"
+        },
+        {
+          "statement": "Недостатком модели является индивидуальное предсказание каждого скрытого слова, приводящее к потере информации о возможных связях между замаскированными словами.",
+          "type": "method",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 6,
+              "quote": "При попытке самостоятельного предсказания таких слов в контексте не будут учитываться взаимосвязи между ними.",
+              "verified": true
+            }
+          ],
+          "grounded": true,
+          "candidate_id": "M4"
+        }
+      ],
+      "invalid_evidence_candidates": [],
+      "decisions": [
+        {
+          "candidate_id": "M1",
+          "statement": "Целью работы является анализ модели BERT как инструмента определения меры смысловой близости предложений ЕЯ.",
+          "status": "rejected",
+          "reason": "Указана цель работы, а не научная проблема (пробел в знаниях).",
+          "grounded": true,
+          "evidence": [
+            {
+              "page": 2,
+              "quote": "В число наиболее актуальных задач обработки ЕЯ входит разработка методов и алгоритмов установления и формального описания смысла сущностей ЕЯ и последующей численной оценки их попарной семантической близости",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "candidate_id": "M2",
+          "statement": "Недостаточное понимание точности и полноты использования семантического ресурса в зависимости от близости пар предложений ЕЯ",
+          "status": "rejected",
+          "reason": "Формулировка 'Недостаточное понимание' слишком общая и не указывает на конкретный, решаемый пробел в знаниях, который будет устранен данной работой.",
+          "grounded": true,
+          "evidence": [
+            {
+              "page": 3,
+              "quote": "от точности которой зависит полнота использования потенциальных возможностей семантического ресурса",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "candidate_id": "M4",
+          "statement": "Недостатком модели является индивидуальное предсказание каждого скрытого слова, приводящее к потере информации о возможных связях между замаскированными словами.",
+          "status": "accepted",
+          "reason": "Указан конкретный недостаток модели BERT ('индивидуальное предсказание каждого скрытого слова, приводящее к потере информации о возможных связях'), что является потенциальным научным пробелом, который может быть адресован в рамках анализа или улучшения модели.",
+          "grounded": true,
+          "evidence": [
+            {
+              "page": 6,
+              "quote": "При попытке самостоятельного предсказания таких слов в контексте не будут учитываться взаимосвязи между ними.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "accepted": [
+        {
+          "statement": "Недостатком модели является индивидуальное предсказание каждого скрытого слова, приводящее к потере информации о возможных связях между замаскированными словами.",
+          "type": "method",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 6,
+              "quote": "При попытке самостоятельного предсказания таких слов в контексте не будут учитываться взаимосвязи между ними.",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": [
+        {
+          "request_id": "ru_10_analiz-modeli-bert-kak-instrumenta-opredeleniya-mery-smyslov__rep1:r1:critic",
+          "role": "critic",
+          "model": "phi4-mini:3.8b-fp16",
+          "attempt": 0,
+          "success": true,
+          "retried": false,
+          "num_predict": 1600,
+          "num_ctx": 6144,
+          "temperature": 0,
+          "repeat_penalty": null,
+          "repeat_last_n": null,
+          "recovery_mode": null,
+          "seed": 42,
+          "done_reason": "stop",
+          "wall_seconds": 60.91679259999728,
+          "load_seconds": 42.8099028,
+          "prompt_eval_seconds": 0.70997,
+          "eval_seconds": 17.260976,
+          "total_server_seconds": 60.7926309,
+          "prompt_tokens": 786,
+          "generated_tokens": 163,
+          "tokens_per_second": 9.44,
+          "prompt_tokens_per_second": 1107.09,
+          "hardware": {
+            "samples": 52,
+            "max_system_ram_used_bytes": 16739348480,
+            "mean_system_ram_used_bytes": 14026390764.307692,
+            "max_system_ram_percent": 48.8,
+            "mean_system_ram_percent": 40.925,
+            "max_cpu_percent": 57.1,
+            "mean_cpu_percent": 21.799999999999997,
+            "max_python_process_rss_bytes": 78651392,
+            "mean_python_process_rss_bytes": 78644617.84615384,
+            "max_ollama_process_rss_bytes": 148918272,
+            "mean_ollama_process_rss_bytes": 147914436.92307693,
+            "max_gpu_mem_mb": 7148.0,
+            "mean_gpu_mem_mb": 6299.884615384615,
+            "max_gpu_util_percent": 62.0,
+            "mean_gpu_util_percent": 13.48076923076923,
+            "max_gpu_temperature_c": 51.9,
+            "mean_gpu_temperature_c": 48.91153846153846,
+            "max_gpu_power_w": 68.68,
+            "mean_gpu_power_w": 33.62442307692308,
+            "estimated_gpu_joules": 2010.3463748049735
+          }
+        },
+        {
+          "request_id": "ru_10_analiz-modeli-bert-kak-instrumenta-opredeleniya-mery-smyslov__rep1:r1:defense",
+          "role": "proposer_defense",
+          "model": "qwen3.5:4b-bf16",
+          "attempt": 0,
+          "success": true,
+          "retried": false,
+          "num_predict": 2200,
+          "num_ctx": 6144,
+          "temperature": 0,
+          "repeat_penalty": null,
+          "repeat_last_n": null,
+          "recovery_mode": null,
+          "seed": 42,
+          "done_reason": "stop",
+          "wall_seconds": 51.055436599999666,
+          "load_seconds": 7.3009001,
+          "prompt_eval_seconds": 4.111242,
+          "eval_seconds": 39.510452,
+          "total_server_seconds": 50.9398163,
+          "prompt_tokens": 1662,
+          "generated_tokens": 292,
+          "tokens_per_second": 7.39,
+          "prompt_tokens_per_second": 404.26,
+          "hardware": {
+            "samples": 43,
+            "max_system_ram_used_bytes": 15685771264,
+            "mean_system_ram_used_bytes": 15230040397.39535,
+            "max_system_ram_percent": 45.8,
+            "mean_system_ram_percent": 44.42093023255814,
+            "max_cpu_percent": 57.0,
+            "mean_cpu_percent": 48.56046511627907,
+            "max_python_process_rss_bytes": 78782464,
+            "mean_python_process_rss_bytes": 78775986.60465117,
+            "max_ollama_process_rss_bytes": 148467712,
+            "mean_ollama_process_rss_bytes": 147953902.1395349,
+            "max_gpu_mem_mb": 6866.0,
+            "mean_gpu_mem_mb": 6424.232558139535,
+            "max_gpu_util_percent": 99.0,
+            "mean_gpu_util_percent": 32.325581395348834,
+            "max_gpu_temperature_c": 57.0,
+            "mean_gpu_temperature_c": 52.74418604651163,
+            "max_gpu_power_w": 114.28,
+            "mean_gpu_power_w": 60.3246511627907,
+            "estimated_gpu_joules": 3047.540159430504
+          }
+        },
+        {
+          "request_id": "ru_10_analiz-modeli-bert-kak-instrumenta-opredeleniya-mery-smyslov__rep1:r1:referee",
+          "role": "referee",
+          "model": "gemma4:e4b-it-bf16",
+          "attempt": 0,
+          "success": true,
+          "retried": false,
+          "num_predict": 1700,
+          "num_ctx": 4096,
+          "temperature": 0,
+          "repeat_penalty": null,
+          "repeat_last_n": null,
+          "recovery_mode": null,
+          "seed": 42,
+          "done_reason": "stop",
+          "wall_seconds": 126.71339079999962,
+          "load_seconds": 64.4334727,
+          "prompt_eval_seconds": 6.642559,
+          "eval_seconds": 55.476769,
+          "total_server_seconds": 126.5659725,
+          "prompt_tokens": 1177,
+          "generated_tokens": 338,
+          "tokens_per_second": 6.09,
+          "prompt_tokens_per_second": 177.19,
+          "hardware": {
+            "samples": 108,
+            "max_system_ram_used_bytes": 16870719488,
+            "mean_system_ram_used_bytes": 16109108299.851852,
+            "max_system_ram_percent": 49.2,
+            "mean_system_ram_percent": 47.004629629629626,
+            "max_cpu_percent": 57.5,
+            "mean_cpu_percent": 29.475,
+            "max_python_process_rss_bytes": 78782464,
+            "mean_python_process_rss_bytes": 78782312.2962963,
+            "max_ollama_process_rss_bytes": 148844544,
+            "mean_ollama_process_rss_bytes": 147985256.2962963,
+            "max_gpu_mem_mb": 6978.0,
+            "mean_gpu_mem_mb": 6606.981481481482,
+            "max_gpu_util_percent": 86.0,
+            "mean_gpu_util_percent": 15.694444444444445,
+            "max_gpu_temperature_c": 54.7,
+            "mean_gpu_temperature_c": 51.75925925925926,
+            "max_gpu_power_w": 70.16,
+            "mean_gpu_power_w": 38.8437962962963,
+            "estimated_gpu_joules": 4929.814108445645
+          }
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "critic": {
+        "objections": [
+          {
+            "target": "M1",
+            "criticism": "Цель не указана явно, а скорее подразумевается.",
+            "source_page": 2,
+            "support_quote": "Целью работы является анализ модели BERT как инструмента определения меры смысловой близости предложений ЕЯ.",
+            "verified": true
+          }
+        ],
+        "missed_problems": [
+          {
+            "statement": "Автор явно не указывает цель работы, что является пробелом в знаниях.",
+            "type": "explicitness",
+            "page": 2,
+            "explicitness": "explicit",
+            "quote": "Целью работы является анализ модели BERT как инструмента определения меры смысловой близости предложений ЕЯ.",
+            "candidate_id": "M1"
+          }
+        ]
+      },
+      "defense": {
+        "actions": [
+          {
+            "candidate_id": "M1",
+            "action": "rewrite",
+            "statement": "Целью работы является анализ модели BERT как инструмента определения меры смысловой близости предложений ЕЯ.",
+            "reason": "Цель явно указана в аннотации и тексте статьи (стр. 2, 3). Критика о неясности цели несостоятельна."
+          },
+          {
+            "candidate_id": "M2",
+            "action": "keep",
+            "statement": "Недостаточное понимание точности и полноты использования семантического ресурса в зависимости от близости пар предложений ЕЯ",
+            "reason": "Проблема корректно сформулирована и подтверждена цитатой (стр. 3)."
+          }
+        ],
+        "additions": []
+      },
+      "defense_actions": [
+        {
+          "candidate_id": "M1",
+          "action": "rewrite",
+          "reason": "Цель явно указана в аннотации и тексте статьи (стр. 2, 3). Критика о неясности цели несостоятельна.",
+          "old_statement": "Целью работы является анализ модели BERT как инструмента определения меры смысловой близости предложений ЕЯ.",
+          "new_statement": "Целью работы является анализ модели BERT как инструмента определения меры смысловой близости предложений ЕЯ."
+        },
+        {
+          "candidate_id": "M2",
+          "action": "keep",
+          "reason": "Проблема корректно сформулирована и подтверждена цитатой (стр. 3).",
+          "old_statement": "Недостаточное понимание точности и полноты использования семантического ресурса в зависимости от близости пар предложений ЕЯ",
+          "new_statement": "Недостаточное понимание точности и полноты использования семантического ресурса в зависимости от близости пар предложений ЕЯ"
+        },
+        {
+          "candidate_id": "M4",
+          "action": "keep",
+          "reason": "Пропущено действие — сохранено",
+          "old_statement": "Недостатком модели является индивидуальное предсказание каждого скрытого слова, приводящее к потере информации о возможных связях между замаскированными словами.",
+          "new_statement": "Недостатком модели является индивидуальное предсказание каждого скрытого слова, приводящее к потере информации о возможных связях между замаскированными словами."
+        }
+      ],
+      "referee": {
+        "rubric": {
+          "gap": 2,
+          "relevance": 2,
+          "evidence": 2,
+          "precision": 1
+        },
+        "score": 7,
+        "reason": "M1 описывает цель, а не научную проблему. M2 и M4 указывают на недостатки/проблемы, но M4 более конкретно описывает технический недостаток модели, который, вероятно, является фокусом исследования.",
+        "decisions": [
+          {
+            "candidate_id": "M1",
+            "accept": false,
+            "reason": "Указана цель работы, а не научная проблема (пробел в знаниях)."
+          },
+          {
+            "candidate_id": "M2",
+            "accept": false,
+            "reason": "Формулировка слишком общая и не указывает на конкретный, решаемый пробел в знаниях, а скорее на область для дальнейшего изучения."
+          },
+          {
+            "candidate_id": "M4",
+            "accept": true,
+            "reason": "Обозначает конкретный технический недостаток модели BERT ('индивидуальное предсказание каждого скрытого слова, приводящее к потере информации о возможных связях'), который, вероятно, является проблемой, которую работа пытается решить или учесть."
+          }
+        ]
+      },
+      "score": 7,
+      "score_source": "rubric_sum",
+      "judge_decisions_complete": true,
+      "missing_judge_ids": [],
+      "judge_consistency_warning": false,
+      "candidates": [
+        {
+          "statement": "Целью работы является анализ модели BERT как инструмента определения меры смысловой близости предложений ЕЯ.",
+          "type": "method",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 2,
+              "quote": "В число наиболее актуальных задач обработки ЕЯ входит разработка методов и алгоритмов установления и формального описания смысла сущностей ЕЯ и последующей численной оценки их попарной семантической близости",
+              "verified": true
+            }
+          ],
+          "grounded": true,
+          "candidate_id": "M1"
+        },
+        {
+          "statement": "Недостаточное понимание точности и полноты использования семантического ресурса в зависимости от близости пар предложений ЕЯ",
+          "type": "data",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 3,
+              "quote": "от точности которой зависит полнота использования потенциальных возможностей семантического ресурса",
+              "verified": true
+            }
+          ],
+          "grounded": true,
+          "candidate_id": "M2"
+        },
+        {
+          "statement": "Недостатком модели является индивидуальное предсказание каждого скрытого слова, приводящее к потере информации о возможных связях между замаскированными словами.",
+          "type": "method",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 6,
+              "quote": "При попытке самостоятельного предсказания таких слов в контексте не будут учитываться взаимосвязи между ними.",
+              "verified": true
+            }
+          ],
+          "grounded": true,
+          "candidate_id": "M4"
+        }
+      ],
+      "invalid_evidence_candidates": [
+        {
+          "statement": "Автор явно не указывает цель работы, что является пробелом в знаниях.",
+          "type": "explicitness",
+          "page": 2,
+          "explicitness": "explicit",
+          "quote": "Целью работы является анализ модели BERT как инструмента определения меры смысловой близости предложений ЕЯ.",
+          "candidate_id": "M1",
+          "evidence": [],
+          "grounded": false
+        }
+      ],
+      "decisions": [
+        {
+          "candidate_id": "M1",
+          "statement": "Целью работы является анализ модели BERT как инструмента определения меры смысловой близости предложений ЕЯ.",
+          "status": "rejected",
+          "reason": "Указана цель работы, а не научная проблема (пробел в знаниях).",
+          "grounded": true,
+          "evidence": [
+            {
+              "page": 2,
+              "quote": "В число наиболее актуальных задач обработки ЕЯ входит разработка методов и алгоритмов установления и формального описания смысла сущностей ЕЯ и последующей численной оценки их попарной семантической близости",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "candidate_id": "M2",
+          "statement": "Недостаточное понимание точности и полноты использования семантического ресурса в зависимости от близости пар предложений ЕЯ",
+          "status": "rejected",
+          "reason": "Формулировка слишком общая и не указывает на конкретный, решаемый пробел в знаниях, а скорее на область для дальнейшего изучения.",
+          "grounded": true,
+          "evidence": [
+            {
+              "page": 3,
+              "quote": "от точности которой зависит полнота использования потенциальных возможностей семантического ресурса",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "candidate_id": "M4",
+          "statement": "Недостатком модели является индивидуальное предсказание каждого скрытого слова, приводящее к потере информации о возможных связях между замаскированными словами.",
+          "status": "accepted",
+          "reason": "Обозначает конкретный технический недостаток модели BERT ('индивидуальное предсказание каждого скрытого слова, приводящее к потере информации о возможных связях'), который, вероятно, является проблемой, которую работа пытается решить или учесть.",
+          "grounded": true,
+          "evidence": [
+            {
+              "page": 6,
+              "quote": "При попытке самостоятельного предсказания таких слов в контексте не будут учитываться взаимосвязи между ними.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "accepted": [
+        {
+          "statement": "Недостатком модели является индивидуальное предсказание каждого скрытого слова, приводящее к потере информации о возможных связях между замаскированными словами.",
+          "type": "method",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 6,
+              "quote": "При попытке самостоятельного предсказания таких слов в контексте не будут учитываться взаимосвязи между ними.",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": [
+        {
+          "request_id": "ru_10_analiz-modeli-bert-kak-instrumenta-opredeleniya-mery-smyslov__rep1:r2:critic",
+          "role": "critic",
+          "model": "phi4-mini:3.8b-fp16",
+          "attempt": 0,
+          "success": true,
+          "retried": false,
+          "num_predict": 1600,
+          "num_ctx": 6144,
+          "temperature": 0,
+          "repeat_penalty": null,
+          "repeat_last_n": null,
+          "recovery_mode": null,
+          "seed": 42,
+          "done_reason": "stop",
+          "wall_seconds": 57.16772929999934,
+          "load_seconds": 42.8258748,
+          "prompt_eval_seconds": 0.661862,
+          "eval_seconds": 13.551087,
+          "total_server_seconds": 57.050723,
+          "prompt_tokens": 721,
+          "generated_tokens": 134,
+          "tokens_per_second": 9.89,
+          "prompt_tokens_per_second": 1089.35,
+          "hardware": {
+            "samples": 49,
+            "max_system_ram_used_bytes": 16845447168,
+            "mean_system_ram_used_bytes": 14013984015.67347,
+            "max_system_ram_percent": 49.2,
+            "mean_system_ram_percent": 40.9,
+            "max_cpu_percent": 56.5,
+            "mean_cpu_percent": 20.148979591836735,
+            "max_python_process_rss_bytes": 78782464,
+            "mean_python_process_rss_bytes": 78782129.63265306,
+            "max_ollama_process_rss_bytes": 148312064,
+            "mean_ollama_process_rss_bytes": 147972263.18367347,
+            "max_gpu_mem_mb": 7148.0,
+            "mean_gpu_mem_mb": 6262.408163265306,
+            "max_gpu_util_percent": 67.0,
+            "mean_gpu_util_percent": 12.387755102040817,
+            "max_gpu_temperature_c": 55.0,
+            "mean_gpu_temperature_c": 52.304081632653066,
+            "max_gpu_power_w": 102.29,
+            "mean_gpu_power_w": 33.05673469387755,
+            "estimated_gpu_joules": 1848.8732042884826
+          }
+        },
+        {
+          "request_id": "ru_10_analiz-modeli-bert-kak-instrumenta-opredeleniya-mery-smyslov__rep1:r2:defense",
+          "role": "proposer_defense",
+          "model": "qwen3.5:4b-bf16",
+          "attempt": 0,
+          "success": true,
+          "retried": false,
+          "num_predict": 2200,
+          "num_ctx": 6144,
+          "temperature": 0,
+          "repeat_penalty": null,
+          "repeat_last_n": null,
+          "recovery_mode": null,
+          "seed": 42,
+          "done_reason": "stop",
+          "wall_seconds": 83.26657400000113,
+          "load_seconds": 59.6680859,
+          "prompt_eval_seconds": 3.582797,
+          "eval_seconds": 19.882082,
+          "total_server_seconds": 83.150236,
+          "prompt_tokens": 1534,
+          "generated_tokens": 149,
+          "tokens_per_second": 7.49,
+          "prompt_tokens_per_second": 428.16,
+          "hardware": {
+            "samples": 71,
+            "max_system_ram_used_bytes": 15676329984,
+            "mean_system_ram_used_bytes": 14819691447.887323,
+            "max_system_ram_percent": 45.7,
+            "mean_system_ram_percent": 43.24084507042254,
+            "max_cpu_percent": 65.0,
+            "mean_cpu_percent": 21.81830985915493,
+            "max_python_process_rss_bytes": 78782464,
+            "mean_python_process_rss_bytes": 78782233.23943663,
+            "max_ollama_process_rss_bytes": 148832256,
+            "mean_ollama_process_rss_bytes": 147817832.56338027,
+            "max_gpu_mem_mb": 6860.0,
+            "mean_gpu_mem_mb": 6351.267605633803,
+            "max_gpu_util_percent": 99.0,
+            "mean_gpu_util_percent": 13.647887323943662,
+            "max_gpu_temperature_c": 57.4,
+            "mean_gpu_temperature_c": 51.95352112676056,
+            "max_gpu_power_w": 99.5,
+            "mean_gpu_power_w": 32.096901408450705,
+            "estimated_gpu_joules": 2637.5495751619337
+          }
+        },
+        {
+          "request_id": "ru_10_analiz-modeli-bert-kak-instrumenta-opredeleniya-mery-smyslov__rep1:r2:referee",
+          "role": "referee",
+          "model": "gemma4:e4b-it-bf16",
+          "attempt": 0,
+          "success": true,
+          "retried": false,
+          "num_predict": 1700,
+          "num_ctx": 4096,
+          "temperature": 0,
+          "repeat_penalty": null,
+          "repeat_last_n": null,
+          "recovery_mode": null,
+          "seed": 42,
+          "done_reason": "stop",
+          "wall_seconds": 121.48860360000253,
+          "load_seconds": 63.9877569,
+          "prompt_eval_seconds": 6.31369,
+          "eval_seconds": 51.055526,
+          "total_server_seconds": 121.3690175,
+          "prompt_tokens": 1071,
+          "generated_tokens": 312,
+          "tokens_per_second": 6.11,
+          "prompt_tokens_per_second": 169.63,
+          "hardware": {
+            "samples": 103,
+            "max_system_ram_used_bytes": 16868315136,
+            "mean_system_ram_used_bytes": 16093006400.621359,
+            "max_system_ram_percent": 49.2,
+            "mean_system_ram_percent": 46.95825242718446,
+            "max_cpu_percent": 56.0,
+            "mean_cpu_percent": 28.59902912621359,
+            "max_python_process_rss_bytes": 78782464,
+            "mean_python_process_rss_bytes": 78782304.93203883,
+            "max_ollama_process_rss_bytes": 148946944,
+            "mean_ollama_process_rss_bytes": 148201074.33009708,
+            "max_gpu_mem_mb": 6978.0,
+            "mean_gpu_mem_mb": 6589.495145631068,
+            "max_gpu_util_percent": 76.0,
+            "mean_gpu_util_percent": 15.184466019417476,
+            "max_gpu_temperature_c": 54.7,
+            "mean_gpu_temperature_c": 49.716504854368935,
+            "max_gpu_power_w": 113.82,
+            "mean_gpu_power_w": 37.9752427184466,
+            "estimated_gpu_joules": 4592.265126106739
+          }
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "critic": {
+        "objections": [
+          {
+            "target": "M1",
+            "criticism": "Цель не указана явно, а скорее подразумевается.",
+            "source_page": 2,
+            "support_quote": "Целью работы является анализ модели BERT как инструмента определения меры смысловой близости предложений ЕЯ.",
+            "verified": true
+          }
+        ],
+        "missed_problems": [
+          {
+            "statement": "Автор явно не указывает цель работы, что является пробелом в знаниях.",
+            "type": "explicitness",
+            "page": 2,
+            "explicitness": "explicit",
+            "quote": "Целью работы является анализ модели BERT как инструмента определения меры смысловой близости предложений ЕЯ.",
+            "candidate_id": "M1"
+          }
+        ]
+      },
+      "defense": {
+        "actions": [
+          {
+            "candidate_id": "M1",
+            "action": "rewrite",
+            "statement": "Целью работы является анализ модели BERT как инструмента определения меры смысловой близости предложений ЕЯ.",
+            "reason": "Цель явно указана в аннотации и тексте статьи (стр. 2, 3). Критика о неясности цели несостоятельна."
+          },
+          {
+            "candidate_id": "M2",
+            "action": "keep",
+            "statement": "Недостаточное понимание точности и полноты использования семантического ресурса в зависимости от близости пар предложений ЕЯ",
+            "reason": "Проблема соответствует определению: это недостаток данных/методов, на который направлена работа (стр. 3)."
+          }
+        ],
+        "additions": []
+      },
+      "defense_actions": [
+        {
+          "candidate_id": "M1",
+          "action": "rewrite",
+          "reason": "Цель явно указана в аннотации и тексте статьи (стр. 2, 3). Критика о неясности цели несостоятельна.",
+          "old_statement": "Целью работы является анализ модели BERT как инструмента определения меры смысловой близости предложений ЕЯ.",
+          "new_statement": "Целью работы является анализ модели BERT как инструмента определения меры смысловой близости предложений ЕЯ."
+        },
+        {
+          "candidate_id": "M2",
+          "action": "keep",
+          "reason": "Проблема соответствует определению: это недостаток данных/методов, на который направлена работа (стр. 3).",
+          "old_statement": "Недостаточное понимание точности и полноты использования семантического ресурса в зависимости от близости пар предложений ЕЯ",
+          "new_statement": "Недостаточное понимание точности и полноты использования семантического ресурса в зависимости от близости пар предложений ЕЯ"
+        },
+        {
+          "candidate_id": "M4",
+          "action": "keep",
+          "reason": "Пропущено действие — сохранено",
+          "old_statement": "Недостатком модели является индивидуальное предсказание каждого скрытого слова, приводящее к потере информации о возможных связях между замаскированными словами.",
+          "new_statement": "Недостатком модели является индивидуальное предсказание каждого скрытого слова, приводящее к потере информации о возможных связях между замаскированными словами."
+        }
+      ],
+      "referee": {
+        "rubric": {
+          "gap": 2,
+          "relevance": 2,
+          "evidence": 2,
+          "precision": 1
+        },
+        "score": 7,
+        "reason": "M1 описывает цель, а не научную проблему. M2 и M4 указывают на недостатки/проблемы, но M4 более конкретно описывает технический недостаток модели, который, вероятно, является фокусом исследования.",
+        "decisions": [
+          {
+            "candidate_id": "M1",
+            "accept": false,
+            "reason": "Указана цель работы, а не научная проблема (пробел в знаниях)."
+          },
+          {
+            "candidate_id": "M2",
+            "accept": false,
+            "reason": "Формулировка слишком общая и не указывает на конкретный, решаемый пробел в знаниях, а скорее на область для дальнейшего изучения."
+          },
+          {
+            "candidate_id": "M4",
+            "accept": true,
+            "reason": "Обозначает конкретный технический недостаток модели BERT ('индивидуальное предсказание каждого скрытого слова, приводящее к потере информации о возможных связях'), который, вероятно, является проблемой, которую работа пытается решить или учесть."
+          }
+        ]
+      },
+      "score": 7,
+      "score_source": "rubric_sum",
+      "judge_decisions_complete": true,
+      "missing_judge_ids": [],
+      "judge_consistency_warning": false,
+      "candidates": [
+        {
+          "statement": "Целью работы является анализ модели BERT как инструмента определения меры смысловой близости предложений ЕЯ.",
+          "type": "method",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 2,
+              "quote": "В число наиболее актуальных задач обработки ЕЯ входит разработка методов и алгоритмов установления и формального описания смысла сущностей ЕЯ и последующей численной оценки их попарной семантической близости",
+              "verified": true
+            }
+          ],
+          "grounded": true,
+          "candidate_id": "M1"
+        },
+        {
+          "statement": "Недостаточное понимание точности и полноты использования семантического ресурса в зависимости от близости пар предложений ЕЯ",
+          "type": "data",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 3,
+              "quote": "от точности которой зависит полнота использования потенциальных возможностей семантического ресурса",
+              "verified": true
+            }
+          ],
+          "grounded": true,
+          "candidate_id": "M2"
+        },
+        {
+          "statement": "Недостатком модели является индивидуальное предсказание каждого скрытого слова, приводящее к потере информации о возможных связях между замаскированными словами.",
+          "type": "method",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 6,
+              "quote": "При попытке самостоятельного предсказания таких слов в контексте не будут учитываться взаимосвязи между ними.",
+              "verified": true
+            }
+          ],
+          "grounded": true,
+          "candidate_id": "M4"
+        }
+      ],
+      "invalid_evidence_candidates": [
+        {
+          "statement": "Автор явно не указывает цель работы, что является пробелом в знаниях.",
+          "type": "explicitness",
+          "page": 2,
+          "explicitness": "explicit",
+          "quote": "Целью работы является анализ модели BERT как инструмента определения меры смысловой близости предложений ЕЯ.",
+          "candidate_id": "M1",
+          "evidence": [],
+          "grounded": false
+        }
+      ],
+      "decisions": [
+        {
+          "candidate_id": "M1",
+          "statement": "Целью работы является анализ модели BERT как инструмента определения меры смысловой близости предложений ЕЯ.",
+          "status": "rejected",
+          "reason": "Указана цель работы, а не научная проблема (пробел в знаниях).",
+          "grounded": true,
+          "evidence": [
+            {
+              "page": 2,
+              "quote": "В число наиболее актуальных задач обработки ЕЯ входит разработка методов и алгоритмов установления и формального описания смысла сущностей ЕЯ и последующей численной оценки их попарной семантической близости",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "candidate_id": "M2",
+          "statement": "Недостаточное понимание точности и полноты использования семантического ресурса в зависимости от близости пар предложений ЕЯ",
+          "status": "rejected",
+          "reason": "Формулировка слишком общая и не указывает на конкретный, решаемый пробел в знаниях, а скорее на область для дальнейшего изучения.",
+          "grounded": true,
+          "evidence": [
+            {
+              "page": 3,
+              "quote": "от точности которой зависит полнота использования потенциальных возможностей семантического ресурса",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "candidate_id": "M4",
+          "statement": "Недостатком модели является индивидуальное предсказание каждого скрытого слова, приводящее к потере информации о возможных связях между замаскированными словами.",
+          "status": "accepted",
+          "reason": "Обозначает конкретный технический недостаток модели BERT ('индивидуальное предсказание каждого скрытого слова, приводящее к потере информации о возможных связях'), который, вероятно, является проблемой, которую работа пытается решить или учесть.",
+          "grounded": true,
+          "evidence": [
+            {
+              "page": 6,
+              "quote": "При попытке самостоятельного предсказания таких слов в контексте не будут учитываться взаимосвязи между ними.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "accepted": [
+        {
+          "statement": "Недостатком модели является индивидуальное предсказание каждого скрытого слова, приводящее к потере информации о возможных связях между замаскированными словами.",
+          "type": "method",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 6,
+              "quote": "При попытке самостоятельного предсказания таких слов в контексте не будут учитываться взаимосвязи между ними.",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": [
+        {
+          "request_id": "ru_10_analiz-modeli-bert-kak-instrumenta-opredeleniya-mery-smyslov__rep1:r3:critic",
+          "role": "critic",
+          "model": "phi4-mini:3.8b-fp16",
+          "attempt": 0,
+          "success": true,
+          "retried": false,
+          "num_predict": 1600,
+          "num_ctx": 6144,
+          "temperature": 0,
+          "repeat_penalty": null,
+          "repeat_last_n": null,
+          "recovery_mode": null,
+          "seed": 42,
+          "done_reason": "stop",
+          "wall_seconds": 57.20141180000064,
+          "load_seconds": 42.8172723,
+          "prompt_eval_seconds": 0.669049,
+          "eval_seconds": 13.589951,
+          "total_server_seconds": 57.0878732,
+          "prompt_tokens": 721,
+          "generated_tokens": 134,
+          "tokens_per_second": 9.86,
+          "prompt_tokens_per_second": 1077.65,
+          "hardware": {
+            "samples": 49,
+            "max_system_ram_used_bytes": 16855470080,
+            "mean_system_ram_used_bytes": 14008584568.163265,
+            "max_system_ram_percent": 49.2,
+            "mean_system_ram_percent": 40.881632653061224,
+            "max_cpu_percent": 58.7,
+            "mean_cpu_percent": 19.932653061224492,
+            "max_python_process_rss_bytes": 78782464,
+            "mean_python_process_rss_bytes": 78782129.63265306,
+            "max_ollama_process_rss_bytes": 148299776,
+            "mean_ollama_process_rss_bytes": 147934479.6734694,
+            "max_gpu_mem_mb": 7148.0,
+            "mean_gpu_mem_mb": 6262.408163265306,
+            "max_gpu_util_percent": 38.0,
+            "mean_gpu_util_percent": 11.510204081632653,
+            "max_gpu_temperature_c": 54.7,
+            "mean_gpu_temperature_c": 51.042857142857144,
+            "max_gpu_power_w": 89.4,
+            "mean_gpu_power_w": 32.23816326530613,
+            "estimated_gpu_joules": 1797.2247956490517
+          }
+        },
+        {
+          "request_id": "ru_10_analiz-modeli-bert-kak-instrumenta-opredeleniya-mery-smyslov__rep1:r3:defense",
+          "role": "proposer_defense",
+          "model": "qwen3.5:4b-bf16",
+          "attempt": 0,
+          "success": true,
+          "retried": false,
+          "num_predict": 2200,
+          "num_ctx": 6144,
+          "temperature": 0,
+          "repeat_penalty": null,
+          "repeat_last_n": null,
+          "recovery_mode": null,
+          "seed": 42,
+          "done_reason": "stop",
+          "wall_seconds": 83.96935890000168,
+          "load_seconds": 59.8910481,
+          "prompt_eval_seconds": 3.548346,
+          "eval_seconds": 20.32913,
+          "total_server_seconds": 83.7848064,
+          "prompt_tokens": 1534,
+          "generated_tokens": 152,
+          "tokens_per_second": 7.48,
+          "prompt_tokens_per_second": 432.31,
+          "hardware": {
+            "samples": 72,
+            "max_system_ram_used_bytes": 15674535936,
+            "mean_system_ram_used_bytes": 14832074183.11111,
+            "max_system_ram_percent": 45.7,
+            "mean_system_ram_percent": 43.27222222222222,
+            "max_cpu_percent": 56.1,
+            "mean_cpu_percent": 22.677777777777777,
+            "max_python_process_rss_bytes": 78782464,
+            "mean_python_process_rss_bytes": 78782236.44444445,
+            "max_ollama_process_rss_bytes": 147791872,
+            "mean_ollama_process_rss_bytes": 147568753.7777778,
+            "max_gpu_mem_mb": 6860.0,
+            "mean_gpu_mem_mb": 6371.555555555556,
+            "max_gpu_util_percent": 99.0,
+            "mean_gpu_util_percent": 14.958333333333334,
+            "max_gpu_temperature_c": 59.0,
+            "mean_gpu_temperature_c": 51.67777777777778,
+            "max_gpu_power_w": 113.92,
+            "mean_gpu_power_w": 38.327777777777776,
+            "estimated_gpu_joules": 3204.150082731247
+          }
+        },
+        {
+          "request_id": "ru_10_analiz-modeli-bert-kak-instrumenta-opredeleniya-mery-smyslov__rep1:r3:referee",
+          "role": "referee",
+          "model": "gemma4:e4b-it-bf16",
+          "attempt": 0,
+          "success": true,
+          "retried": false,
+          "num_predict": 1700,
+          "num_ctx": 4096,
+          "temperature": 0,
+          "repeat_penalty": null,
+          "repeat_last_n": null,
+          "recovery_mode": null,
+          "seed": 42,
+          "done_reason": "stop",
+          "wall_seconds": 121.98235019999993,
+          "load_seconds": 64.3990788,
+          "prompt_eval_seconds": 6.306679,
+          "eval_seconds": 51.139705,
+          "total_server_seconds": 121.8601462,
+          "prompt_tokens": 1071,
+          "generated_tokens": 312,
+          "tokens_per_second": 6.1,
+          "prompt_tokens_per_second": 169.82,
+          "hardware": {
+            "samples": 103,
+            "max_system_ram_used_bytes": 17121218560,
+            "mean_system_ram_used_bytes": 16300731580.893204,
+            "max_system_ram_percent": 50.0,
+            "mean_system_ram_percent": 47.56504854368932,
+            "max_cpu_percent": 55.9,
+            "mean_cpu_percent": 30.25728155339806,
+            "max_python_process_rss_bytes": 78782464,
+            "mean_python_process_rss_bytes": 78782304.93203883,
+            "max_ollama_process_rss_bytes": 148774912,
+            "mean_ollama_process_rss_bytes": 147876854.05825242,
+            "max_gpu_mem_mb": 6978.0,
+            "mean_gpu_mem_mb": 6589.456310679611,
+            "max_gpu_util_percent": 76.0,
+            "mean_gpu_util_percent": 14.689320388349515,
+            "max_gpu_temperature_c": 53.5,
+            "mean_gpu_temperature_c": 49.55922330097088,
+            "max_gpu_power_w": 74.32,
+            "mean_gpu_power_w": 38.40679611650486,
+            "estimated_gpu_joules": 4656.083961126805
+          }
+        }
+      ]
+    }
+  ],
+  "seconds_debate": 763.8209281000018,
+  "seconds_end_to_end": 884.0631662999986,
+  "resumed_from_saved_single": false,
+  "repetition": 1,
+  "paper_sha256": "6a5d743a14fe4e7a4ce6b59808acc1462b70691791b6f7bc9e97532d3799c7dc"
+}

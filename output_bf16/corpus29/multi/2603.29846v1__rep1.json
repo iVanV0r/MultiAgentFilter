@@ -1,0 +1,544 @@
+{
+  "paper_id": "2603.29846v1",
+  "filename": "2603.29846v1.pdf",
+  "mode": "multi",
+  "problems": [
+    {
+      "statement": "Существующие бенчмарки для LLM не измеряют стратегическую коммуникацию в условиях асимметричной информации.",
+      "type": "method",
+      "explicitness": "explicit",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "SNEAK: Evaluating Strategic Communication and Information Leakage in Large Language Models",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    },
+    {
+      "statement": "Существующие бенчмарки для LLM не измеряют стратегическую коммуникацию в условиях асимметричной информации.",
+      "type": "method",
+      "explicitness": "explicit",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "existing LLM benchmarks primarily evaluate capabilities such as reasoning, factual knowledge, or instruction following, and do not directly measure strategic communication under asymmetric information.",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    },
+    {
+      "statement": "Отсутствие объективных метрик оценки эффективности сообщений в задачах с ограниченной информацией, требующих замены субъективных оценок LLM на симуляцию поведения агентов.",
+      "type": "method",
+      "explicitness": "explicit",
+      "evidence": [
+        {
+          "page": 5,
+          "quote": "framing evaluation as a constrained prediction task rather than subjective LLM-as-judge ratings",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    }
+  ],
+  "rounds": 1,
+  "best_score": 10,
+  "best_round": 1,
+  "stopping_reason": "threshold",
+  "final_decisions": [
+    {
+      "candidate_id": "M1",
+      "statement": "Существующие бенчмарки для LLM не измеряют стратегическую коммуникацию в условиях асимметричной информации.",
+      "status": "accepted",
+      "reason": "Точно формулирует пробел, который решает статья, подкреплено цитатой.",
+      "grounded": true,
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "SNEAK: Evaluating Strategic Communication and Information Leakage in Large Language Models",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "candidate_id": "M2",
+      "statement": "Существующие бенчмарки для LLM не измеряют стратегическую коммуникацию в условиях асимметричной информации.",
+      "status": "accepted",
+      "reason": "Точно формулирует пробел, который решает статья, подкреплено цитатой.",
+      "grounded": true,
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "existing LLM benchmarks primarily evaluate capabilities such as reasoning, factual knowledge, or instruction following, and do not directly measure strategic communication under asymmetric information.",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "candidate_id": "M3",
+      "statement": "Отсутствие объективных метрик оценки эффективности сообщений в задачах с ограниченной информацией, требующих замены субъективных оценок LLM на симуляцию поведения агентов.",
+      "status": "accepted",
+      "reason": "Формулирует пробел, который решается в статье (переход от субъективных оценок к симуляции).",
+      "grounded": true,
+      "evidence": [
+        {
+          "page": 5,
+          "quote": "framing evaluation as a constrained prediction task rather than subjective LLM-as-judge ratings",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "candidate_id": "P1_4",
+      "statement": "Авторы упускают возможность предложить конкретные методы для оценки стратегической коммуникации и утечки информации в больших языковых моделях, что является значительным пробелом в их исследовании.",
+      "status": "rejected",
+      "reason": "Это оценочное суждение об авторах, а не четкая формулировка научного пробела, который устраняется публикацией.",
+      "grounded": true,
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "SNEAK: Evaluating Strategic Communication and Information Leakage in Large Language Models",
+          "verified": true
+        }
+      ]
+    }
+  ],
+  "history": [
+    {
+      "round": 1,
+      "critic": {
+        "objections": [
+          {
+            "target": "M1",
+            "criticism": "Неправильный пробел",
+            "source_page": 1,
+            "support_quote": "Существующие бенчмарки для LLM не измеряют стратегическую коммуникацию в условиях асимметричной информации.",
+            "verified": true
+          }
+        ],
+        "missed_problems": [
+          {
+            "statement": "Авторы упускают возможность предложить конкретные методы для оценки стратегической коммуникации и утечки информации в больших языковых моделях, что является значительным пробелом в их исследовании.",
+            "type": "problem",
+            "explicitness": "explicit",
+            "evidence": [
+              {
+                "page": 1,
+                "quote": "SNEAK: Evaluating Strategic Communication and Information Leakage in Large Language Models",
+                "verified": true
+              }
+            ]
+          }
+        ]
+      },
+      "defense": {
+        "actions": [
+          {
+            "candidate_id": "M1",
+            "action": "rewrite",
+            "statement": "Существующие бенчмарки для LLM не измеряют стратегическую коммуникацию в условиях асимметричной информации.",
+            "reason": "Критика указывает, что проблема M1 дублирует проблему M2 и является неправильным пробелом. Фраза изменена на точную цитату из источника, подтверждающую эту точку зрения."
+          },
+          {
+            "candidate_id": "M2",
+            "action": "keep",
+            "statement": "Существующие бенчмарки для LLM не измеряют стратегическую коммуникацию в условиях асимметричной информации.",
+            "reason": "Проблема корректно отражает пробел в знаниях, обозначенный в тексте (страница 1)."
+          },
+          {
+            "candidate_id": "M3",
+            "action": "rewrite",
+            "statement": "Отсутствие объективных метрик оценки эффективности сообщений в задачах с ограниченной информацией, требующих замены субъективных оценок LLM на симуляцию поведения агентов.",
+            "reason": "Проблема M3 является прямым следствием введения метода SNEAK (симуляция агентов), но формулировка требует уточнения для связи с целью статьи. Изменена на более точную интерпретацию подхода."
+          },
+          {
+            "candidate_id": "M4",
+            "action": "remove",
+            "statement": "Существующие языковые модели демонстрируют высокую полезность информации, но при этом испытывают значительные утечки данных, что указывает на неспособность контролировать раскрытие информации.",
+            "reason": "Это утверждение является общим наблюдением/результатом исследования, а не научной проблемой (пробелом в знаниях или недостатком метода), на которую направлена работа. Работа фокусируется на оценке и бенчмарках, а не на устранении утечек."
+          }
+        ],
+        "additions": []
+      },
+      "defense_actions": [
+        {
+          "candidate_id": "M1",
+          "action": "rewrite",
+          "reason": "Критика указывает, что проблема M1 дублирует проблему M2 и является неправильным пробелом. Фраза изменена на точную цитату из источника, подтверждающую эту точку зрения.",
+          "old_statement": "Отсутствие методов для оценки стратегической коммуникации и утечки информации в больших языковых моделях",
+          "new_statement": "Существующие бенчмарки для LLM не измеряют стратегическую коммуникацию в условиях асимметричной информации."
+        },
+        {
+          "candidate_id": "M2",
+          "action": "keep",
+          "reason": "Проблема корректно отражает пробел в знаниях, обозначенный в тексте (страница 1).",
+          "old_statement": "Существующие бенчмарки для LLM не измеряют стратегическую коммуникацию в условиях асимметричной информации.",
+          "new_statement": "Существующие бенчмарки для LLM не измеряют стратегическую коммуникацию в условиях асимметричной информации."
+        },
+        {
+          "candidate_id": "M3",
+          "action": "rewrite",
+          "reason": "Проблема M3 является прямым следствием введения метода SNEAK (симуляция агентов), но формулировка требует уточнения для связи с целью статьи. Изменена на более точную интерпретацию подхода.",
+          "old_statement": "Отсутствие объективных метрик оценки эффективности сообщений в задачах с ограниченной информацией, требующих замены субъективных оценок LLM на симуляцию поведения агентов.",
+          "new_statement": "Отсутствие объективных метрик оценки эффективности сообщений в задачах с ограниченной информацией, требующих замены субъективных оценок LLM на симуляцию поведения агентов."
+        },
+        {
+          "candidate_id": "M4",
+          "action": "remove",
+          "reason": "Это утверждение является общим наблюдением/результатом исследования, а не научной проблемой (пробелом в знаниях или недостатком метода), на которую направлена работа. Работа фокусируется на оценке и бенчмарках, а не на устранении утечек.",
+          "old_statement": "Существующие языковые модели демонстрируют высокую полезность информации, но при этом испытывают значительные утечки данных, что указывает на неспособность контролировать раскрытие информации."
+        },
+        {
+          "candidate_id": "P1_4",
+          "action": "critic_addition",
+          "reason": "Новая проблема Phi с подтверждённой цитатой"
+        }
+      ],
+      "referee": {
+        "rubric": {
+          "gap": 3,
+          "relevance": 2,
+          "evidence": 3,
+          "precision": 2
+        },
+        "score": 10,
+        "reason": "M1 и M2 точно отражают пробел, который статья решает (отсутствие оценки стратегической коммуникации в асимметричной информации). M3 также указывает на пробел, который решается (замена субъективных оценок симуляцией). P1_4 является оценочным суждением, а не формулировкой проблемы.",
+        "decisions": [
+          {
+            "candidate_id": "M1",
+            "accept": true,
+            "reason": "Точно формулирует пробел, который решает статья, подкреплено цитатой."
+          },
+          {
+            "candidate_id": "M2",
+            "accept": true,
+            "reason": "Точно формулирует пробел, который решает статья, подкреплено цитатой."
+          },
+          {
+            "candidate_id": "M3",
+            "accept": true,
+            "reason": "Формулирует пробел, который решается в статье (переход от субъективных оценок к симуляции)."
+          },
+          {
+            "candidate_id": "P1_4",
+            "accept": false,
+            "reason": "Это оценочное суждение об авторах, а не четкая формулировка научного пробела, который устраняется публикацией."
+          }
+        ]
+      },
+      "score": 10,
+      "score_source": "rubric_sum",
+      "judge_decisions_complete": true,
+      "missing_judge_ids": [],
+      "judge_consistency_warning": false,
+      "candidates": [
+        {
+          "statement": "Существующие бенчмарки для LLM не измеряют стратегическую коммуникацию в условиях асимметричной информации.",
+          "type": "method",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "SNEAK: Evaluating Strategic Communication and Information Leakage in Large Language Models",
+              "verified": true
+            }
+          ],
+          "grounded": true,
+          "candidate_id": "M1"
+        },
+        {
+          "statement": "Существующие бенчмарки для LLM не измеряют стратегическую коммуникацию в условиях асимметричной информации.",
+          "type": "method",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "existing LLM benchmarks primarily evaluate capabilities such as reasoning, factual knowledge, or instruction following, and do not directly measure strategic communication under asymmetric information.",
+              "verified": true
+            }
+          ],
+          "grounded": true,
+          "candidate_id": "M2"
+        },
+        {
+          "statement": "Отсутствие объективных метрик оценки эффективности сообщений в задачах с ограниченной информацией, требующих замены субъективных оценок LLM на симуляцию поведения агентов.",
+          "type": "method",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 5,
+              "quote": "framing evaluation as a constrained prediction task rather than subjective LLM-as-judge ratings",
+              "verified": true
+            }
+          ],
+          "grounded": true,
+          "candidate_id": "M3"
+        },
+        {
+          "statement": "Авторы упускают возможность предложить конкретные методы для оценки стратегической коммуникации и утечки информации в больших языковых моделях, что является значительным пробелом в их исследовании.",
+          "type": "problem",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "SNEAK: Evaluating Strategic Communication and Information Leakage in Large Language Models",
+              "verified": true
+            }
+          ],
+          "grounded": true,
+          "candidate_id": "P1_4"
+        }
+      ],
+      "invalid_evidence_candidates": [],
+      "decisions": [
+        {
+          "candidate_id": "M1",
+          "statement": "Существующие бенчмарки для LLM не измеряют стратегическую коммуникацию в условиях асимметричной информации.",
+          "status": "accepted",
+          "reason": "Точно формулирует пробел, который решает статья, подкреплено цитатой.",
+          "grounded": true,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "SNEAK: Evaluating Strategic Communication and Information Leakage in Large Language Models",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "candidate_id": "M2",
+          "statement": "Существующие бенчмарки для LLM не измеряют стратегическую коммуникацию в условиях асимметричной информации.",
+          "status": "accepted",
+          "reason": "Точно формулирует пробел, который решает статья, подкреплено цитатой.",
+          "grounded": true,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "existing LLM benchmarks primarily evaluate capabilities such as reasoning, factual knowledge, or instruction following, and do not directly measure strategic communication under asymmetric information.",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "candidate_id": "M3",
+          "statement": "Отсутствие объективных метрик оценки эффективности сообщений в задачах с ограниченной информацией, требующих замены субъективных оценок LLM на симуляцию поведения агентов.",
+          "status": "accepted",
+          "reason": "Формулирует пробел, который решается в статье (переход от субъективных оценок к симуляции).",
+          "grounded": true,
+          "evidence": [
+            {
+              "page": 5,
+              "quote": "framing evaluation as a constrained prediction task rather than subjective LLM-as-judge ratings",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "candidate_id": "P1_4",
+          "statement": "Авторы упускают возможность предложить конкретные методы для оценки стратегической коммуникации и утечки информации в больших языковых моделях, что является значительным пробелом в их исследовании.",
+          "status": "rejected",
+          "reason": "Это оценочное суждение об авторах, а не четкая формулировка научного пробела, который устраняется публикацией.",
+          "grounded": true,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "SNEAK: Evaluating Strategic Communication and Information Leakage in Large Language Models",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "accepted": [
+        {
+          "statement": "Существующие бенчмарки для LLM не измеряют стратегическую коммуникацию в условиях асимметричной информации.",
+          "type": "method",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "SNEAK: Evaluating Strategic Communication and Information Leakage in Large Language Models",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        },
+        {
+          "statement": "Существующие бенчмарки для LLM не измеряют стратегическую коммуникацию в условиях асимметричной информации.",
+          "type": "method",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "existing LLM benchmarks primarily evaluate capabilities such as reasoning, factual knowledge, or instruction following, and do not directly measure strategic communication under asymmetric information.",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        },
+        {
+          "statement": "Отсутствие объективных метрик оценки эффективности сообщений в задачах с ограниченной информацией, требующих замены субъективных оценок LLM на симуляцию поведения агентов.",
+          "type": "method",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 5,
+              "quote": "framing evaluation as a constrained prediction task rather than subjective LLM-as-judge ratings",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": [
+        {
+          "request_id": "2603.29846v1__rep1:r1:critic",
+          "role": "critic",
+          "model": "phi4-mini:3.8b-fp16",
+          "attempt": 0,
+          "success": true,
+          "retried": false,
+          "num_predict": 1600,
+          "num_ctx": 6144,
+          "temperature": 0,
+          "repeat_penalty": null,
+          "repeat_last_n": null,
+          "recovery_mode": null,
+          "seed": 42,
+          "done_reason": "stop",
+          "wall_seconds": 59.56210379999902,
+          "load_seconds": 43.0489231,
+          "prompt_eval_seconds": 0.752415,
+          "eval_seconds": 15.626684,
+          "total_server_seconds": 59.4424992,
+          "prompt_tokens": 949,
+          "generated_tokens": 151,
+          "tokens_per_second": 9.66,
+          "prompt_tokens_per_second": 1261.27,
+          "hardware": {
+            "samples": 51,
+            "max_system_ram_used_bytes": 17464332288,
+            "mean_system_ram_used_bytes": 13849458728.156862,
+            "max_system_ram_percent": 51.0,
+            "mean_system_ram_percent": 40.41372549019608,
+            "max_cpu_percent": 60.6,
+            "mean_cpu_percent": 21.398039215686275,
+            "max_python_process_rss_bytes": 79065088,
+            "mean_python_process_rss_bytes": 79064766.74509804,
+            "max_ollama_process_rss_bytes": 440025088,
+            "mean_ollama_process_rss_bytes": 153514706.82352942,
+            "max_gpu_mem_mb": 7113.0,
+            "mean_gpu_mem_mb": 6246.333333333333,
+            "max_gpu_util_percent": 67.0,
+            "mean_gpu_util_percent": 12.72549019607843,
+            "max_gpu_temperature_c": 53.0,
+            "mean_gpu_temperature_c": 49.94705882352942,
+            "max_gpu_power_w": 69.07,
+            "mean_gpu_power_w": 35.622549019607845,
+            "estimated_gpu_joules": 2101.6528326821326
+          }
+        },
+        {
+          "request_id": "2603.29846v1__rep1:r1:defense",
+          "role": "proposer_defense",
+          "model": "qwen3.5:4b-bf16",
+          "attempt": 0,
+          "success": true,
+          "retried": false,
+          "num_predict": 2200,
+          "num_ctx": 6144,
+          "temperature": 0,
+          "repeat_penalty": null,
+          "repeat_last_n": null,
+          "recovery_mode": null,
+          "seed": 42,
+          "done_reason": "stop",
+          "wall_seconds": 61.66912070000035,
+          "load_seconds": 7.2765263,
+          "prompt_eval_seconds": 3.519207,
+          "eval_seconds": 50.676423,
+          "total_server_seconds": 61.4871104,
+          "prompt_tokens": 1502,
+          "generated_tokens": 373,
+          "tokens_per_second": 7.36,
+          "prompt_tokens_per_second": 426.8,
+          "hardware": {
+            "samples": 52,
+            "max_system_ram_used_bytes": 15484350464,
+            "mean_system_ram_used_bytes": 15129417491.692308,
+            "max_system_ram_percent": 45.2,
+            "mean_system_ram_percent": 44.13076923076923,
+            "max_cpu_percent": 57.2,
+            "mean_cpu_percent": 50.49807692307692,
+            "max_python_process_rss_bytes": 79065088,
+            "mean_python_process_rss_bytes": 79064772.92307693,
+            "max_ollama_process_rss_bytes": 148443136,
+            "mean_ollama_process_rss_bytes": 147879699.69230768,
+            "max_gpu_mem_mb": 6825.0,
+            "mean_gpu_mem_mb": 6460.596153846154,
+            "max_gpu_util_percent": 99.0,
+            "mean_gpu_util_percent": 30.25,
+            "max_gpu_temperature_c": 58.2,
+            "mean_gpu_temperature_c": 52.771153846153844,
+            "max_gpu_power_w": 113.79,
+            "mean_gpu_power_w": 60.89884615384615,
+            "estimated_gpu_joules": 3745.547243022919
+          }
+        },
+        {
+          "request_id": "2603.29846v1__rep1:r1:referee",
+          "role": "referee",
+          "model": "gemma4:e4b-it-bf16",
+          "attempt": 0,
+          "success": true,
+          "retried": false,
+          "num_predict": 1700,
+          "num_ctx": 4096,
+          "temperature": 0,
+          "repeat_penalty": null,
+          "repeat_last_n": null,
+          "recovery_mode": null,
+          "seed": 42,
+          "done_reason": "stop",
+          "wall_seconds": 128.365860599999,
+          "load_seconds": 63.7043299,
+          "prompt_eval_seconds": 5.881143,
+          "eval_seconds": 58.6515,
+          "total_server_seconds": 128.2498082,
+          "prompt_tokens": 1057,
+          "generated_tokens": 356,
+          "tokens_per_second": 6.07,
+          "prompt_tokens_per_second": 179.73,
+          "hardware": {
+            "samples": 109,
+            "max_system_ram_used_bytes": 16681947136,
+            "mean_system_ram_used_bytes": 15946694580.844036,
+            "max_system_ram_percent": 48.7,
+            "mean_system_ram_percent": 46.52660550458716,
+            "max_cpu_percent": 57.6,
+            "mean_cpu_percent": 30.261467889908257,
+            "max_python_process_rss_bytes": 79065088,
+            "mean_python_process_rss_bytes": 79064937.6880734,
+            "max_ollama_process_rss_bytes": 148340736,
+            "mean_ollama_process_rss_bytes": 147894422.3119266,
+            "max_gpu_mem_mb": 6943.0,
+            "mean_gpu_mem_mb": 6576.45871559633,
+            "max_gpu_util_percent": 80.0,
+            "mean_gpu_util_percent": 15.110091743119266,
+            "max_gpu_temperature_c": 53.6,
+            "mean_gpu_temperature_c": 49.93853211009174,
+            "max_gpu_power_w": 86.56,
+            "mean_gpu_power_w": 41.98642201834863,
+            "estimated_gpu_joules": 5376.570040225983
+          }
+        }
+      ]
+    }
+  ],
+  "seconds_debate": 249.6397706000007,
+  "seconds_end_to_end": 507.00000080000063,
+  "resumed_from_saved_single": false,
+  "repetition": 1,
+  "paper_sha256": "16ae32f100aa4720cae3acbc04ba2e87ea42bbde017f8a6ee2808537675b3507"
+}

@@ -1,0 +1,1770 @@
+{
+  "paper_id": "2603.29541v1",
+  "filename": "2603.29541v1.pdf",
+  "mode": "multi",
+  "problems": [
+    {
+      "statement": "These contributions shed light on the limits of LLMs in dialect identification and how far current models approximate human experts when grounded in phonetic representations for specific low-resource languages.",
+      "type": "knowledge",
+      "explicitness": "explicit",
+      "evidence": [
+        {
+          "page": 2,
+          "quote": "These contributions shed light on the limits of LLMs in dialect identification and how far current models approximate human experts when grounded in phonetic representations.",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    }
+  ],
+  "rounds": 3,
+  "best_score": 7,
+  "best_round": 1,
+  "stopping_reason": "max_rounds",
+  "final_decisions": [
+    {
+      "candidate_id": "M1",
+      "statement": "However, their performance in low-resource and linguistically grounded tasks, such as spoken dialect identification for under-studied languages or specific dialect continua, remains underexplored.",
+      "status": "rejected",
+      "reason": "Слишком общая формулировка пробела, не описывает конкретный недостаток, который данная работа устраняет или систематизирует.",
+      "grounded": true,
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "However, their performance in low-resource and linguistically grounded tasks, such as spoken dialect identification, remains underexplored.",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "candidate_id": "M2",
+      "statement": "Due to the scarcity of labeled dialectal speech, audio dialect classification is a challenging task for most languages, including Swiss German.",
+      "status": "rejected",
+      "reason": "Это констатация сложности задачи (проблема), а не явное обозначение пробела в знаниях, который эта работа решает, хотя и является контекстом для проблемы.",
+      "grounded": true,
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "Due to the scarcity of labeled dialectal speech, audio dialect classification is a challenging task for most languages, including Swiss German.",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "candidate_id": "M3",
+      "statement": "These contributions shed light on the limits of LLMs in dialect identification and how far current models approximate human experts when grounded in phonetic representations for specific low-resource languages.",
+      "status": "accepted",
+      "reason": "Явно обозначает пробел: 'limits of LLMs in dialect identification' и 'how far current models approximate human experts' в контексте низкоресурсных языков, что является научной проблемой, которую работа исследует.",
+      "grounded": true,
+      "evidence": [
+        {
+          "page": 2,
+          "quote": "These contributions shed light on the limits of LLMs in dialect identification and how far current models approximate human experts when grounded in phonetic representations.",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "candidate_id": "M4",
+      "statement": "Previous work such as Fischbach et al. (2025b) excluded dialect transition areas and predicted the traditional German dialect regions using a Wiesinger-based map...",
+      "status": "rejected",
+      "reason": "Это описание недостатка предыдущей работы, а не обозначение пробела, который данная работа заполняет, если только работа не исправляет именно этот недостаток, что неясно из контекста.",
+      "grounded": true,
+      "evidence": [
+        {
+          "page": 3,
+          "quote": "Previous work such as Fischbach et al. (2025b) excluded dialect transition areas and predicted the traditional German dialect regions using a Wiesinger-based map...",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "candidate_id": "M5",
+      "statement": "The reported phone error rate (PER) for zero-shot transcription without an LLM is 33.3%",
+      "status": "rejected",
+      "reason": "Это просто представление экспериментального результата (метрика), а не научная проблема.",
+      "grounded": true,
+      "evidence": [
+        {
+          "page": 4,
+          "quote": "The reported phone error rate (PER) for zero-shot transcription without an LLM is 33.3%",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "candidate_id": "M6",
+      "statement": "However, when the additional vowel & consonant and specialized features nodes are added to the setup, accuracy improves to 58% on average",
+      "status": "rejected",
+      "reason": "Это описание улучшения результата после модификации, а не обозначение первоначального пробела в знаниях.",
+      "grounded": true,
+      "evidence": [
+        {
+          "page": 6,
+          "quote": "However, when the additional vowel & consonant and specialized features nodes are added to the setup, accuracy improves to 58% on average",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "candidate_id": "M7",
+      "statement": "it would need more supervision to show human-level capabilities for specific low-resource languages",
+      "status": "rejected",
+      "reason": "Это вывод о том, что требуется больше данных/надзора, что является ограничением, а не четко сформулированной научной проблемой, которую публикация решает.",
+      "grounded": true,
+      "evidence": [
+        {
+          "page": 8,
+          "quote": "it would need more supervision to show human-level capabilities",
+          "verified": true
+        }
+      ]
+    }
+  ],
+  "history": [
+    {
+      "round": 1,
+      "critic": {
+        "objections": [
+          {
+            "target": "M1",
+            "criticism": "The statement is correctly identifying an underexplored area but does not specify what aspects of performance are underexplored, making it too broad and vague.",
+            "source_page": 1,
+            "support_quote": "However, their performance in low-resource and linguistically grounded tasks, such as spoken dialect identification, remains underexplored.",
+            "verified": true
+          }
+        ],
+        "missed_problems": [
+          {
+            "statement": "The authors could provide more specific examples of low-resource and linguistically grounded tasks where LLM performance is underexplored, such as particular dialects or languages that have not been studied extensively.",
+            "type": "explicitness",
+            "explicitness": "explicit",
+            "evidence": [
+              {
+                "page": 1,
+                "quote": "However, their performance in low-resource and linguistically grounded tasks, such as spoken dialect identification, remains underexplored.",
+                "verified": true
+              }
+            ]
+          }
+        ]
+      },
+      "defense": {
+        "actions": [
+          {
+            "candidate_id": "M1",
+            "action": "rewrite",
+            "statement": "However, their performance in low-resource and linguistically grounded tasks, such as spoken dialect identification for under-studied languages or specific dialect continua, remains underexplored.",
+            "reason": "Критика указывает на излишнюю общность; добавление уточнения о конкретных типах задач или языках делает проблему более конкретной и обоснованной."
+          },
+          {
+            "candidate_id": "M2",
+            "action": "keep",
+            "statement": "Due to the scarcity of labeled dialectal speech, audio dialect classification is a challenging task for most languages, including Swiss German.",
+            "reason": "Утверждение точно отражает проблему, изложенную в источнике, без необходимости уточнения."
+          },
+          {
+            "candidate_id": "M3",
+            "action": "rewrite",
+            "statement": "These contributions shed light on the limits of LLMs in dialect identification and how far current models approximate human experts when grounded in phonetic representations for specific low-resource languages.",
+            "reason": "Исходное утверждение слишком общее; добавление упоминания конкретных языков делает проблему более конкретной, как указано в критике."
+          },
+          {
+            "candidate_id": "M4",
+            "action": "keep",
+            "statement": "Previous work such as Fischbach et al. (2025b) excluded dialect transition areas and predicted the traditional German dialect regions using a Wiesinger-based map...",
+            "reason": "Утверждение корректно передает информацию из источника о методах предыдущих работ."
+          },
+          {
+            "candidate_id": "M5",
+            "action": "keep",
+            "statement": "The reported phone error rate (PER) for zero-shot transcription without an LLM is 33.3%",
+            "reason": "Цифра и контекст точно соответствуют источнику."
+          },
+          {
+            "candidate_id": "M6",
+            "action": "keep",
+            "statement": "However, when the additional vowel & consonant and specialized features nodes are added to the setup, accuracy improves to 58% on average",
+            "reason": "Утверждение точно отражает результаты эксперимента из источника."
+          },
+          {
+            "candidate_id": "M7",
+            "action": "rewrite",
+            "statement": "it would need more supervision to show human-level capabilities for specific low-resource languages",
+            "reason": "Исходное утверждение слишком абстрактно; добавление упоминания конкретных языков делает проблему более конкретной и соответствующей контексту статьи."
+          }
+        ],
+        "additions": [
+          {
+            "statement": "The authors could provide more specific examples of low-resource and linguistically grounded tasks where LLM performance is underexplored, such as particular dialects or languages that have not been studied extensively.",
+            "type": "method",
+            "explicitness": "explicit",
+            "evidence": [
+              {
+                "page": 1,
+                "quote": "However, their performance in low-resource and linguistically grounded tasks, such as spoken dialect identification, remains underexplored."
+              }
+            ]
+          }
+        ]
+      },
+      "defense_actions": [
+        {
+          "candidate_id": "M1",
+          "action": "rewrite",
+          "reason": "Критика указывает на излишнюю общность; добавление уточнения о конкретных типах задач или языках делает проблему более конкретной и обоснованной.",
+          "old_statement": "underexplored performance of LLMs in low-resource linguistically grounded tasks like spoken dialect identification",
+          "new_statement": "However, their performance in low-resource and linguistically grounded tasks, such as spoken dialect identification for under-studied languages or specific dialect continua, remains underexplored."
+        },
+        {
+          "candidate_id": "M2",
+          "action": "keep",
+          "reason": "Утверждение точно отражает проблему, изложенную в источнике, без необходимости уточнения.",
+          "old_statement": "Due to the scarcity of labeled dialectal speech, audio dialect classification is a challenging task for most languages, including Swiss German.",
+          "new_statement": "Due to the scarcity of labeled dialectal speech, audio dialect classification is a challenging task for most languages, including Swiss German."
+        },
+        {
+          "candidate_id": "M3",
+          "action": "rewrite",
+          "reason": "Исходное утверждение слишком общее; добавление упоминания конкретных языков делает проблему более конкретной, как указано в критике.",
+          "old_statement": "These contributions shed light on the limits of LLMs in dialect identification and how far current models approximate human experts when grounded in phonetic representations.",
+          "new_statement": "These contributions shed light on the limits of LLMs in dialect identification and how far current models approximate human experts when grounded in phonetic representations for specific low-resource languages."
+        },
+        {
+          "candidate_id": "M4",
+          "action": "keep",
+          "reason": "Утверждение корректно передает информацию из источника о методах предыдущих работ.",
+          "old_statement": "Previous work such as Fischbach et al. (2025b) excluded dialect transition areas and predicted the traditional German dialect regions using a Wiesinger-based map...",
+          "new_statement": "Previous work such as Fischbach et al. (2025b) excluded dialect transition areas and predicted the traditional German dialect regions using a Wiesinger-based map..."
+        },
+        {
+          "candidate_id": "M5",
+          "action": "keep",
+          "reason": "Цифра и контекст точно соответствуют источнику.",
+          "old_statement": "The reported phone error rate (PER) for zero-shot transcription without an LLM is 33.3%",
+          "new_statement": "The reported phone error rate (PER) for zero-shot transcription without an LLM is 33.3%"
+        },
+        {
+          "candidate_id": "M6",
+          "action": "keep",
+          "reason": "Утверждение точно отражает результаты эксперимента из источника.",
+          "old_statement": "However, when the additional vowel & consonant and specialized features nodes are added to the setup, accuracy improves to 58% on average",
+          "new_statement": "However, when the additional vowel & consonant and specialized features nodes are added to the setup, accuracy improves to 58% on average"
+        },
+        {
+          "candidate_id": "M7",
+          "action": "rewrite",
+          "reason": "Исходное утверждение слишком абстрактно; добавление упоминания конкретных языков делает проблему более конкретной и соответствующей контексту статьи.",
+          "old_statement": "it would need more supervision to show human-level capabilities",
+          "new_statement": "it would need more supervision to show human-level capabilities for specific low-resource languages"
+        }
+      ],
+      "referee": {
+        "rubric": {
+          "gap": 2,
+          "relevance": 2,
+          "evidence": 2,
+          "precision": 1
+        },
+        "score": 7,
+        "reason": "M1 указывает на неисследованную область (low-resource/linguistically grounded tasks), что является пробелом, но формулировка слишком общая, как указано в критике. Связь с целью (если цель — улучшение в этих областях) умеренная.",
+        "decisions": [
+          {
+            "candidate_id": "M1",
+            "accept": false,
+            "reason": "Слишком общая формулировка пробела, не описывает конкретный недостаток, который данная работа устраняет или систематизирует."
+          },
+          {
+            "candidate_id": "M2",
+            "accept": false,
+            "reason": "Это констатация сложности задачи (проблема), а не явное обозначение пробела в знаниях, который эта работа решает, хотя и является контекстом для проблемы."
+          },
+          {
+            "candidate_id": "M3",
+            "accept": true,
+            "reason": "Явно обозначает пробел: 'limits of LLMs in dialect identification' и 'how far current models approximate human experts' в контексте низкоресурсных языков, что является научной проблемой, которую работа исследует."
+          },
+          {
+            "candidate_id": "M4",
+            "accept": false,
+            "reason": "Это описание недостатка предыдущей работы, а не обозначение пробела, который данная работа заполняет, если только работа не исправляет именно этот недостаток, что неясно из контекста."
+          },
+          {
+            "candidate_id": "M5",
+            "accept": false,
+            "reason": "Это просто представление экспериментального результата (метрика), а не научная проблема."
+          },
+          {
+            "candidate_id": "M6",
+            "accept": false,
+            "reason": "Это описание улучшения результата после модификации, а не обозначение первоначального пробела в знаниях."
+          },
+          {
+            "candidate_id": "M7",
+            "accept": false,
+            "reason": "Это вывод о том, что требуется больше данных/надзора, что является ограничением, а не четко сформулированной научной проблемой, которую публикация решает."
+          }
+        ]
+      },
+      "score": 7,
+      "score_source": "rubric_sum",
+      "judge_decisions_complete": true,
+      "missing_judge_ids": [],
+      "judge_consistency_warning": false,
+      "candidates": [
+        {
+          "statement": "However, their performance in low-resource and linguistically grounded tasks, such as spoken dialect identification for under-studied languages or specific dialect continua, remains underexplored.",
+          "type": "knowledge",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "However, their performance in low-resource and linguistically grounded tasks, such as spoken dialect identification, remains underexplored.",
+              "verified": true
+            }
+          ],
+          "grounded": true,
+          "candidate_id": "M1"
+        },
+        {
+          "statement": "Due to the scarcity of labeled dialectal speech, audio dialect classification is a challenging task for most languages, including Swiss German.",
+          "type": "data",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "Due to the scarcity of labeled dialectal speech, audio dialect classification is a challenging task for most languages, including Swiss German.",
+              "verified": true
+            }
+          ],
+          "grounded": true,
+          "candidate_id": "M2"
+        },
+        {
+          "statement": "These contributions shed light on the limits of LLMs in dialect identification and how far current models approximate human experts when grounded in phonetic representations for specific low-resource languages.",
+          "type": "knowledge",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 2,
+              "quote": "These contributions shed light on the limits of LLMs in dialect identification and how far current models approximate human experts when grounded in phonetic representations.",
+              "verified": true
+            }
+          ],
+          "grounded": true,
+          "candidate_id": "M3"
+        },
+        {
+          "statement": "Previous work such as Fischbach et al. (2025b) excluded dialect transition areas and predicted the traditional German dialect regions using a Wiesinger-based map...",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 3,
+              "quote": "Previous work such as Fischbach et al. (2025b) excluded dialect transition areas and predicted the traditional German dialect regions using a Wiesinger-based map...",
+              "verified": true
+            }
+          ],
+          "grounded": true,
+          "candidate_id": "M4"
+        },
+        {
+          "statement": "The reported phone error rate (PER) for zero-shot transcription without an LLM is 33.3%",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 4,
+              "quote": "The reported phone error rate (PER) for zero-shot transcription without an LLM is 33.3%",
+              "verified": true
+            }
+          ],
+          "grounded": true,
+          "candidate_id": "M5"
+        },
+        {
+          "statement": "However, when the additional vowel & consonant and specialized features nodes are added to the setup, accuracy improves to 58% on average",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 6,
+              "quote": "However, when the additional vowel & consonant and specialized features nodes are added to the setup, accuracy improves to 58% on average",
+              "verified": true
+            }
+          ],
+          "grounded": true,
+          "candidate_id": "M6"
+        },
+        {
+          "statement": "it would need more supervision to show human-level capabilities for specific low-resource languages",
+          "type": "data",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 8,
+              "quote": "it would need more supervision to show human-level capabilities",
+              "verified": true
+            }
+          ],
+          "grounded": true,
+          "candidate_id": "M7"
+        }
+      ],
+      "invalid_evidence_candidates": [],
+      "decisions": [
+        {
+          "candidate_id": "M1",
+          "statement": "However, their performance in low-resource and linguistically grounded tasks, such as spoken dialect identification for under-studied languages or specific dialect continua, remains underexplored.",
+          "status": "rejected",
+          "reason": "Слишком общая формулировка пробела, не описывает конкретный недостаток, который данная работа устраняет или систематизирует.",
+          "grounded": true,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "However, their performance in low-resource and linguistically grounded tasks, such as spoken dialect identification, remains underexplored.",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "candidate_id": "M2",
+          "statement": "Due to the scarcity of labeled dialectal speech, audio dialect classification is a challenging task for most languages, including Swiss German.",
+          "status": "rejected",
+          "reason": "Это констатация сложности задачи (проблема), а не явное обозначение пробела в знаниях, который эта работа решает, хотя и является контекстом для проблемы.",
+          "grounded": true,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "Due to the scarcity of labeled dialectal speech, audio dialect classification is a challenging task for most languages, including Swiss German.",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "candidate_id": "M3",
+          "statement": "These contributions shed light on the limits of LLMs in dialect identification and how far current models approximate human experts when grounded in phonetic representations for specific low-resource languages.",
+          "status": "accepted",
+          "reason": "Явно обозначает пробел: 'limits of LLMs in dialect identification' и 'how far current models approximate human experts' в контексте низкоресурсных языков, что является научной проблемой, которую работа исследует.",
+          "grounded": true,
+          "evidence": [
+            {
+              "page": 2,
+              "quote": "These contributions shed light on the limits of LLMs in dialect identification and how far current models approximate human experts when grounded in phonetic representations.",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "candidate_id": "M4",
+          "statement": "Previous work such as Fischbach et al. (2025b) excluded dialect transition areas and predicted the traditional German dialect regions using a Wiesinger-based map...",
+          "status": "rejected",
+          "reason": "Это описание недостатка предыдущей работы, а не обозначение пробела, который данная работа заполняет, если только работа не исправляет именно этот недостаток, что неясно из контекста.",
+          "grounded": true,
+          "evidence": [
+            {
+              "page": 3,
+              "quote": "Previous work such as Fischbach et al. (2025b) excluded dialect transition areas and predicted the traditional German dialect regions using a Wiesinger-based map...",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "candidate_id": "M5",
+          "statement": "The reported phone error rate (PER) for zero-shot transcription without an LLM is 33.3%",
+          "status": "rejected",
+          "reason": "Это просто представление экспериментального результата (метрика), а не научная проблема.",
+          "grounded": true,
+          "evidence": [
+            {
+              "page": 4,
+              "quote": "The reported phone error rate (PER) for zero-shot transcription without an LLM is 33.3%",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "candidate_id": "M6",
+          "statement": "However, when the additional vowel & consonant and specialized features nodes are added to the setup, accuracy improves to 58% on average",
+          "status": "rejected",
+          "reason": "Это описание улучшения результата после модификации, а не обозначение первоначального пробела в знаниях.",
+          "grounded": true,
+          "evidence": [
+            {
+              "page": 6,
+              "quote": "However, when the additional vowel & consonant and specialized features nodes are added to the setup, accuracy improves to 58% on average",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "candidate_id": "M7",
+          "statement": "it would need more supervision to show human-level capabilities for specific low-resource languages",
+          "status": "rejected",
+          "reason": "Это вывод о том, что требуется больше данных/надзора, что является ограничением, а не четко сформулированной научной проблемой, которую публикация решает.",
+          "grounded": true,
+          "evidence": [
+            {
+              "page": 8,
+              "quote": "it would need more supervision to show human-level capabilities",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "accepted": [
+        {
+          "statement": "These contributions shed light on the limits of LLMs in dialect identification and how far current models approximate human experts when grounded in phonetic representations for specific low-resource languages.",
+          "type": "knowledge",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 2,
+              "quote": "These contributions shed light on the limits of LLMs in dialect identification and how far current models approximate human experts when grounded in phonetic representations.",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": [
+        {
+          "request_id": "2603.29541v1__rep1:r1:critic",
+          "role": "critic",
+          "model": "phi4-mini:3.8b-fp16",
+          "attempt": 0,
+          "success": true,
+          "retried": false,
+          "num_predict": 1600,
+          "num_ctx": 6144,
+          "temperature": 0,
+          "repeat_penalty": null,
+          "repeat_last_n": null,
+          "recovery_mode": null,
+          "seed": 42,
+          "done_reason": "stop",
+          "wall_seconds": 63.22507310000037,
+          "load_seconds": 43.0189769,
+          "prompt_eval_seconds": 0.981855,
+          "eval_seconds": 19.089239,
+          "total_server_seconds": 63.104849,
+          "prompt_tokens": 1064,
+          "generated_tokens": 179,
+          "tokens_per_second": 9.38,
+          "prompt_tokens_per_second": 1083.66,
+          "hardware": {
+            "samples": 54,
+            "max_system_ram_used_bytes": 18383421440,
+            "mean_system_ram_used_bytes": 13838085461.333334,
+            "max_system_ram_percent": 53.6,
+            "mean_system_ram_percent": 40.385185185185186,
+            "max_cpu_percent": 56.1,
+            "mean_cpu_percent": 23.41111111111111,
+            "max_python_process_rss_bytes": 79052800,
+            "mean_python_process_rss_bytes": 79052496.5925926,
+            "max_ollama_process_rss_bytes": 429248512,
+            "mean_ollama_process_rss_bytes": 153514135.7037037,
+            "max_gpu_mem_mb": 7115.0,
+            "mean_gpu_mem_mb": 6295.074074074074,
+            "max_gpu_util_percent": 61.0,
+            "mean_gpu_util_percent": 14.185185185185185,
+            "max_gpu_temperature_c": 53.0,
+            "mean_gpu_temperature_c": 50.568518518518516,
+            "max_gpu_power_w": 69.43,
+            "mean_gpu_power_w": 40.23888888888889,
+            "estimated_gpu_joules": 2519.568494281769
+          }
+        },
+        {
+          "request_id": "2603.29541v1__rep1:r1:defense",
+          "role": "proposer_defense",
+          "model": "qwen3.5:4b-bf16",
+          "attempt": 0,
+          "success": true,
+          "retried": false,
+          "num_predict": 2200,
+          "num_ctx": 6144,
+          "temperature": 0,
+          "repeat_penalty": null,
+          "repeat_last_n": null,
+          "recovery_mode": null,
+          "seed": 42,
+          "done_reason": "stop",
+          "wall_seconds": 87.77150510000138,
+          "load_seconds": 7.2966558,
+          "prompt_eval_seconds": 4.751492,
+          "eval_seconds": 75.589251,
+          "total_server_seconds": 87.6524551,
+          "prompt_tokens": 1996,
+          "generated_tokens": 550,
+          "tokens_per_second": 7.28,
+          "prompt_tokens_per_second": 420.08,
+          "hardware": {
+            "samples": 73,
+            "max_system_ram_used_bytes": 15463772160,
+            "mean_system_ram_used_bytes": 15192516131.068493,
+            "max_system_ram_percent": 45.1,
+            "mean_system_ram_percent": 44.31095890410959,
+            "max_cpu_percent": 63.1,
+            "mean_cpu_percent": 51.136986301369866,
+            "max_python_process_rss_bytes": 79052800,
+            "mean_python_process_rss_bytes": 79052575.56164384,
+            "max_ollama_process_rss_bytes": 148148224,
+            "mean_ollama_process_rss_bytes": 148141098.0821918,
+            "max_gpu_mem_mb": 6831.0,
+            "mean_gpu_mem_mb": 6570.767123287671,
+            "max_gpu_util_percent": 99.0,
+            "mean_gpu_util_percent": 31.136986301369863,
+            "max_gpu_temperature_c": 57.5,
+            "mean_gpu_temperature_c": 52.59315068493151,
+            "max_gpu_power_w": 114.16,
+            "mean_gpu_power_w": 62.33301369863014,
+            "estimated_gpu_joules": 5409.750528616905
+          }
+        },
+        {
+          "request_id": "2603.29541v1__rep1:r1:referee",
+          "role": "referee",
+          "model": "gemma4:e4b-it-bf16",
+          "attempt": 0,
+          "success": true,
+          "retried": false,
+          "num_predict": 1700,
+          "num_ctx": 4096,
+          "temperature": 0,
+          "repeat_penalty": null,
+          "repeat_last_n": null,
+          "recovery_mode": null,
+          "seed": 42,
+          "done_reason": "stop",
+          "wall_seconds": 164.1094279000008,
+          "load_seconds": 64.4371041,
+          "prompt_eval_seconds": 5.895218,
+          "eval_seconds": 93.540596,
+          "total_server_seconds": 163.8882227,
+          "prompt_tokens": 1351,
+          "generated_tokens": 564,
+          "tokens_per_second": 6.03,
+          "prompt_tokens_per_second": 229.17,
+          "hardware": {
+            "samples": 139,
+            "max_system_ram_used_bytes": 16649347072,
+            "mean_system_ram_used_bytes": 16044081623.482014,
+            "max_system_ram_percent": 48.6,
+            "mean_system_ram_percent": 46.81079136690647,
+            "max_cpu_percent": 57.0,
+            "mean_cpu_percent": 36.1294964028777,
+            "max_python_process_rss_bytes": 79052800,
+            "mean_python_process_rss_bytes": 79052682.1294964,
+            "max_ollama_process_rss_bytes": 148365312,
+            "mean_ollama_process_rss_bytes": 147663304.74820143,
+            "max_gpu_mem_mb": 6943.0,
+            "mean_gpu_mem_mb": 6646.985611510791,
+            "max_gpu_util_percent": 74.0,
+            "mean_gpu_util_percent": 17.8705035971223,
+            "max_gpu_temperature_c": 56.4,
+            "mean_gpu_temperature_c": 52.21007194244604,
+            "max_gpu_power_w": 85.46,
+            "mean_gpu_power_w": 46.80532374100719,
+            "estimated_gpu_joules": 7684.751776790619
+          }
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "critic": {
+        "objections": [
+          {
+            "target": "M1",
+            "criticism": "The statement is correctly identifying a gap in research, but it is not a problem with the article itself. It is a general observation about the field.",
+            "source_page": 1,
+            "support_quote": "However, their performance in low-resource and linguistically grounded tasks, such as spoken dialect identification for under-studied languages or specific dialect continua, remains underexplored.",
+            "verified": true
+          }
+        ],
+        "missed_problems": []
+      },
+      "defense": {
+        "actions": [
+          {
+            "candidate_id": "M1",
+            "action": "keep",
+            "reason": "The statement correctly identifies a research gap relevant to the article's scope (exploring LLMs in dialect tasks) and is supported by evidence on page 1."
+          },
+          {
+            "candidate_id": "M2",
+            "action": "keep",
+            "reason": "This statement accurately contextualizes the difficulty of the task, which justifies the need for the proposed work described in the paper."
+          },
+          {
+            "candidate_id": "M3",
+            "action": "rewrite",
+            "statement": "These contributions shed light on the limits of LLMs in dialect identification and how far current models approximate human experts when grounded in phonetic representations for specific low-resource languages.",
+            "reason": "The original statement is vague about 'how far'. The rewrite clarifies that the work explores the ability of LLMs to differentiate dialects using phonetic representations and compares them to encoder models and humans, as stated on pages 1 and 2."
+          },
+          {
+            "candidate_id": "M4",
+            "action": "keep",
+            "reason": "This statement correctly cites previous work that excluded dialect transition areas, providing necessary context for the current study's focus on these regions (page 3)."
+          },
+          {
+            "candidate_id": "M5",
+            "action": "keep",
+            "reason": "This statement provides a concrete baseline metric (PER of 33.3%) from existing literature (Xu et al., 2022) to contextualize the performance of zero-shot transcription without an LLM."
+          },
+          {
+            "candidate_id": "M6",
+            "action": "keep",
+            "reason": "This statement accurately reports the experimental results showing accuracy improvement with additional features, directly supporting the paper's findings on page 6."
+          },
+          {
+            "candidate_id": "M7",
+            "action": "rewrite",
+            "statement": "However, given the difficulty of the task and the quality of the ASR models, it would need more supervision to show human-level capabilities.",
+            "reason": "The original statement was incomplete. The rewrite incorporates the full context from page 8 regarding the difficulty of the task and ASR model quality as reasons why human-level capabilities require more supervision."
+          }
+        ],
+        "additions": []
+      },
+      "defense_actions": [
+        {
+          "candidate_id": "M1",
+          "action": "keep",
+          "reason": "The statement correctly identifies a research gap relevant to the article's scope (exploring LLMs in dialect tasks) and is supported by evidence on page 1.",
+          "old_statement": "However, their performance in low-resource and linguistically grounded tasks, such as spoken dialect identification for under-studied languages or specific dialect continua, remains underexplored.",
+          "new_statement": "However, their performance in low-resource and linguistically grounded tasks, such as spoken dialect identification for under-studied languages or specific dialect continua, remains underexplored."
+        },
+        {
+          "candidate_id": "M2",
+          "action": "keep",
+          "reason": "This statement accurately contextualizes the difficulty of the task, which justifies the need for the proposed work described in the paper.",
+          "old_statement": "Due to the scarcity of labeled dialectal speech, audio dialect classification is a challenging task for most languages, including Swiss German.",
+          "new_statement": "Due to the scarcity of labeled dialectal speech, audio dialect classification is a challenging task for most languages, including Swiss German."
+        },
+        {
+          "candidate_id": "M3",
+          "action": "rewrite",
+          "reason": "The original statement is vague about 'how far'. The rewrite clarifies that the work explores the ability of LLMs to differentiate dialects using phonetic representations and compares them to encoder models and humans, as stated on pages 1 and 2.",
+          "old_statement": "These contributions shed light on the limits of LLMs in dialect identification and how far current models approximate human experts when grounded in phonetic representations for specific low-resource languages.",
+          "new_statement": "These contributions shed light on the limits of LLMs in dialect identification and how far current models approximate human experts when grounded in phonetic representations for specific low-resource languages."
+        },
+        {
+          "candidate_id": "M4",
+          "action": "keep",
+          "reason": "This statement correctly cites previous work that excluded dialect transition areas, providing necessary context for the current study's focus on these regions (page 3).",
+          "old_statement": "Previous work such as Fischbach et al. (2025b) excluded dialect transition areas and predicted the traditional German dialect regions using a Wiesinger-based map...",
+          "new_statement": "Previous work such as Fischbach et al. (2025b) excluded dialect transition areas and predicted the traditional German dialect regions using a Wiesinger-based map..."
+        },
+        {
+          "candidate_id": "M5",
+          "action": "keep",
+          "reason": "This statement provides a concrete baseline metric (PER of 33.3%) from existing literature (Xu et al., 2022) to contextualize the performance of zero-shot transcription without an LLM.",
+          "old_statement": "The reported phone error rate (PER) for zero-shot transcription without an LLM is 33.3%",
+          "new_statement": "The reported phone error rate (PER) for zero-shot transcription without an LLM is 33.3%"
+        },
+        {
+          "candidate_id": "M6",
+          "action": "keep",
+          "reason": "This statement accurately reports the experimental results showing accuracy improvement with additional features, directly supporting the paper's findings on page 6.",
+          "old_statement": "However, when the additional vowel & consonant and specialized features nodes are added to the setup, accuracy improves to 58% on average",
+          "new_statement": "However, when the additional vowel & consonant and specialized features nodes are added to the setup, accuracy improves to 58% on average"
+        },
+        {
+          "candidate_id": "M7",
+          "action": "rewrite",
+          "reason": "The original statement was incomplete. The rewrite incorporates the full context from page 8 regarding the difficulty of the task and ASR model quality as reasons why human-level capabilities require more supervision.",
+          "old_statement": "it would need more supervision to show human-level capabilities for specific low-resource languages",
+          "new_statement": "However, given the difficulty of the task and the quality of the ASR models, it would need more supervision to show human-level capabilities."
+        }
+      ],
+      "referee": {
+        "rubric": {
+          "gap": 2,
+          "relevance": 2,
+          "evidence": 1,
+          "precision": 1
+        },
+        "score": 6,
+        "reason": "M1 указывает на общий пробел в исследованиях (low-resource tasks), который не обязательно является проблемой, которую решает данная статья, а скорее общим направлением исследований. Соответствует критике.",
+        "decisions": [
+          {
+            "candidate_id": "M1",
+            "accept": false,
+            "reason": "Указывает на общий пробел в литературе, а не на конкретную проблему, которую решает данная работа."
+          },
+          {
+            "candidate_id": "M2",
+            "accept": true,
+            "reason": "Обозначает конкретную проблему (scarcity of labeled dialectal speech) в контексте задачи, что является научным пробелом, который работа, вероятно, пытается решить или обсудить."
+          },
+          {
+            "candidate_id": "M3",
+            "accept": true,
+            "reason": "Формулирует проблему в терминах ограничений LLMs в идентификации диалектов, что является конкретным научным пробелом, который статья освещает."
+          },
+          {
+            "candidate_id": "M4",
+            "accept": true,
+            "reason": "Обозначает пробел в предыдущих работах (исключение зон перехода), что является конкретным недостатком, который данная работа может преодолевать или комментировать."
+          },
+          {
+            "candidate_id": "M5",
+            "accept": false,
+            "reason": "Это просто представление экспериментального результата (метрика), а не обозначение пробела в знаниях или недостатка метода."
+          },
+          {
+            "candidate_id": "M6",
+            "accept": false,
+            "reason": "Это описание улучшения результата после модификации метода, а не обозначение первоначального научного пробела."
+          },
+          {
+            "candidate_id": "M7",
+            "accept": false,
+            "reason": "Это констатация, что для достижения человеческого уровня требуется больше данных/надзора, что является общим ограничением, а не четко сформулированной проблемой, которую статья решает."
+          }
+        ]
+      },
+      "score": 6,
+      "score_source": "rubric_sum",
+      "judge_decisions_complete": true,
+      "missing_judge_ids": [],
+      "judge_consistency_warning": false,
+      "candidates": [
+        {
+          "statement": "However, their performance in low-resource and linguistically grounded tasks, such as spoken dialect identification for under-studied languages or specific dialect continua, remains underexplored.",
+          "type": "knowledge",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "However, their performance in low-resource and linguistically grounded tasks, such as spoken dialect identification, remains underexplored.",
+              "verified": true
+            }
+          ],
+          "grounded": true,
+          "candidate_id": "M1"
+        },
+        {
+          "statement": "Due to the scarcity of labeled dialectal speech, audio dialect classification is a challenging task for most languages, including Swiss German.",
+          "type": "data",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "Due to the scarcity of labeled dialectal speech, audio dialect classification is a challenging task for most languages, including Swiss German.",
+              "verified": true
+            }
+          ],
+          "grounded": true,
+          "candidate_id": "M2"
+        },
+        {
+          "statement": "These contributions shed light on the limits of LLMs in dialect identification and how far current models approximate human experts when grounded in phonetic representations for specific low-resource languages.",
+          "type": "knowledge",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 2,
+              "quote": "These contributions shed light on the limits of LLMs in dialect identification and how far current models approximate human experts when grounded in phonetic representations.",
+              "verified": true
+            }
+          ],
+          "grounded": true,
+          "candidate_id": "M3"
+        },
+        {
+          "statement": "Previous work such as Fischbach et al. (2025b) excluded dialect transition areas and predicted the traditional German dialect regions using a Wiesinger-based map...",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 3,
+              "quote": "Previous work such as Fischbach et al. (2025b) excluded dialect transition areas and predicted the traditional German dialect regions using a Wiesinger-based map...",
+              "verified": true
+            }
+          ],
+          "grounded": true,
+          "candidate_id": "M4"
+        },
+        {
+          "statement": "The reported phone error rate (PER) for zero-shot transcription without an LLM is 33.3%",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 4,
+              "quote": "The reported phone error rate (PER) for zero-shot transcription without an LLM is 33.3%",
+              "verified": true
+            }
+          ],
+          "grounded": true,
+          "candidate_id": "M5"
+        },
+        {
+          "statement": "However, when the additional vowel & consonant and specialized features nodes are added to the setup, accuracy improves to 58% on average",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 6,
+              "quote": "However, when the additional vowel & consonant and specialized features nodes are added to the setup, accuracy improves to 58% on average",
+              "verified": true
+            }
+          ],
+          "grounded": true,
+          "candidate_id": "M6"
+        },
+        {
+          "statement": "However, given the difficulty of the task and the quality of the ASR models, it would need more supervision to show human-level capabilities.",
+          "type": "data",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 8,
+              "quote": "it would need more supervision to show human-level capabilities",
+              "verified": true
+            }
+          ],
+          "grounded": true,
+          "candidate_id": "M7"
+        }
+      ],
+      "invalid_evidence_candidates": [],
+      "decisions": [
+        {
+          "candidate_id": "M1",
+          "statement": "However, their performance in low-resource and linguistically grounded tasks, such as spoken dialect identification for under-studied languages or specific dialect continua, remains underexplored.",
+          "status": "rejected",
+          "reason": "Указывает на общий пробел в литературе, а не на конкретную проблему, которую решает данная работа.",
+          "grounded": true,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "However, their performance in low-resource and linguistically grounded tasks, such as spoken dialect identification, remains underexplored.",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "candidate_id": "M2",
+          "statement": "Due to the scarcity of labeled dialectal speech, audio dialect classification is a challenging task for most languages, including Swiss German.",
+          "status": "accepted",
+          "reason": "Обозначает конкретную проблему (scarcity of labeled dialectal speech) в контексте задачи, что является научным пробелом, который работа, вероятно, пытается решить или обсудить.",
+          "grounded": true,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "Due to the scarcity of labeled dialectal speech, audio dialect classification is a challenging task for most languages, including Swiss German.",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "candidate_id": "M3",
+          "statement": "These contributions shed light on the limits of LLMs in dialect identification and how far current models approximate human experts when grounded in phonetic representations for specific low-resource languages.",
+          "status": "accepted",
+          "reason": "Формулирует проблему в терминах ограничений LLMs в идентификации диалектов, что является конкретным научным пробелом, который статья освещает.",
+          "grounded": true,
+          "evidence": [
+            {
+              "page": 2,
+              "quote": "These contributions shed light on the limits of LLMs in dialect identification and how far current models approximate human experts when grounded in phonetic representations.",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "candidate_id": "M4",
+          "statement": "Previous work such as Fischbach et al. (2025b) excluded dialect transition areas and predicted the traditional German dialect regions using a Wiesinger-based map...",
+          "status": "accepted",
+          "reason": "Обозначает пробел в предыдущих работах (исключение зон перехода), что является конкретным недостатком, который данная работа может преодолевать или комментировать.",
+          "grounded": true,
+          "evidence": [
+            {
+              "page": 3,
+              "quote": "Previous work such as Fischbach et al. (2025b) excluded dialect transition areas and predicted the traditional German dialect regions using a Wiesinger-based map...",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "candidate_id": "M5",
+          "statement": "The reported phone error rate (PER) for zero-shot transcription without an LLM is 33.3%",
+          "status": "rejected",
+          "reason": "Это просто представление экспериментального результата (метрика), а не обозначение пробела в знаниях или недостатка метода.",
+          "grounded": true,
+          "evidence": [
+            {
+              "page": 4,
+              "quote": "The reported phone error rate (PER) for zero-shot transcription without an LLM is 33.3%",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "candidate_id": "M6",
+          "statement": "However, when the additional vowel & consonant and specialized features nodes are added to the setup, accuracy improves to 58% on average",
+          "status": "rejected",
+          "reason": "Это описание улучшения результата после модификации метода, а не обозначение первоначального научного пробела.",
+          "grounded": true,
+          "evidence": [
+            {
+              "page": 6,
+              "quote": "However, when the additional vowel & consonant and specialized features nodes are added to the setup, accuracy improves to 58% on average",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "candidate_id": "M7",
+          "statement": "However, given the difficulty of the task and the quality of the ASR models, it would need more supervision to show human-level capabilities.",
+          "status": "rejected",
+          "reason": "Это констатация, что для достижения человеческого уровня требуется больше данных/надзора, что является общим ограничением, а не четко сформулированной проблемой, которую статья решает.",
+          "grounded": true,
+          "evidence": [
+            {
+              "page": 8,
+              "quote": "it would need more supervision to show human-level capabilities",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "accepted": [
+        {
+          "statement": "Due to the scarcity of labeled dialectal speech, audio dialect classification is a challenging task for most languages, including Swiss German.",
+          "type": "data",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "Due to the scarcity of labeled dialectal speech, audio dialect classification is a challenging task for most languages, including Swiss German.",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        },
+        {
+          "statement": "These contributions shed light on the limits of LLMs in dialect identification and how far current models approximate human experts when grounded in phonetic representations for specific low-resource languages.",
+          "type": "knowledge",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 2,
+              "quote": "These contributions shed light on the limits of LLMs in dialect identification and how far current models approximate human experts when grounded in phonetic representations.",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        },
+        {
+          "statement": "Previous work such as Fischbach et al. (2025b) excluded dialect transition areas and predicted the traditional German dialect regions using a Wiesinger-based map...",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 3,
+              "quote": "Previous work such as Fischbach et al. (2025b) excluded dialect transition areas and predicted the traditional German dialect regions using a Wiesinger-based map...",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": [
+        {
+          "request_id": "2603.29541v1__rep1:r2:critic",
+          "role": "critic",
+          "model": "phi4-mini:3.8b-fp16",
+          "attempt": 0,
+          "success": true,
+          "retried": false,
+          "num_predict": 1600,
+          "num_ctx": 6144,
+          "temperature": 0,
+          "repeat_penalty": null,
+          "repeat_last_n": null,
+          "recovery_mode": null,
+          "seed": 42,
+          "done_reason": "stop",
+          "wall_seconds": 54.13111109999954,
+          "load_seconds": 42.7783568,
+          "prompt_eval_seconds": 0.991985,
+          "eval_seconds": 10.18054,
+          "total_server_seconds": 53.9650359,
+          "prompt_tokens": 1088,
+          "generated_tokens": 99,
+          "tokens_per_second": 9.72,
+          "prompt_tokens_per_second": 1096.79,
+          "hardware": {
+            "samples": 47,
+            "max_system_ram_used_bytes": 16608190464,
+            "mean_system_ram_used_bytes": 13765764989.276596,
+            "max_system_ram_percent": 48.5,
+            "mean_system_ram_percent": 40.16382978723404,
+            "max_cpu_percent": 56.7,
+            "mean_cpu_percent": 18.325531914893617,
+            "max_python_process_rss_bytes": 79052800,
+            "mean_python_process_rss_bytes": 79052451.40425532,
+            "max_ollama_process_rss_bytes": 148332544,
+            "mean_ollama_process_rss_bytes": 147740541.27659574,
+            "max_gpu_mem_mb": 7115.0,
+            "mean_gpu_mem_mb": 6190.04255319149,
+            "max_gpu_util_percent": 67.0,
+            "mean_gpu_util_percent": 10.553191489361701,
+            "max_gpu_temperature_c": 55.1,
+            "mean_gpu_temperature_c": 51.95319148936171,
+            "max_gpu_power_w": 69.07,
+            "mean_gpu_power_w": 33.869574468085105,
+            "estimated_gpu_joules": 1819.9068042469025
+          }
+        },
+        {
+          "request_id": "2603.29541v1__rep1:r2:defense",
+          "role": "proposer_defense",
+          "model": "qwen3.5:4b-bf16",
+          "attempt": 0,
+          "success": true,
+          "retried": false,
+          "num_predict": 2200,
+          "num_ctx": 6144,
+          "temperature": 0,
+          "repeat_penalty": null,
+          "repeat_last_n": null,
+          "recovery_mode": null,
+          "seed": 42,
+          "done_reason": "stop",
+          "wall_seconds": 120.29509970000072,
+          "load_seconds": 59.6714301,
+          "prompt_eval_seconds": 4.582768,
+          "eval_seconds": 55.908026,
+          "total_server_seconds": 120.1762097,
+          "prompt_tokens": 1937,
+          "generated_tokens": 410,
+          "tokens_per_second": 7.33,
+          "prompt_tokens_per_second": 422.67,
+          "hardware": {
+            "samples": 102,
+            "max_system_ram_used_bytes": 15425413120,
+            "mean_system_ram_used_bytes": 14824713597.490196,
+            "max_system_ram_percent": 45.0,
+            "mean_system_ram_percent": 43.26960784313726,
+            "max_cpu_percent": 57.0,
+            "mean_cpu_percent": 30.659803921568628,
+            "max_python_process_rss_bytes": 79052800,
+            "mean_python_process_rss_bytes": 79052639.37254901,
+            "max_ollama_process_rss_bytes": 148455424,
+            "mean_ollama_process_rss_bytes": 147969967.6862745,
+            "max_gpu_mem_mb": 6831.0,
+            "mean_gpu_mem_mb": 6483.068627450981,
+            "max_gpu_util_percent": 99.0,
+            "mean_gpu_util_percent": 19.598039215686274,
+            "max_gpu_temperature_c": 59.0,
+            "mean_gpu_temperature_c": 51.84117647058824,
+            "max_gpu_power_w": 114.39,
+            "mean_gpu_power_w": 44.32323529411765,
+            "estimated_gpu_joules": 5312.011226537227
+          }
+        },
+        {
+          "request_id": "2603.29541v1__rep1:r2:referee",
+          "role": "referee",
+          "model": "gemma4:e4b-it-bf16",
+          "attempt": 0,
+          "success": true,
+          "retried": false,
+          "num_predict": 1700,
+          "num_ctx": 4096,
+          "temperature": 0,
+          "repeat_penalty": null,
+          "repeat_last_n": null,
+          "recovery_mode": null,
+          "seed": 42,
+          "done_reason": "stop",
+          "wall_seconds": 161.32218850000027,
+          "load_seconds": 64.4493963,
+          "prompt_eval_seconds": 5.941435,
+          "eval_seconds": 90.804441,
+          "total_server_seconds": 161.2098371,
+          "prompt_tokens": 1370,
+          "generated_tokens": 542,
+          "tokens_per_second": 5.97,
+          "prompt_tokens_per_second": 230.58,
+          "hardware": {
+            "samples": 136,
+            "max_system_ram_used_bytes": 16648269824,
+            "mean_system_ram_used_bytes": 16021658232.470589,
+            "max_system_ram_percent": 48.6,
+            "mean_system_ram_percent": 46.73455882352941,
+            "max_cpu_percent": 66.8,
+            "mean_cpu_percent": 35.96617647058823,
+            "max_python_process_rss_bytes": 79052800,
+            "mean_python_process_rss_bytes": 79052679.52941176,
+            "max_ollama_process_rss_bytes": 148828160,
+            "mean_ollama_process_rss_bytes": 148078923.29411766,
+            "max_gpu_mem_mb": 6943.0,
+            "mean_gpu_mem_mb": 6635.088235294118,
+            "max_gpu_util_percent": 70.0,
+            "mean_gpu_util_percent": 17.323529411764707,
+            "max_gpu_temperature_c": 54.4,
+            "mean_gpu_temperature_c": 50.15,
+            "max_gpu_power_w": 74.17,
+            "mean_gpu_power_w": 44.473455882352944,
+            "estimated_gpu_joules": 7155.772511770725
+          }
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "critic": {
+        "objections": [
+          {
+            "target": "M1",
+            "criticism": "The statement is correctly identifying a gap in research, but it is not a problem with the article itself. It is a general observation about the field.",
+            "source_page": 1,
+            "support_quote": "However, their performance in low-resource and linguistically grounded tasks, such as spoken dialect identification for under-studied languages or specific dialect continua, remains underexplored.",
+            "verified": true
+          }
+        ],
+        "missed_problems": []
+      },
+      "defense": {
+        "actions": [
+          {
+            "candidate_id": "M1",
+            "action": "keep",
+            "reason": "General field observation, not an article-specific problem."
+          },
+          {
+            "candidate_id": "M2",
+            "action": "keep",
+            "reason": "Validly states a challenge relevant to the study's scope."
+          },
+          {
+            "candidate_id": "M3",
+            "action": "rewrite",
+            "statement": "These contributions shed light on the limits of LLMs in dialect identification and how far current models approximate human experts when grounded in phonetic representations for specific low-resource languages.",
+            "reason": "Clarifies that the focus is on phonetic representations as per context."
+          },
+          {
+            "candidate_id": "M4",
+            "action": "keep",
+            "reason": "Specific critique of prior work methodology relevant to the study's comparison."
+          },
+          {
+            "candidate_id": "M5",
+            "action": "keep",
+            "reason": "Provides concrete baseline data for evaluation."
+          },
+          {
+            "candidate_id": "M6",
+            "action": "keep",
+            "reason": "Reports specific experimental results improving accuracy."
+          },
+          {
+            "candidate_id": "M7",
+            "action": "rewrite",
+            "statement": "However, given the difficulty of the task and the quality of the ASR models, it would need more supervision to show human-level capabilities.",
+            "reason": "Completes the sentence with missing subject 'it' for grammatical correctness."
+          }
+        ],
+        "additions": []
+      },
+      "defense_actions": [
+        {
+          "candidate_id": "M1",
+          "action": "keep",
+          "reason": "General field observation, not an article-specific problem.",
+          "old_statement": "However, their performance in low-resource and linguistically grounded tasks, such as spoken dialect identification for under-studied languages or specific dialect continua, remains underexplored.",
+          "new_statement": "However, their performance in low-resource and linguistically grounded tasks, such as spoken dialect identification for under-studied languages or specific dialect continua, remains underexplored."
+        },
+        {
+          "candidate_id": "M2",
+          "action": "keep",
+          "reason": "Validly states a challenge relevant to the study's scope.",
+          "old_statement": "Due to the scarcity of labeled dialectal speech, audio dialect classification is a challenging task for most languages, including Swiss German.",
+          "new_statement": "Due to the scarcity of labeled dialectal speech, audio dialect classification is a challenging task for most languages, including Swiss German."
+        },
+        {
+          "candidate_id": "M3",
+          "action": "rewrite",
+          "reason": "Clarifies that the focus is on phonetic representations as per context.",
+          "old_statement": "These contributions shed light on the limits of LLMs in dialect identification and how far current models approximate human experts when grounded in phonetic representations for specific low-resource languages.",
+          "new_statement": "These contributions shed light on the limits of LLMs in dialect identification and how far current models approximate human experts when grounded in phonetic representations for specific low-resource languages."
+        },
+        {
+          "candidate_id": "M4",
+          "action": "keep",
+          "reason": "Specific critique of prior work methodology relevant to the study's comparison.",
+          "old_statement": "Previous work such as Fischbach et al. (2025b) excluded dialect transition areas and predicted the traditional German dialect regions using a Wiesinger-based map...",
+          "new_statement": "Previous work such as Fischbach et al. (2025b) excluded dialect transition areas and predicted the traditional German dialect regions using a Wiesinger-based map..."
+        },
+        {
+          "candidate_id": "M5",
+          "action": "keep",
+          "reason": "Provides concrete baseline data for evaluation.",
+          "old_statement": "The reported phone error rate (PER) for zero-shot transcription without an LLM is 33.3%",
+          "new_statement": "The reported phone error rate (PER) for zero-shot transcription without an LLM is 33.3%"
+        },
+        {
+          "candidate_id": "M6",
+          "action": "keep",
+          "reason": "Reports specific experimental results improving accuracy.",
+          "old_statement": "However, when the additional vowel & consonant and specialized features nodes are added to the setup, accuracy improves to 58% on average",
+          "new_statement": "However, when the additional vowel & consonant and specialized features nodes are added to the setup, accuracy improves to 58% on average"
+        },
+        {
+          "candidate_id": "M7",
+          "action": "rewrite",
+          "reason": "Completes the sentence with missing subject 'it' for grammatical correctness.",
+          "old_statement": "However, given the difficulty of the task and the quality of the ASR models, it would need more supervision to show human-level capabilities.",
+          "new_statement": "However, given the difficulty of the task and the quality of the ASR models, it would need more supervision to show human-level capabilities."
+        }
+      ],
+      "referee": {
+        "rubric": {
+          "gap": 2,
+          "relevance": 2,
+          "evidence": 1,
+          "precision": 1
+        },
+        "score": 6,
+        "reason": "M1 указывает на общий пробел в исследованиях (low-resource tasks), который не обязательно является проблемой, которую решает данная статья, а скорее общим направлением исследований. Соответствует критике.",
+        "decisions": [
+          {
+            "candidate_id": "M1",
+            "accept": false,
+            "reason": "Указывает на общий пробел в литературе, а не на конкретную проблему, которую решает данная работа."
+          },
+          {
+            "candidate_id": "M2",
+            "accept": true,
+            "reason": "Обозначает конкретную проблему (scarcity of labeled dialectal speech) в контексте задачи, что является научным пробелом, который работа, вероятно, пытается решить или обсудить."
+          },
+          {
+            "candidate_id": "M3",
+            "accept": true,
+            "reason": "Формулирует проблему в терминах ограничений LLMs в идентификации диалектов, что является конкретным научным пробелом, который статья освещает."
+          },
+          {
+            "candidate_id": "M4",
+            "accept": true,
+            "reason": "Обозначает пробел в предыдущих работах (исключение зон перехода), что является конкретным недостатком, который данная работа может преодолевать или комментировать."
+          },
+          {
+            "candidate_id": "M5",
+            "accept": false,
+            "reason": "Это просто представление экспериментального результата (метрика), а не обозначение пробела в знаниях или недостатка метода."
+          },
+          {
+            "candidate_id": "M6",
+            "accept": false,
+            "reason": "Это описание улучшения результата после модификации метода, а не обозначение первоначального научного пробела."
+          },
+          {
+            "candidate_id": "M7",
+            "accept": false,
+            "reason": "Это констатация, что для достижения человеческого уровня требуется больше данных/надзора, что является общим ограничением, а не четко сформулированной проблемой, которую статья решает."
+          }
+        ]
+      },
+      "score": 6,
+      "score_source": "rubric_sum",
+      "judge_decisions_complete": true,
+      "missing_judge_ids": [],
+      "judge_consistency_warning": false,
+      "candidates": [
+        {
+          "statement": "However, their performance in low-resource and linguistically grounded tasks, such as spoken dialect identification for under-studied languages or specific dialect continua, remains underexplored.",
+          "type": "knowledge",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "However, their performance in low-resource and linguistically grounded tasks, such as spoken dialect identification, remains underexplored.",
+              "verified": true
+            }
+          ],
+          "grounded": true,
+          "candidate_id": "M1"
+        },
+        {
+          "statement": "Due to the scarcity of labeled dialectal speech, audio dialect classification is a challenging task for most languages, including Swiss German.",
+          "type": "data",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "Due to the scarcity of labeled dialectal speech, audio dialect classification is a challenging task for most languages, including Swiss German.",
+              "verified": true
+            }
+          ],
+          "grounded": true,
+          "candidate_id": "M2"
+        },
+        {
+          "statement": "These contributions shed light on the limits of LLMs in dialect identification and how far current models approximate human experts when grounded in phonetic representations for specific low-resource languages.",
+          "type": "knowledge",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 2,
+              "quote": "These contributions shed light on the limits of LLMs in dialect identification and how far current models approximate human experts when grounded in phonetic representations.",
+              "verified": true
+            }
+          ],
+          "grounded": true,
+          "candidate_id": "M3"
+        },
+        {
+          "statement": "Previous work such as Fischbach et al. (2025b) excluded dialect transition areas and predicted the traditional German dialect regions using a Wiesinger-based map...",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 3,
+              "quote": "Previous work such as Fischbach et al. (2025b) excluded dialect transition areas and predicted the traditional German dialect regions using a Wiesinger-based map...",
+              "verified": true
+            }
+          ],
+          "grounded": true,
+          "candidate_id": "M4"
+        },
+        {
+          "statement": "The reported phone error rate (PER) for zero-shot transcription without an LLM is 33.3%",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 4,
+              "quote": "The reported phone error rate (PER) for zero-shot transcription without an LLM is 33.3%",
+              "verified": true
+            }
+          ],
+          "grounded": true,
+          "candidate_id": "M5"
+        },
+        {
+          "statement": "However, when the additional vowel & consonant and specialized features nodes are added to the setup, accuracy improves to 58% on average",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 6,
+              "quote": "However, when the additional vowel & consonant and specialized features nodes are added to the setup, accuracy improves to 58% on average",
+              "verified": true
+            }
+          ],
+          "grounded": true,
+          "candidate_id": "M6"
+        },
+        {
+          "statement": "However, given the difficulty of the task and the quality of the ASR models, it would need more supervision to show human-level capabilities.",
+          "type": "data",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 8,
+              "quote": "it would need more supervision to show human-level capabilities",
+              "verified": true
+            }
+          ],
+          "grounded": true,
+          "candidate_id": "M7"
+        }
+      ],
+      "invalid_evidence_candidates": [],
+      "decisions": [
+        {
+          "candidate_id": "M1",
+          "statement": "However, their performance in low-resource and linguistically grounded tasks, such as spoken dialect identification for under-studied languages or specific dialect continua, remains underexplored.",
+          "status": "rejected",
+          "reason": "Указывает на общий пробел в литературе, а не на конкретную проблему, которую решает данная работа.",
+          "grounded": true,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "However, their performance in low-resource and linguistically grounded tasks, such as spoken dialect identification, remains underexplored.",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "candidate_id": "M2",
+          "statement": "Due to the scarcity of labeled dialectal speech, audio dialect classification is a challenging task for most languages, including Swiss German.",
+          "status": "accepted",
+          "reason": "Обозначает конкретную проблему (scarcity of labeled dialectal speech) в контексте задачи, что является научным пробелом, который работа, вероятно, пытается решить или обсудить.",
+          "grounded": true,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "Due to the scarcity of labeled dialectal speech, audio dialect classification is a challenging task for most languages, including Swiss German.",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "candidate_id": "M3",
+          "statement": "These contributions shed light on the limits of LLMs in dialect identification and how far current models approximate human experts when grounded in phonetic representations for specific low-resource languages.",
+          "status": "accepted",
+          "reason": "Формулирует проблему в терминах ограничений LLMs в идентификации диалектов, что является конкретным научным пробелом, который статья освещает.",
+          "grounded": true,
+          "evidence": [
+            {
+              "page": 2,
+              "quote": "These contributions shed light on the limits of LLMs in dialect identification and how far current models approximate human experts when grounded in phonetic representations.",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "candidate_id": "M4",
+          "statement": "Previous work such as Fischbach et al. (2025b) excluded dialect transition areas and predicted the traditional German dialect regions using a Wiesinger-based map...",
+          "status": "accepted",
+          "reason": "Обозначает пробел в предыдущих работах (исключение зон перехода), что является конкретным недостатком, который данная работа может преодолевать или комментировать.",
+          "grounded": true,
+          "evidence": [
+            {
+              "page": 3,
+              "quote": "Previous work such as Fischbach et al. (2025b) excluded dialect transition areas and predicted the traditional German dialect regions using a Wiesinger-based map...",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "candidate_id": "M5",
+          "statement": "The reported phone error rate (PER) for zero-shot transcription without an LLM is 33.3%",
+          "status": "rejected",
+          "reason": "Это просто представление экспериментального результата (метрика), а не обозначение пробела в знаниях или недостатка метода.",
+          "grounded": true,
+          "evidence": [
+            {
+              "page": 4,
+              "quote": "The reported phone error rate (PER) for zero-shot transcription without an LLM is 33.3%",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "candidate_id": "M6",
+          "statement": "However, when the additional vowel & consonant and specialized features nodes are added to the setup, accuracy improves to 58% on average",
+          "status": "rejected",
+          "reason": "Это описание улучшения результата после модификации метода, а не обозначение первоначального научного пробела.",
+          "grounded": true,
+          "evidence": [
+            {
+              "page": 6,
+              "quote": "However, when the additional vowel & consonant and specialized features nodes are added to the setup, accuracy improves to 58% on average",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "candidate_id": "M7",
+          "statement": "However, given the difficulty of the task and the quality of the ASR models, it would need more supervision to show human-level capabilities.",
+          "status": "rejected",
+          "reason": "Это констатация, что для достижения человеческого уровня требуется больше данных/надзора, что является общим ограничением, а не четко сформулированной проблемой, которую статья решает.",
+          "grounded": true,
+          "evidence": [
+            {
+              "page": 8,
+              "quote": "it would need more supervision to show human-level capabilities",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "accepted": [
+        {
+          "statement": "Due to the scarcity of labeled dialectal speech, audio dialect classification is a challenging task for most languages, including Swiss German.",
+          "type": "data",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "Due to the scarcity of labeled dialectal speech, audio dialect classification is a challenging task for most languages, including Swiss German.",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        },
+        {
+          "statement": "These contributions shed light on the limits of LLMs in dialect identification and how far current models approximate human experts when grounded in phonetic representations for specific low-resource languages.",
+          "type": "knowledge",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 2,
+              "quote": "These contributions shed light on the limits of LLMs in dialect identification and how far current models approximate human experts when grounded in phonetic representations.",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        },
+        {
+          "statement": "Previous work such as Fischbach et al. (2025b) excluded dialect transition areas and predicted the traditional German dialect regions using a Wiesinger-based map...",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 3,
+              "quote": "Previous work such as Fischbach et al. (2025b) excluded dialect transition areas and predicted the traditional German dialect regions using a Wiesinger-based map...",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": [
+        {
+          "request_id": "2603.29541v1__rep1:r3:critic",
+          "role": "critic",
+          "model": "phi4-mini:3.8b-fp16",
+          "attempt": 0,
+          "success": true,
+          "retried": false,
+          "num_predict": 1600,
+          "num_ctx": 6144,
+          "temperature": 0,
+          "repeat_penalty": null,
+          "repeat_last_n": null,
+          "recovery_mode": null,
+          "seed": 42,
+          "done_reason": "stop",
+          "wall_seconds": 54.221737399999256,
+          "load_seconds": 42.847326,
+          "prompt_eval_seconds": 0.939056,
+          "eval_seconds": 10.25978,
+          "total_server_seconds": 54.0617349,
+          "prompt_tokens": 1100,
+          "generated_tokens": 99,
+          "tokens_per_second": 9.65,
+          "prompt_tokens_per_second": 1171.39,
+          "hardware": {
+            "samples": 47,
+            "max_system_ram_used_bytes": 16626819072,
+            "mean_system_ram_used_bytes": 13762167045.446808,
+            "max_system_ram_percent": 48.5,
+            "mean_system_ram_percent": 40.1531914893617,
+            "max_cpu_percent": 58.4,
+            "mean_cpu_percent": 18.597872340425532,
+            "max_python_process_rss_bytes": 79052800,
+            "mean_python_process_rss_bytes": 79052451.40425532,
+            "max_ollama_process_rss_bytes": 148525056,
+            "mean_ollama_process_rss_bytes": 148066739.74468085,
+            "max_gpu_mem_mb": 7115.0,
+            "mean_gpu_mem_mb": 6175.021276595745,
+            "max_gpu_util_percent": 81.0,
+            "mean_gpu_util_percent": 11.553191489361701,
+            "max_gpu_temperature_c": 55.0,
+            "mean_gpu_temperature_c": 52.10212765957447,
+            "max_gpu_power_w": 68.32,
+            "mean_gpu_power_w": 32.363617021276596,
+            "estimated_gpu_joules": 1733.740352203846
+          }
+        },
+        {
+          "request_id": "2603.29541v1__rep1:r3:defense",
+          "role": "proposer_defense",
+          "model": "qwen3.5:4b-bf16",
+          "attempt": 0,
+          "success": true,
+          "retried": false,
+          "num_predict": 2200,
+          "num_ctx": 6144,
+          "temperature": 0,
+          "repeat_penalty": null,
+          "repeat_last_n": null,
+          "recovery_mode": null,
+          "seed": 42,
+          "done_reason": "stop",
+          "wall_seconds": 97.80506790000072,
+          "load_seconds": 59.9428656,
+          "prompt_eval_seconds": 4.616267,
+          "eval_seconds": 33.110657,
+          "total_server_seconds": 97.6841447,
+          "prompt_tokens": 1949,
+          "generated_tokens": 244,
+          "tokens_per_second": 7.37,
+          "prompt_tokens_per_second": 422.2,
+          "hardware": {
+            "samples": 83,
+            "max_system_ram_used_bytes": 15446736896,
+            "mean_system_ram_used_bytes": 14704312221.301205,
+            "max_system_ram_percent": 45.1,
+            "mean_system_ram_percent": 42.89156626506024,
+            "max_cpu_percent": 56.2,
+            "mean_cpu_percent": 25.1,
+            "max_python_process_rss_bytes": 79052800,
+            "mean_python_process_rss_bytes": 79052602.60240965,
+            "max_ollama_process_rss_bytes": 148774912,
+            "mean_ollama_process_rss_bytes": 147946286.26506025,
+            "max_gpu_mem_mb": 6831.0,
+            "mean_gpu_mem_mb": 6388.915662650603,
+            "max_gpu_util_percent": 99.0,
+            "mean_gpu_util_percent": 16.19277108433735,
+            "max_gpu_temperature_c": 59.6,
+            "mean_gpu_temperature_c": 52.73614457831326,
+            "max_gpu_power_w": 114.09,
+            "mean_gpu_power_w": 40.7244578313253,
+            "estimated_gpu_joules": 3950.1074901318552
+          }
+        },
+        {
+          "request_id": "2603.29541v1__rep1:r3:referee",
+          "role": "referee",
+          "model": "gemma4:e4b-it-bf16",
+          "attempt": 0,
+          "success": true,
+          "retried": false,
+          "num_predict": 1700,
+          "num_ctx": 4096,
+          "temperature": 0,
+          "repeat_penalty": null,
+          "repeat_last_n": null,
+          "recovery_mode": null,
+          "seed": 42,
+          "done_reason": "stop",
+          "wall_seconds": 161.0468452999994,
+          "load_seconds": 64.4056812,
+          "prompt_eval_seconds": 5.9794,
+          "eval_seconds": 90.526513,
+          "total_server_seconds": 160.9259578,
+          "prompt_tokens": 1370,
+          "generated_tokens": 542,
+          "tokens_per_second": 5.99,
+          "prompt_tokens_per_second": 229.12,
+          "hardware": {
+            "samples": 136,
+            "max_system_ram_used_bytes": 16650862592,
+            "mean_system_ram_used_bytes": 16035120278.588236,
+            "max_system_ram_percent": 48.6,
+            "mean_system_ram_percent": 46.7764705882353,
+            "max_cpu_percent": 63.2,
+            "mean_cpu_percent": 35.31838235294118,
+            "max_python_process_rss_bytes": 79052800,
+            "mean_python_process_rss_bytes": 79052679.52941176,
+            "max_ollama_process_rss_bytes": 148946944,
+            "mean_ollama_process_rss_bytes": 148182016.0,
+            "max_gpu_mem_mb": 6943.0,
+            "mean_gpu_mem_mb": 6648.588235294118,
+            "max_gpu_util_percent": 70.0,
+            "mean_gpu_util_percent": 17.360294117647058,
+            "max_gpu_temperature_c": 54.2,
+            "mean_gpu_temperature_c": 50.35367647058824,
+            "max_gpu_power_w": 72.8,
+            "mean_gpu_power_w": 44.70683823529412,
+            "estimated_gpu_joules": 7171.39436933279
+          }
+        }
+      ]
+    }
+  ],
+  "seconds_debate": 963.9991601000002,
+  "seconds_end_to_end": 1424.7128679999987,
+  "resumed_from_saved_single": false,
+  "repetition": 1,
+  "paper_sha256": "929f80ec6a8f491750b280ccd780239adc327080de8cb9dc3534036f86b1e62a"
+}

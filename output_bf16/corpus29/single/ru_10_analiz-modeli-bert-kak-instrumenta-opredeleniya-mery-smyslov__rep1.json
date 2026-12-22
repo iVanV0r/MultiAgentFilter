@@ -1,0 +1,542 @@
+{
+  "paper_id": "ru_10_analiz-modeli-bert-kak-instrumenta-opredeleniya-mery-smyslov",
+  "filename": "ru_10_analiz-modeli-bert-kak-instrumenta-opredeleniya-mery-smyslov.pdf",
+  "mode": "single",
+  "problems": [
+    {
+      "statement": "разработка методов формального описания и численной оценки смысловой близости естественных языковых сущностей",
+      "type": "method",
+      "explicitness": "explicit",
+      "evidence": [
+        {
+          "page": 2,
+          "quote": "В число наиболее актуальных задач обработки ЕЯ входит разработка методов и алгоритмов установления и формального описания смысла сущностей ЕЯ и последующей численной оценки их попарной семантической близости",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    },
+    {
+      "statement": "Недостаточное понимание точности и полноты использования семантического ресурса в зависимости от близости пар предложений ЕЯ",
+      "type": "data",
+      "explicitness": "implicit",
+      "evidence": [
+        {
+          "page": 3,
+          "quote": "от точности которой зависит полнота использования потенциальных возможностей семантического ресурса",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    },
+    {
+      "statement": "Недостаток методов для обработки редких или маскированных слов в стандартных алгоритмах токенизации",
+      "type": "method",
+      "explicitness": "implicit",
+      "evidence": [
+        {
+          "page": 4,
+          "quote": "улучшенные алгоритмы токенизации, использующиеся для обработки редких или маскированных слов",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    },
+    {
+      "statement": "Недостаточность учета взаимосвязей между замаскированными словами при индивидуальном предсказании скрытых токенов в модели BERT.",
+      "type": "method",
+      "explicitness": "explicit",
+      "evidence": [
+        {
+          "page": 6,
+          "quote": "При попытке самостоятельного предсказания таких слов в контексте не будут учитываться взаимосвязи между ними.",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    }
+  ],
+  "seconds_to_single": 120.24223819999679,
+  "chunk_events": [
+    {
+      "chunk": "C0000",
+      "section": "front_matter",
+      "pages": [
+        1
+      ],
+      "generated": 0,
+      "grounded": 0,
+      "raw": [],
+      "metrics": {
+        "request_id": "ru_10_analiz-modeli-bert-kak-instrumenta-opredeleniya-mery-smyslov__rep1:C0000",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 53.92976070000077,
+        "load_seconds": 51.4129919,
+        "prompt_eval_seconds": 1.873944,
+        "eval_seconds": 0.474204,
+        "total_server_seconds": 53.7862086,
+        "prompt_tokens": 597,
+        "generated_tokens": 5,
+        "tokens_per_second": 10.54,
+        "prompt_tokens_per_second": 318.58,
+        "hardware": {
+          "samples": 47,
+          "max_system_ram_used_bytes": 16837074944,
+          "mean_system_ram_used_bytes": 14558837738.212767,
+          "max_system_ram_percent": 49.1,
+          "mean_system_ram_percent": 42.47872340425532,
+          "max_cpu_percent": 51.4,
+          "mean_cpu_percent": 11.248936170212767,
+          "max_python_process_rss_bytes": 78938112,
+          "mean_python_process_rss_bytes": 78937763.40425532,
+          "max_ollama_process_rss_bytes": 148881408,
+          "mean_ollama_process_rss_bytes": 148235285.78723404,
+          "max_gpu_mem_mb": 6860.0,
+          "mean_gpu_mem_mb": 6148.808510638298,
+          "max_gpu_util_percent": 87.0,
+          "mean_gpu_util_percent": 8.106382978723405,
+          "max_gpu_temperature_c": 56.8,
+          "mean_gpu_temperature_c": 51.90851063829787,
+          "max_gpu_power_w": 85.35,
+          "mean_gpu_power_w": 27.356170212765957,
+          "estimated_gpu_joules": 1424.5221802210808
+        }
+      }
+    },
+    {
+      "chunk": "C0001",
+      "section": "front_matter",
+      "pages": [
+        2
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "разработка методов формального описания и численной оценки смысловой близости естественных языковых сущностей",
+          "type": "method",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 2,
+              "quote": "В число наиболее актуальных задач обработки ЕЯ входит разработка методов и алгоритмов установления и формального описания смысла сущностей ЕЯ и последующей численной оценки их попарной семантической близости",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "ru_10_analiz-modeli-bert-kak-instrumenta-opredeleniya-mery-smyslov__rep1:C0001",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 14.72084619999805,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 1.755917,
+        "eval_seconds": 12.808048,
+        "total_server_seconds": 14.6079438,
+        "prompt_tokens": 666,
+        "generated_tokens": 99,
+        "tokens_per_second": 7.73,
+        "prompt_tokens_per_second": 379.29,
+        "hardware": {
+          "samples": 13,
+          "max_system_ram_used_bytes": 15819534336,
+          "mean_system_ram_used_bytes": 15788610166.153847,
+          "max_system_ram_percent": 46.2,
+          "mean_system_ram_percent": 46.07692307692308,
+          "max_cpu_percent": 58.0,
+          "mean_cpu_percent": 49.99230769230769,
+          "max_python_process_rss_bytes": 78938112,
+          "mean_python_process_rss_bytes": 78936851.6923077,
+          "max_ollama_process_rss_bytes": 147800064,
+          "mean_ollama_process_rss_bytes": 147799433.84615386,
+          "max_gpu_mem_mb": 6860.0,
+          "mean_gpu_mem_mb": 6860.0,
+          "max_gpu_util_percent": 97.0,
+          "mean_gpu_util_percent": 38.76923076923077,
+          "max_gpu_temperature_c": 58.6,
+          "mean_gpu_temperature_c": 54.8,
+          "max_gpu_power_w": 99.64,
+          "mean_gpu_power_w": 65.10692307692308,
+          "estimated_gpu_joules": 947.8558136892319
+        }
+      }
+    },
+    {
+      "chunk": "C0002",
+      "section": "front_matter",
+      "pages": [
+        3
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Недостаточное понимание точности и полноты использования семантического ресурса в зависимости от близости пар предложений ЕЯ",
+          "type": "data",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 3,
+              "quote": "от точности которой зависит полнота использования потенциальных возможностей семантического ресурса",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "ru_10_analiz-modeli-bert-kak-instrumenta-opredeleniya-mery-smyslov__rep1:C0002",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 11.002792600000248,
+        "load_seconds": 0.0022368,
+        "prompt_eval_seconds": 1.621943,
+        "eval_seconds": 9.235484,
+        "total_server_seconds": 10.898828,
+        "prompt_tokens": 684,
+        "generated_tokens": 73,
+        "tokens_per_second": 7.9,
+        "prompt_tokens_per_second": 421.72,
+        "hardware": {
+          "samples": 10,
+          "max_system_ram_used_bytes": 16004222976,
+          "mean_system_ram_used_bytes": 15973762252.8,
+          "max_system_ram_percent": 46.7,
+          "mean_system_ram_percent": 46.61,
+          "max_cpu_percent": 57.1,
+          "mean_cpu_percent": 48.3,
+          "max_python_process_rss_bytes": 78938112,
+          "mean_python_process_rss_bytes": 78936473.6,
+          "max_ollama_process_rss_bytes": 147808256,
+          "mean_ollama_process_rss_bytes": 147807436.8,
+          "max_gpu_mem_mb": 6860.0,
+          "mean_gpu_mem_mb": 6860.0,
+          "max_gpu_util_percent": 66.0,
+          "mean_gpu_util_percent": 34.7,
+          "max_gpu_temperature_c": 58.5,
+          "mean_gpu_temperature_c": 54.3,
+          "max_gpu_power_w": 114.2,
+          "mean_gpu_power_w": 64.07300000000001,
+          "estimated_gpu_joules": 698.494734313488
+        }
+      }
+    },
+    {
+      "chunk": "C0003",
+      "section": "front_matter",
+      "pages": [
+        4
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Недостаток методов для обработки редких или маскированных слов в стандартных алгоритмах токенизации",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 4,
+              "quote": "улучшенные алгоритмы токенизации, использующиеся для обработки редких или маскированных слов",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "ru_10_analiz-modeli-bert-kak-instrumenta-opredeleniya-mery-smyslov__rep1:C0003",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 10.410844000001816,
+        "load_seconds": 0.0024533,
+        "prompt_eval_seconds": 1.365553,
+        "eval_seconds": 8.895397,
+        "total_server_seconds": 10.3040987,
+        "prompt_tokens": 644,
+        "generated_tokens": 70,
+        "tokens_per_second": 7.87,
+        "prompt_tokens_per_second": 471.6,
+        "hardware": {
+          "samples": 9,
+          "max_system_ram_used_bytes": 16189001728,
+          "mean_system_ram_used_bytes": 16156874979.555555,
+          "max_system_ram_percent": 47.2,
+          "mean_system_ram_percent": 47.12222222222223,
+          "max_cpu_percent": 57.1,
+          "mean_cpu_percent": 52.05555555555556,
+          "max_python_process_rss_bytes": 78938112,
+          "mean_python_process_rss_bytes": 78936291.55555555,
+          "max_ollama_process_rss_bytes": 147808256,
+          "mean_ollama_process_rss_bytes": 147745450.66666666,
+          "max_gpu_mem_mb": 6860.0,
+          "mean_gpu_mem_mb": 6860.0,
+          "max_gpu_util_percent": 92.0,
+          "mean_gpu_util_percent": 35.44444444444444,
+          "max_gpu_temperature_c": 58.3,
+          "mean_gpu_temperature_c": 53.855555555555554,
+          "max_gpu_power_w": 114.33,
+          "mean_gpu_power_w": 64.64777777777778,
+          "estimated_gpu_joules": 630.0705203175545
+        }
+      }
+    },
+    {
+      "chunk": "C0004",
+      "section": "front_matter",
+      "pages": [
+        5
+      ],
+      "generated": 1,
+      "grounded": 0,
+      "raw": [
+        {
+          "statement": "Необходимость ускорения точной настройки и обучения языковых моделей на базе параллелизируемых архитектур",
+          "type": "method",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 3513,
+              "quote": "параллелизируемые архитектуры, которые ускоряют точную настройку и обучение",
+              "verified": false
+            }
+          ],
+          "grounded": false
+        }
+      ],
+      "metrics": {
+        "request_id": "ru_10_analiz-modeli-bert-kak-instrumenta-opredeleniya-mery-smyslov__rep1:C0004",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 10.68420530000003,
+        "load_seconds": 0.0023749,
+        "prompt_eval_seconds": 1.55153,
+        "eval_seconds": 8.993821,
+        "total_server_seconds": 10.5797634,
+        "prompt_tokens": 692,
+        "generated_tokens": 71,
+        "tokens_per_second": 7.89,
+        "prompt_tokens_per_second": 446.01,
+        "hardware": {
+          "samples": 9,
+          "max_system_ram_used_bytes": 16371376128,
+          "mean_system_ram_used_bytes": 16339386368.0,
+          "max_system_ram_percent": 47.8,
+          "mean_system_ram_percent": 47.7,
+          "max_cpu_percent": 59.1,
+          "mean_cpu_percent": 48.37777777777777,
+          "max_python_process_rss_bytes": 78938112,
+          "mean_python_process_rss_bytes": 78936291.55555555,
+          "max_ollama_process_rss_bytes": 147628032,
+          "mean_ollama_process_rss_bytes": 147627121.7777778,
+          "max_gpu_mem_mb": 6860.0,
+          "mean_gpu_mem_mb": 6860.0,
+          "max_gpu_util_percent": 81.0,
+          "mean_gpu_util_percent": 36.55555555555556,
+          "max_gpu_temperature_c": 57.8,
+          "mean_gpu_temperature_c": 53.48888888888889,
+          "max_gpu_power_w": 114.1,
+          "mean_gpu_power_w": 65.94222222222223,
+          "estimated_gpu_joules": 640.5853856062889
+        }
+      }
+    },
+    {
+      "chunk": "C0005",
+      "section": "front_matter",
+      "pages": [
+        6
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Недостаточность учета взаимосвязей между замаскированными словами при индивидуальном предсказании скрытых токенов в модели BERT.",
+          "type": "method",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 6,
+              "quote": "При попытке самостоятельного предсказания таких слов в контексте не будут учитываться взаимосвязи между ними.",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "ru_10_analiz-modeli-bert-kak-instrumenta-opredeleniya-mery-smyslov__rep1:C0005",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 12.275119800000539,
+        "load_seconds": 0.0022699,
+        "prompt_eval_seconds": 1.40405,
+        "eval_seconds": 10.723148,
+        "total_server_seconds": 12.1624959,
+        "prompt_tokens": 681,
+        "generated_tokens": 84,
+        "tokens_per_second": 7.83,
+        "prompt_tokens_per_second": 485.03,
+        "hardware": {
+          "samples": 11,
+          "max_system_ram_used_bytes": 16563171328,
+          "mean_system_ram_used_bytes": 16537342324.363636,
+          "max_system_ram_percent": 48.3,
+          "mean_system_ram_percent": 48.23636363636364,
+          "max_cpu_percent": 59.2,
+          "mean_cpu_percent": 53.03636363636363,
+          "max_python_process_rss_bytes": 78462976,
+          "mean_python_process_rss_bytes": 78366906.18181819,
+          "max_ollama_process_rss_bytes": 147755008,
+          "mean_ollama_process_rss_bytes": 147734528.0,
+          "max_gpu_mem_mb": 6860.0,
+          "mean_gpu_mem_mb": 6860.0,
+          "max_gpu_util_percent": 96.0,
+          "mean_gpu_util_percent": 34.63636363636363,
+          "max_gpu_temperature_c": 57.5,
+          "mean_gpu_temperature_c": 53.027272727272724,
+          "max_gpu_power_w": 101.82,
+          "mean_gpu_power_w": 61.876363636363635,
+          "estimated_gpu_joules": 735.4529622244835
+        }
+      }
+    },
+    {
+      "chunk": "C0006",
+      "section": "front_matter",
+      "pages": [
+        7
+      ],
+      "generated": 1,
+      "grounded": 0,
+      "raw": [
+        {
+          "statement": "Недостаток методов эффективного обнаружения закономерностей между использованием слов в значительных обучающих выборках неразмеченных текстов",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [],
+          "grounded": false
+        }
+      ],
+      "metrics": {
+        "request_id": "ru_10_analiz-modeli-bert-kak-instrumenta-opredeleniya-mery-smyslov__rep1:C0006",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 7.211132100001123,
+        "load_seconds": 0.0026601,
+        "prompt_eval_seconds": 0.957658,
+        "eval_seconds": 6.113281,
+        "total_server_seconds": 7.1071596,
+        "prompt_tokens": 424,
+        "generated_tokens": 50,
+        "tokens_per_second": 8.18,
+        "prompt_tokens_per_second": 442.75,
+        "hardware": {
+          "samples": 6,
+          "max_system_ram_used_bytes": 16735592448,
+          "mean_system_ram_used_bytes": 16696259925.333334,
+          "max_system_ram_percent": 48.8,
+          "mean_system_ram_percent": 48.71666666666666,
+          "max_cpu_percent": 56.2,
+          "mean_cpu_percent": 45.38333333333333,
+          "max_python_process_rss_bytes": 78462976,
+          "mean_python_process_rss_bytes": 78460245.33333333,
+          "max_ollama_process_rss_bytes": 147783680,
+          "mean_ollama_process_rss_bytes": 147778901.33333334,
+          "max_gpu_mem_mb": 6860.0,
+          "mean_gpu_mem_mb": 6860.0,
+          "max_gpu_util_percent": 82.0,
+          "mean_gpu_util_percent": 33.666666666666664,
+          "max_gpu_temperature_c": 53.5,
+          "mean_gpu_temperature_c": 52.5,
+          "max_gpu_power_w": 67.73,
+          "mean_gpu_power_w": 57.39833333333333,
+          "estimated_gpu_joules": 346.1737896704674
+        }
+      }
+    }
+  ],
+  "merge_metrics": [],
+  "repetition": 1,
+  "paper_sha256": "6a5d743a14fe4e7a4ce6b59808acc1462b70691791b6f7bc9e97532d3799c7dc"
+}

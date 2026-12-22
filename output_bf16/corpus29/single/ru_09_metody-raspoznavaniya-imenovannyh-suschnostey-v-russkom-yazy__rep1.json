@@ -1,0 +1,1072 @@
+{
+  "paper_id": "ru_09_metody-raspoznavaniya-imenovannyh-suschnostey-v-russkom-yazy",
+  "filename": "ru_09_metody-raspoznavaniya-imenovannyh-suschnostey-v-russkom-yazy.pdf",
+  "mode": "single",
+  "problems": [
+    {
+      "statement": "Недостаточная эффективность рекуррентных нейронных сетей при учете предыдущей информации для задач обработки последовательностей",
+      "type": "method",
+      "explicitness": "implicit",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "Данного вида сети очень неэффективны в ситуациях, когда необходимо учитывать предыдущую информацию из последовательности",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    },
+    {
+      "statement": "Сеть экспоненциально затухает из-за влияния скрытого состояния или входа с шага t на последующие состояния рекуррентной сети",
+      "type": "method",
+      "explicitness": "explicit",
+      "evidence": [
+        {
+          "page": 2,
+          "quote": "Сеть экспоненциально затухает. Данная проблема была решена при помощи специальной архитектуры рекуррентной нейронной сети, названной Long Short-Term Memory (LSTM)",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    },
+    {
+      "statement": "Улучшение точности распознавания именованных сущностей за счет учета морфологической сложности русского языка",
+      "type": "method",
+      "explicitness": "explicit",
+      "evidence": [
+        {
+          "page": 3,
+          "quote": "Условные случайные поля Русский язык весьма богат как грамматически, так и морфологически. Исходя из этого, для более точного распознавания именованных сущностей, добавим к двунаправленной рекуррентной нейронной сети CRF-модель",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    },
+    {
+      "statement": "Недостаток методов для эффективной тонкой настройки многослойных языковых моделей, так как стандартные подходы используют одинаковые скорости обучения для всех слоев.",
+      "type": "method",
+      "explicitness": "implicit",
+      "evidence": [
+        {
+          "page": 6,
+          "quote": "Поскольку различные слои языковой модели взаимодействуют с различными типами информации, они должны быть настроены в разной степени",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    },
+    {
+      "statement": "Существующие методы выбора скорости обучения (LR) не обеспечивают оптимального поведения модели, быстро сходящейся к подходящей области параметров и уточняющей их.",
+      "type": "method",
+      "explicitness": "implicit",
+      "evidence": [
+        {
+          "page": 7,
+          "quote": "Использование одной и той же скорости обучения (LR) или отожженной скорости обучения на протяжении всего обучения - не лучший способ добиться такого поведения.",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    },
+    {
+      "statement": "Недостаточная точность и полнота существующих моделей для распознавания именованных сущностей в русском языке (67% и 70%)",
+      "type": "method",
+      "explicitness": "implicit",
+      "evidence": [
+        {
+          "page": 11,
+          "quote": "Точность рассчитывается по формуле (19). И получается, что точность нашей модели равна 0.67, то есть 67 %",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    },
+    {
+      "statement": "Отсутствие эффективного использования глубокое контекстно-зависимого представления слова в задачах NER для русского языка",
+      "type": "method",
+      "explicitness": "implicit",
+      "evidence": [
+        {
+          "page": 11,
+          "quote": "Вывод сущностей в русском языке необходимо использовать не просто рекуррентную нейронную сеть, а двунаправленную рекуррентную нейронную сеть с добавлением слоя условных случайных полей. А также использовать предобученное векторное представление ELMo",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    }
+  ],
+  "seconds_to_single": 143.68190860000323,
+  "chunk_events": [
+    {
+      "chunk": "C0000",
+      "section": "front_matter",
+      "pages": [
+        1
+      ],
+      "generated": 0,
+      "grounded": 0,
+      "raw": [],
+      "metrics": {
+        "request_id": "ru_09_metody-raspoznavaniya-imenovannyh-suschnostey-v-russkom-yazy__rep1:C0000",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 26.14611569999761,
+        "load_seconds": 23.9284237,
+        "prompt_eval_seconds": 1.599631,
+        "eval_seconds": 0.490676,
+        "total_server_seconds": 26.0248414,
+        "prompt_tokens": 525,
+        "generated_tokens": 5,
+        "tokens_per_second": 10.19,
+        "prompt_tokens_per_second": 328.2,
+        "hardware": {
+          "samples": 23,
+          "max_system_ram_used_bytes": 16836349952,
+          "mean_system_ram_used_bytes": 14340515038.608696,
+          "max_system_ram_percent": 49.1,
+          "mean_system_ram_percent": 41.83913043478261,
+          "max_cpu_percent": 43.9,
+          "mean_cpu_percent": 14.830434782608696,
+          "max_python_process_rss_bytes": 78778368,
+          "mean_python_process_rss_bytes": 78762340.17391305,
+          "max_ollama_process_rss_bytes": 148779008,
+          "mean_ollama_process_rss_bytes": 148399682.7826087,
+          "max_gpu_mem_mb": 6860.0,
+          "mean_gpu_mem_mb": 5847.130434782609,
+          "max_gpu_util_percent": 97.0,
+          "mean_gpu_util_percent": 8.695652173913043,
+          "max_gpu_temperature_c": 56.6,
+          "mean_gpu_temperature_c": 54.58695652173913,
+          "max_gpu_power_w": 85.2,
+          "mean_gpu_power_w": 56.02695652173914,
+          "estimated_gpu_joules": 1442.6071063876152
+        }
+      }
+    },
+    {
+      "chunk": "C0001",
+      "section": "introduction",
+      "pages": [
+        1
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Недостаточная эффективность рекуррентных нейронных сетей при учете предыдущей информации для задач обработки последовательностей",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "Данного вида сети очень неэффективны в ситуациях, когда необходимо учитывать предыдущую информацию из последовательности",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "ru_09_metody-raspoznavaniya-imenovannyh-suschnostey-v-russkom-yazy__rep1:C0001",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 10.82547749999867,
+        "load_seconds": 0.0023946,
+        "prompt_eval_seconds": 1.403295,
+        "eval_seconds": 9.274605,
+        "total_server_seconds": 10.7114109,
+        "prompt_tokens": 529,
+        "generated_tokens": 82,
+        "tokens_per_second": 8.84,
+        "prompt_tokens_per_second": 376.97,
+        "hardware": {
+          "samples": 9,
+          "max_system_ram_used_bytes": 15821860864,
+          "mean_system_ram_used_bytes": 15786067740.444445,
+          "max_system_ram_percent": 46.2,
+          "mean_system_ram_percent": 46.04444444444445,
+          "max_cpu_percent": 56.8,
+          "mean_cpu_percent": 47.56666666666667,
+          "max_python_process_rss_bytes": 78778368,
+          "mean_python_process_rss_bytes": 78776547.55555555,
+          "max_ollama_process_rss_bytes": 147488768,
+          "mean_ollama_process_rss_bytes": 147479665.7777778,
+          "max_gpu_mem_mb": 6880.0,
+          "mean_gpu_mem_mb": 6877.777777777777,
+          "max_gpu_util_percent": 97.0,
+          "mean_gpu_util_percent": 36.333333333333336,
+          "max_gpu_temperature_c": 59.3,
+          "mean_gpu_temperature_c": 55.52222222222222,
+          "max_gpu_power_w": 114.27,
+          "mean_gpu_power_w": 71.99,
+          "estimated_gpu_joules": 697.2565391850471
+        }
+      }
+    },
+    {
+      "chunk": "C0002",
+      "section": "introduction",
+      "pages": [
+        2
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Сеть экспоненциально затухает из-за влияния скрытого состояния или входа с шага t на последующие состояния рекуррентной сети",
+          "type": "method",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 2,
+              "quote": "Сеть экспоненциально затухает. Данная проблема была решена при помощи специальной архитектуры рекуррентной нейронной сети, названной Long Short-Term Memory (LSTM)",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "ru_09_metody-raspoznavaniya-imenovannyh-suschnostey-v-russkom-yazy__rep1:C0002",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 13.65383440000005,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 1.768846,
+        "eval_seconds": 11.736562,
+        "total_server_seconds": 13.5371645,
+        "prompt_tokens": 608,
+        "generated_tokens": 103,
+        "tokens_per_second": 8.78,
+        "prompt_tokens_per_second": 343.73,
+        "hardware": {
+          "samples": 12,
+          "max_system_ram_used_bytes": 15995686912,
+          "mean_system_ram_used_bytes": 15965284352.0,
+          "max_system_ram_percent": 46.7,
+          "mean_system_ram_percent": 46.55833333333334,
+          "max_cpu_percent": 61.0,
+          "mean_cpu_percent": 50.36666666666667,
+          "max_python_process_rss_bytes": 78778368,
+          "mean_python_process_rss_bytes": 78777002.66666667,
+          "max_ollama_process_rss_bytes": 147488768,
+          "mean_ollama_process_rss_bytes": 147488768.0,
+          "max_gpu_mem_mb": 6880.0,
+          "mean_gpu_mem_mb": 6880.0,
+          "max_gpu_util_percent": 41.0,
+          "mean_gpu_util_percent": 21.583333333333332,
+          "max_gpu_temperature_c": 58.2,
+          "mean_gpu_temperature_c": 54.73333333333333,
+          "max_gpu_power_w": 101.57,
+          "mean_gpu_power_w": 65.42666666666666,
+          "estimated_gpu_joules": 871.9035133886338
+        }
+      }
+    },
+    {
+      "chunk": "C0003",
+      "section": "introduction",
+      "pages": [
+        3
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Улучшение точности распознавания именованных сущностей за счет учета морфологической сложности русского языка",
+          "type": "method",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 3,
+              "quote": "Условные случайные поля Русский язык весьма богат как грамматически, так и морфологически. Исходя из этого, для более точного распознавания именованных сущностей, добавим к двунаправленной рекуррентной нейронной сети CRF-модель",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "ru_09_metody-raspoznavaniya-imenovannyh-suschnostey-v-russkom-yazy__rep1:C0003",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 15.029788200001349,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 1.718717,
+        "eval_seconds": 13.165879,
+        "total_server_seconds": 14.9237432,
+        "prompt_tokens": 662,
+        "generated_tokens": 115,
+        "tokens_per_second": 8.73,
+        "prompt_tokens_per_second": 385.17,
+        "hardware": {
+          "samples": 13,
+          "max_system_ram_used_bytes": 16183873536,
+          "mean_system_ram_used_bytes": 16149504945.23077,
+          "max_system_ram_percent": 47.2,
+          "mean_system_ram_percent": 47.10000000000001,
+          "max_cpu_percent": 59.6,
+          "mean_cpu_percent": 50.61538461538461,
+          "max_python_process_rss_bytes": 78778368,
+          "mean_python_process_rss_bytes": 78777107.6923077,
+          "max_ollama_process_rss_bytes": 147488768,
+          "mean_ollama_process_rss_bytes": 147488768.0,
+          "max_gpu_mem_mb": 6880.0,
+          "mean_gpu_mem_mb": 6880.0,
+          "max_gpu_util_percent": 82.0,
+          "mean_gpu_util_percent": 26.923076923076923,
+          "max_gpu_temperature_c": 58.0,
+          "mean_gpu_temperature_c": 54.33076923076923,
+          "max_gpu_power_w": 114.27,
+          "mean_gpu_power_w": 70.86076923076924,
+          "estimated_gpu_joules": 1035.0040771412848
+        }
+      }
+    },
+    {
+      "chunk": "C0004",
+      "section": "introduction",
+      "pages": [
+        4
+      ],
+      "generated": 0,
+      "grounded": 0,
+      "raw": [],
+      "metrics": {
+        "request_id": "ru_09_metody-raspoznavaniya-imenovannyh-suschnostey-v-russkom-yazy__rep1:C0004",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 1.8274668999983987,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 1.206161,
+        "eval_seconds": 0.47235,
+        "total_server_seconds": 1.7221399,
+        "prompt_tokens": 584,
+        "generated_tokens": 5,
+        "tokens_per_second": 10.59,
+        "prompt_tokens_per_second": 484.18,
+        "hardware": {
+          "samples": 2,
+          "max_system_ram_used_bytes": 16288440320,
+          "mean_system_ram_used_bytes": 16235431936.0,
+          "max_system_ram_percent": 47.5,
+          "mean_system_ram_percent": 47.35,
+          "max_cpu_percent": 47.3,
+          "mean_cpu_percent": 41.75,
+          "max_python_process_rss_bytes": 78778368,
+          "mean_python_process_rss_bytes": 78770176.0,
+          "max_ollama_process_rss_bytes": 147554304,
+          "mean_ollama_process_rss_bytes": 147521536.0,
+          "max_gpu_mem_mb": 6880.0,
+          "mean_gpu_mem_mb": 6880.0,
+          "max_gpu_util_percent": 81.0,
+          "mean_gpu_util_percent": 48.5,
+          "max_gpu_temperature_c": 55.7,
+          "mean_gpu_temperature_c": 55.0,
+          "max_gpu_power_w": 55.71,
+          "mean_gpu_power_w": 54.935,
+          "estimated_gpu_joules": 62.95309223175048
+        }
+      }
+    },
+    {
+      "chunk": "C0005",
+      "section": "introduction",
+      "pages": [
+        5
+      ],
+      "generated": 1,
+      "grounded": 0,
+      "raw": [
+        {
+          "statement": "Недостаточная эффективность однонаправленных языковых моделей при обработке контекста, требующая объединения прямых и обратных подходов для максимизации вероятности последовательности.",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [],
+          "grounded": false
+        }
+      ],
+      "metrics": {
+        "request_id": "ru_09_metody-raspoznavaniya-imenovannyh-suschnostey-v-russkom-yazy__rep1:C0005",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 8.19251389999772,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 1.280348,
+        "eval_seconds": 6.743651,
+        "total_server_seconds": 8.0637005,
+        "prompt_tokens": 643,
+        "generated_tokens": 60,
+        "tokens_per_second": 8.9,
+        "prompt_tokens_per_second": 502.21,
+        "hardware": {
+          "samples": 7,
+          "max_system_ram_used_bytes": 16538558464,
+          "mean_system_ram_used_bytes": 16500963620.571428,
+          "max_system_ram_percent": 48.3,
+          "mean_system_ram_percent": 48.15714285714286,
+          "max_cpu_percent": 54.4,
+          "mean_cpu_percent": 51.142857142857146,
+          "max_python_process_rss_bytes": 78778368,
+          "mean_python_process_rss_bytes": 78776027.42857143,
+          "max_ollama_process_rss_bytes": 147603456,
+          "mean_ollama_process_rss_bytes": 147596434.2857143,
+          "max_gpu_mem_mb": 6880.0,
+          "mean_gpu_mem_mb": 6880.0,
+          "max_gpu_util_percent": 95.0,
+          "mean_gpu_util_percent": 32.714285714285715,
+          "max_gpu_temperature_c": 56.1,
+          "mean_gpu_temperature_c": 54.128571428571426,
+          "max_gpu_power_w": 100.01,
+          "mean_gpu_power_w": 70.97142857142858,
+          "estimated_gpu_joules": 516.5485763502121
+        }
+      }
+    },
+    {
+      "chunk": "C0006",
+      "section": "introduction",
+      "pages": [
+        6
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Недостаток методов для эффективной тонкой настройки многослойных языковых моделей, так как стандартные подходы используют одинаковые скорости обучения для всех слоев.",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 6,
+              "quote": "Поскольку различные слои языковой модели взаимодействуют с различными типами информации, они должны быть настроены в разной степени",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "ru_09_metody-raspoznavaniya-imenovannyh-suschnostey-v-russkom-yazy__rep1:C0006",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 11.344613400000526,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 1.281531,
+        "eval_seconds": 9.910715,
+        "total_server_seconds": 11.231121,
+        "prompt_tokens": 660,
+        "generated_tokens": 87,
+        "tokens_per_second": 8.78,
+        "prompt_tokens_per_second": 515.01,
+        "hardware": {
+          "samples": 10,
+          "max_system_ram_used_bytes": 16726622208,
+          "mean_system_ram_used_bytes": 16698297548.8,
+          "max_system_ram_percent": 48.8,
+          "mean_system_ram_percent": 48.73,
+          "max_cpu_percent": 60.0,
+          "mean_cpu_percent": 48.61,
+          "max_python_process_rss_bytes": 78778368,
+          "mean_python_process_rss_bytes": 78776729.6,
+          "max_ollama_process_rss_bytes": 147693568,
+          "mean_ollama_process_rss_bytes": 147679641.6,
+          "max_gpu_mem_mb": 6880.0,
+          "mean_gpu_mem_mb": 6880.0,
+          "max_gpu_util_percent": 82.0,
+          "mean_gpu_util_percent": 26.3,
+          "max_gpu_temperature_c": 56.1,
+          "mean_gpu_temperature_c": 53.83,
+          "max_gpu_power_w": 114.16,
+          "mean_gpu_power_w": 68.817,
+          "estimated_gpu_joules": 753.7082727956772
+        }
+      }
+    },
+    {
+      "chunk": "C0007",
+      "section": "introduction",
+      "pages": [
+        7
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Существующие методы выбора скорости обучения (LR) не обеспечивают оптимального поведения модели, быстро сходящейся к подходящей области параметров и уточняющей их.",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 7,
+              "quote": "Использование одной и той же скорости обучения (LR) или отожженной скорости обучения на протяжении всего обучения - не лучший способ добиться такого поведения.",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "ru_09_metody-raspoznavaniya-imenovannyh-suschnostey-v-russkom-yazy__rep1:C0007",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 11.76957770000081,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 1.191475,
+        "eval_seconds": 10.434115,
+        "total_server_seconds": 11.6633181,
+        "prompt_tokens": 553,
+        "generated_tokens": 92,
+        "tokens_per_second": 8.82,
+        "prompt_tokens_per_second": 464.13,
+        "hardware": {
+          "samples": 10,
+          "max_system_ram_used_bytes": 16914001920,
+          "mean_system_ram_used_bytes": 16884710604.8,
+          "max_system_ram_percent": 49.4,
+          "mean_system_ram_percent": 49.29,
+          "max_cpu_percent": 59.6,
+          "mean_cpu_percent": 49.489999999999995,
+          "max_python_process_rss_bytes": 78778368,
+          "mean_python_process_rss_bytes": 78776729.6,
+          "max_ollama_process_rss_bytes": 147841024,
+          "mean_ollama_process_rss_bytes": 147826278.4,
+          "max_gpu_mem_mb": 6880.0,
+          "mean_gpu_mem_mb": 6880.0,
+          "max_gpu_util_percent": 63.0,
+          "mean_gpu_util_percent": 25.2,
+          "max_gpu_temperature_c": 55.1,
+          "mean_gpu_temperature_c": 53.5,
+          "max_gpu_power_w": 68.51,
+          "mean_gpu_power_w": 63.028999999999996,
+          "estimated_gpu_joules": 700.0460175895691
+        }
+      }
+    },
+    {
+      "chunk": "C0008",
+      "section": "introduction",
+      "pages": [
+        8
+      ],
+      "generated": 0,
+      "grounded": 0,
+      "raw": [],
+      "metrics": {
+        "request_id": "ru_09_metody-raspoznavaniya-imenovannyh-suschnostey-v-russkom-yazy__rep1:C0008",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 2.1117888999979186,
+        "load_seconds": 0.0029941,
+        "prompt_eval_seconds": 1.526451,
+        "eval_seconds": 0.443567,
+        "total_server_seconds": 2.0035807,
+        "prompt_tokens": 679,
+        "generated_tokens": 5,
+        "tokens_per_second": 11.27,
+        "prompt_tokens_per_second": 444.82,
+        "hardware": {
+          "samples": 2,
+          "max_system_ram_used_bytes": 17026240512,
+          "mean_system_ram_used_bytes": 16970690560.0,
+          "max_system_ram_percent": 49.7,
+          "mean_system_ram_percent": 49.55,
+          "max_cpu_percent": 54.0,
+          "mean_cpu_percent": 44.9,
+          "max_python_process_rss_bytes": 78778368,
+          "mean_python_process_rss_bytes": 78770176.0,
+          "max_ollama_process_rss_bytes": 147963904,
+          "mean_ollama_process_rss_bytes": 147902464.0,
+          "max_gpu_mem_mb": 6880.0,
+          "mean_gpu_mem_mb": 6880.0,
+          "max_gpu_util_percent": 72.0,
+          "mean_gpu_util_percent": 45.0,
+          "max_gpu_temperature_c": 57.5,
+          "mean_gpu_temperature_c": 55.2,
+          "max_gpu_power_w": 114.25,
+          "mean_gpu_power_w": 84.13,
+          "estimated_gpu_joules": 63.01228905439377
+        }
+      }
+    },
+    {
+      "chunk": "C0009",
+      "section": "introduction",
+      "pages": [
+        9
+      ],
+      "generated": 1,
+      "grounded": 0,
+      "raw": [
+        {
+          "statement": "Проблема интеграции предварительно обученных векторных представлений (ELMo) в контролируемые модели обработки естественного языка для улучшения категоризации сообщений пользователей.",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [],
+          "grounded": false
+        }
+      ],
+      "metrics": {
+        "request_id": "ru_09_metody-raspoznavaniya-imenovannyh-suschnostey-v-russkom-yazy__rep1:C0009",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 7.7418359000002965,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 1.185413,
+        "eval_seconds": 6.410835,
+        "total_server_seconds": 7.6300785,
+        "prompt_tokens": 589,
+        "generated_tokens": 57,
+        "tokens_per_second": 8.89,
+        "prompt_tokens_per_second": 496.87,
+        "hardware": {
+          "samples": 7,
+          "max_system_ram_used_bytes": 17275621376,
+          "mean_system_ram_used_bytes": 17245179318.857143,
+          "max_system_ram_percent": 50.4,
+          "mean_system_ram_percent": 50.31428571428571,
+          "max_cpu_percent": 55.3,
+          "mean_cpu_percent": 51.871428571428574,
+          "max_python_process_rss_bytes": 78778368,
+          "mean_python_process_rss_bytes": 78776027.42857143,
+          "max_ollama_process_rss_bytes": 147963904,
+          "mean_ollama_process_rss_bytes": 147963904.0,
+          "max_gpu_mem_mb": 6880.0,
+          "mean_gpu_mem_mb": 6880.0,
+          "max_gpu_util_percent": 80.0,
+          "mean_gpu_util_percent": 34.0,
+          "max_gpu_temperature_c": 54.4,
+          "mean_gpu_temperature_c": 53.5,
+          "max_gpu_power_w": 69.54,
+          "mean_gpu_power_w": 66.59714285714286,
+          "estimated_gpu_joules": 483.37147728919985
+        }
+      }
+    },
+    {
+      "chunk": "C0010",
+      "section": "introduction",
+      "pages": [
+        10
+      ],
+      "generated": 0,
+      "grounded": 0,
+      "raw": [],
+      "metrics": {
+        "request_id": "ru_09_metody-raspoznavaniya-imenovannyh-suschnostey-v-russkom-yazy__rep1:C0010",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 1.7880623999990348,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 1.182323,
+        "eval_seconds": 0.442728,
+        "total_server_seconds": 1.6758023,
+        "prompt_tokens": 409,
+        "generated_tokens": 5,
+        "tokens_per_second": 11.29,
+        "prompt_tokens_per_second": 345.93,
+        "hardware": {
+          "samples": 2,
+          "max_system_ram_used_bytes": 17275387904,
+          "mean_system_ram_used_bytes": 17275242496.0,
+          "max_system_ram_percent": 50.4,
+          "mean_system_ram_percent": 50.4,
+          "max_cpu_percent": 45.7,
+          "mean_cpu_percent": 44.5,
+          "max_python_process_rss_bytes": 78778368,
+          "mean_python_process_rss_bytes": 78770176.0,
+          "max_ollama_process_rss_bytes": 147963904,
+          "mean_ollama_process_rss_bytes": 147963904.0,
+          "max_gpu_mem_mb": 6880.0,
+          "mean_gpu_mem_mb": 6880.0,
+          "max_gpu_util_percent": 91.0,
+          "mean_gpu_util_percent": 54.0,
+          "max_gpu_temperature_c": 54.8,
+          "mean_gpu_temperature_c": 53.9,
+          "max_gpu_power_w": 68.79,
+          "mean_gpu_power_w": 61.21000000000001,
+          "estimated_gpu_joules": 62.700088541507725
+        }
+      }
+    },
+    {
+      "chunk": "C0011",
+      "section": "results",
+      "pages": [
+        10
+      ],
+      "generated": 0,
+      "grounded": 0,
+      "raw": [],
+      "metrics": {
+        "request_id": "ru_09_metody-raspoznavaniya-imenovannyh-suschnostey-v-russkom-yazy__rep1:C0011",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 1.7671190000000934,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 1.194664,
+        "eval_seconds": 0.452472,
+        "total_server_seconds": 1.654995,
+        "prompt_tokens": 453,
+        "generated_tokens": 5,
+        "tokens_per_second": 11.05,
+        "prompt_tokens_per_second": 379.19,
+        "hardware": {
+          "samples": 2,
+          "max_system_ram_used_bytes": 17329618944,
+          "mean_system_ram_used_bytes": 17329100800.0,
+          "max_system_ram_percent": 50.6,
+          "mean_system_ram_percent": 50.6,
+          "max_cpu_percent": 44.2,
+          "mean_cpu_percent": 22.1,
+          "max_python_process_rss_bytes": 78778368,
+          "mean_python_process_rss_bytes": 78770176.0,
+          "max_ollama_process_rss_bytes": 147996672,
+          "mean_ollama_process_rss_bytes": 147980288.0,
+          "max_gpu_mem_mb": 6880.0,
+          "mean_gpu_mem_mb": 6880.0,
+          "max_gpu_util_percent": 91.0,
+          "mean_gpu_util_percent": 67.5,
+          "max_gpu_temperature_c": 54.5,
+          "mean_gpu_temperature_c": 53.9,
+          "max_gpu_power_w": 70.74,
+          "mean_gpu_power_w": 62.589999999999996,
+          "estimated_gpu_joules": 63.49959236145019
+        }
+      }
+    },
+    {
+      "chunk": "C0012",
+      "section": "results",
+      "pages": [
+        11
+      ],
+      "generated": 2,
+      "grounded": 2,
+      "raw": [
+        {
+          "statement": "Недостаточная точность и полнота существующих моделей для распознавания именованных сущностей в русском языке (67% и 70%)",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 11,
+              "quote": "Точность рассчитывается по формуле (19). И получается, что точность нашей модели равна 0.67, то есть 67 %",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        },
+        {
+          "statement": "Отсутствие эффективного использования глубокое контекстно-зависимого представления слова в задачах NER для русского языка",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 11,
+              "quote": "Вывод сущностей в русском языке необходимо использовать не просто рекуррентную нейронную сеть, а двунаправленную рекуррентную нейронную сеть с добавлением слоя условных случайных полей. А также использовать предобученное векторное представление ELMo",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "ru_09_metody-raspoznavaniya-imenovannyh-suschnostey-v-russkom-yazy__rep1:C0012",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 26.529295000000275,
+        "load_seconds": 0.0023647,
+        "prompt_eval_seconds": 2.078059,
+        "eval_seconds": 24.323053,
+        "total_server_seconds": 26.410412,
+        "prompt_tokens": 838,
+        "generated_tokens": 212,
+        "tokens_per_second": 8.72,
+        "prompt_tokens_per_second": 403.26,
+        "hardware": {
+          "samples": 22,
+          "max_system_ram_used_bytes": 17391017984,
+          "mean_system_ram_used_bytes": 17379851915.636364,
+          "max_system_ram_percent": 50.7,
+          "mean_system_ram_percent": 50.686363636363645,
+          "max_cpu_percent": 60.3,
+          "mean_cpu_percent": 54.07727272727273,
+          "max_python_process_rss_bytes": 78778368,
+          "mean_python_process_rss_bytes": 78777623.27272727,
+          "max_ollama_process_rss_bytes": 147996672,
+          "mean_ollama_process_rss_bytes": 147990155.63636363,
+          "max_gpu_mem_mb": 6880.0,
+          "mean_gpu_mem_mb": 6880.0,
+          "max_gpu_util_percent": 98.0,
+          "mean_gpu_util_percent": 25.59090909090909,
+          "max_gpu_temperature_c": 56.0,
+          "mean_gpu_temperature_c": 53.26818181818182,
+          "max_gpu_power_w": 96.47,
+          "mean_gpu_power_w": 65.06181818181818,
+          "estimated_gpu_joules": 1660.1023962855338
+        }
+      }
+    },
+    {
+      "chunk": "C0013",
+      "section": "results",
+      "pages": [
+        12
+      ],
+      "generated": 0,
+      "grounded": 0,
+      "raw": [],
+      "metrics": {
+        "request_id": "ru_09_metody-raspoznavaniya-imenovannyh-suschnostey-v-russkom-yazy__rep1:C0013",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 2.886004399999365,
+        "load_seconds": 0.0026399,
+        "prompt_eval_seconds": 2.269731,
+        "eval_seconds": 0.467417,
+        "total_server_seconds": 2.7740057,
+        "prompt_tokens": 957,
+        "generated_tokens": 5,
+        "tokens_per_second": 10.7,
+        "prompt_tokens_per_second": 421.64,
+        "hardware": {
+          "samples": 3,
+          "max_system_ram_used_bytes": 17560141824,
+          "mean_system_ram_used_bytes": 17485594624.0,
+          "max_system_ram_percent": 51.2,
+          "mean_system_ram_percent": 51.0,
+          "max_cpu_percent": 46.2,
+          "mean_cpu_percent": 30.26666666666667,
+          "max_python_process_rss_bytes": 78778368,
+          "mean_python_process_rss_bytes": 78772906.66666667,
+          "max_ollama_process_rss_bytes": 147992576,
+          "mean_ollama_process_rss_bytes": 147992576.0,
+          "max_gpu_mem_mb": 6880.0,
+          "mean_gpu_mem_mb": 6880.0,
+          "max_gpu_util_percent": 89.0,
+          "mean_gpu_util_percent": 47.333333333333336,
+          "max_gpu_temperature_c": 55.8,
+          "mean_gpu_temperature_c": 54.333333333333336,
+          "max_gpu_power_w": 83.42,
+          "mean_gpu_power_w": 69.22333333333334,
+          "estimated_gpu_joules": 161.32018285751343
+        }
+      }
+    },
+    {
+      "chunk": "C0014",
+      "section": "results",
+      "pages": [
+        13
+      ],
+      "generated": 0,
+      "grounded": 0,
+      "raw": [],
+      "metrics": {
+        "request_id": "ru_09_metody-raspoznavaniya-imenovannyh-suschnostey-v-russkom-yazy__rep1:C0014",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 2.053101199999219,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 1.464827,
+        "eval_seconds": 0.442404,
+        "total_server_seconds": 1.9416952,
+        "prompt_tokens": 534,
+        "generated_tokens": 5,
+        "tokens_per_second": 11.3,
+        "prompt_tokens_per_second": 364.55,
+        "hardware": {
+          "samples": 2,
+          "max_system_ram_used_bytes": 17710542848,
+          "mean_system_ram_used_bytes": 17639495680.0,
+          "max_system_ram_percent": 51.7,
+          "mean_system_ram_percent": 51.5,
+          "max_cpu_percent": 58.4,
+          "mean_cpu_percent": 49.75,
+          "max_python_process_rss_bytes": 78778368,
+          "mean_python_process_rss_bytes": 78770176.0,
+          "max_ollama_process_rss_bytes": 147992576,
+          "mean_ollama_process_rss_bytes": 147992576.0,
+          "max_gpu_mem_mb": 6880.0,
+          "mean_gpu_mem_mb": 6880.0,
+          "max_gpu_util_percent": 89.0,
+          "mean_gpu_util_percent": 61.0,
+          "max_gpu_temperature_c": 57.4,
+          "mean_gpu_temperature_c": 55.25,
+          "max_gpu_power_w": 114.26,
+          "mean_gpu_power_w": 91.16499999999999,
+          "estimated_gpu_joules": 79.0830705499649
+        }
+      }
+    }
+  ],
+  "merge_metrics": [],
+  "repetition": 1,
+  "paper_sha256": "637e9e80b812b6be081eee0ec5e124dc43276df3791f6bf652623828d6d6f000"
+}

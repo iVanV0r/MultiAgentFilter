@@ -1,0 +1,667 @@
+{
+  "paper_id": "2603.29112v1",
+  "filename": "2603.29112v1.pdf",
+  "mode": "multi",
+  "problems": [
+    {
+      "statement": "Отсутствие оценки способности больших языковых моделей (LLM) точно извлекать интересы пользователей на основе истории их поведенческих взаимодействий в условиях разреженных данных.",
+      "type": "knowledge",
+      "explicitness": "explicit",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "none evaluate whether LLMs can accurately extract user interests from behavioral interaction histories",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    },
+    {
+      "statement": "Данные Amazon Music характеризуются экстремальной разреженностью (87,3% пользователей имеют только один отзыв), что ограничивает верификацию интересов до одной категории и создает условия минимальных доказательств для стресс-тестирования метрик.",
+      "type": "data",
+      "explicitness": "explicit",
+      "evidence": [
+        {
+          "page": 21,
+          "quote": "The Amazon Music dataset represents an extreme of data sparsity: 87.3% of users have only 1 review.",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    }
+  ],
+  "rounds": 1,
+  "best_score": 10,
+  "best_round": 1,
+  "stopping_reason": "threshold",
+  "final_decisions": [
+    {
+      "candidate_id": "M2",
+      "statement": "Отсутствие оценки способности больших языковых моделей (LLM) точно извлекать интересы пользователей на основе истории их поведенческих взаимодействий в условиях разреженных данных.",
+      "status": "accepted",
+      "reason": "Явно обозначен пробел: отсутствие оценки способности LLM извлекать интересы в условиях разреженных данных, что является фокусом работы.",
+      "grounded": true,
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "none evaluate whether LLMs can accurately extract user interests from behavioral interaction histories",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "candidate_id": "M3",
+      "statement": "Отсутствие данных о холодных пользователях с разреженными историями взаимодействия, что ограничивает применимость метрик в условиях минимального количества доказательств.",
+      "status": "rejected",
+      "reason": "Это констатация ограничения, а не формулировка научной проблемы, которую решает публикация, а скорее описывает недостаток бенчмарка.",
+      "grounded": true,
+      "evidence": [
+        {
+          "page": 16,
+          "quote": "Our benchmark assumes sufficient engagement data and does not address cold-start users with sparse histories.",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "candidate_id": "M4",
+      "statement": "Данные Amazon Music характеризуются экстремальной разреженностью (87,3% пользователей имеют только один отзыв), что ограничивает верификацию интересов до одной категории и создает условия минимальных доказательств для стресс-тестирования метрик.",
+      "status": "accepted",
+      "reason": "Конкретное описание проблемы, связанной с экстремальной разреженностью данных Amazon Music, что является ключевым вызовом, который исследуется.",
+      "grounded": true,
+      "evidence": [
+        {
+          "page": 21,
+          "quote": "The Amazon Music dataset represents an extreme of data sparsity: 87.3% of users have only 1 review.",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "candidate_id": "M5",
+      "statement": "Количественные метрики, такие как предсказанное количество категорий, не коррелируют с качеством верификации или общей производительностью.",
+      "status": "rejected",
+      "reason": "Это наблюдение о корреляции метрик, а не фундаментальный пробел в знаниях, который устраняется публикацией.",
+      "grounded": true,
+      "evidence": [
+        {
+          "page": 22,
+          "quote": "more categories (larger bubbles) do not necessarily achieve higher IGF 1",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "candidate_id": "N1",
+      "statement": "Данные Amazon Music интерпретируются как измерение поведения бенчмарка в условиях разреженности, а не как надежное ранжирование способности моделей.",
+      "status": "rejected",
+      "reason": "Это рекомендация по интерпретации результатов, а не формулировка научного пробела.",
+      "grounded": true,
+      "evidence": [
+        {
+          "page": 21,
+          "quote": "Readers should interpret Amazon Music results as measuring benchmark behavior under sparsity, not as a reliable ranking of model capability.",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "candidate_id": "P1_6",
+      "statement": "Автор не упоминает о необходимости сбалансированного набора данных для обучения моделей, что может влиять на их способность справляться с разнообразными сценариями.",
+      "status": "rejected",
+      "reason": "Слишком общее утверждение, не привязанное к конкретному пробелу, решаемому в статье.",
+      "grounded": true,
+      "evidence": [
+        {
+          "page": 4,
+          "quote": "Each dataset presents a distinct evaluation challenge based on its signal mix and sparsity.",
+          "verified": true
+        }
+      ]
+    }
+  ],
+  "history": [
+    {
+      "round": 1,
+      "critic": {
+        "objections": [
+          {
+            "target": "M1",
+            "criticism": "Цитата не является научной проблемой, а описывает цель работы.",
+            "source_page": 1,
+            "support_quote": "Отсутствие метрик для оценки точности извлечения и верификации интересов пользователей на основе истории взаимодействий в рекомендательных системах.",
+            "verified": false
+          }
+        ],
+        "missed_problems": [
+          {
+            "statement": "Автор не упоминает о необходимости сбалансированного набора данных для обучения моделей, что может влиять на их способность справляться с разнообразными сценариями.",
+            "type": "method",
+            "explicitness": "implicit",
+            "evidence": [
+              {
+                "page": 4,
+                "quote": "Each dataset presents a distinct evaluation challenge based on its signal mix and sparsity.",
+                "verified": true
+              }
+            ]
+          },
+          {
+            "statement": "Автор не обсуждает потенциальные последствия использования LLM в реальных приложениях, такие как конфиденциальность пользователей или влияние на пользовательский опыт.",
+            "type": "consequence",
+            "explicitness": "implicit",
+            "evidence": [
+              {
+                "page": 6,
+                "quote": "However, directly aggregating across interests conflates depth (many predictions within a topic) with breadth (coverage across diverse topics).",
+                "verified": true
+              }
+            ]
+          }
+        ]
+      },
+      "defense": {
+        "actions": [
+          {
+            "candidate_id": "M1",
+            "action": "remove",
+            "reason": "Цитата описывает цель работы, а не научную проблему (согласно критике)."
+          },
+          {
+            "candidate_id": "M2",
+            "action": "rewrite",
+            "statement": "Отсутствие оценки способности больших языковых моделей (LLM) точно извлекать интересы пользователей на основе истории их поведенческих взаимодействий в условиях разреженных данных.",
+            "reason": "Уточнено условие 'разреженных данных' для соответствия контексту Amazon Music и критике."
+          },
+          {
+            "candidate_id": "M3",
+            "action": "rewrite",
+            "statement": "Отсутствие данных о холодных пользователях с разреженными историями взаимодействия, что ограничивает применимость метрик в условиях минимального количества доказательств.",
+            "reason": "Уточнено влияние на метрики (IGF1) согласно контексту страницы 21."
+          },
+          {
+            "candidate_id": "M4",
+            "action": "rewrite",
+            "statement": "Данные Amazon Music характеризуются экстремальной разреженностью (87,3% пользователей имеют только один отзыв), что ограничивает верификацию интересов до одной категории и создает условия минимальных доказательств для стресс-тестирования метрик.",
+            "reason": "Уточнено влияние на верификацию согласно контексту страницы 21."
+          },
+          {
+            "candidate_id": "M5",
+            "action": "rewrite",
+            "statement": "Количественные метрики, такие как предсказанное количество категорий, не коррелируют с качеством верификации или общей производительностью.",
+            "reason": "Сохранено, так как проблема соответствует определению недостатка данных о связи метрик и качества."
+          }
+        ],
+        "additions": [
+          {
+            "statement": "Данные Amazon Music интерпретируются как измерение поведения бенчмарка в условиях разреженности, а не как надежное ранжирование способности моделей.",
+            "type": "method",
+            "explicitness": "explicit",
+            "evidence": [
+              {
+                "page": 21,
+                "quote": "Readers should interpret Amazon Music results as measuring benchmark behavior under sparsity, not as a reliable ranking of model capability."
+              }
+            ]
+          }
+        ]
+      },
+      "defense_actions": [
+        {
+          "candidate_id": "M1",
+          "action": "remove",
+          "reason": "Цитата описывает цель работы, а не научную проблему (согласно критике).",
+          "old_statement": "Отсутствие метрик для оценки точности извлечения и верификации интересов пользователей на основе истории взаимодействий в рекомендательных системах."
+        },
+        {
+          "candidate_id": "M2",
+          "action": "rewrite",
+          "reason": "Уточнено условие 'разреженных данных' для соответствия контексту Amazon Music и критике.",
+          "old_statement": "Отсутствие оценки способности больших языковых моделей (LLM) точно извлекать интересы пользователей на основе истории их поведенческих взаимодействий.",
+          "new_statement": "Отсутствие оценки способности больших языковых моделей (LLM) точно извлекать интересы пользователей на основе истории их поведенческих взаимодействий в условиях разреженных данных."
+        },
+        {
+          "candidate_id": "M3",
+          "action": "rewrite",
+          "reason": "Уточнено влияние на метрики (IGF1) согласно контексту страницы 21.",
+          "old_statement": "Отсутствие данных о холодных пользователях с разреженными историями взаимодействия.",
+          "new_statement": "Отсутствие данных о холодных пользователях с разреженными историями взаимодействия, что ограничивает применимость метрик в условиях минимального количества доказательств."
+        },
+        {
+          "candidate_id": "M4",
+          "action": "rewrite",
+          "reason": "Уточнено влияние на верификацию согласно контексту страницы 21.",
+          "old_statement": "Amazon Music dataset exhibits extreme data sparsity (87.3% of users have only 1 review), limiting the ability to verify interests beyond a single category and creating minimal-evidence conditions that stress test metrics rather than reflect general model capability.",
+          "new_statement": "Данные Amazon Music характеризуются экстремальной разреженностью (87,3% пользователей имеют только один отзыв), что ограничивает верификацию интересов до одной категории и создает условия минимальных доказательств для стресс-тестирования метрик."
+        },
+        {
+          "candidate_id": "M5",
+          "action": "rewrite",
+          "reason": "Сохранено, так как проблема соответствует определению недостатка данных о связи метрик и качества.",
+          "old_statement": "Quantitative metrics like predicted category count do not correlate with verification quality or overall performance.",
+          "new_statement": "Количественные метрики, такие как предсказанное количество категорий, не коррелируют с качеством верификации или общей производительностью."
+        },
+        {
+          "candidate_id": "N1",
+          "action": "addition",
+          "reason": "Цитата подтверждена"
+        },
+        {
+          "candidate_id": "P1_6",
+          "action": "critic_addition",
+          "reason": "Новая проблема Phi с подтверждённой цитатой"
+        }
+      ],
+      "referee": {
+        "rubric": {
+          "gap": 3,
+          "relevance": 2,
+          "evidence": 3,
+          "precision": 2
+        },
+        "score": 10,
+        "reason": "M2 точно описывает пробел, который заполняет работа (оценка LLM на извлечение интересов в разреженных данных). M3 и M4 описывают следствия этого пробела/ограничения данных. M4 является наиболее конкретным описанием проблемы, связанной с данными. N1 описывает интерпретацию результатов, а не сам пробел. P1_6 слишком общий.",
+        "decisions": [
+          {
+            "candidate_id": "M2",
+            "accept": true,
+            "reason": "Явно обозначен пробел: отсутствие оценки способности LLM извлекать интересы в условиях разреженных данных, что является фокусом работы."
+          },
+          {
+            "candidate_id": "M3",
+            "accept": false,
+            "reason": "Это констатация ограничения, а не формулировка научной проблемы, которую решает публикация, а скорее описывает недостаток бенчмарка."
+          },
+          {
+            "candidate_id": "M4",
+            "accept": true,
+            "reason": "Конкретное описание проблемы, связанной с экстремальной разреженностью данных Amazon Music, что является ключевым вызовом, который исследуется."
+          },
+          {
+            "candidate_id": "M5",
+            "accept": false,
+            "reason": "Это наблюдение о корреляции метрик, а не фундаментальный пробел в знаниях, который устраняется публикацией."
+          },
+          {
+            "candidate_id": "N1",
+            "accept": false,
+            "reason": "Это рекомендация по интерпретации результатов, а не формулировка научного пробела."
+          },
+          {
+            "candidate_id": "P1_6",
+            "accept": false,
+            "reason": "Слишком общее утверждение, не привязанное к конкретному пробелу, решаемому в статье."
+          }
+        ]
+      },
+      "score": 10,
+      "score_source": "rubric_sum",
+      "judge_decisions_complete": true,
+      "missing_judge_ids": [],
+      "judge_consistency_warning": false,
+      "candidates": [
+        {
+          "statement": "Отсутствие оценки способности больших языковых моделей (LLM) точно извлекать интересы пользователей на основе истории их поведенческих взаимодействий в условиях разреженных данных.",
+          "type": "knowledge",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "none evaluate whether LLMs can accurately extract user interests from behavioral interaction histories",
+              "verified": true
+            }
+          ],
+          "grounded": true,
+          "candidate_id": "M2"
+        },
+        {
+          "statement": "Отсутствие данных о холодных пользователях с разреженными историями взаимодействия, что ограничивает применимость метрик в условиях минимального количества доказательств.",
+          "type": "data",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 16,
+              "quote": "Our benchmark assumes sufficient engagement data and does not address cold-start users with sparse histories.",
+              "verified": true
+            }
+          ],
+          "grounded": true,
+          "candidate_id": "M3"
+        },
+        {
+          "statement": "Данные Amazon Music характеризуются экстремальной разреженностью (87,3% пользователей имеют только один отзыв), что ограничивает верификацию интересов до одной категории и создает условия минимальных доказательств для стресс-тестирования метрик.",
+          "type": "data",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 21,
+              "quote": "The Amazon Music dataset represents an extreme of data sparsity: 87.3% of users have only 1 review.",
+              "verified": true
+            }
+          ],
+          "grounded": true,
+          "candidate_id": "M4"
+        },
+        {
+          "statement": "Количественные метрики, такие как предсказанное количество категорий, не коррелируют с качеством верификации или общей производительностью.",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 22,
+              "quote": "more categories (larger bubbles) do not necessarily achieve higher IGF 1",
+              "verified": true
+            }
+          ],
+          "grounded": true,
+          "candidate_id": "M5"
+        },
+        {
+          "statement": "Данные Amazon Music интерпретируются как измерение поведения бенчмарка в условиях разреженности, а не как надежное ранжирование способности моделей.",
+          "type": "method",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 21,
+              "quote": "Readers should interpret Amazon Music results as measuring benchmark behavior under sparsity, not as a reliable ranking of model capability.",
+              "verified": true
+            }
+          ],
+          "grounded": true,
+          "candidate_id": "N1"
+        },
+        {
+          "statement": "Автор не упоминает о необходимости сбалансированного набора данных для обучения моделей, что может влиять на их способность справляться с разнообразными сценариями.",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 4,
+              "quote": "Each dataset presents a distinct evaluation challenge based on its signal mix and sparsity.",
+              "verified": true
+            }
+          ],
+          "grounded": true,
+          "candidate_id": "P1_6"
+        }
+      ],
+      "invalid_evidence_candidates": [
+        {
+          "statement": "Автор не обсуждает потенциальные последствия использования LLM в реальных приложениях, такие как конфиденциальность пользователей или влияние на пользовательский опыт.",
+          "type": "consequence",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 6,
+              "quote": "However, directly aggregating across interests conflates depth (many predictions within a topic) with breadth (coverage across diverse topics).",
+              "verified": false
+            }
+          ],
+          "grounded": false
+        }
+      ],
+      "decisions": [
+        {
+          "candidate_id": "M2",
+          "statement": "Отсутствие оценки способности больших языковых моделей (LLM) точно извлекать интересы пользователей на основе истории их поведенческих взаимодействий в условиях разреженных данных.",
+          "status": "accepted",
+          "reason": "Явно обозначен пробел: отсутствие оценки способности LLM извлекать интересы в условиях разреженных данных, что является фокусом работы.",
+          "grounded": true,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "none evaluate whether LLMs can accurately extract user interests from behavioral interaction histories",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "candidate_id": "M3",
+          "statement": "Отсутствие данных о холодных пользователях с разреженными историями взаимодействия, что ограничивает применимость метрик в условиях минимального количества доказательств.",
+          "status": "rejected",
+          "reason": "Это констатация ограничения, а не формулировка научной проблемы, которую решает публикация, а скорее описывает недостаток бенчмарка.",
+          "grounded": true,
+          "evidence": [
+            {
+              "page": 16,
+              "quote": "Our benchmark assumes sufficient engagement data and does not address cold-start users with sparse histories.",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "candidate_id": "M4",
+          "statement": "Данные Amazon Music характеризуются экстремальной разреженностью (87,3% пользователей имеют только один отзыв), что ограничивает верификацию интересов до одной категории и создает условия минимальных доказательств для стресс-тестирования метрик.",
+          "status": "accepted",
+          "reason": "Конкретное описание проблемы, связанной с экстремальной разреженностью данных Amazon Music, что является ключевым вызовом, который исследуется.",
+          "grounded": true,
+          "evidence": [
+            {
+              "page": 21,
+              "quote": "The Amazon Music dataset represents an extreme of data sparsity: 87.3% of users have only 1 review.",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "candidate_id": "M5",
+          "statement": "Количественные метрики, такие как предсказанное количество категорий, не коррелируют с качеством верификации или общей производительностью.",
+          "status": "rejected",
+          "reason": "Это наблюдение о корреляции метрик, а не фундаментальный пробел в знаниях, который устраняется публикацией.",
+          "grounded": true,
+          "evidence": [
+            {
+              "page": 22,
+              "quote": "more categories (larger bubbles) do not necessarily achieve higher IGF 1",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "candidate_id": "N1",
+          "statement": "Данные Amazon Music интерпретируются как измерение поведения бенчмарка в условиях разреженности, а не как надежное ранжирование способности моделей.",
+          "status": "rejected",
+          "reason": "Это рекомендация по интерпретации результатов, а не формулировка научного пробела.",
+          "grounded": true,
+          "evidence": [
+            {
+              "page": 21,
+              "quote": "Readers should interpret Amazon Music results as measuring benchmark behavior under sparsity, not as a reliable ranking of model capability.",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "candidate_id": "P1_6",
+          "statement": "Автор не упоминает о необходимости сбалансированного набора данных для обучения моделей, что может влиять на их способность справляться с разнообразными сценариями.",
+          "status": "rejected",
+          "reason": "Слишком общее утверждение, не привязанное к конкретному пробелу, решаемому в статье.",
+          "grounded": true,
+          "evidence": [
+            {
+              "page": 4,
+              "quote": "Each dataset presents a distinct evaluation challenge based on its signal mix and sparsity.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "accepted": [
+        {
+          "statement": "Отсутствие оценки способности больших языковых моделей (LLM) точно извлекать интересы пользователей на основе истории их поведенческих взаимодействий в условиях разреженных данных.",
+          "type": "knowledge",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "none evaluate whether LLMs can accurately extract user interests from behavioral interaction histories",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        },
+        {
+          "statement": "Данные Amazon Music характеризуются экстремальной разреженностью (87,3% пользователей имеют только один отзыв), что ограничивает верификацию интересов до одной категории и создает условия минимальных доказательств для стресс-тестирования метрик.",
+          "type": "data",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 21,
+              "quote": "The Amazon Music dataset represents an extreme of data sparsity: 87.3% of users have only 1 review.",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": [
+        {
+          "request_id": "2603.29112v1__rep1:r1:critic",
+          "role": "critic",
+          "model": "phi4-mini:3.8b-fp16",
+          "attempt": 0,
+          "success": true,
+          "retried": false,
+          "num_predict": 1600,
+          "num_ctx": 6144,
+          "temperature": 0,
+          "repeat_penalty": null,
+          "repeat_last_n": null,
+          "recovery_mode": null,
+          "seed": 42,
+          "done_reason": "stop",
+          "wall_seconds": 71.40439590000005,
+          "load_seconds": 42.8005722,
+          "prompt_eval_seconds": 1.067259,
+          "eval_seconds": 27.395336,
+          "total_server_seconds": 71.2910314,
+          "prompt_tokens": 1364,
+          "generated_tokens": 243,
+          "tokens_per_second": 8.87,
+          "prompt_tokens_per_second": 1278.04,
+          "hardware": {
+            "samples": 61,
+            "max_system_ram_used_bytes": 22120972288,
+            "mean_system_ram_used_bytes": 13933046263.606558,
+            "max_system_ram_percent": 64.5,
+            "mean_system_ram_percent": 40.65081967213114,
+            "max_cpu_percent": 56.2,
+            "mean_cpu_percent": 27.495081967213114,
+            "max_python_process_rss_bytes": 78233600,
+            "mean_python_process_rss_bytes": 78213992.91803278,
+            "max_ollama_process_rss_bytes": 148332544,
+            "mean_ollama_process_rss_bytes": 147562361.70491803,
+            "max_gpu_mem_mb": 7115.0,
+            "mean_gpu_mem_mb": 6389.360655737705,
+            "max_gpu_util_percent": 77.0,
+            "mean_gpu_util_percent": 16.80327868852459,
+            "max_gpu_temperature_c": 54.1,
+            "mean_gpu_temperature_c": 51.467213114754095,
+            "max_gpu_power_w": 69.53,
+            "mean_gpu_power_w": 43.8527868852459,
+            "estimated_gpu_joules": 3105.6375621390343
+          }
+        },
+        {
+          "request_id": "2603.29112v1__rep1:r1:defense",
+          "role": "proposer_defense",
+          "model": "qwen3.5:4b-bf16",
+          "attempt": 0,
+          "success": true,
+          "retried": false,
+          "num_predict": 2200,
+          "num_ctx": 6144,
+          "temperature": 0,
+          "repeat_penalty": null,
+          "repeat_last_n": null,
+          "recovery_mode": null,
+          "seed": 42,
+          "done_reason": "stop",
+          "wall_seconds": 69.46883890000026,
+          "load_seconds": 7.2718287,
+          "prompt_eval_seconds": 3.972588,
+          "eval_seconds": 58.077959,
+          "total_server_seconds": 69.3378972,
+          "prompt_tokens": 1578,
+          "generated_tokens": 418,
+          "tokens_per_second": 7.2,
+          "prompt_tokens_per_second": 397.22,
+          "hardware": {
+            "samples": 58,
+            "max_system_ram_used_bytes": 15456219136,
+            "mean_system_ram_used_bytes": 15131649624.275862,
+            "max_system_ram_percent": 45.1,
+            "mean_system_ram_percent": 44.172413793103445,
+            "max_cpu_percent": 59.6,
+            "mean_cpu_percent": 50.06206896551724,
+            "max_python_process_rss_bytes": 78364672,
+            "mean_python_process_rss_bytes": 78359869.79310344,
+            "max_ollama_process_rss_bytes": 148279296,
+            "mean_ollama_process_rss_bytes": 148160300.13793105,
+            "max_gpu_mem_mb": 6831.0,
+            "mean_gpu_mem_mb": 6503.4655172413795,
+            "max_gpu_util_percent": 99.0,
+            "mean_gpu_util_percent": 31.948275862068964,
+            "max_gpu_temperature_c": 59.1,
+            "mean_gpu_temperature_c": 53.710344827586205,
+            "max_gpu_power_w": 113.98,
+            "mean_gpu_power_w": 62.59344827586207,
+            "estimated_gpu_joules": 4310.763157088757
+          }
+        },
+        {
+          "request_id": "2603.29112v1__rep1:r1:referee",
+          "role": "referee",
+          "model": "gemma4:e4b-it-bf16",
+          "attempt": 0,
+          "success": true,
+          "retried": false,
+          "num_predict": 1700,
+          "num_ctx": 4096,
+          "temperature": 0,
+          "repeat_penalty": null,
+          "repeat_last_n": null,
+          "recovery_mode": null,
+          "seed": 42,
+          "done_reason": "stop",
+          "wall_seconds": 153.90984990000015,
+          "load_seconds": 64.2346887,
+          "prompt_eval_seconds": 6.924778,
+          "eval_seconds": 82.622361,
+          "total_server_seconds": 153.7965083,
+          "prompt_tokens": 1305,
+          "generated_tokens": 495,
+          "tokens_per_second": 5.99,
+          "prompt_tokens_per_second": 188.45,
+          "hardware": {
+            "samples": 130,
+            "max_system_ram_used_bytes": 16673751040,
+            "mean_system_ram_used_bytes": 16050610869.169231,
+            "max_system_ram_percent": 48.7,
+            "mean_system_ram_percent": 46.83307692307692,
+            "max_cpu_percent": 56.1,
+            "mean_cpu_percent": 33.715384615384615,
+            "max_python_process_rss_bytes": 78393344,
+            "mean_python_process_rss_bytes": 78367665.23076923,
+            "max_ollama_process_rss_bytes": 148557824,
+            "mean_ollama_process_rss_bytes": 147635341.7846154,
+            "max_gpu_mem_mb": 6943.0,
+            "mean_gpu_mem_mb": 6635.007692307692,
+            "max_gpu_util_percent": 97.0,
+            "mean_gpu_util_percent": 17.176923076923078,
+            "max_gpu_temperature_c": 54.7,
+            "mean_gpu_temperature_c": 50.92076923076923,
+            "max_gpu_power_w": 71.6,
+            "mean_gpu_power_w": 44.743923076923075,
+            "estimated_gpu_joules": 6861.3239953327175
+          }
+        }
+      ]
+    }
+  ],
+  "seconds_debate": 294.8203122999994,
+  "seconds_end_to_end": 1388.5122483999994,
+  "resumed_from_saved_single": false,
+  "repetition": 1,
+  "paper_sha256": "f25b8f5523c8ba381a28bd6f9a367a847aa6244a1ba3715d7f97709c07e3d0e5"
+}

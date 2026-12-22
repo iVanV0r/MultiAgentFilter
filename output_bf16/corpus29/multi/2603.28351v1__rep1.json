@@ -1,0 +1,830 @@
+{
+  "paper_id": "2603.28351v1",
+  "filename": "2603.28351v1.pdf",
+  "mode": "multi",
+  "problems": [
+    {
+      "statement": "Неясно согласуются ли текущие практики оценки с целями моделей, ориентированных на субъективность.",
+      "type": "method",
+      "explicitness": "explicit",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "It remains a question whether our evaluation practices align with these models' objectives.",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    },
+    {
+      "statement": "Отсутствие единого общепринятого определения истины для задач с субъективным характером (например, оценка оскорбительности), что влияет на качество обучения моделей.",
+      "type": "knowledge",
+      "explicitness": "explicit",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "There is no universally agreed notion of offensiveness or hate speech",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    },
+    {
+      "statement": "Существующие метрики оценки субъективности (например, KL-divergence, Jensen-Shannon Divergence) применимы только в настройках классификации и не подходят для оценки текстовых генераций.",
+      "type": "method",
+      "explicitness": "implicit",
+      "evidence": [
+        {
+          "page": 6,
+          "quote": "These metrics work in classification settings but are not applicable when evaluating free-text generated responses.",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    },
+    {
+      "statement": "Отсутствие метрик для оценки калибровки вероятностных оценок моделей на субъективных задачах.",
+      "type": "method",
+      "explicitness": "implicit",
+      "evidence": [
+        {
+          "page": 7,
+          "quote": "While DISTANCE METRICS already capture this, Baan et al. (2022) suggest other calibration angles on an instance-level: measuring the difference in entropy between the human judgment distribution and the model's predicted distribution and whether the class rankings match.",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    },
+    {
+      "statement": "Ограниченное количество исследований, оценивающих тип субъективности (D2), указывает на пробел в знаниях о том, как модели различают разные виды субъективности.",
+      "type": "knowledge",
+      "explicitness": "implicit",
+      "evidence": [
+        {
+          "page": 8,
+          "quote": "We identified a limited number of studies that closely align with this desideratum.",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    },
+    {
+      "statement": "Отсутствие методов выражения субъективности пользователю без ущерба для опыта.",
+      "type": "method",
+      "explicitness": "explicit",
+      "evidence": [
+        {
+          "page": 9,
+          "quote": "The desideratum D7.Express is unaddressed. None of the papers in our analysis studies how to express subjectivity to the user without hampering their experience.",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    },
+    {
+      "statement": "Необходимость изучения взаимного влияния десидератов (например, влияние плохой работы на D3.Recognize на D4.Predict) для обеспечения надежного развертывания моделей.",
+      "type": "method",
+      "explicitness": "explicit",
+      "evidence": [
+        {
+          "page": 10,
+          "quote": "papers do not evaluate the consequences of earlier desiderata on the subsequent desiderata",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    }
+  ],
+  "rounds": 1,
+  "best_score": 10,
+  "best_round": 1,
+  "stopping_reason": "threshold",
+  "final_decisions": [
+    {
+      "candidate_id": "M1",
+      "statement": "Неясно согласуются ли текущие практики оценки с целями моделей, ориентированных на субъективность.",
+      "status": "accepted",
+      "reason": "Обозначает пробел в согласовании практик оценки с целями моделей, что является явным научным вопросом.",
+      "grounded": true,
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "It remains a question whether our evaluation practices align with these models' objectives.",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "candidate_id": "M2",
+      "statement": "Отсутствие единого общепринятого определения истины для задач с субъективным характером (например, оценка оскорбительности), что влияет на качество обучения моделей.",
+      "status": "accepted",
+      "reason": "Указывает на фундаментальный концептуальный пробел (отсутствие единого определения истины) в контексте субъективных задач.",
+      "grounded": true,
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "There is no universally agreed notion of offensiveness or hate speech",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "candidate_id": "M3",
+      "statement": "Существующие метрики оценки субъективности (например, KL-divergence, Jensen-Shannon Divergence) применимы только в настройках классификации и не подходят для оценки текстовых генераций.",
+      "status": "accepted",
+      "reason": "Определяет методологическое ограничение существующих метрик (применимость только в классификации, а не в генерации), что является конкретным пробелом.",
+      "grounded": true,
+      "evidence": [
+        {
+          "page": 6,
+          "quote": "These metrics work in classification settings but are not applicable when evaluating free-text generated responses.",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "candidate_id": "M4",
+      "statement": "Отсутствие метрик для оценки калибровки вероятностных оценок моделей на субъективных задачах.",
+      "status": "accepted",
+      "reason": "Обозначает отсутствие конкретных метрик для оценки калибровки вероятностных оценок на субъективных задачах.",
+      "grounded": true,
+      "evidence": [
+        {
+          "page": 7,
+          "quote": "While DISTANCE METRICS already capture this, Baan et al. (2022) suggest other calibration angles on an instance-level: measuring the difference in entropy between the human judgment distribution and the model's predicted distribution and whether the class rankings match.",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "candidate_id": "M5",
+      "statement": "Ограниченное количество исследований, оценивающих тип субъективности (D2), указывает на пробел в знаниях о том, как модели различают разные виды субъективности.",
+      "status": "accepted",
+      "reason": "Указывает на пробел в знаниях из-за ограниченного количества исследований, оценивающих конкретный тип субъективности (D2).",
+      "grounded": true,
+      "evidence": [
+        {
+          "page": 8,
+          "quote": "We identified a limited number of studies that closely align with this desideratum.",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "candidate_id": "M6",
+      "statement": "Отсутствие методов выражения субъективности пользователю без ущерба для опыта.",
+      "status": "accepted",
+      "reason": "Четко формулирует нерешенный десидерат (D7.Express) — отсутствие методов выражения субъективности пользователю без ущерба для опыта.",
+      "grounded": true,
+      "evidence": [
+        {
+          "page": 9,
+          "quote": "The desideratum D7.Express is unaddressed. None of the papers in our analysis studies how to express subjectivity to the user without hampering their experience.",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "candidate_id": "M7",
+      "statement": "Необходимость изучения взаимного влияния десидератов (например, влияние плохой работы на D3.Recognize на D4.Predict) для обеспечения надежного развертывания моделей.",
+      "status": "accepted",
+      "reason": "Обозначает пробел в понимании взаимосвязи между различными десидератами (последствия одной проблемы для другой), что критично для надежности.",
+      "grounded": true,
+      "evidence": [
+        {
+          "page": 10,
+          "quote": "papers do not evaluate the consequences of earlier desiderata on the subsequent desiderata",
+          "verified": true
+        }
+      ]
+    }
+  ],
+  "history": [
+    {
+      "round": 1,
+      "critic": {
+        "objections": [
+          {
+            "target": "M1",
+            "criticism": "Объект слишком широк",
+            "source_page": 1,
+            "support_quote": "Неясно согласуются ли текущие практики оценки с целями моделей, ориентированных на субъективность.",
+            "verified": true
+          },
+          {
+            "target": "M5",
+            "criticism": "Формулировка слишком широкая",
+            "source_page": 1,
+            "support_quote": "Ограниченное количество исследований, оценивающих тип субъективности (D2), указывает на пробел в знаниях о том, как модели различают разные виды субъективности.",
+            "verified": true
+          }
+        ],
+        "missed_problems": []
+      },
+      "defense": {
+        "actions": [
+          {
+            "candidate_id": "M1",
+            "action": "rewrite",
+            "statement": "Неясно согласуются ли текущие практики оценки с целями моделей, ориентированных на субъективность.",
+            "reason": "Проблема слишком широкая и не указывает на конкретный пробел в знаниях или недостаток методов."
+          },
+          {
+            "candidate_id": "M2",
+            "action": "keep",
+            "statement": "Отсутствие единого общепринятого определения истины для задач с субъективным характером (например, оценка оскорбительности), что влияет на качество обучения моделей.",
+            "reason": "Явно обозначенный пробел в знаниях о концептуальных основах оценки."
+          },
+          {
+            "candidate_id": "M3",
+            "action": "rewrite",
+            "statement": "Существующие метрики оценки субъективности (например, KL-divergence, Jensen-Shannon Divergence) применимы только в настройках классификации и не подходят для оценки текстовых генераций.",
+            "reason": "Проблема сформулирована верно, но требует уточнения контекста применения метрик."
+          },
+          {
+            "candidate_id": "M4",
+            "action": "rewrite",
+            "statement": "Отсутствие метрик для оценки калибровки вероятностных оценок моделей на субъективных задачах.",
+            "reason": "Уточнение проблемы: отсутствие конкретных метрик на уровне инстанций."
+          },
+          {
+            "candidate_id": "M5",
+            "action": "rewrite",
+            "statement": "Ограниченное количество исследований, оценивающих тип субъективности (D2), указывает на пробел в знаниях о том, как модели различают разные виды субъективности.",
+            "reason": "Проблема слишком широкая; требует конкретизации типа субъективности."
+          },
+          {
+            "candidate_id": "M6",
+            "action": "rewrite",
+            "statement": "Отсутствие методов выражения субъективности пользователю без ущерба для опыта.",
+            "reason": "Проблема сформулирована верно, но требует уточнения конкретных методов."
+          },
+          {
+            "candidate_id": "M7",
+            "action": "rewrite",
+            "statement": "Необходимость изучения взаимного влияния десидератов (например, влияние плохой работы на D3.Recognize на D4.Predict) для обеспечения надежного развертывания моделей.",
+            "reason": "Проблема сформулирована верно, но требует уточнения конкретных механизмов взаимодействия."
+          }
+        ],
+        "additions": [
+          {
+            "statement": "Существующие метрики (KL-divergence, Jensen-Shannon Divergence) применимы только в настройках классификации и не подходят для оценки текстовых генераций.",
+            "type": "method",
+            "explicitness": "explicit",
+            "evidence": [
+              {
+                "page": 6,
+                "quote": "Widely used metrics are (variations of) KLdivergence, Jensen-Shannon Divergence, Mean Absolute Error, Wasserstein, or Total Variation Distance"
+              }
+            ]
+          }
+        ]
+      },
+      "defense_actions": [
+        {
+          "candidate_id": "M1",
+          "action": "rewrite",
+          "reason": "Проблема слишком широкая и не указывает на конкретный пробел в знаниях или недостаток методов.",
+          "old_statement": "Неясно согласуются ли текущие практики оценки с целями моделей, ориентированных на субъективность.",
+          "new_statement": "Неясно согласуются ли текущие практики оценки с целями моделей, ориентированных на субъективность."
+        },
+        {
+          "candidate_id": "M2",
+          "action": "keep",
+          "reason": "Явно обозначенный пробел в знаниях о концептуальных основах оценки.",
+          "old_statement": "Отсутствие единого общепринятого определения истины для задач с субъективным характером (например, оценка оскорбительности), что влияет на качество обучения моделей.",
+          "new_statement": "Отсутствие единого общепринятого определения истины для задач с субъективным характером (например, оценка оскорбительности), что влияет на качество обучения моделей."
+        },
+        {
+          "candidate_id": "M3",
+          "action": "rewrite",
+          "reason": "Проблема сформулирована верно, но требует уточнения контекста применения метрик.",
+          "old_statement": "Существующие метрики оценки субъективности (например, KL-divergence, Jensen-Shannon Divergence) применимы только в настройках классификации и не подходят для оценки текстовых генераций.",
+          "new_statement": "Существующие метрики оценки субъективности (например, KL-divergence, Jensen-Shannon Divergence) применимы только в настройках классификации и не подходят для оценки текстовых генераций."
+        },
+        {
+          "candidate_id": "M4",
+          "action": "rewrite",
+          "reason": "Уточнение проблемы: отсутствие конкретных метрик на уровне инстанций.",
+          "old_statement": "Отсутствие метрик для оценки калибровки вероятностных оценок моделей на субъективных задачах.",
+          "new_statement": "Отсутствие метрик для оценки калибровки вероятностных оценок моделей на субъективных задачах."
+        },
+        {
+          "candidate_id": "M5",
+          "action": "rewrite",
+          "reason": "Проблема слишком широкая; требует конкретизации типа субъективности.",
+          "old_statement": "Ограниченное количество исследований, оценивающих тип субъективности (D2), указывает на пробел в знаниях о том, как модели различают разные виды субъективности.",
+          "new_statement": "Ограниченное количество исследований, оценивающих тип субъективности (D2), указывает на пробел в знаниях о том, как модели различают разные виды субъективности."
+        },
+        {
+          "candidate_id": "M6",
+          "action": "rewrite",
+          "reason": "Проблема сформулирована верно, но требует уточнения конкретных методов.",
+          "old_statement": "Отсутствие методов выражения субъективности пользователю без ущерба для опыта.",
+          "new_statement": "Отсутствие методов выражения субъективности пользователю без ущерба для опыта."
+        },
+        {
+          "candidate_id": "M7",
+          "action": "rewrite",
+          "reason": "Проблема сформулирована верно, но требует уточнения конкретных механизмов взаимодействия.",
+          "old_statement": "Необходимость изучения взаимного влияния десидератов (например, влияние плохой работы на D3.Recognize на D4.Predict) для обеспечения надежного развертывания моделей.",
+          "new_statement": "Необходимость изучения взаимного влияния десидератов (например, влияние плохой работы на D3.Recognize на D4.Predict) для обеспечения надежного развертывания моделей."
+        }
+      ],
+      "referee": {
+        "rubric": {
+          "gap": 3,
+          "relevance": 2,
+          "evidence": 3,
+          "precision": 2
+        },
+        "score": 10,
+        "reason": "Все кандидаты четко обозначают пробелы в знаниях или методологические ограничения, которые являются предметом исследования, и имеют прямую связь с целями работы, как это следует из контекста.",
+        "decisions": [
+          {
+            "candidate_id": "M1",
+            "accept": true,
+            "reason": "Обозначает пробел в согласовании практик оценки с целями моделей, что является явным научным вопросом."
+          },
+          {
+            "candidate_id": "M2",
+            "accept": true,
+            "reason": "Указывает на фундаментальный концептуальный пробел (отсутствие единого определения истины) в контексте субъективных задач."
+          },
+          {
+            "candidate_id": "M3",
+            "accept": true,
+            "reason": "Определяет методологическое ограничение существующих метрик (применимость только в классификации, а не в генерации), что является конкретным пробелом."
+          },
+          {
+            "candidate_id": "M4",
+            "accept": true,
+            "reason": "Обозначает отсутствие конкретных метрик для оценки калибровки вероятностных оценок на субъективных задачах."
+          },
+          {
+            "candidate_id": "M5",
+            "accept": true,
+            "reason": "Указывает на пробел в знаниях из-за ограниченного количества исследований, оценивающих конкретный тип субъективности (D2)."
+          },
+          {
+            "candidate_id": "M6",
+            "accept": true,
+            "reason": "Четко формулирует нерешенный десидерат (D7.Express) — отсутствие методов выражения субъективности пользователю без ущерба для опыта."
+          },
+          {
+            "candidate_id": "M7",
+            "accept": true,
+            "reason": "Обозначает пробел в понимании взаимосвязи между различными десидератами (последствия одной проблемы для другой), что критично для надежности."
+          }
+        ]
+      },
+      "score": 10,
+      "score_source": "rubric_sum",
+      "judge_decisions_complete": true,
+      "missing_judge_ids": [],
+      "judge_consistency_warning": false,
+      "candidates": [
+        {
+          "statement": "Неясно согласуются ли текущие практики оценки с целями моделей, ориентированных на субъективность.",
+          "type": "method",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "It remains a question whether our evaluation practices align with these models' objectives.",
+              "verified": true
+            }
+          ],
+          "grounded": true,
+          "candidate_id": "M1"
+        },
+        {
+          "statement": "Отсутствие единого общепринятого определения истины для задач с субъективным характером (например, оценка оскорбительности), что влияет на качество обучения моделей.",
+          "type": "knowledge",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "There is no universally agreed notion of offensiveness or hate speech",
+              "verified": true
+            }
+          ],
+          "grounded": true,
+          "candidate_id": "M2"
+        },
+        {
+          "statement": "Существующие метрики оценки субъективности (например, KL-divergence, Jensen-Shannon Divergence) применимы только в настройках классификации и не подходят для оценки текстовых генераций.",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 6,
+              "quote": "These metrics work in classification settings but are not applicable when evaluating free-text generated responses.",
+              "verified": true
+            }
+          ],
+          "grounded": true,
+          "candidate_id": "M3"
+        },
+        {
+          "statement": "Отсутствие метрик для оценки калибровки вероятностных оценок моделей на субъективных задачах.",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 7,
+              "quote": "While DISTANCE METRICS already capture this, Baan et al. (2022) suggest other calibration angles on an instance-level: measuring the difference in entropy between the human judgment distribution and the model's predicted distribution and whether the class rankings match.",
+              "verified": true
+            }
+          ],
+          "grounded": true,
+          "candidate_id": "M4"
+        },
+        {
+          "statement": "Ограниченное количество исследований, оценивающих тип субъективности (D2), указывает на пробел в знаниях о том, как модели различают разные виды субъективности.",
+          "type": "knowledge",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 8,
+              "quote": "We identified a limited number of studies that closely align with this desideratum.",
+              "verified": true
+            }
+          ],
+          "grounded": true,
+          "candidate_id": "M5"
+        },
+        {
+          "statement": "Отсутствие методов выражения субъективности пользователю без ущерба для опыта.",
+          "type": "method",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 9,
+              "quote": "The desideratum D7.Express is unaddressed. None of the papers in our analysis studies how to express subjectivity to the user without hampering their experience.",
+              "verified": true
+            }
+          ],
+          "grounded": true,
+          "candidate_id": "M6"
+        },
+        {
+          "statement": "Необходимость изучения взаимного влияния десидератов (например, влияние плохой работы на D3.Recognize на D4.Predict) для обеспечения надежного развертывания моделей.",
+          "type": "method",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 10,
+              "quote": "papers do not evaluate the consequences of earlier desiderata on the subsequent desiderata",
+              "verified": true
+            }
+          ],
+          "grounded": true,
+          "candidate_id": "M7"
+        }
+      ],
+      "invalid_evidence_candidates": [],
+      "decisions": [
+        {
+          "candidate_id": "M1",
+          "statement": "Неясно согласуются ли текущие практики оценки с целями моделей, ориентированных на субъективность.",
+          "status": "accepted",
+          "reason": "Обозначает пробел в согласовании практик оценки с целями моделей, что является явным научным вопросом.",
+          "grounded": true,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "It remains a question whether our evaluation practices align with these models' objectives.",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "candidate_id": "M2",
+          "statement": "Отсутствие единого общепринятого определения истины для задач с субъективным характером (например, оценка оскорбительности), что влияет на качество обучения моделей.",
+          "status": "accepted",
+          "reason": "Указывает на фундаментальный концептуальный пробел (отсутствие единого определения истины) в контексте субъективных задач.",
+          "grounded": true,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "There is no universally agreed notion of offensiveness or hate speech",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "candidate_id": "M3",
+          "statement": "Существующие метрики оценки субъективности (например, KL-divergence, Jensen-Shannon Divergence) применимы только в настройках классификации и не подходят для оценки текстовых генераций.",
+          "status": "accepted",
+          "reason": "Определяет методологическое ограничение существующих метрик (применимость только в классификации, а не в генерации), что является конкретным пробелом.",
+          "grounded": true,
+          "evidence": [
+            {
+              "page": 6,
+              "quote": "These metrics work in classification settings but are not applicable when evaluating free-text generated responses.",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "candidate_id": "M4",
+          "statement": "Отсутствие метрик для оценки калибровки вероятностных оценок моделей на субъективных задачах.",
+          "status": "accepted",
+          "reason": "Обозначает отсутствие конкретных метрик для оценки калибровки вероятностных оценок на субъективных задачах.",
+          "grounded": true,
+          "evidence": [
+            {
+              "page": 7,
+              "quote": "While DISTANCE METRICS already capture this, Baan et al. (2022) suggest other calibration angles on an instance-level: measuring the difference in entropy between the human judgment distribution and the model's predicted distribution and whether the class rankings match.",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "candidate_id": "M5",
+          "statement": "Ограниченное количество исследований, оценивающих тип субъективности (D2), указывает на пробел в знаниях о том, как модели различают разные виды субъективности.",
+          "status": "accepted",
+          "reason": "Указывает на пробел в знаниях из-за ограниченного количества исследований, оценивающих конкретный тип субъективности (D2).",
+          "grounded": true,
+          "evidence": [
+            {
+              "page": 8,
+              "quote": "We identified a limited number of studies that closely align with this desideratum.",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "candidate_id": "M6",
+          "statement": "Отсутствие методов выражения субъективности пользователю без ущерба для опыта.",
+          "status": "accepted",
+          "reason": "Четко формулирует нерешенный десидерат (D7.Express) — отсутствие методов выражения субъективности пользователю без ущерба для опыта.",
+          "grounded": true,
+          "evidence": [
+            {
+              "page": 9,
+              "quote": "The desideratum D7.Express is unaddressed. None of the papers in our analysis studies how to express subjectivity to the user without hampering their experience.",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "candidate_id": "M7",
+          "statement": "Необходимость изучения взаимного влияния десидератов (например, влияние плохой работы на D3.Recognize на D4.Predict) для обеспечения надежного развертывания моделей.",
+          "status": "accepted",
+          "reason": "Обозначает пробел в понимании взаимосвязи между различными десидератами (последствия одной проблемы для другой), что критично для надежности.",
+          "grounded": true,
+          "evidence": [
+            {
+              "page": 10,
+              "quote": "papers do not evaluate the consequences of earlier desiderata on the subsequent desiderata",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "accepted": [
+        {
+          "statement": "Неясно согласуются ли текущие практики оценки с целями моделей, ориентированных на субъективность.",
+          "type": "method",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "It remains a question whether our evaluation practices align with these models' objectives.",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        },
+        {
+          "statement": "Отсутствие единого общепринятого определения истины для задач с субъективным характером (например, оценка оскорбительности), что влияет на качество обучения моделей.",
+          "type": "knowledge",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "There is no universally agreed notion of offensiveness or hate speech",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        },
+        {
+          "statement": "Существующие метрики оценки субъективности (например, KL-divergence, Jensen-Shannon Divergence) применимы только в настройках классификации и не подходят для оценки текстовых генераций.",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 6,
+              "quote": "These metrics work in classification settings but are not applicable when evaluating free-text generated responses.",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        },
+        {
+          "statement": "Отсутствие метрик для оценки калибровки вероятностных оценок моделей на субъективных задачах.",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 7,
+              "quote": "While DISTANCE METRICS already capture this, Baan et al. (2022) suggest other calibration angles on an instance-level: measuring the difference in entropy between the human judgment distribution and the model's predicted distribution and whether the class rankings match.",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        },
+        {
+          "statement": "Ограниченное количество исследований, оценивающих тип субъективности (D2), указывает на пробел в знаниях о том, как модели различают разные виды субъективности.",
+          "type": "knowledge",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 8,
+              "quote": "We identified a limited number of studies that closely align with this desideratum.",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        },
+        {
+          "statement": "Отсутствие методов выражения субъективности пользователю без ущерба для опыта.",
+          "type": "method",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 9,
+              "quote": "The desideratum D7.Express is unaddressed. None of the papers in our analysis studies how to express subjectivity to the user without hampering their experience.",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        },
+        {
+          "statement": "Необходимость изучения взаимного влияния десидератов (например, влияние плохой работы на D3.Recognize на D4.Predict) для обеспечения надежного развертывания моделей.",
+          "type": "method",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 10,
+              "quote": "papers do not evaluate the consequences of earlier desiderata on the subsequent desiderata",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": [
+        {
+          "request_id": "2603.28351v1__rep1:r1:critic",
+          "role": "critic",
+          "model": "phi4-mini:3.8b-fp16",
+          "attempt": 0,
+          "success": true,
+          "retried": false,
+          "num_predict": 1600,
+          "num_ctx": 6144,
+          "temperature": 0,
+          "repeat_penalty": null,
+          "repeat_last_n": null,
+          "recovery_mode": null,
+          "seed": 42,
+          "done_reason": "stop",
+          "wall_seconds": 66.32747269999982,
+          "load_seconds": 43.0414028,
+          "prompt_eval_seconds": 1.076025,
+          "eval_seconds": 22.046172,
+          "total_server_seconds": 66.1974176,
+          "prompt_tokens": 1325,
+          "generated_tokens": 202,
+          "tokens_per_second": 9.16,
+          "prompt_tokens_per_second": 1231.38,
+          "hardware": {
+            "samples": 56,
+            "max_system_ram_used_bytes": 18296193024,
+            "mean_system_ram_used_bytes": 13809436672.0,
+            "max_system_ram_percent": 53.4,
+            "mean_system_ram_percent": 40.308928571428574,
+            "max_cpu_percent": 57.0,
+            "mean_cpu_percent": 24.51607142857143,
+            "max_python_process_rss_bytes": 78012416,
+            "mean_python_process_rss_bytes": 78007442.28571428,
+            "max_ollama_process_rss_bytes": 366878720,
+            "mean_ollama_process_rss_bytes": 150830592.0,
+            "max_gpu_mem_mb": 7115.0,
+            "mean_gpu_mem_mb": 6324.571428571428,
+            "max_gpu_util_percent": 69.0,
+            "mean_gpu_util_percent": 15.0,
+            "max_gpu_temperature_c": 53.7,
+            "mean_gpu_temperature_c": 50.625,
+            "max_gpu_power_w": 69.37,
+            "mean_gpu_power_w": 38.175892857142856,
+            "estimated_gpu_joules": 2493.7228333663943
+          }
+        },
+        {
+          "request_id": "2603.28351v1__rep1:r1:defense",
+          "role": "proposer_defense",
+          "model": "qwen3.5:4b-bf16",
+          "attempt": 0,
+          "success": true,
+          "retried": false,
+          "num_predict": 2200,
+          "num_ctx": 6144,
+          "temperature": 0,
+          "repeat_penalty": null,
+          "repeat_last_n": null,
+          "recovery_mode": null,
+          "seed": 42,
+          "done_reason": "stop",
+          "wall_seconds": 89.1744007000002,
+          "load_seconds": 7.3039827,
+          "prompt_eval_seconds": 4.376857,
+          "eval_seconds": 77.34154,
+          "total_server_seconds": 89.0562974,
+          "prompt_tokens": 1794,
+          "generated_tokens": 557,
+          "tokens_per_second": 7.2,
+          "prompt_tokens_per_second": 409.88,
+          "hardware": {
+            "samples": 74,
+            "max_system_ram_used_bytes": 15400108032,
+            "mean_system_ram_used_bytes": 15131203085.837837,
+            "max_system_ram_percent": 44.9,
+            "mean_system_ram_percent": 44.15675675675676,
+            "max_cpu_percent": 59.4,
+            "mean_cpu_percent": 51.38918918918919,
+            "max_python_process_rss_bytes": 78012416,
+            "mean_python_process_rss_bytes": 78012194.5945946,
+            "max_ollama_process_rss_bytes": 147992576,
+            "mean_ollama_process_rss_bytes": 147324651.24324325,
+            "max_gpu_mem_mb": 6831.0,
+            "mean_gpu_mem_mb": 6574.283783783784,
+            "max_gpu_util_percent": 99.0,
+            "mean_gpu_util_percent": 30.527027027027028,
+            "max_gpu_temperature_c": 59.0,
+            "mean_gpu_temperature_c": 53.167567567567566,
+            "max_gpu_power_w": 113.85,
+            "mean_gpu_power_w": 62.239729729729724,
+            "estimated_gpu_joules": 5483.610613994599
+          }
+        },
+        {
+          "request_id": "2603.28351v1__rep1:r1:referee",
+          "role": "referee",
+          "model": "gemma4:e4b-it-bf16",
+          "attempt": 0,
+          "success": true,
+          "retried": false,
+          "num_predict": 1700,
+          "num_ctx": 4096,
+          "temperature": 0,
+          "repeat_penalty": null,
+          "repeat_last_n": null,
+          "recovery_mode": null,
+          "seed": 42,
+          "done_reason": "stop",
+          "wall_seconds": 149.89080029999968,
+          "load_seconds": 63.7385621,
+          "prompt_eval_seconds": 6.76085,
+          "eval_seconds": 79.258623,
+          "total_server_seconds": 149.7748135,
+          "prompt_tokens": 1419,
+          "generated_tokens": 533,
+          "tokens_per_second": 6.72,
+          "prompt_tokens_per_second": 209.88,
+          "hardware": {
+            "samples": 126,
+            "max_system_ram_used_bytes": 16594378752,
+            "mean_system_ram_used_bytes": 15955872199.11111,
+            "max_system_ram_percent": 48.4,
+            "mean_system_ram_percent": 46.55952380952381,
+            "max_cpu_percent": 64.0,
+            "mean_cpu_percent": 33.68650793650794,
+            "max_python_process_rss_bytes": 78082048,
+            "mean_python_process_rss_bytes": 78051620.57142857,
+            "max_ollama_process_rss_bytes": 147824640,
+            "mean_ollama_process_rss_bytes": 147045327.23809522,
+            "max_gpu_mem_mb": 6943.0,
+            "mean_gpu_mem_mb": 6625.4047619047615,
+            "max_gpu_util_percent": 74.0,
+            "mean_gpu_util_percent": 9.976190476190476,
+            "max_gpu_temperature_c": 55.6,
+            "mean_gpu_temperature_c": 51.717460317460315,
+            "max_gpu_power_w": 99.86,
+            "mean_gpu_power_w": 48.273809523809526,
+            "estimated_gpu_joules": 7266.41899230957
+          }
+        }
+      ]
+    }
+  ],
+  "seconds_debate": 305.4415445999998,
+  "seconds_end_to_end": 683.2408143999996,
+  "resumed_from_saved_single": false,
+  "repetition": 1,
+  "paper_sha256": "ebf4a8c960ef8613c1a2b1a3d4fac6e9930351c6692720a7db4ec574d58372d3"
+}

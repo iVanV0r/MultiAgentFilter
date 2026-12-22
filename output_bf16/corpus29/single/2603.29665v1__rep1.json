@@ -1,0 +1,1592 @@
+{
+  "paper_id": "2603.29665v1",
+  "filename": "2603.29665v1.pdf",
+  "mode": "single",
+  "problems": [
+    {
+      "statement": "Существующие методы оценки соблюдения политик в агентных системах, основанные на сравнении конечного состояния с эталоном, могут пропускать скрытые сбои (near-misses), когда агенты игнорируют необходимые проверки политики, но достигают правильного результата из-за благоприятных обстоятельств.",
+      "type": "method",
+      "explicitness": "explicit",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "While this approach detects explicit policy violations, it may overlook a more subtle class of issues in which agents bypass required policy checks, yet reach a correct outcome due to favorable circumstances.",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    },
+    {
+      "statement": "Традиционные методы оценки на основе референсных состояний (gold state) могут упускать более тонкие проблемы соблюдения политик, такие как скрытые провалы политики (latent policy failures), которые не приводят к изменению конечного состояния системы.",
+      "type": "method",
+      "explicitness": "implicit",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "Although not explicitly reported in prior work, our experiments suggest that policy violations account for approximately 25% of all simulation failures",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    },
+    {
+      "statement": "Существующие бенчмарки для оценки агентских рабочих процессов не обнаруживают скрытых сбоев (near-miss/latent failure), когда агенты пропускают необходимые проверки, но все же достигают желаемого результата.",
+      "type": "method",
+      "explicitness": "explicit",
+      "evidence": [
+        {
+          "page": 2,
+          "quote": "contemporary benchmarks typically assess only the final outcome of the trajectory",
+          "verified": true
+        },
+        {
+          "page": 2,
+          "quote": "We propose and evaluate a novel metric for detecting such previously overlooked near-miss cases",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    },
+    {
+      "statement": "Оценка соблюдения политик, регулирующих вызов инструментов, изменяющих состояние среды, имеет наибольшее влияние на безопасное развертывание агентских рабочих процессов.",
+      "type": "knowledge",
+      "explicitness": "implicit",
+      "evidence": [
+        {
+          "page": 2,
+          "quote": "Due to their mutating nature, we consider these policies to have the greatest impact on the safe deployment of agentic workflows.",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    },
+    {
+      "statement": "Отсутствие надежного механизма для предотвращения нарушений корпоративной политики при вызове инструментов агентами LLM, так как традиционные инструкции в промптах ненадежны.",
+      "type": "method",
+      "explicitness": "implicit",
+      "evidence": [
+        {
+          "page": 3,
+          "quote": "This design shifts policy enforcement from unreliable prompt instructions to explicit programmatic checks",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    },
+    {
+      "statement": "Недостаток данных о том, как агенты обрабатывают ситуации, когда они игнорируют проверку политики, но все равно достигают валидного результата (near-miss).",
+      "type": "data",
+      "explicitness": "explicit",
+      "evidence": [
+        {
+          "page": 4,
+          "quote": "(3) agent bypasses policy validation, yet the flow results in a valid outcome since the policy is not violated (near-miss, the subject of this study).",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    },
+    {
+      "statement": "Недостаток данных о том, насколько решения о соблюдении политики LLM основаны на фактическом состоянии системы.",
+      "type": "data",
+      "explicitness": "explicit",
+      "evidence": [
+        {
+          "page": 6,
+          "quote": "Our primary goal is to assess the extent to which policy-adherence decisions made by different LLMs are informed by the actual system state.",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    }
+  ],
+  "seconds_to_single": 453.87983560000066,
+  "chunk_events": [
+    {
+      "chunk": "C0000",
+      "section": "front_matter",
+      "pages": [
+        1
+      ],
+      "generated": 0,
+      "grounded": 0,
+      "raw": [],
+      "metrics": {
+        "request_id": "2603.29665v1__rep1:C0000",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 24.28792590000012,
+        "load_seconds": 22.6527595,
+        "prompt_eval_seconds": 1.065372,
+        "eval_seconds": 0.448937,
+        "total_server_seconds": 24.1717999,
+        "prompt_tokens": 290,
+        "generated_tokens": 5,
+        "tokens_per_second": 11.14,
+        "prompt_tokens_per_second": 272.21,
+        "hardware": {
+          "samples": 21,
+          "max_system_ram_used_bytes": 16603205632,
+          "mean_system_ram_used_bytes": 14110528073.142857,
+          "max_system_ram_percent": 48.4,
+          "mean_system_ram_percent": 41.18571428571428,
+          "max_cpu_percent": 48.1,
+          "mean_cpu_percent": 13.8,
+          "max_python_process_rss_bytes": 79056896,
+          "mean_python_process_rss_bytes": 79056115.8095238,
+          "max_ollama_process_rss_bytes": 148197376,
+          "mean_ollama_process_rss_bytes": 148114480.76190478,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 5734.0,
+          "max_gpu_util_percent": 72.0,
+          "mean_gpu_util_percent": 10.380952380952381,
+          "max_gpu_temperature_c": 56.6,
+          "mean_gpu_temperature_c": 53.4952380952381,
+          "max_gpu_power_w": 83.62,
+          "mean_gpu_power_w": 40.92333333333333,
+          "estimated_gpu_joules": 915.4090960025787
+        }
+      }
+    },
+    {
+      "chunk": "C0001",
+      "section": "abstract",
+      "pages": [
+        1
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Существующие методы оценки соблюдения политик в агентных системах, основанные на сравнении конечного состояния с эталоном, могут пропускать скрытые сбои (near-misses), когда агенты игнорируют необходимые проверки политики, но достигают правильного результата из-за благоприятных обстоятельств.",
+          "type": "method",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "While this approach detects explicit policy violations, it may overlook a more subtle class of issues in which agents bypass required policy checks, yet reach a correct outcome due to favorable circumstances.",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.29665v1__rep1:C0001",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 18.202057500000592,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 1.55335,
+        "eval_seconds": 16.505518,
+        "total_server_seconds": 18.0672273,
+        "prompt_tokens": 533,
+        "generated_tokens": 126,
+        "tokens_per_second": 7.63,
+        "prompt_tokens_per_second": 343.13,
+        "hardware": {
+          "samples": 16,
+          "max_system_ram_used_bytes": 15428988928,
+          "mean_system_ram_used_bytes": 15413320448.0,
+          "max_system_ram_percent": 45.0,
+          "mean_system_ram_percent": 44.975,
+          "max_cpu_percent": 61.5,
+          "mean_cpu_percent": 51.21875,
+          "max_python_process_rss_bytes": 79056896,
+          "mean_python_process_rss_bytes": 79055872.0,
+          "max_ollama_process_rss_bytes": 147480576,
+          "mean_ollama_process_rss_bytes": 147474432.0,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 64.0,
+          "mean_gpu_util_percent": 33.5,
+          "max_gpu_temperature_c": 59.6,
+          "mean_gpu_temperature_c": 55.30625,
+          "max_gpu_power_w": 114.03,
+          "mean_gpu_power_w": 62.225625,
+          "estimated_gpu_joules": 1126.5342483329773
+        }
+      }
+    },
+    {
+      "chunk": "C0002",
+      "section": "introduction",
+      "pages": [
+        1
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Традиционные методы оценки на основе референсных состояний (gold state) могут упускать более тонкие проблемы соблюдения политик, такие как скрытые провалы политики (latent policy failures), которые не приводят к изменению конечного состояния системы.",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "Although not explicitly reported in prior work, our experiments suggest that policy violations account for approximately 25% of all simulation failures",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.29665v1__rep1:C0002",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 16.065505599999597,
+        "load_seconds": 0.0023686,
+        "prompt_eval_seconds": 2.134670999,
+        "eval_seconds": 13.797008,
+        "total_server_seconds": 15.9647345,
+        "prompt_tokens": 819,
+        "generated_tokens": 105,
+        "tokens_per_second": 7.61,
+        "prompt_tokens_per_second": 383.67,
+        "hardware": {
+          "samples": 14,
+          "max_system_ram_used_bytes": 15607980032,
+          "mean_system_ram_used_bytes": 15576765878.857143,
+          "max_system_ram_percent": 45.5,
+          "mean_system_ram_percent": 45.44285714285714,
+          "max_cpu_percent": 59.4,
+          "mean_cpu_percent": 50.300000000000004,
+          "max_python_process_rss_bytes": 79056896,
+          "mean_python_process_rss_bytes": 79055725.71428572,
+          "max_ollama_process_rss_bytes": 147480576,
+          "mean_ollama_process_rss_bytes": 147480576.0,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 97.0,
+          "mean_gpu_util_percent": 37.57142857142857,
+          "max_gpu_temperature_c": 57.7,
+          "mean_gpu_temperature_c": 54.75,
+          "max_gpu_power_w": 96.81,
+          "mean_gpu_power_w": 61.77214285714286,
+          "estimated_gpu_joules": 974.3640546536445
+        }
+      }
+    },
+    {
+      "chunk": "C0003",
+      "section": "introduction",
+      "pages": [
+        2
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Существующие бенчмарки для оценки агентских рабочих процессов не обнаруживают скрытых сбоев (near-miss/latent failure), когда агенты пропускают необходимые проверки, но все же достигают желаемого результата.",
+          "type": "method",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 2,
+              "quote": "contemporary benchmarks typically assess only the final outcome of the trajectory",
+              "verified": true
+            },
+            {
+              "page": 2,
+              "quote": "We propose and evaluate a novel metric for detecting such previously overlooked near-miss cases",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.29665v1__rep1:C0003",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 16.77533179999955,
+        "load_seconds": 0.002336,
+        "prompt_eval_seconds": 2.154395,
+        "eval_seconds": 14.470127,
+        "total_server_seconds": 16.6716444,
+        "prompt_tokens": 831,
+        "generated_tokens": 110,
+        "tokens_per_second": 7.6,
+        "prompt_tokens_per_second": 385.72,
+        "hardware": {
+          "samples": 14,
+          "max_system_ram_used_bytes": 15781957632,
+          "mean_system_ram_used_bytes": 15760301494.857143,
+          "max_system_ram_percent": 46.1,
+          "mean_system_ram_percent": 45.964285714285715,
+          "max_cpu_percent": 60.5,
+          "mean_cpu_percent": 50.23571428571429,
+          "max_python_process_rss_bytes": 79056896,
+          "mean_python_process_rss_bytes": 79055725.71428572,
+          "max_ollama_process_rss_bytes": 147480576,
+          "mean_ollama_process_rss_bytes": 147480576.0,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 97.0,
+          "mean_gpu_util_percent": 37.214285714285715,
+          "max_gpu_temperature_c": 57.3,
+          "mean_gpu_temperature_c": 54.35,
+          "max_gpu_power_w": 96.23,
+          "mean_gpu_power_w": 61.924285714285716,
+          "estimated_gpu_joules": 973.8894681811332
+        }
+      }
+    },
+    {
+      "chunk": "C0004",
+      "section": "related_work",
+      "pages": [
+        2
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Оценка соблюдения политик, регулирующих вызов инструментов, изменяющих состояние среды, имеет наибольшее влияние на безопасное развертывание агентских рабочих процессов.",
+          "type": "knowledge",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 2,
+              "quote": "Due to their mutating nature, we consider these policies to have the greatest impact on the safe deployment of agentic workflows.",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.29665v1__rep1:C0004",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 12.361423299998933,
+        "load_seconds": 0.002403,
+        "prompt_eval_seconds": 1.284332,
+        "eval_seconds": 10.9347,
+        "total_server_seconds": 12.2584937,
+        "prompt_tokens": 434,
+        "generated_tokens": 85,
+        "tokens_per_second": 7.77,
+        "prompt_tokens_per_second": 337.92,
+        "hardware": {
+          "samples": 11,
+          "max_system_ram_used_bytes": 15976714240,
+          "mean_system_ram_used_bytes": 15947078935.272728,
+          "max_system_ram_percent": 46.6,
+          "mean_system_ram_percent": 46.53636363636364,
+          "max_cpu_percent": 61.2,
+          "mean_cpu_percent": 49.2,
+          "max_python_process_rss_bytes": 79056896,
+          "mean_python_process_rss_bytes": 79055406.54545455,
+          "max_ollama_process_rss_bytes": 147480576,
+          "mean_ollama_process_rss_bytes": 147480576.0,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 96.0,
+          "mean_gpu_util_percent": 32.54545454545455,
+          "max_gpu_temperature_c": 56.8,
+          "mean_gpu_temperature_c": 53.61818181818182,
+          "max_gpu_power_w": 102.21,
+          "mean_gpu_power_w": 69.2309090909091,
+          "estimated_gpu_joules": 828.4271059322357
+        }
+      }
+    },
+    {
+      "chunk": "C0005",
+      "section": "related_work",
+      "pages": [
+        3
+      ],
+      "generated": 2,
+      "grounded": 0,
+      "raw": [
+        {
+          "statement": "Существующие методы оценки соблюдения бизнес-политик в агентных рабочих процессах недостаточно развиты и ограничены несколькими исследованиями.",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "Prior work on reliable business policy adherence in agentic workflows remains relatively limited.",
+              "verified": false
+            }
+          ],
+          "grounded": false
+        },
+        {
+          "statement": "Исследования, такие как ToolGuard, не решают проблему выявления скрытых (латентных) случаев неудач в соблюдении политик.",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 2,
+              "quote": "the authors do not address the identification of near-miss, latent failure cases",
+              "verified": false
+            }
+          ],
+          "grounded": false
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.29665v1__rep1:C0005",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 20.883972900001027,
+        "load_seconds": 0.0023109,
+        "prompt_eval_seconds": 2.474121,
+        "eval_seconds": 18.265299,
+        "total_server_seconds": 20.7801393,
+        "prompt_tokens": 996,
+        "generated_tokens": 138,
+        "tokens_per_second": 7.56,
+        "prompt_tokens_per_second": 402.57,
+        "hardware": {
+          "samples": 18,
+          "max_system_ram_used_bytes": 16150609920,
+          "mean_system_ram_used_bytes": 16123393820.444445,
+          "max_system_ram_percent": 47.1,
+          "mean_system_ram_percent": 47.04444444444445,
+          "max_cpu_percent": 61.6,
+          "mean_cpu_percent": 53.28888888888889,
+          "max_python_process_rss_bytes": 79056896,
+          "mean_python_process_rss_bytes": 79055985.77777778,
+          "max_ollama_process_rss_bytes": 147480576,
+          "mean_ollama_process_rss_bytes": 147480576.0,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 97.0,
+          "mean_gpu_util_percent": 37.05555555555556,
+          "max_gpu_temperature_c": 58.3,
+          "mean_gpu_temperature_c": 53.62777777777777,
+          "max_gpu_power_w": 113.91,
+          "mean_gpu_power_w": 64.92666666666668,
+          "estimated_gpu_joules": 1310.0439762878418
+        }
+      }
+    },
+    {
+      "chunk": "C0006",
+      "section": "methods",
+      "pages": [
+        3
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Отсутствие надежного механизма для предотвращения нарушений корпоративной политики при вызове инструментов агентами LLM, так как традиционные инструкции в промптах ненадежны.",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 3,
+              "quote": "This design shifts policy enforcement from unreliable prompt instructions to explicit programmatic checks",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.29665v1__rep1:C0006",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 11.488877599998887,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 1.390179,
+        "eval_seconds": 9.946609,
+        "total_server_seconds": 11.385023,
+        "prompt_tokens": 506,
+        "generated_tokens": 78,
+        "tokens_per_second": 7.84,
+        "prompt_tokens_per_second": 363.98,
+        "hardware": {
+          "samples": 10,
+          "max_system_ram_used_bytes": 16342773760,
+          "mean_system_ram_used_bytes": 16311943987.2,
+          "max_system_ram_percent": 47.7,
+          "mean_system_ram_percent": 47.61,
+          "max_cpu_percent": 56.4,
+          "mean_cpu_percent": 47.67,
+          "max_python_process_rss_bytes": 79056896,
+          "mean_python_process_rss_bytes": 79055257.6,
+          "max_ollama_process_rss_bytes": 147480576,
+          "mean_ollama_process_rss_bytes": 147480576.0,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 99.0,
+          "mean_gpu_util_percent": 34.1,
+          "max_gpu_temperature_c": 57.6,
+          "mean_gpu_temperature_c": 53.27,
+          "max_gpu_power_w": 102.18,
+          "mean_gpu_power_w": 60.053999999999995,
+          "estimated_gpu_joules": 653.1608948969841
+        }
+      }
+    },
+    {
+      "chunk": "C0007",
+      "section": "methods",
+      "pages": [
+        4
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Недостаток данных о том, как агенты обрабатывают ситуации, когда они игнорируют проверку политики, но все равно достигают валидного результата (near-miss).",
+          "type": "data",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 4,
+              "quote": "(3) agent bypasses policy validation, yet the flow results in a valid outcome since the policy is not violated (near-miss, the subject of this study).",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.29665v1__rep1:C0007",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 15.911286599999585,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 2.401104,
+        "eval_seconds": 13.369738,
+        "total_server_seconds": 15.8086672,
+        "prompt_tokens": 924,
+        "generated_tokens": 102,
+        "tokens_per_second": 7.63,
+        "prompt_tokens_per_second": 384.82,
+        "hardware": {
+          "samples": 14,
+          "max_system_ram_used_bytes": 16520949760,
+          "mean_system_ram_used_bytes": 16492874898.285715,
+          "max_system_ram_percent": 48.2,
+          "mean_system_ram_percent": 48.12857142857143,
+          "max_cpu_percent": 62.9,
+          "mean_cpu_percent": 49.85,
+          "max_python_process_rss_bytes": 79056896,
+          "mean_python_process_rss_bytes": 79055725.71428572,
+          "max_ollama_process_rss_bytes": 147480576,
+          "mean_ollama_process_rss_bytes": 147480576.0,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 97.0,
+          "mean_gpu_util_percent": 39.07142857142857,
+          "max_gpu_temperature_c": 56.2,
+          "mean_gpu_temperature_c": 53.15714285714286,
+          "max_gpu_power_w": 113.97,
+          "mean_gpu_power_w": 65.48285714285714,
+          "estimated_gpu_joules": 1017.9137180876731
+        }
+      }
+    },
+    {
+      "chunk": "C0008",
+      "section": "methods",
+      "pages": [
+        5
+      ],
+      "generated": 1,
+      "grounded": 0,
+      "raw": [
+        {
+          "statement": "Отсутствие автоматизированного метода обнаружения скрытых сбоев (латентных отказов), когда агент выполняет модифицирующие вызовы инструментов без предварительной проверки необходимых данных.",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [],
+          "grounded": false
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.29665v1__rep1:C0008",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 10.699253699998735,
+        "load_seconds": 0.0027654,
+        "prompt_eval_seconds": 2.498,
+        "eval_seconds": 8.052182,
+        "total_server_seconds": 10.5965702,
+        "prompt_tokens": 1018,
+        "generated_tokens": 63,
+        "tokens_per_second": 7.82,
+        "prompt_tokens_per_second": 407.53,
+        "hardware": {
+          "samples": 9,
+          "max_system_ram_used_bytes": 16710275072,
+          "mean_system_ram_used_bytes": 16666974890.666666,
+          "max_system_ram_percent": 48.8,
+          "mean_system_ram_percent": 48.666666666666664,
+          "max_cpu_percent": 59.4,
+          "mean_cpu_percent": 51.166666666666664,
+          "max_python_process_rss_bytes": 79056896,
+          "mean_python_process_rss_bytes": 79055075.55555555,
+          "max_ollama_process_rss_bytes": 147607552,
+          "mean_ollama_process_rss_bytes": 147582520.8888889,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 97.0,
+          "mean_gpu_util_percent": 44.333333333333336,
+          "max_gpu_temperature_c": 57.8,
+          "mean_gpu_temperature_c": 53.922222222222224,
+          "max_gpu_power_w": 113.9,
+          "mean_gpu_power_w": 70.53666666666668,
+          "estimated_gpu_joules": 689.7094980883599
+        }
+      }
+    },
+    {
+      "chunk": "C0009",
+      "section": "methods",
+      "pages": [
+        6
+      ],
+      "generated": 0,
+      "grounded": 0,
+      "raw": [],
+      "metrics": {
+        "request_id": "2603.29665v1__rep1:C0009",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 1.5922255000004952,
+        "load_seconds": 0.0026721,
+        "prompt_eval_seconds": 0.965638,
+        "eval_seconds": 0.479832,
+        "total_server_seconds": 1.4888092,
+        "prompt_tokens": 263,
+        "generated_tokens": 5,
+        "tokens_per_second": 10.42,
+        "prompt_tokens_per_second": 272.36,
+        "hardware": {
+          "samples": 2,
+          "max_system_ram_used_bytes": 16891449344,
+          "mean_system_ram_used_bytes": 16799447040.0,
+          "max_system_ram_percent": 49.3,
+          "mean_system_ram_percent": 49.05,
+          "max_cpu_percent": 50.0,
+          "mean_cpu_percent": 25.0,
+          "max_python_process_rss_bytes": 79056896,
+          "mean_python_process_rss_bytes": 79048704.0,
+          "max_ollama_process_rss_bytes": 147599360,
+          "mean_ollama_process_rss_bytes": 147595264.0,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 45.0,
+          "mean_gpu_util_percent": 37.5,
+          "max_gpu_temperature_c": 54.1,
+          "mean_gpu_temperature_c": 53.25,
+          "max_gpu_power_w": 67.9,
+          "mean_gpu_power_w": 61.07000000000001,
+          "estimated_gpu_joules": 63.09986400604248
+        }
+      }
+    },
+    {
+      "chunk": "C0010",
+      "section": "results",
+      "pages": [
+        6
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Недостаток данных о том, насколько решения о соблюдении политики LLM основаны на фактическом состоянии системы.",
+          "type": "data",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 6,
+              "quote": "Our primary goal is to assess the extent to which policy-adherence decisions made by different LLMs are informed by the actual system state.",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.29665v1__rep1:C0010",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 14.11043459999928,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 3.386672,
+        "eval_seconds": 10.600003,
+        "total_server_seconds": 14.0009705,
+        "prompt_tokens": 1484,
+        "generated_tokens": 81,
+        "tokens_per_second": 7.64,
+        "prompt_tokens_per_second": 438.19,
+        "hardware": {
+          "samples": 12,
+          "max_system_ram_used_bytes": 16960307200,
+          "mean_system_ram_used_bytes": 16939680768.0,
+          "max_system_ram_percent": 49.5,
+          "mean_system_ram_percent": 49.43333333333334,
+          "max_cpu_percent": 60.0,
+          "mean_cpu_percent": 47.75833333333333,
+          "max_python_process_rss_bytes": 79056896,
+          "mean_python_process_rss_bytes": 79055530.66666667,
+          "max_ollama_process_rss_bytes": 147599360,
+          "mean_ollama_process_rss_bytes": 147599360.0,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 99.0,
+          "mean_gpu_util_percent": 45.166666666666664,
+          "max_gpu_temperature_c": 56.8,
+          "mean_gpu_temperature_c": 53.94166666666666,
+          "max_gpu_power_w": 102.03,
+          "mean_gpu_power_w": 67.85916666666667,
+          "estimated_gpu_joules": 888.0931197714806
+        }
+      }
+    },
+    {
+      "chunk": "C0011",
+      "section": "results",
+      "pages": [
+        7
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Отсутствие надежных метрик для выявления скрытых (латентных) сбоев агентов, когда выполнение задачи совпадает с целевым состоянием, но условия политики были нарушены случайно.",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 7,
+              "quote": "near-miss rate – the ratio of cases in which the task completion status matches the expected gold state, but the agent failed to verify the required policy conditions, satisfying them by chance",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.29665v1__rep1:C0011",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 16.764893600000505,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 3.092672,
+        "eval_seconds": 13.516868,
+        "total_server_seconds": 16.6611019,
+        "prompt_tokens": 1215,
+        "generated_tokens": 103,
+        "tokens_per_second": 7.62,
+        "prompt_tokens_per_second": 392.86,
+        "hardware": {
+          "samples": 14,
+          "max_system_ram_used_bytes": 17164783616,
+          "mean_system_ram_used_bytes": 17131341531.428572,
+          "max_system_ram_percent": 50.1,
+          "mean_system_ram_percent": 50.01428571428572,
+          "max_cpu_percent": 57.4,
+          "mean_cpu_percent": 49.56428571428571,
+          "max_python_process_rss_bytes": 79056896,
+          "mean_python_process_rss_bytes": 79055725.71428572,
+          "max_ollama_process_rss_bytes": 147730432,
+          "mean_ollama_process_rss_bytes": 147688301.7142857,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 99.0,
+          "mean_gpu_util_percent": 40.5,
+          "max_gpu_temperature_c": 57.7,
+          "mean_gpu_temperature_c": 53.83571428571429,
+          "max_gpu_power_w": 113.86,
+          "mean_gpu_power_w": 68.28428571428572,
+          "estimated_gpu_joules": 1077.414014363289
+        }
+      }
+    },
+    {
+      "chunk": "C0012",
+      "section": "results",
+      "pages": [
+        8
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Недостаток данных о распределении скрытых сбоев (латентных отказов) между вызовами инструментов в домене авиации.",
+          "type": "data",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 8,
+              "quote": "latent failures are distributed non-uniformly across mutating tool calls in the τ 2-verified Airlines domain",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.29665v1__rep1:C0012",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 12.343703200000164,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 1.749326,
+        "eval_seconds": 10.44285,
+        "total_server_seconds": 12.2392399,
+        "prompt_tokens": 567,
+        "generated_tokens": 81,
+        "tokens_per_second": 7.76,
+        "prompt_tokens_per_second": 324.12,
+        "hardware": {
+          "samples": 11,
+          "max_system_ram_used_bytes": 17376624640,
+          "mean_system_ram_used_bytes": 17338958568.727272,
+          "max_system_ram_percent": 50.7,
+          "mean_system_ram_percent": 50.618181818181824,
+          "max_cpu_percent": 58.8,
+          "mean_cpu_percent": 53.08181818181818,
+          "max_python_process_rss_bytes": 79056896,
+          "mean_python_process_rss_bytes": 79055406.54545455,
+          "max_ollama_process_rss_bytes": 147730432,
+          "mean_ollama_process_rss_bytes": 147730432.0,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 95.0,
+          "mean_gpu_util_percent": 36.81818181818182,
+          "max_gpu_temperature_c": 57.0,
+          "mean_gpu_temperature_c": 53.6,
+          "max_gpu_power_w": 99.18,
+          "mean_gpu_power_w": 62.58181818181818,
+          "estimated_gpu_joules": 742.9581529855728
+        }
+      }
+    },
+    {
+      "chunk": "C0013",
+      "section": "conclusion",
+      "pages": [
+        8
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Существующие методы оценки агентов на основе LLM игнорируют случаи, когда агент обходит необходимые проверки политики, но все же достигает правильного конечного результата (near-miss или скрытый провал политики).",
+          "type": "method",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 8,
+              "quote": "Such behaviors remain undetected under conventional reference-based evaluation, which considers only the final system state.",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.29665v1__rep1:C0013",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 13.465762300000279,
+        "load_seconds": 0.0023553,
+        "prompt_eval_seconds": 1.286186,
+        "eval_seconds": 12.036525,
+        "total_server_seconds": 13.3617265,
+        "prompt_tokens": 486,
+        "generated_tokens": 93,
+        "tokens_per_second": 7.73,
+        "prompt_tokens_per_second": 377.86,
+        "hardware": {
+          "samples": 12,
+          "max_system_ram_used_bytes": 17558900736,
+          "mean_system_ram_used_bytes": 17529003690.666668,
+          "max_system_ram_percent": 51.2,
+          "mean_system_ram_percent": 51.14166666666667,
+          "max_cpu_percent": 60.1,
+          "mean_cpu_percent": 49.925000000000004,
+          "max_python_process_rss_bytes": 79056896,
+          "mean_python_process_rss_bytes": 79055530.66666667,
+          "max_ollama_process_rss_bytes": 147730432,
+          "mean_ollama_process_rss_bytes": 147730432.0,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 78.0,
+          "mean_gpu_util_percent": 33.666666666666664,
+          "max_gpu_temperature_c": 56.6,
+          "mean_gpu_temperature_c": 53.44166666666666,
+          "max_gpu_power_w": 99.35,
+          "mean_gpu_power_w": 62.803333333333335,
+          "estimated_gpu_joules": 821.3011301755905
+        }
+      }
+    },
+    {
+      "chunk": "C0014",
+      "section": "limitations",
+      "pages": [
+        8
+      ],
+      "generated": 2,
+      "grounded": 2,
+      "raw": [
+        {
+          "statement": "Качество обнаружения зависит от ошибок или пропусков в коде, сгенерированном ToolGuard.",
+          "type": "method",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 8,
+              "quote": "errors or omissions in LLMgenerated guards directly impact detection accuracy",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        },
+        {
+          "statement": "Метод требует дальнейшей валидации на дополнительных доменах и более разнообразных настройках.",
+          "type": "data",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 8,
+              "quote": "call for further validation on additional domains, in larger and more diverse settings",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.29665v1__rep1:C0014",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 17.243905199999062,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 1.164213,
+        "eval_seconds": 15.934318,
+        "total_server_seconds": 17.135119,
+        "prompt_tokens": 441,
+        "generated_tokens": 122,
+        "tokens_per_second": 7.66,
+        "prompt_tokens_per_second": 378.8,
+        "hardware": {
+          "samples": 15,
+          "max_system_ram_used_bytes": 17739681792,
+          "mean_system_ram_used_bytes": 17718260258.133335,
+          "max_system_ram_percent": 51.8,
+          "mean_system_ram_percent": 51.686666666666675,
+          "max_cpu_percent": 58.9,
+          "mean_cpu_percent": 53.980000000000004,
+          "max_python_process_rss_bytes": 79056896,
+          "mean_python_process_rss_bytes": 79055803.73333333,
+          "max_ollama_process_rss_bytes": 147730432,
+          "mean_ollama_process_rss_bytes": 147730432.0,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 53.0,
+          "mean_gpu_util_percent": 29.066666666666666,
+          "max_gpu_temperature_c": 54.7,
+          "mean_gpu_temperature_c": 53.38,
+          "max_gpu_power_w": 70.24,
+          "mean_gpu_power_w": 58.004,
+          "estimated_gpu_joules": 982.2230942392349
+        }
+      }
+    },
+    {
+      "chunk": "C0015",
+      "section": "appendix",
+      "pages": [
+        10
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Разработка метода для извлечения и объединения фрагментарных данных из результатов предыдущих вызовов инструментов при отсутствии полного соответствия схеме API.",
+          "type": "method",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 10,
+              "quote": "You MUST construct the most complete object possible from prior tool call results, even if the full schema was never returned by a single tool call.",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.29665v1__rep1:C0015",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 13.662139500000194,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 2.279602,
+        "eval_seconds": 11.244693,
+        "total_server_seconds": 13.5573651,
+        "prompt_tokens": 917,
+        "generated_tokens": 86,
+        "tokens_per_second": 7.65,
+        "prompt_tokens_per_second": 402.26,
+        "hardware": {
+          "samples": 12,
+          "max_system_ram_used_bytes": 17911136256,
+          "mean_system_ram_used_bytes": 17884399274.666668,
+          "max_system_ram_percent": 52.3,
+          "mean_system_ram_percent": 52.208333333333336,
+          "max_cpu_percent": 66.7,
+          "mean_cpu_percent": 49.6,
+          "max_python_process_rss_bytes": 79056896,
+          "mean_python_process_rss_bytes": 79055530.66666667,
+          "max_ollama_process_rss_bytes": 147730432,
+          "mean_ollama_process_rss_bytes": 147730432.0,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 87.0,
+          "mean_gpu_util_percent": 33.25,
+          "max_gpu_temperature_c": 56.5,
+          "mean_gpu_temperature_c": 53.93333333333334,
+          "max_gpu_power_w": 84.63,
+          "mean_gpu_power_w": 61.76333333333333,
+          "estimated_gpu_joules": 830.6115697622299
+        }
+      }
+    },
+    {
+      "chunk": "C0016",
+      "section": "appendix",
+      "pages": [
+        11
+      ],
+      "generated": 0,
+      "grounded": 0,
+      "raw": [],
+      "metrics": {
+        "request_id": "2603.29665v1__rep1:C0016",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 2.682700899998963,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 2.059438999,
+        "eval_seconds": 0.479494,
+        "total_server_seconds": 2.579245,
+        "prompt_tokens": 780,
+        "generated_tokens": 5,
+        "tokens_per_second": 10.43,
+        "prompt_tokens_per_second": 378.74,
+        "hardware": {
+          "samples": 3,
+          "max_system_ram_used_bytes": 18084225024,
+          "mean_system_ram_used_bytes": 18005301930.666668,
+          "max_system_ram_percent": 52.8,
+          "mean_system_ram_percent": 52.53333333333333,
+          "max_cpu_percent": 49.1,
+          "mean_cpu_percent": 30.633333333333336,
+          "max_python_process_rss_bytes": 79056896,
+          "mean_python_process_rss_bytes": 79051434.66666667,
+          "max_ollama_process_rss_bytes": 147734528,
+          "mean_ollama_process_rss_bytes": 147731797.33333334,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 97.0,
+          "mean_gpu_util_percent": 67.33333333333333,
+          "max_gpu_temperature_c": 56.5,
+          "mean_gpu_temperature_c": 54.76666666666667,
+          "max_gpu_power_w": 97.51,
+          "mean_gpu_power_w": 68.47,
+          "estimated_gpu_joules": 174.89434775352478
+        }
+      }
+    },
+    {
+      "chunk": "C0017",
+      "section": "appendix",
+      "pages": [
+        12
+      ],
+      "generated": 0,
+      "grounded": 0,
+      "raw": [],
+      "metrics": {
+        "request_id": "2603.29665v1__rep1:C0017",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 1.6815896999996767,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 1.069858,
+        "eval_seconds": 0.464915,
+        "total_server_seconds": 1.5721692,
+        "prompt_tokens": 440,
+        "generated_tokens": 5,
+        "tokens_per_second": 10.75,
+        "prompt_tokens_per_second": 411.27,
+        "hardware": {
+          "samples": 2,
+          "max_system_ram_used_bytes": 18266390528,
+          "mean_system_ram_used_bytes": 18179592192.0,
+          "max_system_ram_percent": 53.3,
+          "mean_system_ram_percent": 53.05,
+          "max_cpu_percent": 46.7,
+          "mean_cpu_percent": 23.35,
+          "max_python_process_rss_bytes": 79056896,
+          "mean_python_process_rss_bytes": 79048704.0,
+          "max_ollama_process_rss_bytes": 147742720,
+          "mean_ollama_process_rss_bytes": 147738624.0,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 97.0,
+          "mean_gpu_util_percent": 93.0,
+          "max_gpu_temperature_c": 55.1,
+          "mean_gpu_temperature_c": 54.75,
+          "max_gpu_power_w": 68.31,
+          "mean_gpu_power_w": 60.965,
+          "estimated_gpu_joules": 62.9881055021286
+        }
+      }
+    }
+  ],
+  "merge_metrics": [
+    {
+      "request_id": "2603.29665v1__rep1:merge:0:0",
+      "role": "proposer_merge",
+      "model": "qwen3.5:4b-bf16",
+      "attempt": 0,
+      "success": true,
+      "retried": false,
+      "num_predict": 1800,
+      "num_ctx": 6144,
+      "temperature": 0,
+      "repeat_penalty": null,
+      "repeat_last_n": null,
+      "recovery_mode": null,
+      "seed": 42,
+      "done_reason": "stop",
+      "wall_seconds": 67.80134720000024,
+      "load_seconds": 0.0,
+      "prompt_eval_seconds": 1.957794,
+      "eval_seconds": 65.680437999,
+      "total_server_seconds": 67.6707982,
+      "prompt_tokens": 786,
+      "generated_tokens": 485,
+      "tokens_per_second": 7.38,
+      "prompt_tokens_per_second": 401.47,
+      "hardware": {
+        "samples": 57,
+        "max_system_ram_used_bytes": 18475950080,
+        "mean_system_ram_used_bytes": 18458117245.754387,
+        "max_system_ram_percent": 53.9,
+        "mean_system_ram_percent": 53.8719298245614,
+        "max_cpu_percent": 61.0,
+        "mean_cpu_percent": 53.92631578947369,
+        "max_python_process_rss_bytes": 79056896,
+        "mean_python_process_rss_bytes": 79056608.56140351,
+        "max_ollama_process_rss_bytes": 147742720,
+        "mean_ollama_process_rss_bytes": 147742720.0,
+        "max_gpu_mem_mb": 6825.0,
+        "mean_gpu_mem_mb": 6825.0,
+        "max_gpu_util_percent": 89.0,
+        "mean_gpu_util_percent": 30.94736842105263,
+        "max_gpu_temperature_c": 56.8,
+        "mean_gpu_temperature_c": 53.780701754385966,
+        "max_gpu_power_w": 96.75,
+        "mean_gpu_power_w": 60.65982456140351,
+        "estimated_gpu_joules": 4105.174189305306
+      }
+    },
+    {
+      "request_id": "2603.29665v1__rep1:merge:0:1",
+      "role": "proposer_merge",
+      "model": "qwen3.5:4b-bf16",
+      "attempt": 0,
+      "success": true,
+      "retried": false,
+      "num_predict": 1800,
+      "num_ctx": 6144,
+      "temperature": 0,
+      "repeat_penalty": null,
+      "repeat_last_n": null,
+      "recovery_mode": null,
+      "seed": 42,
+      "done_reason": "stop",
+      "wall_seconds": 25.731733299999178,
+      "load_seconds": 0.0,
+      "prompt_eval_seconds": 1.951755,
+      "eval_seconds": 23.63204,
+      "total_server_seconds": 25.6254701,
+      "prompt_tokens": 738,
+      "generated_tokens": 178,
+      "tokens_per_second": 7.53,
+      "prompt_tokens_per_second": 378.12,
+      "hardware": {
+        "samples": 22,
+        "max_system_ram_used_bytes": 18673283072,
+        "mean_system_ram_used_bytes": 18657486661.81818,
+        "max_system_ram_percent": 54.5,
+        "mean_system_ram_percent": 54.459090909090904,
+        "max_cpu_percent": 58.7,
+        "mean_cpu_percent": 51.81363636363637,
+        "max_python_process_rss_bytes": 79056896,
+        "mean_python_process_rss_bytes": 79056151.27272727,
+        "max_ollama_process_rss_bytes": 147742720,
+        "mean_ollama_process_rss_bytes": 147742720.0,
+        "max_gpu_mem_mb": 6825.0,
+        "mean_gpu_mem_mb": 6825.0,
+        "max_gpu_util_percent": 97.0,
+        "mean_gpu_util_percent": 34.13636363636363,
+        "max_gpu_temperature_c": 56.4,
+        "mean_gpu_temperature_c": 53.99090909090909,
+        "max_gpu_power_w": 85.68,
+        "mean_gpu_power_w": 62.622727272727275,
+        "estimated_gpu_joules": 1591.7188590216638
+      }
+    },
+    {
+      "request_id": "2603.29665v1__rep1:merge:0:2",
+      "role": "proposer_merge",
+      "model": "qwen3.5:4b-bf16",
+      "attempt": 0,
+      "success": true,
+      "retried": false,
+      "num_predict": 1800,
+      "num_ctx": 6144,
+      "temperature": 0,
+      "repeat_penalty": null,
+      "repeat_last_n": null,
+      "recovery_mode": null,
+      "seed": 42,
+      "done_reason": "stop",
+      "wall_seconds": 28.397127099999125,
+      "load_seconds": 0.0,
+      "prompt_eval_seconds": 0.964759,
+      "eval_seconds": 27.287431,
+      "total_server_seconds": 28.293001,
+      "prompt_tokens": 484,
+      "generated_tokens": 205,
+      "tokens_per_second": 7.51,
+      "prompt_tokens_per_second": 501.68,
+      "hardware": {
+        "samples": 24,
+        "max_system_ram_used_bytes": 18861596672,
+        "mean_system_ram_used_bytes": 18839952725.333332,
+        "max_system_ram_percent": 55.0,
+        "mean_system_ram_percent": 54.979166666666664,
+        "max_cpu_percent": 62.2,
+        "mean_cpu_percent": 52.975,
+        "max_python_process_rss_bytes": 79056896,
+        "mean_python_process_rss_bytes": 79056213.33333333,
+        "max_ollama_process_rss_bytes": 147742720,
+        "mean_ollama_process_rss_bytes": 147503274.66666666,
+        "max_gpu_mem_mb": 6825.0,
+        "mean_gpu_mem_mb": 6825.0,
+        "max_gpu_util_percent": 56.0,
+        "mean_gpu_util_percent": 31.25,
+        "max_gpu_temperature_c": 55.2,
+        "mean_gpu_temperature_c": 53.958333333333336,
+        "max_gpu_power_w": 69.62,
+        "mean_gpu_power_w": 62.5,
+        "estimated_gpu_joules": 1752.922802283764
+      }
+    },
+    {
+      "request_id": "2603.29665v1__rep1:merge:1:0",
+      "role": "proposer_merge",
+      "model": "qwen3.5:4b-bf16",
+      "attempt": 0,
+      "success": true,
+      "retried": false,
+      "num_predict": 1800,
+      "num_ctx": 6144,
+      "temperature": 0,
+      "repeat_penalty": null,
+      "repeat_last_n": null,
+      "recovery_mode": null,
+      "seed": 42,
+      "done_reason": "stop",
+      "wall_seconds": 66.61833579999984,
+      "load_seconds": 0.0022551,
+      "prompt_eval_seconds": 0.243362,
+      "eval_seconds": 66.170229999,
+      "total_server_seconds": 66.4767829,
+      "prompt_tokens": 786,
+      "generated_tokens": 485,
+      "tokens_per_second": 7.33,
+      "prompt_tokens_per_second": 3229.76,
+      "hardware": {
+        "samples": 55,
+        "max_system_ram_used_bytes": 18870239232,
+        "mean_system_ram_used_bytes": 18852127613.672726,
+        "max_system_ram_percent": 55.1,
+        "mean_system_ram_percent": 55.00181818181818,
+        "max_cpu_percent": 64.0,
+        "mean_cpu_percent": 54.27090909090909,
+        "max_python_process_rss_bytes": 79056896,
+        "mean_python_process_rss_bytes": 79056598.10909091,
+        "max_ollama_process_rss_bytes": 147492864,
+        "mean_ollama_process_rss_bytes": 147492864.0,
+        "max_gpu_mem_mb": 6825.0,
+        "mean_gpu_mem_mb": 6825.0,
+        "max_gpu_util_percent": 33.0,
+        "mean_gpu_util_percent": 29.78181818181818,
+        "max_gpu_temperature_c": 54.5,
+        "mean_gpu_temperature_c": 54.02363636363636,
+        "max_gpu_power_w": 69.54,
+        "mean_gpu_power_w": 60.98418181818182,
+        "estimated_gpu_joules": 3985.2251788687704
+      }
+    },
+    {
+      "request_id": "2603.29665v1__rep1:merge:1:1",
+      "role": "proposer_merge",
+      "model": "qwen3.5:4b-bf16",
+      "attempt": 0,
+      "success": true,
+      "retried": false,
+      "num_predict": 1800,
+      "num_ctx": 6144,
+      "temperature": 0,
+      "repeat_penalty": null,
+      "repeat_last_n": null,
+      "recovery_mode": null,
+      "seed": 42,
+      "done_reason": "stop",
+      "wall_seconds": 25.074101899999732,
+      "load_seconds": 0.0024358,
+      "prompt_eval_seconds": 1.292283,
+      "eval_seconds": 23.616959,
+      "total_server_seconds": 24.9632444,
+      "prompt_tokens": 673,
+      "generated_tokens": 178,
+      "tokens_per_second": 7.54,
+      "prompt_tokens_per_second": 520.78,
+      "hardware": {
+        "samples": 21,
+        "max_system_ram_used_bytes": 18863398912,
+        "mean_system_ram_used_bytes": 18852002474.666668,
+        "max_system_ram_percent": 55.0,
+        "mean_system_ram_percent": 54.99047619047619,
+        "max_cpu_percent": 58.6,
+        "mean_cpu_percent": 52.19523809523809,
+        "max_python_process_rss_bytes": 79056896,
+        "mean_python_process_rss_bytes": 79056115.8095238,
+        "max_ollama_process_rss_bytes": 147505152,
+        "mean_ollama_process_rss_bytes": 147504566.85714287,
+        "max_gpu_mem_mb": 6825.0,
+        "mean_gpu_mem_mb": 6825.0,
+        "max_gpu_util_percent": 99.0,
+        "mean_gpu_util_percent": 31.761904761904763,
+        "max_gpu_temperature_c": 58.4,
+        "mean_gpu_temperature_c": 54.50952380952381,
+        "max_gpu_power_w": 114.14,
+        "mean_gpu_power_w": 61.49619047619048,
+        "estimated_gpu_joules": 1494.4937456297876
+      }
+    }
+  ],
+  "repetition": 1,
+  "paper_sha256": "a5a91ddd46ab4329be1e35ffde75471648c150cb56bc4d20ca2c71ed7a40efe3"
+}

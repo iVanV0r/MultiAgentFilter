@@ -1,0 +1,1164 @@
+{
+  "paper_id": "ru_03_generatsiya-teksta-s-pomoschyu-neyronnyh-setey",
+  "filename": "ru_03_generatsiya-teksta-s-pomoschyu-neyronnyh-setey.pdf",
+  "mode": "single",
+  "problems": [
+    {
+      "statement": "Генерация текста с помощью нейронных сетей является самым малоизученным направлением во всей линейке инструментов генерации текста.",
+      "type": "knowledge",
+      "explicitness": "implicit",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "Это перспективное направление является самым малоизученным во всей линейке инструментов генерации текста.",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    },
+    {
+      "statement": "Недостаточный размер обучающей выборки для генеративно-состязательной сети приводит к ограничению качества генерации.",
+      "type": "data",
+      "explicitness": "implicit",
+      "evidence": [
+        {
+          "page": 8,
+          "quote": "малым количеством данных, на которых обучалась эта сеть",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    },
+    {
+      "statement": "Существующие методы требуют значительных вычислительных ресурсов и времени для обучения больших моделей.",
+      "type": "tool",
+      "explicitness": "explicit",
+      "evidence": [
+        {
+          "page": 8,
+          "quote": "на обучение большой модели уйдёт много времени (до нескольких месяцев) даже при условии, что процесс будет идти на хороших мощностях и профессиональном оборудовании",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    },
+    {
+      "statement": "Ограниченный объём параметров текущей модели препятствует обнаружению сложных зависимостей в тексте.",
+      "type": "tool",
+      "explicitness": "implicit",
+      "evidence": [
+        {
+          "page": 8,
+          "quote": "Текущая модель обладает лишь 3.15 млн. параметров, тогда как современные большие языковые модели используют сотни миллиардов",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    }
+  ],
+  "seconds_to_single": 334.9329274999982,
+  "chunk_events": [
+    {
+      "chunk": "C0000",
+      "section": "front_matter",
+      "pages": [
+        1
+      ],
+      "generated": 0,
+      "grounded": 0,
+      "raw": [],
+      "metrics": {
+        "request_id": "ru_03_generatsiya-teksta-s-pomoschyu-neyronnyh-setey__rep1:C0000",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 53.02130739999848,
+        "load_seconds": 50.9202745,
+        "prompt_eval_seconds": 1.492108,
+        "eval_seconds": 0.483472,
+        "total_server_seconds": 52.9017842,
+        "prompt_tokens": 515,
+        "generated_tokens": 5,
+        "tokens_per_second": 10.34,
+        "prompt_tokens_per_second": 345.15,
+        "hardware": {
+          "samples": 46,
+          "max_system_ram_used_bytes": 16771928064,
+          "mean_system_ram_used_bytes": 14465971778.782608,
+          "max_system_ram_percent": 48.9,
+          "mean_system_ram_percent": 42.20869565217391,
+          "max_cpu_percent": 43.0,
+          "mean_cpu_percent": 11.01304347826087,
+          "max_python_process_rss_bytes": 79577088,
+          "mean_python_process_rss_bytes": 79576731.82608695,
+          "max_ollama_process_rss_bytes": 148426752,
+          "mean_ollama_process_rss_bytes": 147862305.39130434,
+          "max_gpu_mem_mb": 6789.0,
+          "mean_gpu_mem_mb": 6055.0,
+          "max_gpu_util_percent": 84.0,
+          "mean_gpu_util_percent": 6.5,
+          "max_gpu_temperature_c": 54.6,
+          "mean_gpu_temperature_c": 50.50217391304348,
+          "max_gpu_power_w": 86.18,
+          "mean_gpu_power_w": 30.143260869565214,
+          "estimated_gpu_joules": 1537.5845694947243
+        }
+      }
+    },
+    {
+      "chunk": "C0001",
+      "section": "introduction",
+      "pages": [
+        1
+      ],
+      "generated": 0,
+      "grounded": 0,
+      "raw": [],
+      "metrics": {
+        "request_id": "ru_03_generatsiya-teksta-s-pomoschyu-neyronnyh-setey__rep1:C0001",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 2.4876438999999664,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 1.772877,
+        "eval_seconds": 0.445809,
+        "total_server_seconds": 2.2524949,
+        "prompt_tokens": 601,
+        "generated_tokens": 5,
+        "tokens_per_second": 11.22,
+        "prompt_tokens_per_second": 339.0,
+        "hardware": {
+          "samples": 3,
+          "max_system_ram_used_bytes": 15738900480,
+          "mean_system_ram_used_bytes": 15667828053.333334,
+          "max_system_ram_percent": 45.9,
+          "mean_system_ram_percent": 45.73333333333333,
+          "max_cpu_percent": 59.4,
+          "mean_cpu_percent": 34.0,
+          "max_python_process_rss_bytes": 79577088,
+          "mean_python_process_rss_bytes": 79571626.66666667,
+          "max_ollama_process_rss_bytes": 147644416,
+          "mean_ollama_process_rss_bytes": 147644416.0,
+          "max_gpu_mem_mb": 6789.0,
+          "mean_gpu_mem_mb": 6789.0,
+          "max_gpu_util_percent": 92.0,
+          "mean_gpu_util_percent": 67.0,
+          "max_gpu_temperature_c": 57.4,
+          "mean_gpu_temperature_c": 55.03333333333333,
+          "max_gpu_power_w": 99.4,
+          "mean_gpu_power_w": 73.93333333333334,
+          "estimated_gpu_joules": 178.7139378404617
+        }
+      }
+    },
+    {
+      "chunk": "C0002",
+      "section": "abstract",
+      "pages": [
+        1
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Генерация текста с помощью нейронных сетей является самым малоизученным направлением во всей линейке инструментов генерации текста.",
+          "type": "knowledge",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "Это перспективное направление является самым малоизученным во всей линейке инструментов генерации текста.",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "ru_03_generatsiya-teksta-s-pomoschyu-neyronnyh-setey__rep1:C0002",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 11.18883249999999,
+        "load_seconds": 0.0023888,
+        "prompt_eval_seconds": 1.077533,
+        "eval_seconds": 9.969994,
+        "total_server_seconds": 11.0826441,
+        "prompt_tokens": 463,
+        "generated_tokens": 78,
+        "tokens_per_second": 7.82,
+        "prompt_tokens_per_second": 429.69,
+        "hardware": {
+          "samples": 10,
+          "max_system_ram_used_bytes": 15930228736,
+          "mean_system_ram_used_bytes": 15908819763.2,
+          "max_system_ram_percent": 46.5,
+          "mean_system_ram_percent": 46.44,
+          "max_cpu_percent": 55.8,
+          "mean_cpu_percent": 48.269999999999996,
+          "max_python_process_rss_bytes": 79577088,
+          "mean_python_process_rss_bytes": 79575449.6,
+          "max_ollama_process_rss_bytes": 147644416,
+          "mean_ollama_process_rss_bytes": 147644416.0,
+          "max_gpu_mem_mb": 6789.0,
+          "mean_gpu_mem_mb": 6789.0,
+          "max_gpu_util_percent": 71.0,
+          "mean_gpu_util_percent": 37.5,
+          "max_gpu_temperature_c": 55.3,
+          "mean_gpu_temperature_c": 53.96,
+          "max_gpu_power_w": 68.06,
+          "mean_gpu_power_w": 56.108000000000004,
+          "estimated_gpu_joules": 611.1815056443214
+        }
+      }
+    },
+    {
+      "chunk": "C0003",
+      "section": "abstract",
+      "pages": [
+        1
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Недостаток данных о том, насколько мало изучена область генерации текста с использованием нейронных сетей-трансформеров и генеративно-состязательных сетей для улучшения качества финальной генерации.",
+          "type": "data",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "This promising direction is the least studied in the entire line of text generation tools.",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "ru_03_generatsiya-teksta-s-pomoschyu-neyronnyh-setey__rep1:C0003",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 13.08890539999993,
+        "load_seconds": 0.002714,
+        "prompt_eval_seconds": 1.193355,
+        "eval_seconds": 11.754817,
+        "total_server_seconds": 12.9864742,
+        "prompt_tokens": 475,
+        "generated_tokens": 91,
+        "tokens_per_second": 7.74,
+        "prompt_tokens_per_second": 398.04,
+        "hardware": {
+          "samples": 11,
+          "max_system_ram_used_bytes": 16111374336,
+          "mean_system_ram_used_bytes": 16079131741.09091,
+          "max_system_ram_percent": 47.0,
+          "mean_system_ram_percent": 46.93636363636363,
+          "max_cpu_percent": 59.2,
+          "mean_cpu_percent": 49.81818181818182,
+          "max_python_process_rss_bytes": 79577088,
+          "mean_python_process_rss_bytes": 79575598.54545455,
+          "max_ollama_process_rss_bytes": 147722240,
+          "mean_ollama_process_rss_bytes": 147715165.0909091,
+          "max_gpu_mem_mb": 6789.0,
+          "mean_gpu_mem_mb": 6789.0,
+          "max_gpu_util_percent": 51.0,
+          "mean_gpu_util_percent": 28.818181818181817,
+          "max_gpu_temperature_c": 55.6,
+          "mean_gpu_temperature_c": 53.690909090909095,
+          "max_gpu_power_w": 69.28,
+          "mean_gpu_power_w": 58.48090909090909,
+          "estimated_gpu_joules": 692.4988383698463
+        }
+      }
+    },
+    {
+      "chunk": "C0004",
+      "section": "abstract",
+      "pages": [
+        2
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Отсутствие строго детерминированного процесса анализа текста машинными алгоритмами из-за влияния контекста и правил естественного языка.",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 2,
+              "quote": "отличие естественного языка от формального (формулы, язык программирования и т.д.) заключается в том, что ошибки не сильно влияют на понимание. Поэтому строго детерминированный процесс анализа текста машинными алгоритмами отсутствует.",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "ru_03_generatsiya-teksta-s-pomoschyu-neyronnyh-setey__rep1:C0004",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 16.71978560000207,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 2.478248,
+        "eval_seconds": 14.089248,
+        "total_server_seconds": 16.6149829,
+        "prompt_tokens": 1089,
+        "generated_tokens": 107,
+        "tokens_per_second": 7.59,
+        "prompt_tokens_per_second": 439.42,
+        "hardware": {
+          "samples": 14,
+          "max_system_ram_used_bytes": 16280793088,
+          "mean_system_ram_used_bytes": 16252424777.142857,
+          "max_system_ram_percent": 47.5,
+          "mean_system_ram_percent": 47.42142857142857,
+          "max_cpu_percent": 60.4,
+          "mean_cpu_percent": 49.44285714285714,
+          "max_python_process_rss_bytes": 79577088,
+          "mean_python_process_rss_bytes": 79575917.71428572,
+          "max_ollama_process_rss_bytes": 147824640,
+          "mean_ollama_process_rss_bytes": 147817325.7142857,
+          "max_gpu_mem_mb": 6789.0,
+          "mean_gpu_mem_mb": 6789.0,
+          "max_gpu_util_percent": 97.0,
+          "mean_gpu_util_percent": 34.142857142857146,
+          "max_gpu_temperature_c": 58.3,
+          "mean_gpu_temperature_c": 53.864285714285714,
+          "max_gpu_power_w": 113.83,
+          "mean_gpu_power_w": 65.72928571428572,
+          "estimated_gpu_joules": 1034.573144609928
+        }
+      }
+    },
+    {
+      "chunk": "C0005",
+      "section": "abstract",
+      "pages": [
+        3
+      ],
+      "generated": 0,
+      "grounded": 0,
+      "raw": [],
+      "metrics": {
+        "request_id": "ru_03_generatsiya-teksta-s-pomoschyu-neyronnyh-setey__rep1:C0005",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 2.5558626000020013,
+        "load_seconds": 0.0023217,
+        "prompt_eval_seconds": 1.749002,
+        "eval_seconds": 0.458611,
+        "total_server_seconds": 2.2581875,
+        "prompt_tokens": 631,
+        "generated_tokens": 5,
+        "tokens_per_second": 10.9,
+        "prompt_tokens_per_second": 360.78,
+        "hardware": {
+          "samples": 3,
+          "max_system_ram_used_bytes": 16467066880,
+          "mean_system_ram_used_bytes": 16383330986.666666,
+          "max_system_ram_percent": 48.1,
+          "mean_system_ram_percent": 47.833333333333336,
+          "max_cpu_percent": 53.6,
+          "mean_cpu_percent": 32.03333333333333,
+          "max_python_process_rss_bytes": 79577088,
+          "mean_python_process_rss_bytes": 79571626.66666667,
+          "max_ollama_process_rss_bytes": 148180992,
+          "mean_ollama_process_rss_bytes": 148062208.0,
+          "max_gpu_mem_mb": 6789.0,
+          "mean_gpu_mem_mb": 6789.0,
+          "max_gpu_util_percent": 86.0,
+          "mean_gpu_util_percent": 54.666666666666664,
+          "max_gpu_temperature_c": 56.8,
+          "mean_gpu_temperature_c": 54.23333333333333,
+          "max_gpu_power_w": 97.12,
+          "mean_gpu_power_w": 67.95666666666666,
+          "estimated_gpu_joules": 173.99939126968385
+        }
+      }
+    },
+    {
+      "chunk": "C0006",
+      "section": "abstract",
+      "pages": [
+        4
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Механизм внутреннего внимания использует одни и те же токены исходного текста в качестве запросов (queries) и ключей (keys), что может ограничивать эффективность обработки контекста.",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 4,
+              "quote": "Особенность алгоритма работы внутреннего внимания заключается в том, что одни и те же данные используются в качестве запросов и в качестве ключей.",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "ru_03_generatsiya-teksta-s-pomoschyu-neyronnyh-setey__rep1:C0006",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 14.334539999999834,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 1.95391,
+        "eval_seconds": 12.233273,
+        "total_server_seconds": 14.2262844,
+        "prompt_tokens": 825,
+        "generated_tokens": 94,
+        "tokens_per_second": 7.68,
+        "prompt_tokens_per_second": 422.23,
+        "hardware": {
+          "samples": 12,
+          "max_system_ram_used_bytes": 16667918336,
+          "mean_system_ram_used_bytes": 16643541674.666666,
+          "max_system_ram_percent": 48.6,
+          "mean_system_ram_percent": 48.541666666666664,
+          "max_cpu_percent": 56.4,
+          "mean_cpu_percent": 52.275,
+          "max_python_process_rss_bytes": 79577088,
+          "mean_python_process_rss_bytes": 79575722.66666667,
+          "max_ollama_process_rss_bytes": 148213760,
+          "mean_ollama_process_rss_bytes": 148211029.33333334,
+          "max_gpu_mem_mb": 6789.0,
+          "mean_gpu_mem_mb": 6789.0,
+          "max_gpu_util_percent": 86.0,
+          "mean_gpu_util_percent": 35.25,
+          "max_gpu_temperature_c": 56.0,
+          "mean_gpu_temperature_c": 53.36666666666667,
+          "max_gpu_power_w": 84.94,
+          "mean_gpu_power_w": 59.94166666666666,
+          "estimated_gpu_joules": 796.8043637228012
+        }
+      }
+    },
+    {
+      "chunk": "C0007",
+      "section": "abstract",
+      "pages": [
+        5
+      ],
+      "generated": 3,
+      "grounded": 3,
+      "raw": [
+        {
+          "statement": "Операция усреднения в механизме внимания теряет много информации при наличии токенов с большим весом.",
+          "type": "method",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 5,
+              "quote": "операция усреднения остаётся грубой, когда в процессе теряется много информации",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        },
+        {
+          "statement": "Механизм внимания учитывает лишь один аспект и сравнивает токены один раз, игнорируя их множественные характеристики.",
+          "type": "method",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 5,
+              "quote": "Механизм внимания учитывает лишь один аспект и сравнивает токены один раз",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        },
+        {
+          "statement": "Механизм внимания не учитывает позицию слова во фразе, что несёт смысловую информацию.",
+          "type": "method",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 5,
+              "quote": "и для других языков позиция слов во фразе также несёт смысловую информацию",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "ru_03_generatsiya-teksta-s-pomoschyu-neyronnyh-setey__rep1:C0007",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 29.645067199999176,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 2.53985,
+        "eval_seconds": 26.952003,
+        "total_server_seconds": 29.5402454,
+        "prompt_tokens": 1125,
+        "generated_tokens": 201,
+        "tokens_per_second": 7.46,
+        "prompt_tokens_per_second": 442.94,
+        "hardware": {
+          "samples": 25,
+          "max_system_ram_used_bytes": 16861806592,
+          "mean_system_ram_used_bytes": 16841338060.8,
+          "max_system_ram_percent": 49.2,
+          "mean_system_ram_percent": 49.152,
+          "max_cpu_percent": 57.7,
+          "mean_cpu_percent": 51.972,
+          "max_python_process_rss_bytes": 79577088,
+          "mean_python_process_rss_bytes": 79576432.64,
+          "max_ollama_process_rss_bytes": 148324352,
+          "mean_ollama_process_rss_bytes": 148099235.84,
+          "max_gpu_mem_mb": 6789.0,
+          "mean_gpu_mem_mb": 6789.0,
+          "max_gpu_util_percent": 97.0,
+          "mean_gpu_util_percent": 34.96,
+          "max_gpu_temperature_c": 55.9,
+          "mean_gpu_temperature_c": 52.8,
+          "max_gpu_power_w": 113.61,
+          "mean_gpu_power_w": 63.59439999999999,
+          "estimated_gpu_joules": 1856.8219697856903
+        }
+      }
+    },
+    {
+      "chunk": "C0008",
+      "section": "abstract",
+      "pages": [
+        6
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Недостаток методов для оценки реалистичности генерируемых текстов в задачах обмана дискриминаторов",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 6,
+              "quote": "Сгенерированный текст предлагается оценивать с помощью MAUVE, которая вычисляет информационные расхождения двух текстов в пространстве эмбеддингов.",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "ru_03_generatsiya-teksta-s-pomoschyu-neyronnyh-setey__rep1:C0008",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 14.8416158,
+        "load_seconds": 0.0026961,
+        "prompt_eval_seconds": 2.964375,
+        "eval_seconds": 11.727401,
+        "total_server_seconds": 14.7380671,
+        "prompt_tokens": 1212,
+        "generated_tokens": 90,
+        "tokens_per_second": 7.67,
+        "prompt_tokens_per_second": 408.86,
+        "hardware": {
+          "samples": 13,
+          "max_system_ram_used_bytes": 17055289344,
+          "mean_system_ram_used_bytes": 17018518606.76923,
+          "max_system_ram_percent": 49.8,
+          "mean_system_ram_percent": 49.65384615384615,
+          "max_cpu_percent": 57.1,
+          "mean_cpu_percent": 49.56923076923077,
+          "max_python_process_rss_bytes": 79577088,
+          "mean_python_process_rss_bytes": 79575827.6923077,
+          "max_ollama_process_rss_bytes": 148054016,
+          "mean_ollama_process_rss_bytes": 148054016.0,
+          "max_gpu_mem_mb": 6789.0,
+          "mean_gpu_mem_mb": 6789.0,
+          "max_gpu_util_percent": 99.0,
+          "mean_gpu_util_percent": 41.23076923076923,
+          "max_gpu_temperature_c": 57.2,
+          "mean_gpu_temperature_c": 53.16153846153846,
+          "max_gpu_power_w": 113.91,
+          "mean_gpu_power_w": 63.16153846153846,
+          "estimated_gpu_joules": 916.8057564282417
+        }
+      }
+    },
+    {
+      "chunk": "C0009",
+      "section": "abstract",
+      "pages": [
+        7
+      ],
+      "generated": 2,
+      "grounded": 0,
+      "raw": [
+        {
+          "statement": "Отсутствие гарантии отсутствия токена <UNK> после токенизации.",
+          "type": "data",
+          "explicitness": "implicit",
+          "evidence": [],
+          "grounded": false
+        },
+        {
+          "statement": "Недостаточная адаптация длины предложений для баланса между паддингами и укорочением.",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [],
+          "grounded": false
+        }
+      ],
+      "metrics": {
+        "request_id": "ru_03_generatsiya-teksta-s-pomoschyu-neyronnyh-setey__rep1:C0009",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 11.372627000000648,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 1.944275,
+        "eval_seconds": 9.285757,
+        "total_server_seconds": 11.2708951,
+        "prompt_tokens": 785,
+        "generated_tokens": 72,
+        "tokens_per_second": 7.75,
+        "prompt_tokens_per_second": 403.75,
+        "hardware": {
+          "samples": 10,
+          "max_system_ram_used_bytes": 17244459008,
+          "mean_system_ram_used_bytes": 17214403788.8,
+          "max_system_ram_percent": 50.3,
+          "mean_system_ram_percent": 50.22,
+          "max_cpu_percent": 59.9,
+          "mean_cpu_percent": 48.65,
+          "max_python_process_rss_bytes": 79577088,
+          "mean_python_process_rss_bytes": 79575449.6,
+          "max_ollama_process_rss_bytes": 148070400,
+          "mean_ollama_process_rss_bytes": 148068761.6,
+          "max_gpu_mem_mb": 6789.0,
+          "mean_gpu_mem_mb": 6789.0,
+          "max_gpu_util_percent": 95.0,
+          "mean_gpu_util_percent": 38.6,
+          "max_gpu_temperature_c": 55.3,
+          "mean_gpu_temperature_c": 52.779999999999994,
+          "max_gpu_power_w": 84.67,
+          "mean_gpu_power_w": 59.129999999999995,
+          "estimated_gpu_joules": 639.7771601510048
+        }
+      }
+    },
+    {
+      "chunk": "C0010",
+      "section": "abstract",
+      "pages": [
+        8
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Отсутствие универсального метода определения оптимальных гиперпараметров температуры и сглаживания для генерации естественного текста.",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 8,
+              "quote": "их оптимальную величину для каждой конкретной модели следует определять путём перебора",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "ru_03_generatsiya-teksta-s-pomoschyu-neyronnyh-setey__rep1:C0010",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 11.722951699997793,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 2.286154,
+        "eval_seconds": 9.292662,
+        "total_server_seconds": 11.6202694,
+        "prompt_tokens": 1005,
+        "generated_tokens": 72,
+        "tokens_per_second": 7.75,
+        "prompt_tokens_per_second": 439.6,
+        "hardware": {
+          "samples": 10,
+          "max_system_ram_used_bytes": 17437933568,
+          "mean_system_ram_used_bytes": 17405047603.2,
+          "max_system_ram_percent": 50.9,
+          "mean_system_ram_percent": 50.8,
+          "max_cpu_percent": 60.7,
+          "mean_cpu_percent": 47.79,
+          "max_python_process_rss_bytes": 79577088,
+          "mean_python_process_rss_bytes": 79575449.6,
+          "max_ollama_process_rss_bytes": 148070400,
+          "mean_ollama_process_rss_bytes": 148070400.0,
+          "max_gpu_mem_mb": 6789.0,
+          "mean_gpu_mem_mb": 6789.0,
+          "max_gpu_util_percent": 97.0,
+          "mean_gpu_util_percent": 37.0,
+          "max_gpu_temperature_c": 55.8,
+          "mean_gpu_temperature_c": 52.92999999999999,
+          "max_gpu_power_w": 84.53,
+          "mean_gpu_power_w": 60.452999999999996,
+          "estimated_gpu_joules": 656.9373021316528
+        }
+      }
+    },
+    {
+      "chunk": "C0011",
+      "section": "conclusion",
+      "pages": [
+        8
+      ],
+      "generated": 3,
+      "grounded": 3,
+      "raw": [
+        {
+          "statement": "Недостаточный размер обучающей выборки для генеративно-состязательной сети приводит к ограничению качества генерации.",
+          "type": "data",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 8,
+              "quote": "малым количеством данных, на которых обучалась эта сеть",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        },
+        {
+          "statement": "Существующие методы требуют значительных вычислительных ресурсов и времени для обучения больших моделей.",
+          "type": "tool",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 8,
+              "quote": "на обучение большой модели уйдёт много времени (до нескольких месяцев) даже при условии, что процесс будет идти на хороших мощностях и профессиональном оборудовании",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        },
+        {
+          "statement": "Ограниченный объём параметров текущей модели препятствует обнаружению сложных зависимостей в тексте.",
+          "type": "tool",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 8,
+              "quote": "Текущая модель обладает лишь 3.15 млн. параметров, тогда как современные большие языковые модели используют сотни миллиардов",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "ru_03_generatsiya-teksta-s-pomoschyu-neyronnyh-setey__rep1:C0011",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 30.279264200002217,
+        "load_seconds": 0.0025961,
+        "prompt_eval_seconds": 1.364978,
+        "eval_seconds": 28.684134,
+        "total_server_seconds": 30.087193,
+        "prompt_tokens": 608,
+        "generated_tokens": 216,
+        "tokens_per_second": 7.53,
+        "prompt_tokens_per_second": 445.43,
+        "hardware": {
+          "samples": 26,
+          "max_system_ram_used_bytes": 17629958144,
+          "mean_system_ram_used_bytes": 17612322973.53846,
+          "max_system_ram_percent": 51.4,
+          "mean_system_ram_percent": 51.37307692307692,
+          "max_cpu_percent": 60.0,
+          "mean_cpu_percent": 52.66153846153846,
+          "max_python_process_rss_bytes": 79577088,
+          "mean_python_process_rss_bytes": 79576457.84615384,
+          "max_ollama_process_rss_bytes": 148082688,
+          "mean_ollama_process_rss_bytes": 148073235.69230768,
+          "max_gpu_mem_mb": 6789.0,
+          "mean_gpu_mem_mb": 6789.0,
+          "max_gpu_util_percent": 85.0,
+          "mean_gpu_util_percent": 31.73076923076923,
+          "max_gpu_temperature_c": 57.2,
+          "mean_gpu_temperature_c": 52.599999999999994,
+          "max_gpu_power_w": 113.9,
+          "mean_gpu_power_w": 61.21269230769231,
+          "estimated_gpu_joules": 1831.786737742424
+        }
+      }
+    }
+  ],
+  "merge_metrics": [
+    {
+      "request_id": "ru_03_generatsiya-teksta-s-pomoschyu-neyronnyh-setey__rep1:merge:0:0",
+      "role": "proposer_merge",
+      "model": "qwen3.5:4b-bf16",
+      "attempt": 0,
+      "success": true,
+      "retried": false,
+      "num_predict": 1800,
+      "num_ctx": 6144,
+      "temperature": 0,
+      "repeat_penalty": null,
+      "repeat_last_n": null,
+      "recovery_mode": null,
+      "seed": 42,
+      "done_reason": "stop",
+      "wall_seconds": 11.988911299999018,
+      "load_seconds": 0.0029263,
+      "prompt_eval_seconds": 1.806808,
+      "eval_seconds": 10.040449,
+      "total_server_seconds": 11.8852279,
+      "prompt_tokens": 713,
+      "generated_tokens": 78,
+      "tokens_per_second": 7.77,
+      "prompt_tokens_per_second": 394.62,
+      "hardware": {
+        "samples": 10,
+        "max_system_ram_used_bytes": 17818247168,
+        "mean_system_ram_used_bytes": 17779893043.2,
+        "max_system_ram_percent": 52.0,
+        "mean_system_ram_percent": 51.910000000000004,
+        "max_cpu_percent": 59.0,
+        "mean_cpu_percent": 48.339999999999996,
+        "max_python_process_rss_bytes": 79577088,
+        "mean_python_process_rss_bytes": 79575449.6,
+        "max_ollama_process_rss_bytes": 148082688,
+        "mean_ollama_process_rss_bytes": 147986841.6,
+        "max_gpu_mem_mb": 6789.0,
+        "mean_gpu_mem_mb": 6789.0,
+        "max_gpu_util_percent": 87.0,
+        "mean_gpu_util_percent": 37.5,
+        "max_gpu_temperature_c": 55.8,
+        "mean_gpu_temperature_c": 52.82000000000001,
+        "max_gpu_power_w": 96.66,
+        "mean_gpu_power_w": 62.17,
+        "estimated_gpu_joules": 678.3468596434593
+      }
+    },
+    {
+      "request_id": "ru_03_generatsiya-teksta-s-pomoschyu-neyronnyh-setey__rep1:merge:0:1",
+      "role": "proposer_merge",
+      "model": "qwen3.5:4b-bf16",
+      "attempt": 0,
+      "success": true,
+      "retried": false,
+      "num_predict": 1800,
+      "num_ctx": 6144,
+      "temperature": 0,
+      "repeat_penalty": null,
+      "repeat_last_n": null,
+      "recovery_mode": null,
+      "seed": 42,
+      "done_reason": "stop",
+      "wall_seconds": 49.50913670000227,
+      "load_seconds": 0.0023964,
+      "prompt_eval_seconds": 1.374668,
+      "eval_seconds": 47.90328,
+      "total_server_seconds": 49.3126298,
+      "prompt_tokens": 655,
+      "generated_tokens": 358,
+      "tokens_per_second": 7.47,
+      "prompt_tokens_per_second": 476.48,
+      "hardware": {
+        "samples": 42,
+        "max_system_ram_used_bytes": 18001285120,
+        "mean_system_ram_used_bytes": 17988451766.857143,
+        "max_system_ram_percent": 52.5,
+        "mean_system_ram_percent": 52.48571428571429,
+        "max_cpu_percent": 57.3,
+        "mean_cpu_percent": 53.25,
+        "max_python_process_rss_bytes": 79577088,
+        "mean_python_process_rss_bytes": 79576697.90476191,
+        "max_ollama_process_rss_bytes": 148086784,
+        "mean_ollama_process_rss_bytes": 148047676.95238096,
+        "max_gpu_mem_mb": 6789.0,
+        "mean_gpu_mem_mb": 6789.0,
+        "max_gpu_util_percent": 88.0,
+        "mean_gpu_util_percent": 31.047619047619047,
+        "max_gpu_temperature_c": 57.2,
+        "mean_gpu_temperature_c": 52.75,
+        "max_gpu_power_w": 113.86,
+        "mean_gpu_power_w": 60.652857142857144,
+        "estimated_gpu_joules": 2993.532504570484
+      }
+    },
+    {
+      "request_id": "ru_03_generatsiya-teksta-s-pomoschyu-neyronnyh-setey__rep1:merge:0:2",
+      "role": "proposer_merge",
+      "model": "qwen3.5:4b-bf16",
+      "attempt": 0,
+      "success": true,
+      "retried": false,
+      "num_predict": 1800,
+      "num_ctx": 6144,
+      "temperature": 0,
+      "repeat_penalty": null,
+      "repeat_last_n": null,
+      "recovery_mode": null,
+      "seed": 42,
+      "done_reason": "stop",
+      "wall_seconds": 20.755878799998754,
+      "load_seconds": 0.0,
+      "prompt_eval_seconds": 0.954543,
+      "eval_seconds": 19.553144,
+      "total_server_seconds": 20.5443716,
+      "prompt_tokens": 422,
+      "generated_tokens": 149,
+      "tokens_per_second": 7.62,
+      "prompt_tokens_per_second": 442.1,
+      "hardware": {
+        "samples": 18,
+        "max_system_ram_used_bytes": 18190163968,
+        "mean_system_ram_used_bytes": 18171317589.333332,
+        "max_system_ram_percent": 53.1,
+        "mean_system_ram_percent": 53.03333333333333,
+        "max_cpu_percent": 59.0,
+        "mean_cpu_percent": 51.59444444444445,
+        "max_python_process_rss_bytes": 79577088,
+        "mean_python_process_rss_bytes": 79576177.77777778,
+        "max_ollama_process_rss_bytes": 148086784,
+        "mean_ollama_process_rss_bytes": 148028757.33333334,
+        "max_gpu_mem_mb": 6789.0,
+        "mean_gpu_mem_mb": 6789.0,
+        "max_gpu_util_percent": 74.0,
+        "mean_gpu_util_percent": 30.944444444444443,
+        "max_gpu_temperature_c": 54.0,
+        "mean_gpu_temperature_c": 53.099999999999994,
+        "max_gpu_power_w": 69.21,
+        "mean_gpu_power_w": 60.654444444444444,
+        "estimated_gpu_joules": 1255.4324127840996
+      }
+    },
+    {
+      "request_id": "ru_03_generatsiya-teksta-s-pomoschyu-neyronnyh-setey__rep1:merge:1:0",
+      "role": "proposer_merge",
+      "model": "qwen3.5:4b-bf16",
+      "attempt": 0,
+      "success": true,
+      "retried": false,
+      "num_predict": 1800,
+      "num_ctx": 6144,
+      "temperature": 0,
+      "repeat_penalty": null,
+      "repeat_last_n": null,
+      "recovery_mode": null,
+      "seed": 42,
+      "done_reason": "stop",
+      "wall_seconds": 11.473545200002263,
+      "load_seconds": 0.0,
+      "prompt_eval_seconds": 1.380386,
+      "eval_seconds": 9.953555,
+      "total_server_seconds": 11.3689195,
+      "prompt_tokens": 661,
+      "generated_tokens": 78,
+      "tokens_per_second": 7.84,
+      "prompt_tokens_per_second": 478.85,
+      "hardware": {
+        "samples": 10,
+        "max_system_ram_used_bytes": 18369327104,
+        "mean_system_ram_used_bytes": 18340990976.0,
+        "max_system_ram_percent": 53.6,
+        "mean_system_ram_percent": 53.52,
+        "max_cpu_percent": 56.4,
+        "mean_cpu_percent": 48.2,
+        "max_python_process_rss_bytes": 79577088,
+        "mean_python_process_rss_bytes": 79575449.6,
+        "max_ollama_process_rss_bytes": 148025344,
+        "mean_ollama_process_rss_bytes": 148025344.0,
+        "max_gpu_mem_mb": 6789.0,
+        "mean_gpu_mem_mb": 6789.0,
+        "max_gpu_util_percent": 99.0,
+        "mean_gpu_util_percent": 33.8,
+        "max_gpu_temperature_c": 57.0,
+        "mean_gpu_temperature_c": 53.73,
+        "max_gpu_power_w": 113.71,
+        "mean_gpu_power_w": 61.745000000000005,
+        "estimated_gpu_joules": 678.2051429653168
+      }
+    },
+    {
+      "request_id": "ru_03_generatsiya-teksta-s-pomoschyu-neyronnyh-setey__rep1:merge:1:1",
+      "role": "proposer_merge",
+      "model": "qwen3.5:4b-bf16",
+      "attempt": 0,
+      "success": true,
+      "retried": false,
+      "num_predict": 1800,
+      "num_ctx": 6144,
+      "temperature": 0,
+      "repeat_penalty": null,
+      "repeat_last_n": null,
+      "recovery_mode": null,
+      "seed": 42,
+      "done_reason": "stop",
+      "wall_seconds": 29.923725900000136,
+      "load_seconds": 0.0,
+      "prompt_eval_seconds": 1.074074,
+      "eval_seconds": 28.709886,
+      "total_server_seconds": 29.8175132,
+      "prompt_tokens": 497,
+      "generated_tokens": 216,
+      "tokens_per_second": 7.52,
+      "prompt_tokens_per_second": 462.72,
+      "hardware": {
+        "samples": 25,
+        "max_system_ram_used_bytes": 18560159744,
+        "mean_system_ram_used_bytes": 18536968519.68,
+        "max_system_ram_percent": 54.2,
+        "mean_system_ram_percent": 54.084,
+        "max_cpu_percent": 59.1,
+        "mean_cpu_percent": 52.672,
+        "max_python_process_rss_bytes": 79577088,
+        "mean_python_process_rss_bytes": 79576432.64,
+        "max_ollama_process_rss_bytes": 148033536,
+        "mean_ollama_process_rss_bytes": 148025671.68,
+        "max_gpu_mem_mb": 6789.0,
+        "mean_gpu_mem_mb": 6789.0,
+        "max_gpu_util_percent": 77.0,
+        "mean_gpu_util_percent": 31.28,
+        "max_gpu_temperature_c": 54.8,
+        "mean_gpu_temperature_c": 53.452,
+        "max_gpu_power_w": 69.37,
+        "mean_gpu_power_w": 59.826,
+        "estimated_gpu_joules": 1723.0122339010238
+      }
+    }
+  ],
+  "repetition": 1,
+  "paper_sha256": "934dda157dea82370ab515a5d6269dd19d3f61a06fb944b9a7604d44f0da61ff"
+}

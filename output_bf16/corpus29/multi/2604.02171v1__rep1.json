@@ -1,0 +1,705 @@
+{
+  "paper_id": "2604.02171v1",
+  "filename": "2604.02171v1.pdf",
+  "mode": "multi",
+  "problems": [
+    {
+      "statement": "Отсутствие официальной валидационной выборки для тонкой настройки гиперпараметра порога связности (θ) и эмпирический характер выбора порога кластеризации (δ), что ограничивает обобщаемость результатов.",
+      "type": "method",
+      "explicitness": "implicit",
+      "evidence": [
+        {
+          "page": 5,
+          "quote": "Since no development set is provided by the shared task, we use the full training set for this purpose.",
+          "verified": true
+        },
+        {
+          "page": 5,
+          "quote": "which was set empirically without formal tuning.",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    },
+    {
+      "statement": "Оценка эффективности простых методов поверхностного сопоставления для извлечения упоминаний программного обеспечения в контексте высокой лексической регулярности цепочек.",
+      "type": "method",
+      "explicitness": "explicit",
+      "evidence": [
+        {
+          "page": 5,
+          "quote": "the high lexical regularity of software mention chains (avg. intra-cluster similarity of 0.881; see Table 1) implies that even a simple surface-matching approach constitutes a strong baseline for this task.",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    },
+    {
+      "statement": "Существующие методы не обеспечивают документо-уровневых представлений, которые были бы действительно разделены от содержимого строк упоминаний.",
+      "type": "tool",
+      "explicitness": "implicit",
+      "evidence": [
+        {
+          "page": 8,
+          "quote": "Future work would benefit from document-level representations genuinely decoupled from mention string content.",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    },
+    {
+      "statement": "FM's robustness results represent an optimistic upper bound because the threshold θ was re-tuned at each noise level.",
+      "type": "method",
+      "explicitness": "explicit",
+      "evidence": [
+        {
+          "page": 8,
+          "quote": "First, FM's threshold θ was re-tuned at each noise level, so robustness results represent an optimistic upper bound.",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    },
+    {
+      "statement": "Недостаток методов оценки устойчивости систем к шуму в задачах разрешения упоминаний программного обеспечения.",
+      "type": "method",
+      "explicitness": "implicit",
+      "evidence": [
+        {
+          "page": 8,
+          "quote": "noise-injection protocol introduced here serves as a reusable, robustness-evaluation framework for this underexplored task",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    }
+  ],
+  "rounds": 1,
+  "best_score": 10,
+  "best_round": 1,
+  "stopping_reason": "threshold",
+  "final_decisions": [
+    {
+      "candidate_id": "M2",
+      "statement": "Отсутствие официальной валидационной выборки для тонкой настройки гиперпараметра порога связности (θ) и эмпирический характер выбора порога кластеризации (δ), что ограничивает обобщаемость результатов.",
+      "status": "accepted",
+      "reason": "Четко обозначен пробел (отсутствие валидационной выборки для тонкой настройки $\\theta$ и эмпирический характер $\\delta$), что ограничивает обобщаемость. Подтверждено цитатами.",
+      "grounded": true,
+      "evidence": [
+        {
+          "page": 5,
+          "quote": "Since no development set is provided by the shared task, we use the full training set for this purpose.",
+          "verified": true
+        },
+        {
+          "page": 5,
+          "quote": "which was set empirically without formal tuning.",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "candidate_id": "M3",
+      "statement": "Оценка эффективности простых методов поверхностного сопоставления для извлечения упоминаний программного обеспечения в контексте высокой лексической регулярности цепочек.",
+      "status": "accepted",
+      "reason": "Обозначена проблема: оценка эффективности простых методов поверхностного сопоставления в контексте высокой лексической регулярности, что является пробелом в оценке.",
+      "grounded": true,
+      "evidence": [
+        {
+          "page": 5,
+          "quote": "the high lexical regularity of software mention chains (avg. intra-cluster similarity of 0.881; see Table 1) implies that even a simple surface-matching approach constitutes a strong baseline for this task.",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "candidate_id": "M4",
+      "statement": "Необходимость ускорения вычислений для методов с высокой дисперсией (CAR) за счет аппаратного обеспечения, так как текущая реализация на CPU приводит к нестабильности времени вывода.",
+      "status": "rejected",
+      "reason": "Это техническое ограничение реализации (CPU vs GPU), а не фундаментальный научный пробел в знаниях или методах, требующий устранения в рамках исследования.",
+      "grounded": true,
+      "evidence": [
+        {
+          "page": 8,
+          "quote": "GPU acceleration would reduce both.",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "candidate_id": "M5",
+      "statement": "Существующие методы не обеспечивают документо-уровневых представлений, которые были бы действительно разделены от содержимого строк упоминаний.",
+      "status": "accepted",
+      "reason": "Обозначен пробел в существующих методах: отсутствие документо-уровневых представлений, разделенных от содержимого строк упоминаний. Это направление для будущей работы, но формулируется как недостаток существующих подходов.",
+      "grounded": true,
+      "evidence": [
+        {
+          "page": 8,
+          "quote": "Future work would benefit from document-level representations genuinely decoupled from mention string content.",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "candidate_id": "M6",
+      "statement": "FM's robustness results represent an optimistic upper bound because the threshold θ was re-tuned at each noise level.",
+      "status": "accepted",
+      "reason": "Обозначен пробел/ограничение: результаты FM являются оптимистичной верхней границей из-за повторной настройки порога $\\theta$ при каждом уровне шума. Это прямое ограничение, которое нужно учесть.",
+      "grounded": true,
+      "evidence": [
+        {
+          "page": 8,
+          "quote": "First, FM's threshold θ was re-tuned at each noise level, so robustness results represent an optimistic upper bound.",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "candidate_id": "M7",
+      "statement": "Недостаток методов оценки устойчивости систем к шуму в задачах разрешения упоминаний программного обеспечения.",
+      "status": "accepted",
+      "reason": "Четко обозначен пробел: недостаток методов оценки устойчивости систем к шуму в данной задаче, что и является целью введения протокола.",
+      "grounded": true,
+      "evidence": [
+        {
+          "page": 8,
+          "quote": "noise-injection protocol introduced here serves as a reusable, robustness-evaluation framework for this underexplored task",
+          "verified": true
+        }
+      ]
+    }
+  ],
+  "history": [
+    {
+      "round": 1,
+      "critic": {
+        "objections": [
+          {
+            "target": "M1",
+            "criticism": "Объект исследования не является пробелом в знаниях, но упоминается как таковым.",
+            "source_page": 1,
+            "support_quote": "Область применения этих методов различается от упоминаний в рамках задачи SOMD 2026.",
+            "verified": true
+          }
+        ],
+        "}],": "missed_problemsailers missed the opportunity to explicitly state that the methods discussed are designed for mention types different from those in the SOMD 2026 shared task, which is a limitation of the methods rather than a gap in knowledge. Cite: [SOURCE PAGE 3]"
+      },
+      "defense": {
+        "actions": [
+          {
+            "candidate_id": "M1",
+            "action": "remove",
+            "reason": "Проблема не соответствует определению: объект исследования (различие в деградации систем) является эмпирическим фактом, а не пробелом в знаниях; критика указывает на ограничение методов, а не на отсутствие знаний."
+          },
+          {
+            "candidate_id": "M2",
+            "action": "rewrite",
+            "statement": "Отсутствие официальной валидационной выборки для тонкой настройки гиперпараметра порога связности (θ) и эмпирический характер выбора порога кластеризации (δ), что ограничивает обобщаемость результатов.",
+            "reason": "Уточнение формулировки, чтобы проблема была четко связана с целью статьи (оценка надежности методов под шумом)."
+          }
+        ],
+        "additions": []
+      },
+      "defense_actions": [
+        {
+          "candidate_id": "M1",
+          "action": "remove",
+          "reason": "Проблема не соответствует определению: объект исследования (различие в деградации систем) является эмпирическим фактом, а не пробелом в знаниях; критика указывает на ограничение методов, а не на отсутствие знаний.",
+          "old_statement": "Влияние шума в упоминаниях на деградацию лексических и контекстных систем разрешения кореференции различается"
+        },
+        {
+          "candidate_id": "M2",
+          "action": "rewrite",
+          "reason": "Уточнение формулировки, чтобы проблема была четко связана с целью статьи (оценка надежности методов под шумом).",
+          "old_statement": "Отсутствие официальной валидационной выборки для тонкой настройки гиперпараметра порога связности (θ) и эмпирический характер выбора порога кластеризации (δ).",
+          "new_statement": "Отсутствие официальной валидационной выборки для тонкой настройки гиперпараметра порога связности (θ) и эмпирический характер выбора порога кластеризации (δ), что ограничивает обобщаемость результатов."
+        },
+        {
+          "candidate_id": "M3",
+          "action": "keep",
+          "reason": "Пропущено действие — сохранено",
+          "old_statement": "Оценка эффективности простых методов поверхностного сопоставления для извлечения упоминаний программного обеспечения в контексте высокой лексической регулярности цепочек.",
+          "new_statement": "Оценка эффективности простых методов поверхностного сопоставления для извлечения упоминаний программного обеспечения в контексте высокой лексической регулярности цепочек."
+        },
+        {
+          "candidate_id": "M4",
+          "action": "keep",
+          "reason": "Пропущено действие — сохранено",
+          "old_statement": "Необходимость ускорения вычислений для методов с высокой дисперсией (CAR) за счет аппаратного обеспечения, так как текущая реализация на CPU приводит к нестабильности времени вывода.",
+          "new_statement": "Необходимость ускорения вычислений для методов с высокой дисперсией (CAR) за счет аппаратного обеспечения, так как текущая реализация на CPU приводит к нестабильности времени вывода."
+        },
+        {
+          "candidate_id": "M5",
+          "action": "keep",
+          "reason": "Пропущено действие — сохранено",
+          "old_statement": "Существующие методы не обеспечивают документо-уровневых представлений, которые были бы действительно разделены от содержимого строк упоминаний.",
+          "new_statement": "Существующие методы не обеспечивают документо-уровневых представлений, которые были бы действительно разделены от содержимого строк упоминаний."
+        },
+        {
+          "candidate_id": "M6",
+          "action": "keep",
+          "reason": "Пропущено действие — сохранено",
+          "old_statement": "FM's robustness results represent an optimistic upper bound because the threshold θ was re-tuned at each noise level.",
+          "new_statement": "FM's robustness results represent an optimistic upper bound because the threshold θ was re-tuned at each noise level."
+        },
+        {
+          "candidate_id": "M7",
+          "action": "keep",
+          "reason": "Пропущено действие — сохранено",
+          "old_statement": "Недостаток методов оценки устойчивости систем к шуму в задачах разрешения упоминаний программного обеспечения.",
+          "new_statement": "Недостаток методов оценки устойчивости систем к шуму в задачах разрешения упоминаний программного обеспечения."
+        }
+      ],
+      "referee": {
+        "rubric": {
+          "gap": 3,
+          "relevance": 2,
+          "evidence": 3,
+          "precision": 2
+        },
+        "score": 10,
+        "reason": "M1: Четко обозначен пробел (отсутствие валидационной выборки), который ограничивает обобщаемость. Связь с целью сильная. Цитаты подтверждают проблему. Конкретно.",
+        "decisions": [
+          {
+            "candidate_id": "M2",
+            "accept": true,
+            "reason": "Четко обозначен пробел (отсутствие валидационной выборки для тонкой настройки $\\theta$ и эмпирический характер $\\delta$), что ограничивает обобщаемость. Подтверждено цитатами."
+          },
+          {
+            "candidate_id": "M3",
+            "accept": true,
+            "reason": "Обозначена проблема: оценка эффективности простых методов поверхностного сопоставления в контексте высокой лексической регулярности, что является пробелом в оценке."
+          },
+          {
+            "candidate_id": "M4",
+            "accept": false,
+            "reason": "Это техническое ограничение реализации (CPU vs GPU), а не фундаментальный научный пробел в знаниях или методах, требующий устранения в рамках исследования."
+          },
+          {
+            "candidate_id": "M5",
+            "accept": true,
+            "reason": "Обозначен пробел в существующих методах: отсутствие документо-уровневых представлений, разделенных от содержимого строк упоминаний. Это направление для будущей работы, но формулируется как недостаток существующих подходов."
+          },
+          {
+            "candidate_id": "M6",
+            "accept": true,
+            "reason": "Обозначен пробел/ограничение: результаты FM являются оптимистичной верхней границей из-за повторной настройки порога $\\theta$ при каждом уровне шума. Это прямое ограничение, которое нужно учесть."
+          },
+          {
+            "candidate_id": "M7",
+            "accept": true,
+            "reason": "Четко обозначен пробел: недостаток методов оценки устойчивости систем к шуму в данной задаче, что и является целью введения протокола."
+          }
+        ]
+      },
+      "score": 10,
+      "score_source": "rubric_sum",
+      "judge_decisions_complete": true,
+      "missing_judge_ids": [],
+      "judge_consistency_warning": false,
+      "candidates": [
+        {
+          "statement": "Отсутствие официальной валидационной выборки для тонкой настройки гиперпараметра порога связности (θ) и эмпирический характер выбора порога кластеризации (δ), что ограничивает обобщаемость результатов.",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 5,
+              "quote": "Since no development set is provided by the shared task, we use the full training set for this purpose.",
+              "verified": true
+            },
+            {
+              "page": 5,
+              "quote": "which was set empirically without formal tuning.",
+              "verified": true
+            }
+          ],
+          "grounded": true,
+          "candidate_id": "M2"
+        },
+        {
+          "statement": "Оценка эффективности простых методов поверхностного сопоставления для извлечения упоминаний программного обеспечения в контексте высокой лексической регулярности цепочек.",
+          "type": "method",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 5,
+              "quote": "the high lexical regularity of software mention chains (avg. intra-cluster similarity of 0.881; see Table 1) implies that even a simple surface-matching approach constitutes a strong baseline for this task.",
+              "verified": true
+            }
+          ],
+          "grounded": true,
+          "candidate_id": "M3"
+        },
+        {
+          "statement": "Необходимость ускорения вычислений для методов с высокой дисперсией (CAR) за счет аппаратного обеспечения, так как текущая реализация на CPU приводит к нестабильности времени вывода.",
+          "type": "tool",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 8,
+              "quote": "GPU acceleration would reduce both.",
+              "verified": true
+            }
+          ],
+          "grounded": true,
+          "candidate_id": "M4"
+        },
+        {
+          "statement": "Существующие методы не обеспечивают документо-уровневых представлений, которые были бы действительно разделены от содержимого строк упоминаний.",
+          "type": "tool",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 8,
+              "quote": "Future work would benefit from document-level representations genuinely decoupled from mention string content.",
+              "verified": true
+            }
+          ],
+          "grounded": true,
+          "candidate_id": "M5"
+        },
+        {
+          "statement": "FM's robustness results represent an optimistic upper bound because the threshold θ was re-tuned at each noise level.",
+          "type": "method",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 8,
+              "quote": "First, FM's threshold θ was re-tuned at each noise level, so robustness results represent an optimistic upper bound.",
+              "verified": true
+            }
+          ],
+          "grounded": true,
+          "candidate_id": "M6"
+        },
+        {
+          "statement": "Недостаток методов оценки устойчивости систем к шуму в задачах разрешения упоминаний программного обеспечения.",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 8,
+              "quote": "noise-injection protocol introduced here serves as a reusable, robustness-evaluation framework for this underexplored task",
+              "verified": true
+            }
+          ],
+          "grounded": true,
+          "candidate_id": "M7"
+        }
+      ],
+      "invalid_evidence_candidates": [],
+      "decisions": [
+        {
+          "candidate_id": "M2",
+          "statement": "Отсутствие официальной валидационной выборки для тонкой настройки гиперпараметра порога связности (θ) и эмпирический характер выбора порога кластеризации (δ), что ограничивает обобщаемость результатов.",
+          "status": "accepted",
+          "reason": "Четко обозначен пробел (отсутствие валидационной выборки для тонкой настройки $\\theta$ и эмпирический характер $\\delta$), что ограничивает обобщаемость. Подтверждено цитатами.",
+          "grounded": true,
+          "evidence": [
+            {
+              "page": 5,
+              "quote": "Since no development set is provided by the shared task, we use the full training set for this purpose.",
+              "verified": true
+            },
+            {
+              "page": 5,
+              "quote": "which was set empirically without formal tuning.",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "candidate_id": "M3",
+          "statement": "Оценка эффективности простых методов поверхностного сопоставления для извлечения упоминаний программного обеспечения в контексте высокой лексической регулярности цепочек.",
+          "status": "accepted",
+          "reason": "Обозначена проблема: оценка эффективности простых методов поверхностного сопоставления в контексте высокой лексической регулярности, что является пробелом в оценке.",
+          "grounded": true,
+          "evidence": [
+            {
+              "page": 5,
+              "quote": "the high lexical regularity of software mention chains (avg. intra-cluster similarity of 0.881; see Table 1) implies that even a simple surface-matching approach constitutes a strong baseline for this task.",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "candidate_id": "M4",
+          "statement": "Необходимость ускорения вычислений для методов с высокой дисперсией (CAR) за счет аппаратного обеспечения, так как текущая реализация на CPU приводит к нестабильности времени вывода.",
+          "status": "rejected",
+          "reason": "Это техническое ограничение реализации (CPU vs GPU), а не фундаментальный научный пробел в знаниях или методах, требующий устранения в рамках исследования.",
+          "grounded": true,
+          "evidence": [
+            {
+              "page": 8,
+              "quote": "GPU acceleration would reduce both.",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "candidate_id": "M5",
+          "statement": "Существующие методы не обеспечивают документо-уровневых представлений, которые были бы действительно разделены от содержимого строк упоминаний.",
+          "status": "accepted",
+          "reason": "Обозначен пробел в существующих методах: отсутствие документо-уровневых представлений, разделенных от содержимого строк упоминаний. Это направление для будущей работы, но формулируется как недостаток существующих подходов.",
+          "grounded": true,
+          "evidence": [
+            {
+              "page": 8,
+              "quote": "Future work would benefit from document-level representations genuinely decoupled from mention string content.",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "candidate_id": "M6",
+          "statement": "FM's robustness results represent an optimistic upper bound because the threshold θ was re-tuned at each noise level.",
+          "status": "accepted",
+          "reason": "Обозначен пробел/ограничение: результаты FM являются оптимистичной верхней границей из-за повторной настройки порога $\\theta$ при каждом уровне шума. Это прямое ограничение, которое нужно учесть.",
+          "grounded": true,
+          "evidence": [
+            {
+              "page": 8,
+              "quote": "First, FM's threshold θ was re-tuned at each noise level, so robustness results represent an optimistic upper bound.",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "candidate_id": "M7",
+          "statement": "Недостаток методов оценки устойчивости систем к шуму в задачах разрешения упоминаний программного обеспечения.",
+          "status": "accepted",
+          "reason": "Четко обозначен пробел: недостаток методов оценки устойчивости систем к шуму в данной задаче, что и является целью введения протокола.",
+          "grounded": true,
+          "evidence": [
+            {
+              "page": 8,
+              "quote": "noise-injection protocol introduced here serves as a reusable, robustness-evaluation framework for this underexplored task",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "accepted": [
+        {
+          "statement": "Отсутствие официальной валидационной выборки для тонкой настройки гиперпараметра порога связности (θ) и эмпирический характер выбора порога кластеризации (δ), что ограничивает обобщаемость результатов.",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 5,
+              "quote": "Since no development set is provided by the shared task, we use the full training set for this purpose.",
+              "verified": true
+            },
+            {
+              "page": 5,
+              "quote": "which was set empirically without formal tuning.",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        },
+        {
+          "statement": "Оценка эффективности простых методов поверхностного сопоставления для извлечения упоминаний программного обеспечения в контексте высокой лексической регулярности цепочек.",
+          "type": "method",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 5,
+              "quote": "the high lexical regularity of software mention chains (avg. intra-cluster similarity of 0.881; see Table 1) implies that even a simple surface-matching approach constitutes a strong baseline for this task.",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        },
+        {
+          "statement": "Существующие методы не обеспечивают документо-уровневых представлений, которые были бы действительно разделены от содержимого строк упоминаний.",
+          "type": "tool",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 8,
+              "quote": "Future work would benefit from document-level representations genuinely decoupled from mention string content.",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        },
+        {
+          "statement": "FM's robustness results represent an optimistic upper bound because the threshold θ was re-tuned at each noise level.",
+          "type": "method",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 8,
+              "quote": "First, FM's threshold θ was re-tuned at each noise level, so robustness results represent an optimistic upper bound.",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        },
+        {
+          "statement": "Недостаток методов оценки устойчивости систем к шуму в задачах разрешения упоминаний программного обеспечения.",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 8,
+              "quote": "noise-injection protocol introduced here serves as a reusable, robustness-evaluation framework for this underexplored task",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": [
+        {
+          "request_id": "2604.02171v1__rep1:r1:critic",
+          "role": "critic",
+          "model": "phi4-mini:3.8b-fp16",
+          "attempt": 0,
+          "success": true,
+          "retried": false,
+          "num_predict": 1600,
+          "num_ctx": 6144,
+          "temperature": 0,
+          "repeat_penalty": null,
+          "repeat_last_n": null,
+          "recovery_mode": null,
+          "seed": 42,
+          "done_reason": "stop",
+          "wall_seconds": 58.1853377999978,
+          "load_seconds": 43.3267143,
+          "prompt_eval_seconds": 0.991376,
+          "eval_seconds": 13.718047,
+          "total_server_seconds": 58.0511607,
+          "prompt_tokens": 1090,
+          "generated_tokens": 129,
+          "tokens_per_second": 9.4,
+          "prompt_tokens_per_second": 1099.48,
+          "hardware": {
+            "samples": 50,
+            "max_system_ram_used_bytes": 18893217792,
+            "mean_system_ram_used_bytes": 13945844285.44,
+            "max_system_ram_percent": 55.1,
+            "mean_system_ram_percent": 40.696,
+            "max_cpu_percent": 57.6,
+            "mean_cpu_percent": 20.658,
+            "max_python_process_rss_bytes": 79405056,
+            "mean_python_process_rss_bytes": 79404728.32,
+            "max_ollama_process_rss_bytes": 464171008,
+            "mean_ollama_process_rss_bytes": 153582632.96,
+            "max_gpu_mem_mb": 7079.0,
+            "mean_gpu_mem_mb": 6194.16,
+            "max_gpu_util_percent": 59.0,
+            "mean_gpu_util_percent": 11.94,
+            "max_gpu_temperature_c": 52.5,
+            "mean_gpu_temperature_c": 49.406000000000006,
+            "max_gpu_power_w": 69.39,
+            "mean_gpu_power_w": 38.568400000000004,
+            "estimated_gpu_joules": 2198.1383151578902
+          }
+        },
+        {
+          "request_id": "2604.02171v1__rep1:r1:defense",
+          "role": "proposer_defense",
+          "model": "qwen3.5:4b-bf16",
+          "attempt": 0,
+          "success": true,
+          "retried": false,
+          "num_predict": 2200,
+          "num_ctx": 6144,
+          "temperature": 0,
+          "repeat_penalty": null,
+          "repeat_last_n": null,
+          "recovery_mode": null,
+          "seed": 42,
+          "done_reason": "stop",
+          "wall_seconds": 33.778948000002856,
+          "load_seconds": 7.289015,
+          "prompt_eval_seconds": 4.208721999,
+          "eval_seconds": 22.146366,
+          "total_server_seconds": 33.6601842,
+          "prompt_tokens": 1777,
+          "generated_tokens": 164,
+          "tokens_per_second": 7.41,
+          "prompt_tokens_per_second": 422.22,
+          "hardware": {
+            "samples": 29,
+            "max_system_ram_used_bytes": 15580962816,
+            "mean_system_ram_used_bytes": 14927803921.655172,
+            "max_system_ram_percent": 45.5,
+            "mean_system_ram_percent": 43.54482758620689,
+            "max_cpu_percent": 59.2,
+            "mean_cpu_percent": 45.33793103448276,
+            "max_python_process_rss_bytes": 79405056,
+            "mean_python_process_rss_bytes": 79404491.03448276,
+            "max_ollama_process_rss_bytes": 147509248,
+            "mean_ollama_process_rss_bytes": 147474643.86206895,
+            "max_gpu_mem_mb": 6795.0,
+            "mean_gpu_mem_mb": 6139.931034482759,
+            "max_gpu_util_percent": 99.0,
+            "mean_gpu_util_percent": 33.44827586206897,
+            "max_gpu_temperature_c": 57.8,
+            "mean_gpu_temperature_c": 53.1,
+            "max_gpu_power_w": 113.85,
+            "mean_gpu_power_w": 64.07620689655172,
+            "estimated_gpu_joules": 2156.2729083156587
+          }
+        },
+        {
+          "request_id": "2604.02171v1__rep1:r1:referee",
+          "role": "referee",
+          "model": "gemma4:e4b-it-bf16",
+          "attempt": 0,
+          "success": true,
+          "retried": false,
+          "num_predict": 1700,
+          "num_ctx": 4096,
+          "temperature": 0,
+          "repeat_penalty": null,
+          "repeat_last_n": null,
+          "recovery_mode": null,
+          "seed": 42,
+          "done_reason": "stop",
+          "wall_seconds": 162.02831069999957,
+          "load_seconds": 64.1449662,
+          "prompt_eval_seconds": 6.600202,
+          "eval_seconds": 91.146941,
+          "total_server_seconds": 161.9067702,
+          "prompt_tokens": 1262,
+          "generated_tokens": 550,
+          "tokens_per_second": 6.03,
+          "prompt_tokens_per_second": 191.21,
+          "hardware": {
+            "samples": 137,
+            "max_system_ram_used_bytes": 16762880000,
+            "mean_system_ram_used_bytes": 16153564541.19708,
+            "max_system_ram_percent": 48.9,
+            "mean_system_ram_percent": 47.14087591240876,
+            "max_cpu_percent": 57.3,
+            "mean_cpu_percent": 35.13503649635037,
+            "max_python_process_rss_bytes": 79405056,
+            "mean_python_process_rss_bytes": 79404936.40875912,
+            "max_ollama_process_rss_bytes": 148189184,
+            "mean_ollama_process_rss_bytes": 147451306.04379562,
+            "max_gpu_mem_mb": 6907.0,
+            "mean_gpu_mem_mb": 6609.029197080292,
+            "max_gpu_util_percent": 83.0,
+            "mean_gpu_util_percent": 17.16788321167883,
+            "max_gpu_temperature_c": 55.4,
+            "mean_gpu_temperature_c": 51.37372262773722,
+            "max_gpu_power_w": 97.07,
+            "mean_gpu_power_w": 45.34459854014599,
+            "estimated_gpu_joules": 7321.177620613575
+          }
+        }
+      ]
+    }
+  ],
+  "seconds_debate": 254.03505180000138,
+  "seconds_end_to_end": 642.964482600004,
+  "resumed_from_saved_single": false,
+  "repetition": 1,
+  "paper_sha256": "5b534e50a45f152c9a5c9db5d0dd85268fff642950ec6983e0e1600ed868b8b6"
+}

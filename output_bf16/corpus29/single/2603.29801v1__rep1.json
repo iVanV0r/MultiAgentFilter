@@ -1,0 +1,1448 @@
+{
+  "paper_id": "2603.29801v1",
+  "filename": "2603.29801v1.pdf",
+  "mode": "single",
+  "problems": [
+    {
+      "statement": "State-of-the-Art systems for Named Entity Recognition and Entity Linking demonstrate significant performance degradation when applied to historical documents due to linguistic complexity, OCR noise, and scarce representation in modern corpora.",
+      "type": "method",
+      "explicitness": "explicit",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "State-of-The-Art (SoTA) systems for Named Entity Recognition (NER) and Entity Linking (EL) (together NERL) demonstrate significant performance degradation (Ehrmann et al., 2023) when applied to historical documents.",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    },
+    {
+      "statement": "Существующие датасеты для NER в исторических текстах часто не поддерживают дисамбигуацию ссылок на литературные произведения через Wikidata и ограничены одним языком или доменом.",
+      "type": "tool",
+      "explicitness": "implicit",
+      "evidence": [
+        {
+          "page": 3,
+          "quote": "it does not include general entity types (persons, locations, organizations) and lacks Wikidata identifiers",
+          "verified": true
+        },
+        {
+          "page": 3,
+          "quote": "the annotations do not consider nested entities, and the dataset does not support entity disambiguation through Wikidata",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    },
+    {
+      "statement": "Отсутствие оценки производительности современных открытых моделей на специфической задаче NERL в контексте системы ENEIDE",
+      "type": "method",
+      "explicitness": "explicit",
+      "evidence": [
+        {
+          "page": 5,
+          "quote": "To establish baseline performance on ENEIDE and demonstrate its utility for evaluating NERL systems, we conducted experiments using SoTA models for both NER and EL tasks.",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    },
+    {
+      "statement": "Отсутствие многодоменной публично доступного датасета для исторического итальянского языка.",
+      "type": "data",
+      "explicitness": "explicit",
+      "evidence": [
+        {
+          "page": 7,
+          "quote": "ENEIDE addresses a critical gap in language resources for historical Italian NLP.",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    },
+    {
+      "statement": "Ограниченная репрезентативность исторических итальянских диалектов в обучающих данных.",
+      "type": "data",
+      "explicitness": "explicit",
+      "evidence": [
+        {
+          "page": 8,
+          "quote": "The dataset covers only two authors and two specific domains (philosophical-literary and political-legal), which may not reflect the full linguistic and stylistic diversity of historical Italian texts.",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    },
+    {
+      "statement": "Ограниченная многоязычная охватность данных (отсутствуют данные на французском, латыни и греческом), что сужает применимость для мультиязычных исследований NERL.",
+      "type": "data",
+      "explicitness": "explicit",
+      "evidence": [
+        {
+          "page": 9,
+          "quote": "texts with limited multilingual coverage (some excerpts in French, Latin, and Greek appear in DZ). This limits its applicability for multilingual or crosslingual NERL research.",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    }
+  ],
+  "seconds_to_single": 363.0782849999996,
+  "chunk_events": [
+    {
+      "chunk": "C0000",
+      "section": "front_matter",
+      "pages": [
+        1
+      ],
+      "generated": 0,
+      "grounded": 0,
+      "raw": [],
+      "metrics": {
+        "request_id": "2603.29801v1__rep1:C0000",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 53.79408429999967,
+        "load_seconds": 52.1393269,
+        "prompt_eval_seconds": 1.063281,
+        "eval_seconds": 0.470936,
+        "total_server_seconds": 53.6785868,
+        "prompt_tokens": 308,
+        "generated_tokens": 5,
+        "tokens_per_second": 10.62,
+        "prompt_tokens_per_second": 289.67,
+        "hardware": {
+          "samples": 47,
+          "max_system_ram_used_bytes": 16648572928,
+          "mean_system_ram_used_bytes": 14341631128.51064,
+          "max_system_ram_percent": 48.6,
+          "mean_system_ram_percent": 41.851063829787236,
+          "max_cpu_percent": 48.1,
+          "mean_cpu_percent": 10.906382978723405,
+          "max_python_process_rss_bytes": 79060992,
+          "mean_python_process_rss_bytes": 79060643.40425532,
+          "max_ollama_process_rss_bytes": 148217856,
+          "mean_ollama_process_rss_bytes": 147638141.27659574,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6129.148936170212,
+          "max_gpu_util_percent": 72.0,
+          "mean_gpu_util_percent": 6.787234042553192,
+          "max_gpu_temperature_c": 55.5,
+          "mean_gpu_temperature_c": 51.56808510638297,
+          "max_gpu_power_w": 71.86,
+          "mean_gpu_power_w": 30.038510638297872,
+          "estimated_gpu_joules": 1581.6179565024377
+        }
+      }
+    },
+    {
+      "chunk": "C0001",
+      "section": "introduction",
+      "pages": [
+        1
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "State-of-the-Art systems for Named Entity Recognition and Entity Linking demonstrate significant performance degradation when applied to historical documents due to linguistic complexity, OCR noise, and scarce representation in modern corpora.",
+          "type": "method",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "State-of-The-Art (SoTA) systems for Named Entity Recognition (NER) and Entity Linking (EL) (together NERL) demonstrate significant performance degradation (Ehrmann et al., 2023) when applied to historical documents.",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.29801v1__rep1:C0001",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 17.52634340000077,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 1.76319,
+        "eval_seconds": 15.644369,
+        "total_server_seconds": 17.4158924,
+        "prompt_tokens": 592,
+        "generated_tokens": 120,
+        "tokens_per_second": 7.67,
+        "prompt_tokens_per_second": 335.76,
+        "hardware": {
+          "samples": 15,
+          "max_system_ram_used_bytes": 15453233152,
+          "mean_system_ram_used_bytes": 15441714380.8,
+          "max_system_ram_percent": 45.1,
+          "mean_system_ram_percent": 45.06666666666667,
+          "max_cpu_percent": 60.4,
+          "mean_cpu_percent": 50.96666666666667,
+          "max_python_process_rss_bytes": 79060992,
+          "mean_python_process_rss_bytes": 79059899.73333333,
+          "max_ollama_process_rss_bytes": 147398656,
+          "mean_ollama_process_rss_bytes": 147388825.6,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 99.0,
+          "mean_gpu_util_percent": 37.53333333333333,
+          "max_gpu_temperature_c": 57.7,
+          "mean_gpu_temperature_c": 54.07333333333334,
+          "max_gpu_power_w": 99.87,
+          "mean_gpu_power_w": 61.866,
+          "estimated_gpu_joules": 1048.6021107268334
+        }
+      }
+    },
+    {
+      "chunk": "C0002",
+      "section": "abstract",
+      "pages": [
+        1
+      ],
+      "generated": 3,
+      "grounded": 3,
+      "raw": [
+        {
+          "statement": "Отсутствие широко используемых стандартов схем аннотации и руководств для Named Entity Recognition и Linking в исторических текстах.",
+          "type": "method",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "First, the field lacks widely adopted community standards for annotation schemas and guidelines, limiting interoperability and reusability across projects",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        },
+        {
+          "statement": "Нехватка ресурсов для обучения моделей NERL на историческом итальянском языке из-за трудоемкости ручной аннотации.",
+          "type": "data",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "Second, the time and cost required for expert human annotation create a significant bottleneck, leaving many historical language varieties severely under-resourced",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        },
+        {
+          "statement": "Ограниченная полезность существующего ресурса MHERCL для обучения моделей из-за его узкой тематической направленности и отсутствия обучающей выборки.",
+          "type": "data",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "However, this resource is domain-specific (music periodicals from the 20th century), contains only a test split, and therefore offers limited utility for training purposes",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.29801v1__rep1:C0002",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 35.70530629999848,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 2.062223,
+        "eval_seconds": 33.501987,
+        "total_server_seconds": 35.6003378,
+        "prompt_tokens": 815,
+        "generated_tokens": 251,
+        "tokens_per_second": 7.49,
+        "prompt_tokens_per_second": 395.2,
+        "hardware": {
+          "samples": 30,
+          "max_system_ram_used_bytes": 15637827584,
+          "mean_system_ram_used_bytes": 15615344093.866667,
+          "max_system_ram_percent": 45.6,
+          "mean_system_ram_percent": 45.57000000000001,
+          "max_cpu_percent": 60.3,
+          "mean_cpu_percent": 52.51,
+          "max_python_process_rss_bytes": 79060992,
+          "mean_python_process_rss_bytes": 79060445.86666666,
+          "max_ollama_process_rss_bytes": 147398656,
+          "mean_ollama_process_rss_bytes": 147366980.26666668,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 97.0,
+          "mean_gpu_util_percent": 32.9,
+          "max_gpu_temperature_c": 56.8,
+          "mean_gpu_temperature_c": 53.46333333333334,
+          "max_gpu_power_w": 96.85,
+          "mean_gpu_power_w": 59.19266666666667,
+          "estimated_gpu_joules": 2077.1542773127558
+        }
+      }
+    },
+    {
+      "chunk": "C0003",
+      "section": "abstract",
+      "pages": [
+        2
+      ],
+      "generated": 1,
+      "grounded": 0,
+      "raw": [
+        {
+          "statement": "Отсутствие систематических методов для извлечения и трансформации аннотаций SDE в повторно используемые наборы данных.",
+          "type": "method",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "However, the systematic extraction and transformation of SDE annotations into reusable datasets remains an open methodological challenge.",
+              "verified": false
+            }
+          ],
+          "grounded": false
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.29801v1__rep1:C0003",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 12.189141099999688,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 2.401843,
+        "eval_seconds": 9.64662,
+        "total_server_seconds": 12.0856886,
+        "prompt_tokens": 1028,
+        "generated_tokens": 75,
+        "tokens_per_second": 7.77,
+        "prompt_tokens_per_second": 428.0,
+        "hardware": {
+          "samples": 11,
+          "max_system_ram_used_bytes": 15830966272,
+          "mean_system_ram_used_bytes": 15788360797.09091,
+          "max_system_ram_percent": 46.2,
+          "mean_system_ram_percent": 46.07272727272727,
+          "max_cpu_percent": 60.3,
+          "mean_cpu_percent": 48.31818181818182,
+          "max_python_process_rss_bytes": 79060992,
+          "mean_python_process_rss_bytes": 79059502.54545455,
+          "max_ollama_process_rss_bytes": 147369984,
+          "mean_ollama_process_rss_bytes": 147369611.63636363,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 98.0,
+          "mean_gpu_util_percent": 41.72727272727273,
+          "max_gpu_temperature_c": 56.8,
+          "mean_gpu_temperature_c": 53.64545454545455,
+          "max_gpu_power_w": 114.04,
+          "mean_gpu_power_w": 67.58,
+          "estimated_gpu_joules": 803.6471957492829
+        }
+      }
+    },
+    {
+      "chunk": "C0004",
+      "section": "related_work",
+      "pages": [
+        2
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Отсутствие адаптированных методов Named Entity Recognition (NER) для документов культурного наследия.",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 2,
+              "quote": "The challenges of adapting NERL approaches to documents from cultural heritage institutions have led to the creation of several annotated historical corpora.",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.29801v1__rep1:C0004",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 10.506143100001282,
+        "load_seconds": 0.0023496,
+        "prompt_eval_seconds": 1.322453,
+        "eval_seconds": 9.042869,
+        "total_server_seconds": 10.4023129,
+        "prompt_tokens": 543,
+        "generated_tokens": 71,
+        "tokens_per_second": 7.85,
+        "prompt_tokens_per_second": 410.6,
+        "hardware": {
+          "samples": 9,
+          "max_system_ram_used_bytes": 16024690688,
+          "mean_system_ram_used_bytes": 15983392540.444445,
+          "max_system_ram_percent": 46.8,
+          "mean_system_ram_percent": 46.63333333333334,
+          "max_cpu_percent": 56.2,
+          "mean_cpu_percent": 47.7,
+          "max_python_process_rss_bytes": 79065088,
+          "mean_python_process_rss_bytes": 79060081.77777778,
+          "max_ollama_process_rss_bytes": 147451904,
+          "mean_ollama_process_rss_bytes": 147442801.7777778,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 69.0,
+          "mean_gpu_util_percent": 36.0,
+          "max_gpu_temperature_c": 57.2,
+          "mean_gpu_temperature_c": 53.47777777777778,
+          "max_gpu_power_w": 114.02,
+          "mean_gpu_power_w": 64.18111111111111,
+          "estimated_gpu_joules": 627.7768345880509
+        }
+      }
+    },
+    {
+      "chunk": "C0005",
+      "section": "related_work",
+      "pages": [
+        3
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Существующие датасеты для NER в исторических текстах часто не поддерживают дисамбигуацию ссылок на литературные произведения через Wikidata и ограничены одним языком или доменом.",
+          "type": "tool",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 3,
+              "quote": "it does not include general entity types (persons, locations, organizations) and lacks Wikidata identifiers",
+              "verified": true
+            },
+            {
+              "page": 3,
+              "quote": "the annotations do not consider nested entities, and the dataset does not support entity disambiguation through Wikidata",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.29801v1__rep1:C0005",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 19.552202200000465,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 3.288905,
+        "eval_seconds": 16.112312,
+        "total_server_seconds": 19.4401322,
+        "prompt_tokens": 1379,
+        "generated_tokens": 122,
+        "tokens_per_second": 7.57,
+        "prompt_tokens_per_second": 419.29,
+        "hardware": {
+          "samples": 17,
+          "max_system_ram_used_bytes": 16193794048,
+          "mean_system_ram_used_bytes": 16161001712.941177,
+          "max_system_ram_percent": 47.3,
+          "mean_system_ram_percent": 47.15294117647059,
+          "max_cpu_percent": 59.4,
+          "mean_cpu_percent": 50.34117647058823,
+          "max_python_process_rss_bytes": 79065088,
+          "mean_python_process_rss_bytes": 79064124.23529412,
+          "max_ollama_process_rss_bytes": 147668992,
+          "mean_ollama_process_rss_bytes": 147650439.52941176,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 99.0,
+          "mean_gpu_util_percent": 40.294117647058826,
+          "max_gpu_temperature_c": 57.6,
+          "mean_gpu_temperature_c": 53.247058823529414,
+          "max_gpu_power_w": 102.03,
+          "mean_gpu_power_w": 62.97823529411764,
+          "estimated_gpu_joules": 1214.0506668996811
+        }
+      }
+    },
+    {
+      "chunk": "C0006",
+      "section": "related_work",
+      "pages": [
+        4
+      ],
+      "generated": 1,
+      "grounded": 0,
+      "raw": [
+        {
+          "statement": "Существующие методы извлечения сущностей (NER) не справляются с косвенными упоминаниями и сложными сокращениями в исторических текстах.",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 4,
+              "quote": "entities may be referenced indirectly (e.g., \"Pope\" for \"Pope Pius XII\")... complex abbreviations (e.g., \"Il.\" for \"Iliad\") and metonymic references are abundant",
+              "verified": false
+            }
+          ],
+          "grounded": false
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.29801v1__rep1:C0006",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 17.520529600000373,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 2.903646,
+        "eval_seconds": 14.469436,
+        "total_server_seconds": 17.4149993,
+        "prompt_tokens": 1151,
+        "generated_tokens": 110,
+        "tokens_per_second": 7.6,
+        "prompt_tokens_per_second": 396.4,
+        "hardware": {
+          "samples": 15,
+          "max_system_ram_used_bytes": 16384778240,
+          "mean_system_ram_used_bytes": 16355661414.4,
+          "max_system_ram_percent": 47.8,
+          "mean_system_ram_percent": 47.72666666666667,
+          "max_cpu_percent": 59.9,
+          "mean_cpu_percent": 50.10666666666667,
+          "max_python_process_rss_bytes": 79065088,
+          "mean_python_process_rss_bytes": 79063995.73333333,
+          "max_ollama_process_rss_bytes": 147652608,
+          "mean_ollama_process_rss_bytes": 147652608.0,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 99.0,
+          "mean_gpu_util_percent": 41.0,
+          "max_gpu_temperature_c": 57.4,
+          "mean_gpu_temperature_c": 53.20666666666667,
+          "max_gpu_power_w": 102.06,
+          "mean_gpu_power_w": 64.31066666666666,
+          "estimated_gpu_joules": 1072.3924394631385
+        }
+      }
+    },
+    {
+      "chunk": "C0007",
+      "section": "related_work",
+      "pages": [
+        5
+      ],
+      "generated": 1,
+      "grounded": 0,
+      "raw": [
+        {
+          "statement": "Низкая полнота аннотаций для корпуса AMD по сравнению с DZ",
+          "type": "data",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 5,
+              "quote": "Recall 94.4 70.6",
+              "verified": false
+            }
+          ],
+          "grounded": false
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.29801v1__rep1:C0007",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 9.388817300001392,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 1.965379,
+        "eval_seconds": 7.274524,
+        "total_server_seconds": 9.2828389,
+        "prompt_tokens": 744,
+        "generated_tokens": 58,
+        "tokens_per_second": 7.97,
+        "prompt_tokens_per_second": 378.55,
+        "hardware": {
+          "samples": 8,
+          "max_system_ram_used_bytes": 16576225280,
+          "mean_system_ram_used_bytes": 16539442688.0,
+          "max_system_ram_percent": 48.4,
+          "mean_system_ram_percent": 48.2875,
+          "max_cpu_percent": 60.1,
+          "mean_cpu_percent": 47.0125,
+          "max_python_process_rss_bytes": 79065088,
+          "mean_python_process_rss_bytes": 79063040.0,
+          "max_ollama_process_rss_bytes": 147750912,
+          "mean_ollama_process_rss_bytes": 147738624.0,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 59.0,
+          "mean_gpu_util_percent": 32.125,
+          "max_gpu_temperature_c": 55.3,
+          "mean_gpu_temperature_c": 53.175,
+          "max_gpu_power_w": 85.42,
+          "mean_gpu_power_w": 60.215,
+          "estimated_gpu_joules": 512.9401751494407
+        }
+      }
+    },
+    {
+      "chunk": "C0008",
+      "section": "results",
+      "pages": [
+        5
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Отсутствие оценки производительности современных открытых моделей на специфической задаче NERL в контексте системы ENEIDE",
+          "type": "method",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 5,
+              "quote": "To establish baseline performance on ENEIDE and demonstrate its utility for evaluating NERL systems, we conducted experiments using SoTA models for both NER and EL tasks.",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.29801v1__rep1:C0008",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 12.467016200000216,
+        "load_seconds": 0.0030002,
+        "prompt_eval_seconds": 0.858647,
+        "eval_seconds": 11.458206,
+        "total_server_seconds": 12.3572182,
+        "prompt_tokens": 388,
+        "generated_tokens": 88,
+        "tokens_per_second": 7.68,
+        "prompt_tokens_per_second": 451.87,
+        "hardware": {
+          "samples": 11,
+          "max_system_ram_used_bytes": 16778420224,
+          "mean_system_ram_used_bytes": 16744860951.272728,
+          "max_system_ram_percent": 49.0,
+          "mean_system_ram_percent": 48.86363636363637,
+          "max_cpu_percent": 67.3,
+          "mean_cpu_percent": 51.73636363636364,
+          "max_python_process_rss_bytes": 79065088,
+          "mean_python_process_rss_bytes": 79063598.54545455,
+          "max_ollama_process_rss_bytes": 147836928,
+          "mean_ollama_process_rss_bytes": 147829108.36363637,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 73.0,
+          "mean_gpu_util_percent": 31.09090909090909,
+          "max_gpu_temperature_c": 53.5,
+          "mean_gpu_temperature_c": 52.66363636363636,
+          "max_gpu_power_w": 57.0,
+          "mean_gpu_power_w": 54.845454545454544,
+          "estimated_gpu_joules": 665.8937778377533
+        }
+      }
+    },
+    {
+      "chunk": "C0009",
+      "section": "results",
+      "pages": [
+        6
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Оценка эффективности различных инструкционно-настроенных моделей для классификации сущностей в итальянском и многоязычном контекстах",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 6,
+              "quote": "instruction-tuned model; Minerva-7B9, an Italian-focused instruction-tuned model; and Ministral-8B10, a multilingual instruction-tuned model from the Mistral family",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.29801v1__rep1:C0009",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 13.87860240000009,
+        "load_seconds": 0.0023172,
+        "prompt_eval_seconds": 0.864007,
+        "eval_seconds": 12.903842,
+        "total_server_seconds": 13.7749881,
+        "prompt_tokens": 392,
+        "generated_tokens": 100,
+        "tokens_per_second": 7.75,
+        "prompt_tokens_per_second": 453.7,
+        "hardware": {
+          "samples": 12,
+          "max_system_ram_used_bytes": 16777797632,
+          "mean_system_ram_used_bytes": 16768794282.666666,
+          "max_system_ram_percent": 49.0,
+          "mean_system_ram_percent": 48.90833333333333,
+          "max_cpu_percent": 59.2,
+          "mean_cpu_percent": 50.85833333333333,
+          "max_python_process_rss_bytes": 79065088,
+          "mean_python_process_rss_bytes": 79063722.66666667,
+          "max_ollama_process_rss_bytes": 147841024,
+          "mean_ollama_process_rss_bytes": 147840682.66666666,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 69.0,
+          "mean_gpu_util_percent": 32.0,
+          "max_gpu_temperature_c": 53.3,
+          "mean_gpu_temperature_c": 52.60833333333333,
+          "max_gpu_power_w": 67.75,
+          "mean_gpu_power_w": 57.182500000000005,
+          "estimated_gpu_joules": 757.9746619439126
+        }
+      }
+    },
+    {
+      "chunk": "C0010",
+      "section": "appendix",
+      "pages": [
+        6
+      ],
+      "generated": 1,
+      "grounded": 0,
+      "raw": [
+        {
+          "statement": "Существующие zero-shot LLM демонстрируют низкую точность и полноту при историческом NER из-за отсутствия специализированных инструкций для доменных данных.",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 6,
+              "quote": "All the LLMs, despite having a larger number of parameters, exhibited very low precision and recall, suggesting difficulties in correctly interpreting instructions for NER when prompted with domain-specific and historical data.",
+              "verified": false
+            }
+          ],
+          "grounded": false
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.29801v1__rep1:C0010",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 16.95631549999962,
+        "load_seconds": 0.0023916,
+        "prompt_eval_seconds": 2.694585,
+        "eval_seconds": 14.023646,
+        "total_server_seconds": 16.7276204,
+        "prompt_tokens": 1265,
+        "generated_tokens": 107,
+        "tokens_per_second": 7.63,
+        "prompt_tokens_per_second": 469.46,
+        "hardware": {
+          "samples": 15,
+          "max_system_ram_used_bytes": 16829911040,
+          "mean_system_ram_used_bytes": 16806302788.266666,
+          "max_system_ram_percent": 49.1,
+          "mean_system_ram_percent": 49.04666666666667,
+          "max_cpu_percent": 58.8,
+          "mean_cpu_percent": 50.093333333333334,
+          "max_python_process_rss_bytes": 79065088,
+          "mean_python_process_rss_bytes": 79063995.73333333,
+          "max_ollama_process_rss_bytes": 147857408,
+          "mean_ollama_process_rss_bytes": 147854677.33333334,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 86.0,
+          "mean_gpu_util_percent": 38.6,
+          "max_gpu_temperature_c": 57.4,
+          "mean_gpu_temperature_c": 53.126666666666665,
+          "max_gpu_power_w": 114.14,
+          "mean_gpu_power_w": 65.04333333333334,
+          "estimated_gpu_joules": 1104.073833706379
+        }
+      }
+    },
+    {
+      "chunk": "C0011",
+      "section": "appendix",
+      "pages": [
+        7
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Общие модели для извлечения сущностей (EL) демонстрируют низкую точность на специализированных литературных и исторических текстах по сравнению с современными политическими фигурами.",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 7,
+              "quote": "general-purpose EL models achieve reasonable performance on recent texts containing factual information, they struggle with specialized literary and historical content as in DZ",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.29801v1__rep1:C0011",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 13.51246809999975,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 1.068873,
+        "eval_seconds": 12.282408,
+        "total_server_seconds": 13.4006483,
+        "prompt_tokens": 528,
+        "generated_tokens": 95,
+        "tokens_per_second": 7.73,
+        "prompt_tokens_per_second": 493.98,
+        "hardware": {
+          "samples": 12,
+          "max_system_ram_used_bytes": 17021992960,
+          "mean_system_ram_used_bytes": 16999754410.666666,
+          "max_system_ram_percent": 49.7,
+          "mean_system_ram_percent": 49.63333333333333,
+          "max_cpu_percent": 60.2,
+          "mean_cpu_percent": 49.916666666666664,
+          "max_python_process_rss_bytes": 79065088,
+          "mean_python_process_rss_bytes": 79063722.66666667,
+          "max_ollama_process_rss_bytes": 147857408,
+          "mean_ollama_process_rss_bytes": 147857408.0,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 88.0,
+          "mean_gpu_util_percent": 32.666666666666664,
+          "max_gpu_temperature_c": 54.1,
+          "mean_gpu_temperature_c": 52.76666666666667,
+          "max_gpu_power_w": 69.88,
+          "mean_gpu_power_w": 59.17249999999999,
+          "estimated_gpu_joules": 793.2098543453217
+        }
+      }
+    },
+    {
+      "chunk": "C0012",
+      "section": "discussion",
+      "pages": [
+        7
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Существующие модели NLP испытывают трудности с историческими итальянскими текстами, особенно в литературной области.",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 7,
+              "quote": "current SoTA models struggle with historical Italian texts",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.29801v1__rep1:C0012",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 9.418696000000637,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 1.362417,
+        "eval_seconds": 7.911362,
+        "total_server_seconds": 9.3150756,
+        "prompt_tokens": 713,
+        "generated_tokens": 63,
+        "tokens_per_second": 7.96,
+        "prompt_tokens_per_second": 523.33,
+        "hardware": {
+          "samples": 8,
+          "max_system_ram_used_bytes": 17202819072,
+          "mean_system_ram_used_bytes": 17168334848.0,
+          "max_system_ram_percent": 50.2,
+          "mean_system_ram_percent": 50.112500000000004,
+          "max_cpu_percent": 55.9,
+          "mean_cpu_percent": 46.225,
+          "max_python_process_rss_bytes": 79065088,
+          "mean_python_process_rss_bytes": 79063040.0,
+          "max_ollama_process_rss_bytes": 147857408,
+          "mean_ollama_process_rss_bytes": 147857408.0,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 68.0,
+          "mean_gpu_util_percent": 37.0,
+          "max_gpu_temperature_c": 57.4,
+          "mean_gpu_temperature_c": 53.3375,
+          "max_gpu_power_w": 113.88,
+          "mean_gpu_power_w": 69.21375,
+          "estimated_gpu_joules": 591.4448282194138
+        }
+      }
+    },
+    {
+      "chunk": "C0013",
+      "section": "conclusion",
+      "pages": [
+        7
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Отсутствие многодоменной публично доступного датасета для исторического итальянского языка.",
+          "type": "data",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 7,
+              "quote": "ENEIDE addresses a critical gap in language resources for historical Italian NLP.",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.29801v1__rep1:C0013",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 9.191875599999548,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 1.086082,
+        "eval_seconds": 7.961735,
+        "total_server_seconds": 9.0887874,
+        "prompt_tokens": 501,
+        "generated_tokens": 63,
+        "tokens_per_second": 7.91,
+        "prompt_tokens_per_second": 461.29,
+        "hardware": {
+          "samples": 8,
+          "max_system_ram_used_bytes": 17383129088,
+          "mean_system_ram_used_bytes": 17357812224.0,
+          "max_system_ram_percent": 50.7,
+          "mean_system_ram_percent": 50.6375,
+          "max_cpu_percent": 61.0,
+          "mean_cpu_percent": 47.5125,
+          "max_python_process_rss_bytes": 79065088,
+          "mean_python_process_rss_bytes": 79063040.0,
+          "max_ollama_process_rss_bytes": 148021248,
+          "mean_ollama_process_rss_bytes": 147996672.0,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 42.0,
+          "mean_gpu_util_percent": 27.125,
+          "max_gpu_temperature_c": 54.2,
+          "mean_gpu_temperature_c": 53.0125,
+          "max_gpu_power_w": 67.83,
+          "mean_gpu_power_w": 56.05,
+          "estimated_gpu_joules": 472.6302333641052
+        }
+      }
+    },
+    {
+      "chunk": "C0014",
+      "section": "conclusion",
+      "pages": [
+        8
+      ],
+      "generated": 0,
+      "grounded": 0,
+      "raw": [],
+      "metrics": {
+        "request_id": "2603.29801v1__rep1:C0014",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 1.4897338999999192,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 0.871681,
+        "eval_seconds": 0.475652,
+        "total_server_seconds": 1.386814,
+        "prompt_tokens": 374,
+        "generated_tokens": 5,
+        "tokens_per_second": 10.51,
+        "prompt_tokens_per_second": 429.06,
+        "hardware": {
+          "samples": 2,
+          "max_system_ram_used_bytes": 17538850816,
+          "mean_system_ram_used_bytes": 17458571264.0,
+          "max_system_ram_percent": 51.2,
+          "mean_system_ram_percent": 50.95,
+          "max_cpu_percent": 51.2,
+          "mean_cpu_percent": 47.2,
+          "max_python_process_rss_bytes": 79065088,
+          "mean_python_process_rss_bytes": 79056896.0,
+          "max_ollama_process_rss_bytes": 148144128,
+          "mean_ollama_process_rss_bytes": 148082688.0,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 67.0,
+          "mean_gpu_util_percent": 48.0,
+          "max_gpu_temperature_c": 53.9,
+          "mean_gpu_temperature_c": 53.099999999999994,
+          "max_gpu_power_w": 67.78,
+          "mean_gpu_power_w": 60.61,
+          "estimated_gpu_joules": 62.144367904663085
+        }
+      }
+    },
+    {
+      "chunk": "C0015",
+      "section": "limitations",
+      "pages": [
+        8
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Ограниченная репрезентативность исторических итальянских диалектов в обучающих данных.",
+          "type": "data",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 8,
+              "quote": "The dataset covers only two authors and two specific domains (philosophical-literary and political-legal), which may not reflect the full linguistic and stylistic diversity of historical Italian texts.",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.29801v1__rep1:C0015",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 12.478321399999913,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 0.868202,
+        "eval_seconds": 11.492061,
+        "total_server_seconds": 12.3683301,
+        "prompt_tokens": 477,
+        "generated_tokens": 89,
+        "tokens_per_second": 7.74,
+        "prompt_tokens_per_second": 549.41,
+        "hardware": {
+          "samples": 11,
+          "max_system_ram_used_bytes": 17568481280,
+          "mean_system_ram_used_bytes": 17563036951.272728,
+          "max_system_ram_percent": 51.3,
+          "mean_system_ram_percent": 51.27272727272727,
+          "max_cpu_percent": 58.0,
+          "mean_cpu_percent": 49.75454545454545,
+          "max_python_process_rss_bytes": 79065088,
+          "mean_python_process_rss_bytes": 79063598.54545455,
+          "max_ollama_process_rss_bytes": 148160512,
+          "mean_ollama_process_rss_bytes": 148156043.63636363,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 67.0,
+          "mean_gpu_util_percent": 34.45454545454545,
+          "max_gpu_temperature_c": 53.9,
+          "mean_gpu_temperature_c": 53.04545454545455,
+          "max_gpu_power_w": 69.45,
+          "mean_gpu_power_w": 58.07181818181818,
+          "estimated_gpu_joules": 701.5511898136139
+        }
+      }
+    },
+    {
+      "chunk": "C0016",
+      "section": "limitations",
+      "pages": [
+        9
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Ограниченная многоязычная охватность данных (отсутствуют данные на французском, латыни и греческом), что сужает применимость для мультиязычных исследований NERL.",
+          "type": "data",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 9,
+              "quote": "texts with limited multilingual coverage (some excerpts in French, Latin, and Greek appear in DZ). This limits its applicability for multilingual or crosslingual NERL research.",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.29801v1__rep1:C0016",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 15.378961000000345,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 1.097016,
+        "eval_seconds": 14.139905,
+        "total_server_seconds": 15.2762358,
+        "prompt_tokens": 541,
+        "generated_tokens": 109,
+        "tokens_per_second": 7.71,
+        "prompt_tokens_per_second": 493.16,
+        "hardware": {
+          "samples": 13,
+          "max_system_ram_used_bytes": 17742524416,
+          "mean_system_ram_used_bytes": 17725526961.23077,
+          "max_system_ram_percent": 51.8,
+          "mean_system_ram_percent": 51.74615384615384,
+          "max_cpu_percent": 58.8,
+          "mean_cpu_percent": 51.03846153846154,
+          "max_python_process_rss_bytes": 79065088,
+          "mean_python_process_rss_bytes": 79063827.6923077,
+          "max_ollama_process_rss_bytes": 148160512,
+          "mean_ollama_process_rss_bytes": 148160512.0,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 44.0,
+          "mean_gpu_util_percent": 28.53846153846154,
+          "max_gpu_temperature_c": 54.8,
+          "mean_gpu_temperature_c": 53.12307692307692,
+          "max_gpu_power_w": 67.98,
+          "mean_gpu_power_w": 56.05076923076923,
+          "estimated_gpu_joules": 814.7074346017837
+        }
+      }
+    }
+  ],
+  "merge_metrics": [
+    {
+      "request_id": "2603.29801v1__rep1:merge:0:0",
+      "role": "proposer_merge",
+      "model": "qwen3.5:4b-bf16",
+      "attempt": 0,
+      "success": true,
+      "retried": false,
+      "num_predict": 1800,
+      "num_ctx": 6144,
+      "temperature": 0,
+      "repeat_penalty": null,
+      "repeat_last_n": null,
+      "recovery_mode": null,
+      "seed": 42,
+      "done_reason": "stop",
+      "wall_seconds": 18.224222599999848,
+      "load_seconds": 0.0022833,
+      "prompt_eval_seconds": 1.955605,
+      "eval_seconds": 16.06559,
+      "total_server_seconds": 18.0596,
+      "prompt_tokens": 729,
+      "generated_tokens": 122,
+      "tokens_per_second": 7.59,
+      "prompt_tokens_per_second": 372.77,
+      "hardware": {
+        "samples": 16,
+        "max_system_ram_used_bytes": 17928933376,
+        "mean_system_ram_used_bytes": 17906499328.0,
+        "max_system_ram_percent": 52.3,
+        "mean_system_ram_percent": 52.25,
+        "max_cpu_percent": 58.8,
+        "mean_cpu_percent": 50.9625,
+        "max_python_process_rss_bytes": 79065088,
+        "mean_python_process_rss_bytes": 79064064.0,
+        "max_ollama_process_rss_bytes": 148164608,
+        "mean_ollama_process_rss_bytes": 148164352.0,
+        "max_gpu_mem_mb": 6825.0,
+        "mean_gpu_mem_mb": 6825.0,
+        "max_gpu_util_percent": 95.0,
+        "mean_gpu_util_percent": 35.3125,
+        "max_gpu_temperature_c": 55.9,
+        "mean_gpu_temperature_c": 53.26875,
+        "max_gpu_power_w": 96.57,
+        "mean_gpu_power_w": 61.724375,
+        "estimated_gpu_joules": 1103.3953366351127
+      }
+    },
+    {
+      "request_id": "2603.29801v1__rep1:merge:0:1",
+      "role": "proposer_merge",
+      "model": "qwen3.5:4b-bf16",
+      "attempt": 0,
+      "success": true,
+      "retried": false,
+      "num_predict": 1800,
+      "num_ctx": 6144,
+      "temperature": 0,
+      "repeat_penalty": null,
+      "repeat_last_n": null,
+      "recovery_mode": null,
+      "seed": 42,
+      "done_reason": "stop",
+      "wall_seconds": 28.970107699999062,
+      "load_seconds": 0.0024559,
+      "prompt_eval_seconds": 1.681958,
+      "eval_seconds": 27.145606,
+      "total_server_seconds": 28.8699254,
+      "prompt_tokens": 750,
+      "generated_tokens": 204,
+      "tokens_per_second": 7.52,
+      "prompt_tokens_per_second": 445.91,
+      "hardware": {
+        "samples": 24,
+        "max_system_ram_used_bytes": 18115756032,
+        "mean_system_ram_used_bytes": 18097916245.333332,
+        "max_system_ram_percent": 52.9,
+        "mean_system_ram_percent": 52.800000000000004,
+        "max_cpu_percent": 60.7,
+        "mean_cpu_percent": 52.5375,
+        "max_python_process_rss_bytes": 79065088,
+        "mean_python_process_rss_bytes": 79064405.33333333,
+        "max_ollama_process_rss_bytes": 148164608,
+        "mean_ollama_process_rss_bytes": 148164608.0,
+        "max_gpu_mem_mb": 6825.0,
+        "mean_gpu_mem_mb": 6825.0,
+        "max_gpu_util_percent": 70.0,
+        "mean_gpu_util_percent": 31.916666666666668,
+        "max_gpu_temperature_c": 57.2,
+        "mean_gpu_temperature_c": 53.362500000000004,
+        "max_gpu_power_w": 113.87,
+        "mean_gpu_power_w": 60.01666666666667,
+        "estimated_gpu_joules": 1669.7310387897492
+      }
+    },
+    {
+      "request_id": "2603.29801v1__rep1:merge:0:2",
+      "role": "proposer_merge",
+      "model": "qwen3.5:4b-bf16",
+      "attempt": 0,
+      "success": true,
+      "retried": false,
+      "num_predict": 1800,
+      "num_ctx": 6144,
+      "temperature": 0,
+      "repeat_penalty": null,
+      "repeat_last_n": null,
+      "recovery_mode": null,
+      "seed": 42,
+      "done_reason": "stop",
+      "wall_seconds": 34.90268670000114,
+      "load_seconds": 0.0024831,
+      "prompt_eval_seconds": 1.073481,
+      "eval_seconds": 33.685404,
+      "total_server_seconds": 34.7998342,
+      "prompt_tokens": 531,
+      "generated_tokens": 253,
+      "tokens_per_second": 7.51,
+      "prompt_tokens_per_second": 494.65,
+      "hardware": {
+        "samples": 29,
+        "max_system_ram_used_bytes": 18320678912,
+        "mean_system_ram_used_bytes": 18301991547.58621,
+        "max_system_ram_percent": 53.5,
+        "mean_system_ram_percent": 53.37931034482759,
+        "max_cpu_percent": 59.3,
+        "mean_cpu_percent": 52.91724137931034,
+        "max_python_process_rss_bytes": 79065088,
+        "mean_python_process_rss_bytes": 79064523.03448276,
+        "max_ollama_process_rss_bytes": 148164608,
+        "mean_ollama_process_rss_bytes": 148164608.0,
+        "max_gpu_mem_mb": 6825.0,
+        "mean_gpu_mem_mb": 6825.0,
+        "max_gpu_util_percent": 83.0,
+        "mean_gpu_util_percent": 30.551724137931036,
+        "max_gpu_temperature_c": 54.7,
+        "mean_gpu_temperature_c": 53.234482758620686,
+        "max_gpu_power_w": 69.22,
+        "mean_gpu_power_w": 59.769999999999996,
+        "estimated_gpu_joules": 2020.6609047961235
+      }
+    }
+  ],
+  "repetition": 1,
+  "paper_sha256": "679e5764cbe4146953613a41094eade19349ea6d19ef93f43b2efa914c1f5b20"
+}

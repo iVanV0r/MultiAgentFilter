@@ -1,0 +1,1043 @@
+{
+  "paper_id": "ru_06_izvlechenie-informatsii-s-ispolzovaniem-neyrosetevyh-modeley",
+  "filename": "ru_06_izvlechenie-informatsii-s-ispolzovaniem-neyrosetevyh-modeley.pdf",
+  "mode": "single",
+  "problems": [
+    {
+      "statement": "Недостаток существующих методов для извлечения информации без трудоемкой процедуры разметки текстового корпуса и подходов, основанных на правилах.",
+      "type": "method",
+      "explicitness": "explicit",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "без трудоемкой процедуры разметки текстового корпуса и без применения подходов, основанных на правилах",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    },
+    {
+      "statement": "Недостаточный размер учебных корпусов для качественного обучения seq2seq моделей в задачах анализа вакансий",
+      "type": "data",
+      "explicitness": "explicit",
+      "evidence": [
+        {
+          "page": 5,
+          "quote": "Основной недостаток данного подхода – потребность в достаточном размере учебного корпуса, необходимого для качественного обучения seq2seq.",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    },
+    {
+      "statement": "TF-IDF векторные представления обладают чрезмерной разреженностью из-за разницы между количеством слов в корпусе и их частотой в документах",
+      "type": "data",
+      "explicitness": "explicit",
+      "evidence": [
+        {
+          "page": 8,
+          "quote": "Главным недостатком таких векторов является их чрезвычайная разреженность: в коллекции документов могут использоваться все слова того или иного языка (свыше 1 миллиона), в то время как в каждом из документов может употребляться лишь небольшая их часть",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    },
+    {
+      "statement": "Существует потребность в методах, которые используют веса TF-IDF как лексические фильтры для улучшения других векторных представлений",
+      "type": "method",
+      "explicitness": "implicit",
+      "evidence": [
+        {
+          "page": 8,
+          "quote": "Однако веса TF-IDF можно использовать как модификаторы для других векторных представлений. В таком случае TF-IDF вес того или иного слова является некоторым лексическим фильтром",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    },
+    {
+      "statement": "Часто употребляемые слова и пары слов вызывают аномалии в векторах документов, так как их вклад вызывает рост проекции на направления без смысла",
+      "type": "method",
+      "explicitness": "implicit",
+      "evidence": [
+        {
+          "page": 8,
+          "quote": "А именно вклад векторов этих слов вызывает рост проекции вектора документа на направления, не имеющие никакого смысла",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    },
+    {
+      "statement": "Классические методы взвешивания (TF-IDF, SIF) не способны качественно рассчитать инверсные частоты для терминов из словаря при отображении элементов вакансий на пространство профессиональных стандартов.",
+      "type": "method",
+      "explicitness": "implicit",
+      "evidence": [
+        {
+          "page": 10,
+          "quote": "Классические схемы взвешивания (TF-IDF, SIF) оказались не способны адаптироваться и качественно рассчитать инверсные частоты для терминов из словаря при отображении элементов вакансий на пространство элементов профессиональных стандартов.",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    }
+  ],
+  "seconds_to_single": 200.2253383999996,
+  "chunk_events": [
+    {
+      "chunk": "C0000",
+      "section": "front_matter",
+      "pages": [
+        1
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Недостаток существующих методов для извлечения информации без трудоемкой процедуры разметки текстового корпуса и подходов, основанных на правилах.",
+          "type": "method",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "без трудоемкой процедуры разметки текстового корпуса и без применения подходов, основанных на правилах",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "ru_06_izvlechenie-informatsii-s-ispolzovaniem-neyrosetevyh-modeley__rep1:C0000",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 36.344667299999855,
+        "load_seconds": 23.9632243,
+        "prompt_eval_seconds": 2.630248,
+        "eval_seconds": 9.620445,
+        "total_server_seconds": 36.2263321,
+        "prompt_tokens": 1032,
+        "generated_tokens": 84,
+        "tokens_per_second": 8.73,
+        "prompt_tokens_per_second": 392.36,
+        "hardware": {
+          "samples": 31,
+          "max_system_ram_used_bytes": 16819638272,
+          "mean_system_ram_used_bytes": 14677501753.806452,
+          "max_system_ram_percent": 49.1,
+          "mean_system_ram_percent": 42.8258064516129,
+          "max_cpu_percent": 58.3,
+          "mean_cpu_percent": 26.351612903225806,
+          "max_python_process_rss_bytes": 79581184,
+          "mean_python_process_rss_bytes": 79580655.48387097,
+          "max_ollama_process_rss_bytes": 148455424,
+          "mean_ollama_process_rss_bytes": 147992708.12903225,
+          "max_gpu_mem_mb": 6824.0,
+          "mean_gpu_mem_mb": 6072.5161290322585,
+          "max_gpu_util_percent": 86.0,
+          "mean_gpu_util_percent": 11.225806451612904,
+          "max_gpu_temperature_c": 57.0,
+          "mean_gpu_temperature_c": 53.748387096774195,
+          "max_gpu_power_w": 86.1,
+          "mean_gpu_power_w": 60.21,
+          "estimated_gpu_joules": 2129.5708329248428
+        }
+      }
+    },
+    {
+      "chunk": "C0001",
+      "section": "front_matter",
+      "pages": [
+        2
+      ],
+      "generated": 1,
+      "grounded": 0,
+      "raw": [
+        {
+          "statement": "Недоисследованность возможностей нейросетевых моделей распределенных представлений слов для задач извлечения информации в отдельных предметных областях",
+          "type": "knowledge",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "Однако не до конца исследованы возможности качественного решения задач извлечения информации в отдельных предметных областях с применением нейросетевых моделей",
+              "verified": false
+            }
+          ],
+          "grounded": false
+        }
+      ],
+      "metrics": {
+        "request_id": "ru_06_izvlechenie-informatsii-s-ispolzovaniem-neyrosetevyh-modeley__rep1:C0001",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 11.7708578999991,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 1.677512,
+        "eval_seconds": 9.943483,
+        "total_server_seconds": 11.6663367,
+        "prompt_tokens": 560,
+        "generated_tokens": 88,
+        "tokens_per_second": 8.85,
+        "prompt_tokens_per_second": 333.83,
+        "hardware": {
+          "samples": 10,
+          "max_system_ram_used_bytes": 15784452096,
+          "mean_system_ram_used_bytes": 15753335193.6,
+          "max_system_ram_percent": 46.1,
+          "mean_system_ram_percent": 45.96,
+          "max_cpu_percent": 57.4,
+          "mean_cpu_percent": 52.96,
+          "max_python_process_rss_bytes": 79581184,
+          "mean_python_process_rss_bytes": 79579545.6,
+          "max_ollama_process_rss_bytes": 148070400,
+          "mean_ollama_process_rss_bytes": 148068761.6,
+          "max_gpu_mem_mb": 6824.0,
+          "mean_gpu_mem_mb": 6824.0,
+          "max_gpu_util_percent": 98.0,
+          "mean_gpu_util_percent": 28.8,
+          "max_gpu_temperature_c": 57.9,
+          "mean_gpu_temperature_c": 54.48,
+          "max_gpu_power_w": 114.27,
+          "mean_gpu_power_w": 68.761,
+          "estimated_gpu_joules": 745.3300221395493
+        }
+      }
+    },
+    {
+      "chunk": "C0002",
+      "section": "introduction",
+      "pages": [
+        2
+      ],
+      "generated": 3,
+      "grounded": 0,
+      "raw": [
+        {
+          "statement": "Необходимость учета различий между лексикой профессиональных стандартов и вакансий при сопоставлении семантики типов сущностей",
+          "type": "knowledge",
+          "explicitness": "implicit",
+          "evidence": [],
+          "grounded": false
+        },
+        {
+          "statement": "Отсутствие трудоемкой ручной разметки корпуса для обучения классификаторов в задачах извлечения сущностей",
+          "type": "method",
+          "explicitness": "explicit",
+          "evidence": [],
+          "grounded": false
+        },
+        {
+          "statement": "Необходимость перехода от rule-based подходов к использованию нейросетевых моделей языка",
+          "type": "tool",
+          "explicitness": "implicit",
+          "evidence": [],
+          "grounded": false
+        }
+      ],
+      "metrics": {
+        "request_id": "ru_06_izvlechenie-informatsii-s-ispolzovaniem-neyrosetevyh-modeley__rep1:C0002",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 16.7892047000023,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 1.898185,
+        "eval_seconds": 14.748581,
+        "total_server_seconds": 16.6812163,
+        "prompt_tokens": 746,
+        "generated_tokens": 129,
+        "tokens_per_second": 8.75,
+        "prompt_tokens_per_second": 393.01,
+        "hardware": {
+          "samples": 14,
+          "max_system_ram_used_bytes": 15965184000,
+          "mean_system_ram_used_bytes": 15942848219.428572,
+          "max_system_ram_percent": 46.6,
+          "mean_system_ram_percent": 46.542857142857144,
+          "max_cpu_percent": 61.9,
+          "mean_cpu_percent": 50.550000000000004,
+          "max_python_process_rss_bytes": 79585280,
+          "mean_python_process_rss_bytes": 79584109.71428572,
+          "max_ollama_process_rss_bytes": 148070400,
+          "mean_ollama_process_rss_bytes": 148070400.0,
+          "max_gpu_mem_mb": 6824.0,
+          "mean_gpu_mem_mb": 6824.0,
+          "max_gpu_util_percent": 99.0,
+          "mean_gpu_util_percent": 26.928571428571427,
+          "max_gpu_temperature_c": 56.6,
+          "mean_gpu_temperature_c": 54.25,
+          "max_gpu_power_w": 98.34,
+          "mean_gpu_power_w": 66.49928571428572,
+          "estimated_gpu_joules": 1046.0231332206727
+        }
+      }
+    },
+    {
+      "chunk": "C0003",
+      "section": "introduction",
+      "pages": [
+        3
+      ],
+      "generated": 3,
+      "grounded": 0,
+      "raw": [
+        {
+          "statement": "Существующие методы извлечения сущностей (CRF, FFNN) показывают ограниченный результат по сравнению с базовым показателем в 32%",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "в сравнении с базовым показателем в 32 % участникам удалось добиться лишь результата в 56,4 %",
+              "verified": false
+            }
+          ],
+          "grounded": false
+        },
+        {
+          "statement": "Методы на основе правил требуют значительных человеческих ресурсов для разработки правил под каждую предметную область",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "для каждого нового раздела знаний требуется разработка своего фонда правил... что требует привлечения большого количества человеческих ресурсов",
+              "verified": false
+            }
+          ],
+          "grounded": false
+        },
+        {
+          "statement": "Алгоритмы машинного обучения с учителем зависят от трудоемкого процесса подготовки обучающих данных",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "для их обучения требуется достаточно трудоемкий процесс подготовки обучающих данных",
+              "verified": false
+            }
+          ],
+          "grounded": false
+        }
+      ],
+      "metrics": {
+        "request_id": "ru_06_izvlechenie-informatsii-s-ispolzovaniem-neyrosetevyh-modeley__rep1:C0003",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 27.4934256000015,
+        "load_seconds": 0.0027151,
+        "prompt_eval_seconds": 2.316557,
+        "eval_seconds": 25.017755,
+        "total_server_seconds": 27.3870071,
+        "prompt_tokens": 1172,
+        "generated_tokens": 217,
+        "tokens_per_second": 8.67,
+        "prompt_tokens_per_second": 505.92,
+        "hardware": {
+          "samples": 23,
+          "max_system_ram_used_bytes": 16158015488,
+          "mean_system_ram_used_bytes": 16135154109.217392,
+          "max_system_ram_percent": 47.1,
+          "mean_system_ram_percent": 47.06521739130435,
+          "max_cpu_percent": 58.3,
+          "mean_cpu_percent": 52.095652173913045,
+          "max_python_process_rss_bytes": 79585280,
+          "mean_python_process_rss_bytes": 79584567.6521739,
+          "max_ollama_process_rss_bytes": 148070400,
+          "mean_ollama_process_rss_bytes": 148070400.0,
+          "max_gpu_mem_mb": 6824.0,
+          "mean_gpu_mem_mb": 6824.0,
+          "max_gpu_util_percent": 99.0,
+          "mean_gpu_util_percent": 24.652173913043477,
+          "max_gpu_temperature_c": 56.8,
+          "mean_gpu_temperature_c": 53.83043478260869,
+          "max_gpu_power_w": 83.85,
+          "mean_gpu_power_w": 64.15,
+          "estimated_gpu_joules": 1711.9374780273438
+        }
+      }
+    },
+    {
+      "chunk": "C0004",
+      "section": "introduction",
+      "pages": [
+        4
+      ],
+      "generated": 1,
+      "grounded": 0,
+      "raw": [
+        {
+          "statement": "Ограниченная гибкость методов seq2seq при смене домена из-за необходимости заранее задать точное количество типов отношений",
+          "type": "method",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 40,
+              "quote": "Данный метод ограничен необходимостью задания точного количества типов отношений заранее, что уменьшает его гибкость при смене домена.",
+              "verified": false
+            }
+          ],
+          "grounded": false
+        }
+      ],
+      "metrics": {
+        "request_id": "ru_06_izvlechenie-informatsii-s-ispolzovaniem-neyrosetevyh-modeley__rep1:C0004",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 11.731908899997507,
+        "load_seconds": 0.0025627,
+        "prompt_eval_seconds": 2.278448,
+        "eval_seconds": 9.289082,
+        "total_server_seconds": 11.6266583,
+        "prompt_tokens": 1149,
+        "generated_tokens": 81,
+        "tokens_per_second": 8.72,
+        "prompt_tokens_per_second": 504.29,
+        "hardware": {
+          "samples": 10,
+          "max_system_ram_used_bytes": 16344772608,
+          "mean_system_ram_used_bytes": 16310113894.4,
+          "max_system_ram_percent": 47.7,
+          "mean_system_ram_percent": 47.6,
+          "max_cpu_percent": 59.5,
+          "mean_cpu_percent": 48.22,
+          "max_python_process_rss_bytes": 79585280,
+          "mean_python_process_rss_bytes": 79583641.6,
+          "max_ollama_process_rss_bytes": 148086784,
+          "mean_ollama_process_rss_bytes": 148085145.6,
+          "max_gpu_mem_mb": 6824.0,
+          "mean_gpu_mem_mb": 6824.0,
+          "max_gpu_util_percent": 97.0,
+          "mean_gpu_util_percent": 34.1,
+          "max_gpu_temperature_c": 56.5,
+          "mean_gpu_temperature_c": 53.92,
+          "max_gpu_power_w": 83.22,
+          "mean_gpu_power_w": 64.123,
+          "estimated_gpu_joules": 716.5648887944221
+        }
+      }
+    },
+    {
+      "chunk": "C0005",
+      "section": "introduction",
+      "pages": [
+        5
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Недостаточный размер учебных корпусов для качественного обучения seq2seq моделей в задачах анализа вакансий",
+          "type": "data",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 5,
+              "quote": "Основной недостаток данного подхода – потребность в достаточном размере учебного корпуса, необходимого для качественного обучения seq2seq.",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "ru_06_izvlechenie-informatsii-s-ispolzovaniem-neyrosetevyh-modeley__rep1:C0005",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 9.55212510000274,
+        "load_seconds": 0.0024637,
+        "prompt_eval_seconds": 0.993945,
+        "eval_seconds": 8.400525,
+        "total_server_seconds": 9.4424243,
+        "prompt_tokens": 541,
+        "generated_tokens": 74,
+        "tokens_per_second": 8.81,
+        "prompt_tokens_per_second": 544.3,
+        "hardware": {
+          "samples": 8,
+          "max_system_ram_used_bytes": 16548532224,
+          "mean_system_ram_used_bytes": 16514627072.0,
+          "max_system_ram_percent": 48.3,
+          "mean_system_ram_percent": 48.2125,
+          "max_cpu_percent": 60.4,
+          "mean_cpu_percent": 47.7,
+          "max_python_process_rss_bytes": 79585280,
+          "mean_python_process_rss_bytes": 79583232.0,
+          "max_ollama_process_rss_bytes": 148156416,
+          "mean_ollama_process_rss_bytes": 148147712.0,
+          "max_gpu_mem_mb": 6824.0,
+          "mean_gpu_mem_mb": 6824.0,
+          "max_gpu_util_percent": 82.0,
+          "mean_gpu_util_percent": 25.375,
+          "max_gpu_temperature_c": 53.7,
+          "mean_gpu_temperature_c": 53.275,
+          "max_gpu_power_w": 68.75,
+          "mean_gpu_power_w": 63.05875,
+          "estimated_gpu_joules": 532.8737977147102
+        }
+      }
+    },
+    {
+      "chunk": "C0006",
+      "section": "introduction",
+      "pages": [
+        6
+      ],
+      "generated": 1,
+      "grounded": 0,
+      "raw": [
+        {
+          "statement": "Недостаток методов автоматического определения типа сущности в текстах вакансий, основанных на семантическом анализе стандартов",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [],
+          "grounded": false
+        }
+      ],
+      "metrics": {
+        "request_id": "ru_06_izvlechenie-informatsii-s-ispolzovaniem-neyrosetevyh-modeley__rep1:C0006",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 6.753210099999706,
+        "load_seconds": 0.0024709,
+        "prompt_eval_seconds": 0.996293,
+        "eval_seconds": 5.610024,
+        "total_server_seconds": 6.6459735,
+        "prompt_tokens": 514,
+        "generated_tokens": 50,
+        "tokens_per_second": 8.91,
+        "prompt_tokens_per_second": 515.91,
+        "hardware": {
+          "samples": 6,
+          "max_system_ram_used_bytes": 16733949952,
+          "mean_system_ram_used_bytes": 16697874432.0,
+          "max_system_ram_percent": 48.8,
+          "mean_system_ram_percent": 48.71666666666666,
+          "max_cpu_percent": 55.6,
+          "mean_cpu_percent": 44.35,
+          "max_python_process_rss_bytes": 79585280,
+          "mean_python_process_rss_bytes": 79582549.33333333,
+          "max_ollama_process_rss_bytes": 148164608,
+          "mean_ollama_process_rss_bytes": 148163242.66666666,
+          "max_gpu_mem_mb": 6824.0,
+          "mean_gpu_mem_mb": 6824.0,
+          "max_gpu_util_percent": 60.0,
+          "mean_gpu_util_percent": 28.666666666666668,
+          "max_gpu_temperature_c": 53.7,
+          "mean_gpu_temperature_c": 53.300000000000004,
+          "max_gpu_power_w": 68.6,
+          "mean_gpu_power_w": 65.71,
+          "estimated_gpu_joules": 394.8761708211899
+        }
+      }
+    },
+    {
+      "chunk": "C0007",
+      "section": "introduction",
+      "pages": [
+        7
+      ],
+      "generated": 1,
+      "grounded": 0,
+      "raw": [
+        {
+          "statement": "Недостаток интерпретируемости векторных представлений слов и документов при анализе текстовых данных",
+          "type": "knowledge",
+          "explicitness": "implicit",
+          "evidence": [],
+          "grounded": false
+        }
+      ],
+      "metrics": {
+        "request_id": "ru_06_izvlechenie-informatsii-s-ispolzovaniem-neyrosetevyh-modeley__rep1:C0007",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 7.5647624000012,
+        "load_seconds": 0.0026747,
+        "prompt_eval_seconds": 2.289044,
+        "eval_seconds": 5.114608,
+        "total_server_seconds": 7.4525714,
+        "prompt_tokens": 1166,
+        "generated_tokens": 45,
+        "tokens_per_second": 8.8,
+        "prompt_tokens_per_second": 509.38,
+        "hardware": {
+          "samples": 7,
+          "max_system_ram_used_bytes": 16910020608,
+          "mean_system_ram_used_bytes": 16862919533.714285,
+          "max_system_ram_percent": 49.3,
+          "mean_system_ram_percent": 49.185714285714276,
+          "max_cpu_percent": 62.7,
+          "mean_cpu_percent": 45.642857142857146,
+          "max_python_process_rss_bytes": 79585280,
+          "mean_python_process_rss_bytes": 79582939.42857143,
+          "max_ollama_process_rss_bytes": 148176896,
+          "mean_ollama_process_rss_bytes": 148175140.57142857,
+          "max_gpu_mem_mb": 6824.0,
+          "mean_gpu_mem_mb": 6824.0,
+          "max_gpu_util_percent": 97.0,
+          "mean_gpu_util_percent": 41.142857142857146,
+          "max_gpu_temperature_c": 56.2,
+          "mean_gpu_temperature_c": 53.98571428571428,
+          "max_gpu_power_w": 84.81,
+          "mean_gpu_power_w": 68.75428571428571,
+          "estimated_gpu_joules": 498.97335483312605
+        }
+      }
+    },
+    {
+      "chunk": "C0008",
+      "section": "introduction",
+      "pages": [
+        8
+      ],
+      "generated": 3,
+      "grounded": 3,
+      "raw": [
+        {
+          "statement": "TF-IDF векторные представления обладают чрезмерной разреженностью из-за разницы между количеством слов в корпусе и их частотой в документах",
+          "type": "data",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 8,
+              "quote": "Главным недостатком таких векторов является их чрезвычайная разреженность: в коллекции документов могут использоваться все слова того или иного языка (свыше 1 миллиона), в то время как в каждом из документов может употребляться лишь небольшая их часть",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        },
+        {
+          "statement": "Существует потребность в методах, которые используют веса TF-IDF как лексические фильтры для улучшения других векторных представлений",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 8,
+              "quote": "Однако веса TF-IDF можно использовать как модификаторы для других векторных представлений. В таком случае TF-IDF вес того или иного слова является некоторым лексическим фильтром",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        },
+        {
+          "statement": "Часто употребляемые слова и пары слов вызывают аномалии в векторах документов, так как их вклад вызывает рост проекции на направления без смысла",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 8,
+              "quote": "А именно вклад векторов этих слов вызывает рост проекции вектора документа на направления, не имеющие никакого смысла",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "ru_06_izvlechenie-informatsii-s-ispolzovaniem-neyrosetevyh-modeley__rep1:C0008",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 34.79793960000097,
+        "load_seconds": 0.0026737,
+        "prompt_eval_seconds": 2.173999,
+        "eval_seconds": 32.458019,
+        "total_server_seconds": 34.6908443,
+        "prompt_tokens": 1082,
+        "generated_tokens": 281,
+        "tokens_per_second": 8.66,
+        "prompt_tokens_per_second": 497.7,
+        "hardware": {
+          "samples": 29,
+          "max_system_ram_used_bytes": 17111044096,
+          "mean_system_ram_used_bytes": 17096048216.275862,
+          "max_system_ram_percent": 49.9,
+          "mean_system_ram_percent": 49.87241379310345,
+          "max_cpu_percent": 59.5,
+          "mean_cpu_percent": 52.83793103448276,
+          "max_python_process_rss_bytes": 79585280,
+          "mean_python_process_rss_bytes": 79584715.03448276,
+          "max_ollama_process_rss_bytes": 148176896,
+          "mean_ollama_process_rss_bytes": 148165172.96551725,
+          "max_gpu_mem_mb": 6824.0,
+          "mean_gpu_mem_mb": 6824.0,
+          "max_gpu_util_percent": 75.0,
+          "mean_gpu_util_percent": 20.103448275862068,
+          "max_gpu_temperature_c": 56.0,
+          "mean_gpu_temperature_c": 53.37931034482759,
+          "max_gpu_power_w": 97.12,
+          "mean_gpu_power_w": 64.7448275862069,
+          "estimated_gpu_joules": 2202.0425395751
+        }
+      }
+    },
+    {
+      "chunk": "C0009",
+      "section": "introduction",
+      "pages": [
+        9
+      ],
+      "generated": 1,
+      "grounded": 0,
+      "raw": [
+        {
+          "statement": "Недостаточность существующих методов обработки текстовых данных для задач онлайн-рекрутмента",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [],
+          "grounded": false
+        }
+      ],
+      "metrics": {
+        "request_id": "ru_06_izvlechenie-informatsii-s-ispolzovaniem-neyrosetevyh-modeley__rep1:C0009",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 6.879494099997828,
+        "load_seconds": 0.0027363,
+        "prompt_eval_seconds": 1.790558,
+        "eval_seconds": 4.930246,
+        "total_server_seconds": 6.7711761,
+        "prompt_tokens": 855,
+        "generated_tokens": 44,
+        "tokens_per_second": 8.92,
+        "prompt_tokens_per_second": 477.5,
+        "hardware": {
+          "samples": 6,
+          "max_system_ram_used_bytes": 17300357120,
+          "mean_system_ram_used_bytes": 17250526549.333332,
+          "max_system_ram_percent": 50.5,
+          "mean_system_ram_percent": 50.35,
+          "max_cpu_percent": 57.7,
+          "mean_cpu_percent": 51.21666666666667,
+          "max_python_process_rss_bytes": 79585280,
+          "mean_python_process_rss_bytes": 79582549.33333333,
+          "max_ollama_process_rss_bytes": 148164608,
+          "mean_ollama_process_rss_bytes": 148164608.0,
+          "max_gpu_mem_mb": 6824.0,
+          "mean_gpu_mem_mb": 6824.0,
+          "max_gpu_util_percent": 88.0,
+          "mean_gpu_util_percent": 38.666666666666664,
+          "max_gpu_temperature_c": 56.3,
+          "mean_gpu_temperature_c": 53.86666666666667,
+          "max_gpu_power_w": 85.3,
+          "mean_gpu_power_w": 66.17,
+          "estimated_gpu_joules": 410.04044061660767
+        }
+      }
+    },
+    {
+      "chunk": "C0010",
+      "section": "introduction",
+      "pages": [
+        10
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Классические методы взвешивания (TF-IDF, SIF) не способны качественно рассчитать инверсные частоты для терминов из словаря при отображении элементов вакансий на пространство профессиональных стандартов.",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 10,
+              "quote": "Классические схемы взвешивания (TF-IDF, SIF) оказались не способны адаптироваться и качественно рассчитать инверсные частоты для терминов из словаря при отображении элементов вакансий на пространство элементов профессиональных стандартов.",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "ru_06_izvlechenie-informatsii-s-ispolzovaniem-neyrosetevyh-modeley__rep1:C0010",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 16.588547899998957,
+        "load_seconds": 0.0022242,
+        "prompt_eval_seconds": 1.896084,
+        "eval_seconds": 14.536217,
+        "total_server_seconds": 16.4781871,
+        "prompt_tokens": 885,
+        "generated_tokens": 127,
+        "tokens_per_second": 8.74,
+        "prompt_tokens_per_second": 466.75,
+        "hardware": {
+          "samples": 14,
+          "max_system_ram_used_bytes": 17489514496,
+          "mean_system_ram_used_bytes": 17468539757.714287,
+          "max_system_ram_percent": 51.0,
+          "mean_system_ram_percent": 50.949999999999996,
+          "max_cpu_percent": 58.6,
+          "mean_cpu_percent": 50.75,
+          "max_python_process_rss_bytes": 79585280,
+          "mean_python_process_rss_bytes": 79584109.71428572,
+          "max_ollama_process_rss_bytes": 148164608,
+          "mean_ollama_process_rss_bytes": 148164608.0,
+          "max_gpu_mem_mb": 6824.0,
+          "mean_gpu_mem_mb": 6824.0,
+          "max_gpu_util_percent": 89.0,
+          "mean_gpu_util_percent": 27.142857142857142,
+          "max_gpu_temperature_c": 55.7,
+          "mean_gpu_temperature_c": 53.471428571428575,
+          "max_gpu_power_w": 97.91,
+          "mean_gpu_power_w": 63.457142857142856,
+          "estimated_gpu_joules": 1011.6495806193351
+        }
+      }
+    },
+    {
+      "chunk": "C0011",
+      "section": "conclusion",
+      "pages": [
+        10
+      ],
+      "generated": 0,
+      "grounded": 0,
+      "raw": [],
+      "metrics": {
+        "request_id": "ru_06_izvlechenie-informatsii-s-ispolzovaniem-neyrosetevyh-modeley__rep1:C0011",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 1.4125347000008333,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 0.796578,
+        "eval_seconds": 0.474625,
+        "total_server_seconds": 1.3069946,
+        "prompt_tokens": 390,
+        "generated_tokens": 5,
+        "tokens_per_second": 10.53,
+        "prompt_tokens_per_second": 489.59,
+        "hardware": {
+          "samples": 2,
+          "max_system_ram_used_bytes": 17656389632,
+          "mean_system_ram_used_bytes": 17571602432.0,
+          "max_system_ram_percent": 51.5,
+          "mean_system_ram_percent": 51.25,
+          "max_cpu_percent": 50.9,
+          "mean_cpu_percent": 25.45,
+          "max_python_process_rss_bytes": 79585280,
+          "mean_python_process_rss_bytes": 79577088.0,
+          "max_ollama_process_rss_bytes": 148164608,
+          "mean_ollama_process_rss_bytes": 148164608.0,
+          "max_gpu_mem_mb": 6824.0,
+          "mean_gpu_mem_mb": 6824.0,
+          "max_gpu_util_percent": 51.0,
+          "mean_gpu_util_percent": 34.5,
+          "max_gpu_temperature_c": 53.4,
+          "mean_gpu_temperature_c": 53.05,
+          "max_gpu_power_w": 68.29,
+          "mean_gpu_power_w": 60.94500000000001,
+          "estimated_gpu_joules": 62.18492450714111
+        }
+      }
+    },
+    {
+      "chunk": "C0012",
+      "section": "conclusion",
+      "pages": [
+        11
+      ],
+      "generated": 2,
+      "grounded": 0,
+      "raw": [
+        {
+          "statement": "Смешение работодателем описания трудовых действий и требований к навыкам при формулировке вакансий затрудняет точное определение сущностей в анализе.",
+          "type": "knowledge",
+          "explicitness": "implicit",
+          "evidence": [],
+          "grounded": false
+        },
+        {
+          "statement": "Недостаточно эффективные методы обработки текстовых данных в условиях ограниченной лексики, генерируемой из профессиональных стандартов.",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [],
+          "grounded": false
+        }
+      ],
+      "metrics": {
+        "request_id": "ru_06_izvlechenie-informatsii-s-ispolzovaniem-neyrosetevyh-modeley__rep1:C0012",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 12.53102779999972,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 0.949968,
+        "eval_seconds": 11.462895,
+        "total_server_seconds": 12.4213698,
+        "prompt_tokens": 458,
+        "generated_tokens": 101,
+        "tokens_per_second": 8.81,
+        "prompt_tokens_per_second": 482.12,
+        "hardware": {
+          "samples": 11,
+          "max_system_ram_used_bytes": 17690607616,
+          "mean_system_ram_used_bytes": 17685312977.454544,
+          "max_system_ram_percent": 51.6,
+          "mean_system_ram_percent": 51.6,
+          "max_cpu_percent": 56.5,
+          "mean_cpu_percent": 49.89090909090908,
+          "max_python_process_rss_bytes": 79585280,
+          "mean_python_process_rss_bytes": 79583790.54545455,
+          "max_ollama_process_rss_bytes": 148164608,
+          "mean_ollama_process_rss_bytes": 148164608.0,
+          "max_gpu_mem_mb": 6860.0,
+          "mean_gpu_mem_mb": 6856.727272727273,
+          "max_gpu_util_percent": 80.0,
+          "mean_gpu_util_percent": 26.454545454545453,
+          "max_gpu_temperature_c": 53.8,
+          "mean_gpu_temperature_c": 53.25454545454545,
+          "max_gpu_power_w": 68.18,
+          "mean_gpu_power_w": 61.76363636363636,
+          "estimated_gpu_joules": 761.5162799930573
+        }
+      }
+    }
+  ],
+  "merge_metrics": [],
+  "repetition": 1,
+  "paper_sha256": "7589f214ae9f8f61339559482671477250e082f7a390fe9119def18997ae25f6"
+}

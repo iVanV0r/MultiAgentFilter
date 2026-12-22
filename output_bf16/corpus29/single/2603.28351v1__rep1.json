@@ -1,0 +1,1248 @@
+{
+  "paper_id": "2603.28351v1",
+  "filename": "2603.28351v1.pdf",
+  "mode": "single",
+  "problems": [
+    {
+      "statement": "Неясно согласуются ли текущие практики оценки с целями моделей, ориентированных на субъективность.",
+      "type": "method",
+      "explicitness": "explicit",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "It remains a question whether our evaluation practices align with these models' objectives.",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    },
+    {
+      "statement": "Отсутствие единого общепринятого определения истины для задач с субъективным характером (например, оценка оскорбительности), что влияет на качество обучения моделей.",
+      "type": "knowledge",
+      "explicitness": "explicit",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "There is no universally agreed notion of offensiveness or hate speech",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    },
+    {
+      "statement": "Существующие метрики оценки субъективности (например, KL-divergence, Jensen-Shannon Divergence) применимы только в настройках классификации и не подходят для оценки текстовых генераций.",
+      "type": "method",
+      "explicitness": "implicit",
+      "evidence": [
+        {
+          "page": 6,
+          "quote": "These metrics work in classification settings but are not applicable when evaluating free-text generated responses.",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    },
+    {
+      "statement": "Отсутствие метрик для оценки калибровки вероятностных оценок моделей на субъективных задачах.",
+      "type": "method",
+      "explicitness": "implicit",
+      "evidence": [
+        {
+          "page": 7,
+          "quote": "While DISTANCE METRICS already capture this, Baan et al. (2022) suggest other calibration angles on an instance-level: measuring the difference in entropy between the human judgment distribution and the model's predicted distribution and whether the class rankings match.",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    },
+    {
+      "statement": "Ограниченное количество исследований, оценивающих тип субъективности (D2), указывает на пробел в знаниях о том, как модели различают разные виды субъективности.",
+      "type": "knowledge",
+      "explicitness": "implicit",
+      "evidence": [
+        {
+          "page": 8,
+          "quote": "We identified a limited number of studies that closely align with this desideratum.",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    },
+    {
+      "statement": "Отсутствие методов выражения субъективности пользователю без ущерба для опыта.",
+      "type": "method",
+      "explicitness": "explicit",
+      "evidence": [
+        {
+          "page": 9,
+          "quote": "The desideratum D7.Express is unaddressed. None of the papers in our analysis studies how to express subjectivity to the user without hampering their experience.",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    },
+    {
+      "statement": "Необходимость изучения взаимного влияния десидератов (например, влияние плохой работы на D3.Recognize на D4.Predict) для обеспечения надежного развертывания моделей.",
+      "type": "method",
+      "explicitness": "explicit",
+      "evidence": [
+        {
+          "page": 10,
+          "quote": "papers do not evaluate the consequences of earlier desiderata on the subsequent desiderata",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    }
+  ],
+  "seconds_to_single": 377.7992697999998,
+  "chunk_events": [
+    {
+      "chunk": "C0000",
+      "section": "abstract",
+      "pages": [
+        1
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Неясно согласуются ли текущие практики оценки с целями моделей, ориентированных на субъективность.",
+          "type": "method",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "It remains a question whether our evaluation practices align with these models' objectives.",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.28351v1__rep1:C0000",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 32.89709710000011,
+        "load_seconds": 23.8926751,
+        "prompt_eval_seconds": 1.381163,
+        "eval_seconds": 7.493604,
+        "total_server_seconds": 32.7737295,
+        "prompt_tokens": 464,
+        "generated_tokens": 66,
+        "tokens_per_second": 8.81,
+        "prompt_tokens_per_second": 335.95,
+        "hardware": {
+          "samples": 28,
+          "max_system_ram_used_bytes": 16682967040,
+          "mean_system_ram_used_bytes": 14416948077.714285,
+          "max_system_ram_percent": 48.7,
+          "mean_system_ram_percent": 42.06785714285714,
+          "max_cpu_percent": 58.4,
+          "mean_cpu_percent": 23.232142857142858,
+          "max_python_process_rss_bytes": 77996032,
+          "mean_python_process_rss_bytes": 77991058.28571428,
+          "max_ollama_process_rss_bytes": 147456000,
+          "mean_ollama_process_rss_bytes": 147031332.57142857,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 5913.107142857143,
+          "max_gpu_util_percent": 43.0,
+          "mean_gpu_util_percent": 7.607142857142857,
+          "max_gpu_temperature_c": 57.1,
+          "mean_gpu_temperature_c": 53.56785714285714,
+          "max_gpu_power_w": 99.35,
+          "mean_gpu_power_w": 58.66142857142857,
+          "estimated_gpu_joules": 1881.1375290870667
+        }
+      }
+    },
+    {
+      "chunk": "C0001",
+      "section": "introduction",
+      "pages": [
+        1
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Отсутствие единого общепринятого определения истины для задач с субъективным характером (например, оценка оскорбительности), что влияет на качество обучения моделей.",
+          "type": "knowledge",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "There is no universally agreed notion of offensiveness or hate speech",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.28351v1__rep1:C0001",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 11.485341800000015,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 2.856775,
+        "eval_seconds": 8.472114,
+        "total_server_seconds": 11.3710766,
+        "prompt_tokens": 1133,
+        "generated_tokens": 74,
+        "tokens_per_second": 8.73,
+        "prompt_tokens_per_second": 396.6,
+        "hardware": {
+          "samples": 10,
+          "max_system_ram_used_bytes": 15586635776,
+          "mean_system_ram_used_bytes": 15544399052.8,
+          "max_system_ram_percent": 45.5,
+          "mean_system_ram_percent": 45.39,
+          "max_cpu_percent": 59.3,
+          "mean_cpu_percent": 47.67,
+          "max_python_process_rss_bytes": 78020608,
+          "mean_python_process_rss_bytes": 78017331.2,
+          "max_ollama_process_rss_bytes": 146669568,
+          "mean_ollama_process_rss_bytes": 146669568.0,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 97.0,
+          "mean_gpu_util_percent": 39.0,
+          "max_gpu_temperature_c": 58.5,
+          "mean_gpu_temperature_c": 55.02,
+          "max_gpu_power_w": 113.71,
+          "mean_gpu_power_w": 74.593,
+          "estimated_gpu_joules": 818.3210165905953
+        }
+      }
+    },
+    {
+      "chunk": "C0002",
+      "section": "introduction",
+      "pages": [
+        2
+      ],
+      "generated": 1,
+      "grounded": 0,
+      "raw": [
+        {
+          "statement": "Различия между неоднозначностью и полифонией в контексте оценки субъективных моделей",
+          "type": "knowledge",
+          "explicitness": "implicit",
+          "evidence": [],
+          "grounded": false
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.28351v1__rep1:C0002",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 7.6035199000000375,
+        "load_seconds": 0.0157156,
+        "prompt_eval_seconds": 3.010474,
+        "eval_seconds": 4.415708,
+        "total_server_seconds": 7.4930786,
+        "prompt_tokens": 1160,
+        "generated_tokens": 39,
+        "tokens_per_second": 8.83,
+        "prompt_tokens_per_second": 385.32,
+        "hardware": {
+          "samples": 7,
+          "max_system_ram_used_bytes": 15771291648,
+          "mean_system_ram_used_bytes": 15718018486.857143,
+          "max_system_ram_percent": 46.0,
+          "mean_system_ram_percent": 45.871428571428574,
+          "max_cpu_percent": 56.3,
+          "mean_cpu_percent": 44.542857142857144,
+          "max_python_process_rss_bytes": 77213696,
+          "mean_python_process_rss_bytes": 77142308.57142857,
+          "max_ollama_process_rss_bytes": 146833408,
+          "mean_ollama_process_rss_bytes": 146810002.2857143,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 99.0,
+          "mean_gpu_util_percent": 38.142857142857146,
+          "max_gpu_temperature_c": 57.3,
+          "mean_gpu_temperature_c": 54.957142857142856,
+          "max_gpu_power_w": 100.68,
+          "mean_gpu_power_w": 73.73142857142857,
+          "estimated_gpu_joules": 539.2084919333458
+        }
+      }
+    },
+    {
+      "chunk": "C0003",
+      "section": "introduction",
+      "pages": [
+        3
+      ],
+      "generated": 1,
+      "grounded": 0,
+      "raw": [
+        {
+          "statement": "Существующие методы агрегации аннотаций (например, голосование большинством) приводят к потере информации о разногласиях между аннотаторами.",
+          "type": "method",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 2,
+              "quote": "However, when there is variation in annotator response, this results in a loss of information on human disagreement.",
+              "verified": false
+            }
+          ],
+          "grounded": false
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.28351v1__rep1:C0003",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 13.270874000000049,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 3.052282,
+        "eval_seconds": 10.050121,
+        "total_server_seconds": 13.1556852,
+        "prompt_tokens": 1224,
+        "generated_tokens": 87,
+        "tokens_per_second": 8.66,
+        "prompt_tokens_per_second": 401.01,
+        "hardware": {
+          "samples": 11,
+          "max_system_ram_used_bytes": 15973982208,
+          "mean_system_ram_used_bytes": 15934358993.454546,
+          "max_system_ram_percent": 46.6,
+          "mean_system_ram_percent": 46.5,
+          "max_cpu_percent": 62.6,
+          "mean_cpu_percent": 48.472727272727276,
+          "max_python_process_rss_bytes": 77348864,
+          "mean_python_process_rss_bytes": 77322798.54545455,
+          "max_ollama_process_rss_bytes": 146841600,
+          "mean_ollama_process_rss_bytes": 146840855.27272728,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 97.0,
+          "mean_gpu_util_percent": 38.45454545454545,
+          "max_gpu_temperature_c": 57.2,
+          "mean_gpu_temperature_c": 54.56363636363637,
+          "max_gpu_power_w": 97.89,
+          "mean_gpu_power_w": 68.65090909090908,
+          "estimated_gpu_joules": 850.1942978906632
+        }
+      }
+    },
+    {
+      "chunk": "C0004",
+      "section": "introduction",
+      "pages": [
+        4
+      ],
+      "generated": 1,
+      "grounded": 0,
+      "raw": [
+        {
+          "statement": "Отсутствие четкого определения границ между неоднозначностью и полифонией в контексте обработки пользовательских запросов.",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 3,
+              "quote": "Ambiguity and polyphony can be intertwined.",
+              "verified": false
+            }
+          ],
+          "grounded": false
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.28351v1__rep1:C0004",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 10.026577399999951,
+        "load_seconds": 0.0025582,
+        "prompt_eval_seconds": 3.003541,
+        "eval_seconds": 6.865539,
+        "total_server_seconds": 9.9145179,
+        "prompt_tokens": 1173,
+        "generated_tokens": 60,
+        "tokens_per_second": 8.74,
+        "prompt_tokens_per_second": 390.54,
+        "hardware": {
+          "samples": 9,
+          "max_system_ram_used_bytes": 16177508352,
+          "mean_system_ram_used_bytes": 16133901880.88889,
+          "max_system_ram_percent": 47.2,
+          "mean_system_ram_percent": 47.07777777777778,
+          "max_cpu_percent": 56.5,
+          "mean_cpu_percent": 46.388888888888886,
+          "max_python_process_rss_bytes": 77615104,
+          "mean_python_process_rss_bytes": 77555029.33333333,
+          "max_ollama_process_rss_bytes": 146874368,
+          "mean_ollama_process_rss_bytes": 146870727.1111111,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 99.0,
+          "mean_gpu_util_percent": 41.666666666666664,
+          "max_gpu_temperature_c": 56.7,
+          "mean_gpu_temperature_c": 54.422222222222224,
+          "max_gpu_power_w": 101.61,
+          "mean_gpu_power_w": 70.73666666666666,
+          "estimated_gpu_joules": 687.1725836277008
+        }
+      }
+    },
+    {
+      "chunk": "C0005",
+      "section": "introduction",
+      "pages": [
+        5
+      ],
+      "generated": 1,
+      "grounded": 0,
+      "raw": [
+        {
+          "statement": "Отсутствие применения подходов к персонализации (ролевые модели, RAG) для задач плюралистического управления ответами LLM.",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 5,
+              "quote": "To our knowledge, this approach, has not been applied to pluralistic steering.",
+              "verified": false
+            }
+          ],
+          "grounded": false
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.28351v1__rep1:C0005",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 11.483903700000155,
+        "load_seconds": 0.0025204,
+        "prompt_eval_seconds": 3.065151,
+        "eval_seconds": 8.258537,
+        "total_server_seconds": 11.3685166,
+        "prompt_tokens": 1229,
+        "generated_tokens": 72,
+        "tokens_per_second": 8.72,
+        "prompt_tokens_per_second": 400.96,
+        "hardware": {
+          "samples": 10,
+          "max_system_ram_used_bytes": 16368254976,
+          "mean_system_ram_used_bytes": 16330721280.0,
+          "max_system_ram_percent": 47.8,
+          "mean_system_ram_percent": 47.67,
+          "max_cpu_percent": 56.1,
+          "mean_cpu_percent": 47.9,
+          "max_python_process_rss_bytes": 77557760,
+          "mean_python_process_rss_bytes": 77441024.0,
+          "max_ollama_process_rss_bytes": 146874368,
+          "mean_ollama_process_rss_bytes": 146874368.0,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 99.0,
+          "mean_gpu_util_percent": 39.6,
+          "max_gpu_temperature_c": 56.9,
+          "mean_gpu_temperature_c": 54.31,
+          "max_gpu_power_w": 97.31,
+          "mean_gpu_power_w": 70.039,
+          "estimated_gpu_joules": 772.5697705364228
+        }
+      }
+    },
+    {
+      "chunk": "C0006",
+      "section": "introduction",
+      "pages": [
+        6
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Существующие метрики оценки субъективности (например, KL-divergence, Jensen-Shannon Divergence) применимы только в настройках классификации и не подходят для оценки текстовых генераций.",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 6,
+              "quote": "These metrics work in classification settings but are not applicable when evaluating free-text generated responses.",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.28351v1__rep1:C0006",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 13.42316649999998,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 2.876088,
+        "eval_seconds": 10.390469,
+        "total_server_seconds": 13.311632,
+        "prompt_tokens": 1107,
+        "generated_tokens": 90,
+        "tokens_per_second": 8.66,
+        "prompt_tokens_per_second": 384.9,
+        "hardware": {
+          "samples": 11,
+          "max_system_ram_used_bytes": 16580321280,
+          "mean_system_ram_used_bytes": 16538060613.818182,
+          "max_system_ram_percent": 48.4,
+          "mean_system_ram_percent": 48.27272727272727,
+          "max_cpu_percent": 61.4,
+          "mean_cpu_percent": 48.690909090909095,
+          "max_python_process_rss_bytes": 77496320,
+          "mean_python_process_rss_bytes": 77395409.45454545,
+          "max_ollama_process_rss_bytes": 146874368,
+          "mean_ollama_process_rss_bytes": 146874368.0,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 97.0,
+          "mean_gpu_util_percent": 29.636363636363637,
+          "max_gpu_temperature_c": 57.4,
+          "mean_gpu_temperature_c": 54.10909090909092,
+          "max_gpu_power_w": 101.18,
+          "mean_gpu_power_w": 67.58454545454546,
+          "estimated_gpu_joules": 837.3415401172638
+        }
+      }
+    },
+    {
+      "chunk": "C0007",
+      "section": "introduction",
+      "pages": [
+        7
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Отсутствие метрик для оценки калибровки вероятностных оценок моделей на субъективных задачах.",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 7,
+              "quote": "While DISTANCE METRICS already capture this, Baan et al. (2022) suggest other calibration angles on an instance-level: measuring the difference in entropy between the human judgment distribution and the model's predicted distribution and whether the class rankings match.",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.28351v1__rep1:C0007",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 15.571196699999973,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 3.375681,
+        "eval_seconds": 12.02867,
+        "total_server_seconds": 15.4552318,
+        "prompt_tokens": 1410,
+        "generated_tokens": 103,
+        "tokens_per_second": 8.56,
+        "prompt_tokens_per_second": 417.69,
+        "hardware": {
+          "samples": 13,
+          "max_system_ram_used_bytes": 16778276864,
+          "mean_system_ram_used_bytes": 16743356888.615385,
+          "max_system_ram_percent": 49.0,
+          "mean_system_ram_percent": 48.853846153846156,
+          "max_cpu_percent": 61.1,
+          "mean_cpu_percent": 48.361538461538466,
+          "max_python_process_rss_bytes": 77582336,
+          "mean_python_process_rss_bytes": 77575719.38461539,
+          "max_ollama_process_rss_bytes": 147034112,
+          "mean_ollama_process_rss_bytes": 147021824.0,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 99.0,
+          "mean_gpu_util_percent": 36.92307692307692,
+          "max_gpu_temperature_c": 56.6,
+          "mean_gpu_temperature_c": 53.84615384615385,
+          "max_gpu_power_w": 101.91,
+          "mean_gpu_power_w": 68.85538461538462,
+          "estimated_gpu_joules": 1018.132205991745
+        }
+      }
+    },
+    {
+      "chunk": "C0008",
+      "section": "introduction",
+      "pages": [
+        8
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Ограниченное количество исследований, оценивающих тип субъективности (D2), указывает на пробел в знаниях о том, как модели различают разные виды субъективности.",
+          "type": "knowledge",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 8,
+              "quote": "We identified a limited number of studies that closely align with this desideratum.",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.28351v1__rep1:C0008",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 11.953666499999827,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 3.043347,
+        "eval_seconds": 8.760913,
+        "total_server_seconds": 11.8476443,
+        "prompt_tokens": 1219,
+        "generated_tokens": 76,
+        "tokens_per_second": 8.67,
+        "prompt_tokens_per_second": 400.55,
+        "hardware": {
+          "samples": 10,
+          "max_system_ram_used_bytes": 16989143040,
+          "mean_system_ram_used_bytes": 16944412672.0,
+          "max_system_ram_percent": 49.6,
+          "mean_system_ram_percent": 49.45,
+          "max_cpu_percent": 62.3,
+          "mean_cpu_percent": 48.010000000000005,
+          "max_python_process_rss_bytes": 77746176,
+          "mean_python_process_rss_bytes": 77716684.8,
+          "max_ollama_process_rss_bytes": 147034112,
+          "mean_ollama_process_rss_bytes": 147034112.0,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 99.0,
+          "mean_gpu_util_percent": 38.0,
+          "max_gpu_temperature_c": 56.3,
+          "mean_gpu_temperature_c": 53.79,
+          "max_gpu_power_w": 98.52,
+          "mean_gpu_power_w": 68.876,
+          "estimated_gpu_joules": 746.694998831749
+        }
+      }
+    },
+    {
+      "chunk": "C0009",
+      "section": "introduction",
+      "pages": [
+        9
+      ],
+      "generated": 3,
+      "grounded": 3,
+      "raw": [
+        {
+          "statement": "Отсутствие методов выражения субъективности пользователю без ущерба для опыта.",
+          "type": "method",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 9,
+              "quote": "The desideratum D7.Express is unaddressed. None of the papers in our analysis studies how to express subjectivity to the user without hampering their experience.",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        },
+        {
+          "statement": "Недостаточное изучение распознавания типа субъективности и причин её возникновения.",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 9,
+              "quote": "The desiderata D2.Recognize which and D3.Recognize why are understudied.",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        },
+        {
+          "statement": "Отсутствие исследований взаимодействия между полифонией и неоднозначностью в качестве единого фактора субъективности.",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 9,
+              "quote": "The entanglement of polyphony and ambiguity has not been at the forefront yet. These two have been studied in isolation.",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.28351v1__rep1:C0009",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 27.169240499999887,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 2.982446,
+        "eval_seconds": 24.038543,
+        "total_server_seconds": 27.0592679,
+        "prompt_tokens": 1157,
+        "generated_tokens": 207,
+        "tokens_per_second": 8.61,
+        "prompt_tokens_per_second": 387.94,
+        "hardware": {
+          "samples": 23,
+          "max_system_ram_used_bytes": 17187782656,
+          "mean_system_ram_used_bytes": 17168407329.391304,
+          "max_system_ram_percent": 50.2,
+          "mean_system_ram_percent": 50.082608695652176,
+          "max_cpu_percent": 61.9,
+          "mean_cpu_percent": 52.25652173913044,
+          "max_python_process_rss_bytes": 77750272,
+          "mean_python_process_rss_bytes": 77749559.6521739,
+          "max_ollama_process_rss_bytes": 147079168,
+          "mean_ollama_process_rss_bytes": 147071510.26086956,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 99.0,
+          "mean_gpu_util_percent": 26.782608695652176,
+          "max_gpu_temperature_c": 56.4,
+          "mean_gpu_temperature_c": 53.04347826086956,
+          "max_gpu_power_w": 114.02,
+          "mean_gpu_power_w": 65.06869565217391,
+          "estimated_gpu_joules": 1744.4956361293794
+        }
+      }
+    },
+    {
+      "chunk": "C0010",
+      "section": "introduction",
+      "pages": [
+        10
+      ],
+      "generated": 3,
+      "grounded": 3,
+      "raw": [
+        {
+          "statement": "Необходимость изучения взаимного влияния десидератов (например, влияние плохой работы на D3.Recognize на D4.Predict) для обеспечения надежного развертывания моделей.",
+          "type": "method",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 10,
+              "quote": "papers do not evaluate the consequences of earlier desiderata on the subsequent desiderata",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        },
+        {
+          "statement": "Необходимость разработки метрик для оценки способности генерации свободного текста предсказывать субъективность, так как существующие метрики ориентированы на классификацию.",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 10,
+              "quote": "Most of the metrics are directly applicable in classification scenarios, but demand additional steps for free-text generated responses",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        },
+        {
+          "statement": "Необходимость разработки интердисциплинарных подходов для улучшения стратегий аннотации и создания наборов данных, отражающих полный спектр перспектив.",
+          "type": "data",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 10,
+              "quote": "Answering questions such as who should annotate what requires interdisciplinary efforts",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.28351v1__rep1:C0010",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 29.62127859999964,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 1.95219,
+        "eval_seconds": 27.480902,
+        "total_server_seconds": 29.5107049,
+        "prompt_tokens": 759,
+        "generated_tokens": 238,
+        "tokens_per_second": 8.66,
+        "prompt_tokens_per_second": 388.79,
+        "hardware": {
+          "samples": 25,
+          "max_system_ram_used_bytes": 17264754688,
+          "mean_system_ram_used_bytes": 17248630702.08,
+          "max_system_ram_percent": 50.4,
+          "mean_system_ram_percent": 50.303999999999995,
+          "max_cpu_percent": 64.0,
+          "mean_cpu_percent": 53.196000000000005,
+          "max_python_process_rss_bytes": 77754368,
+          "mean_python_process_rss_bytes": 77753712.64,
+          "max_ollama_process_rss_bytes": 147066880,
+          "mean_ollama_process_rss_bytes": 147066716.16,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 98.0,
+          "mean_gpu_util_percent": 23.12,
+          "max_gpu_temperature_c": 55.0,
+          "mean_gpu_temperature_c": 52.58,
+          "max_gpu_power_w": 97.81,
+          "mean_gpu_power_w": 64.9296,
+          "estimated_gpu_joules": 1894.6295554852486
+        }
+      }
+    },
+    {
+      "chunk": "C0011",
+      "section": "conclusion",
+      "pages": [
+        10
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Существующие методы оценки не учитывают различия между полифонией и неоднозначностью как важные нюансы субъективности.",
+          "type": "method",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 10,
+              "quote": "existing work has overlooked nuances in the types of subjectivity: polyphony versus ambiguity",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "2603.28351v1__rep1:C0011",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 9.143891200000326,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 1.09611,
+        "eval_seconds": 7.892869,
+        "total_server_seconds": 9.0356034,
+        "prompt_tokens": 626,
+        "generated_tokens": 69,
+        "tokens_per_second": 8.74,
+        "prompt_tokens_per_second": 571.11,
+        "hardware": {
+          "samples": 8,
+          "max_system_ram_used_bytes": 17449824256,
+          "mean_system_ram_used_bytes": 17390824960.0,
+          "max_system_ram_percent": 50.9,
+          "mean_system_ram_percent": 50.762499999999996,
+          "max_cpu_percent": 66.2,
+          "mean_cpu_percent": 49.95,
+          "max_python_process_rss_bytes": 77824000,
+          "mean_python_process_rss_bytes": 77821952.0,
+          "max_ollama_process_rss_bytes": 147066880,
+          "mean_ollama_process_rss_bytes": 147066880.0,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 38.0,
+          "mean_gpu_util_percent": 19.5,
+          "max_gpu_temperature_c": 54.0,
+          "mean_gpu_temperature_c": 52.6,
+          "max_gpu_power_w": 68.78,
+          "mean_gpu_power_w": 63.14875,
+          "estimated_gpu_joules": 532.9699557495118
+        }
+      }
+    },
+    {
+      "chunk": "C0012",
+      "section": "conclusion",
+      "pages": [
+        11
+      ],
+      "generated": 0,
+      "grounded": 0,
+      "raw": [],
+      "metrics": {
+        "request_id": "2603.28351v1__rep1:C0012",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 1.3731567999998333,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 0.679486,
+        "eval_seconds": 0.460043,
+        "total_server_seconds": 1.1692403,
+        "prompt_tokens": 336,
+        "generated_tokens": 5,
+        "tokens_per_second": 10.87,
+        "prompt_tokens_per_second": 494.49,
+        "hardware": {
+          "samples": 2,
+          "max_system_ram_used_bytes": 17553530880,
+          "mean_system_ram_used_bytes": 17479034880.0,
+          "max_system_ram_percent": 51.2,
+          "mean_system_ram_percent": 51.0,
+          "max_cpu_percent": 53.5,
+          "mean_cpu_percent": 26.75,
+          "max_python_process_rss_bytes": 77840384,
+          "mean_python_process_rss_bytes": 77832192.0,
+          "max_ollama_process_rss_bytes": 147066880,
+          "mean_ollama_process_rss_bytes": 147066880.0,
+          "max_gpu_mem_mb": 6825.0,
+          "mean_gpu_mem_mb": 6825.0,
+          "max_gpu_util_percent": 34.0,
+          "mean_gpu_util_percent": 25.0,
+          "max_gpu_temperature_c": 52.4,
+          "mean_gpu_temperature_c": 52.2,
+          "max_gpu_power_w": 67.84,
+          "mean_gpu_power_w": 61.69,
+          "estimated_gpu_joules": 79.49344940185547
+        }
+      }
+    }
+  ],
+  "merge_metrics": [
+    {
+      "request_id": "2603.28351v1__rep1:merge:0:0",
+      "role": "proposer_merge",
+      "model": "qwen3.5:4b-bf16",
+      "attempt": 0,
+      "success": true,
+      "retried": false,
+      "num_predict": 1800,
+      "num_ctx": 6144,
+      "temperature": 0,
+      "repeat_penalty": null,
+      "repeat_last_n": null,
+      "recovery_mode": null,
+      "seed": 42,
+      "done_reason": "stop",
+      "wall_seconds": 46.731339299999945,
+      "load_seconds": 0.0022362,
+      "prompt_eval_seconds": 1.873799,
+      "eval_seconds": 44.703113,
+      "total_server_seconds": 46.6099655,
+      "prompt_tokens": 684,
+      "generated_tokens": 388,
+      "tokens_per_second": 8.68,
+      "prompt_tokens_per_second": 365.03,
+      "hardware": {
+        "samples": 38,
+        "max_system_ram_used_bytes": 17743704064,
+        "mean_system_ram_used_bytes": 17731157584.842106,
+        "max_system_ram_percent": 51.8,
+        "mean_system_ram_percent": 51.74736842105263,
+        "max_cpu_percent": 59.1,
+        "mean_cpu_percent": 54.70789473684211,
+        "max_python_process_rss_bytes": 77840384,
+        "mean_python_process_rss_bytes": 77831545.26315789,
+        "max_ollama_process_rss_bytes": 147103744,
+        "mean_ollama_process_rss_bytes": 147080461.47368422,
+        "max_gpu_mem_mb": 6825.0,
+        "mean_gpu_mem_mb": 6825.0,
+        "max_gpu_util_percent": 88.0,
+        "mean_gpu_util_percent": 21.473684210526315,
+        "max_gpu_temperature_c": 55.0,
+        "mean_gpu_temperature_c": 52.58421052631579,
+        "max_gpu_power_w": 97.46,
+        "mean_gpu_power_w": 64.94736842105263,
+        "estimated_gpu_joules": 2969.4241083359716
+      }
+    },
+    {
+      "request_id": "2603.28351v1__rep1:merge:0:1",
+      "role": "proposer_merge",
+      "model": "qwen3.5:4b-bf16",
+      "attempt": 0,
+      "success": true,
+      "retried": false,
+      "num_predict": 1800,
+      "num_ctx": 6144,
+      "temperature": 0,
+      "repeat_penalty": null,
+      "repeat_last_n": null,
+      "recovery_mode": null,
+      "seed": 42,
+      "done_reason": "stop",
+      "wall_seconds": 43.79865840000002,
+      "load_seconds": 0.0026573,
+      "prompt_eval_seconds": 1.275992,
+      "eval_seconds": 42.376851,
+      "total_server_seconds": 43.6897545,
+      "prompt_tokens": 665,
+      "generated_tokens": 368,
+      "tokens_per_second": 8.68,
+      "prompt_tokens_per_second": 521.16,
+      "hardware": {
+        "samples": 36,
+        "max_system_ram_used_bytes": 17934594048,
+        "mean_system_ram_used_bytes": 17918596437.333332,
+        "max_system_ram_percent": 52.3,
+        "mean_system_ram_percent": 52.27777777777778,
+        "max_cpu_percent": 62.1,
+        "mean_cpu_percent": 53.73888888888889,
+        "max_python_process_rss_bytes": 77840384,
+        "mean_python_process_rss_bytes": 77839928.8888889,
+        "max_ollama_process_rss_bytes": 147128320,
+        "mean_ollama_process_rss_bytes": 147114552.8888889,
+        "max_gpu_mem_mb": 6825.0,
+        "mean_gpu_mem_mb": 6825.0,
+        "max_gpu_util_percent": 68.0,
+        "mean_gpu_util_percent": 19.88888888888889,
+        "max_gpu_temperature_c": 55.1,
+        "mean_gpu_temperature_c": 52.91388888888889,
+        "max_gpu_power_w": 114.15,
+        "mean_gpu_power_w": 65.95472222222222,
+        "estimated_gpu_joules": 2833.4126521062853
+      }
+    },
+    {
+      "request_id": "2603.28351v1__rep1:merge:0:2",
+      "role": "proposer_merge",
+      "model": "qwen3.5:4b-bf16",
+      "attempt": 0,
+      "success": true,
+      "retried": false,
+      "num_predict": 1800,
+      "num_ctx": 6144,
+      "temperature": 0,
+      "repeat_penalty": null,
+      "repeat_last_n": null,
+      "recovery_mode": null,
+      "seed": 42,
+      "done_reason": "stop",
+      "wall_seconds": 16.899588300000232,
+      "load_seconds": 0.0,
+      "prompt_eval_seconds": 0.889393,
+      "eval_seconds": 15.865868,
+      "total_server_seconds": 16.7887405,
+      "prompt_tokens": 412,
+      "generated_tokens": 139,
+      "tokens_per_second": 8.76,
+      "prompt_tokens_per_second": 463.24,
+      "hardware": {
+        "samples": 14,
+        "max_system_ram_used_bytes": 18127245312,
+        "mean_system_ram_used_bytes": 18104938203.42857,
+        "max_system_ram_percent": 52.9,
+        "mean_system_ram_percent": 52.85,
+        "max_cpu_percent": 62.4,
+        "mean_cpu_percent": 52.278571428571425,
+        "max_python_process_rss_bytes": 77844480,
+        "mean_python_process_rss_bytes": 77843309.71428572,
+        "max_ollama_process_rss_bytes": 147128320,
+        "mean_ollama_process_rss_bytes": 147128320.0,
+        "max_gpu_mem_mb": 6825.0,
+        "mean_gpu_mem_mb": 6825.0,
+        "max_gpu_util_percent": 74.0,
+        "mean_gpu_util_percent": 21.357142857142858,
+        "max_gpu_temperature_c": 53.6,
+        "mean_gpu_temperature_c": 53.207142857142856,
+        "max_gpu_power_w": 68.64,
+        "mean_gpu_power_w": 65.06357142857142,
+        "estimated_gpu_joules": 1050.9858560848236
+      }
+    },
+    {
+      "request_id": "2603.28351v1__rep1:final",
+      "role": "proposer_final",
+      "model": "qwen3.5:4b-bf16",
+      "attempt": 0,
+      "success": true,
+      "retried": false,
+      "num_predict": 1800,
+      "num_ctx": 6144,
+      "temperature": 0,
+      "repeat_penalty": null,
+      "repeat_last_n": null,
+      "recovery_mode": null,
+      "seed": 42,
+      "done_reason": "stop",
+      "wall_seconds": 75.3130468000004,
+      "load_seconds": 0.0025506,
+      "prompt_eval_seconds": 3.045836,
+      "eval_seconds": 72.120376,
+      "total_server_seconds": 75.2071308,
+      "prompt_tokens": 1248,
+      "generated_tokens": 539,
+      "tokens_per_second": 7.47,
+      "prompt_tokens_per_second": 409.74,
+      "hardware": {
+        "samples": 62,
+        "max_system_ram_used_bytes": 18303385600,
+        "mean_system_ram_used_bytes": 18289373646.451614,
+        "max_system_ram_percent": 53.4,
+        "mean_system_ram_percent": 53.37903225806452,
+        "max_cpu_percent": 68.0,
+        "mean_cpu_percent": 54.314516129032256,
+        "max_python_process_rss_bytes": 77852672,
+        "mean_python_process_rss_bytes": 77849831.22580644,
+        "max_ollama_process_rss_bytes": 147144704,
+        "mean_ollama_process_rss_bytes": 147132680.2580645,
+        "max_gpu_mem_mb": 6825.0,
+        "mean_gpu_mem_mb": 6825.0,
+        "max_gpu_util_percent": 97.0,
+        "mean_gpu_util_percent": 29.516129032258064,
+        "max_gpu_temperature_c": 56.6,
+        "mean_gpu_temperature_c": 52.92903225806452,
+        "max_gpu_power_w": 97.78,
+        "mean_gpu_power_w": 60.002741935483876,
+        "estimated_gpu_joules": 4459.6055379891395
+      }
+    }
+  ],
+  "repetition": 1,
+  "paper_sha256": "ebf4a8c960ef8613c1a2b1a3d4fac6e9930351c6692720a7db4ec574d58372d3"
+}

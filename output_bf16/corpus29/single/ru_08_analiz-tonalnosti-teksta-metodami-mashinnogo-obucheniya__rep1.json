@@ -1,0 +1,789 @@
+{
+  "paper_id": "ru_08_analiz-tonalnosti-teksta-metodami-mashinnogo-obucheniya",
+  "filename": "ru_08_analiz-tonalnosti-teksta-metodami-mashinnogo-obucheniya.pdf",
+  "mode": "single",
+  "problems": [
+    {
+      "statement": "Наивный байесовский классификатор показывает слабую эффективность из-за предположения о независимости признаков в текстовых документах.",
+      "type": "method",
+      "explicitness": "explicit",
+      "evidence": [
+        {
+          "page": 3,
+          "quote": "предположение о независимости не подтверждается, что делает его слабоэффективным",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    },
+    {
+      "statement": "Традиционные методы машинного обучения показывают низкую эффективность на данных с нарушениями грамматики и синтаксиса (например, сообщения в социальных сетях), что требует улучшения предобработки и отбора признаков.",
+      "type": "method",
+      "explicitness": "implicit",
+      "evidence": [
+        {
+          "page": 4,
+          "quote": "Качество анализа тональности текста, в которых не соблюдаются правила и грамматика языка, например сообщения в социальных сетях, зачастую оказывается довольно низким.",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    },
+    {
+      "statement": "Сравнение эффективности сверточных нейронных сетей и линейных моделей (логической регрессии) в задачах анализа тональности с учетом скорости обучения.",
+      "type": "method",
+      "explicitness": "implicit",
+      "evidence": [
+        {
+          "page": 5,
+          "quote": "В этом исследовании проводят сравнение сверточных нейронных сетей и логической регрессии по определению тональности в сообщениях из твитера",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    },
+    {
+      "statement": "Эффективность сверточных нейронных сетей на коротких сообщениях может превосходить рекуррентные сети, что требует сравнительного анализа в таких условиях.",
+      "type": "method",
+      "explicitness": "implicit",
+      "evidence": [
+        {
+          "page": 6,
+          "quote": "Допустим исследование, где производится анализ тональности в коротких сообщениях [19].",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    },
+    {
+      "statement": "Необходимость проверки эффективности методов глубокого обучения на экспериментальных данных",
+      "type": "method",
+      "explicitness": "implicit",
+      "evidence": [
+        {
+          "page": 6,
+          "quote": "Следующей задачей стоит проверить на экспериментальных данных эффективность методов глубокого обучения",
+          "verified": true
+        }
+      ],
+      "grounded": true
+    }
+  ],
+  "seconds_to_single": 141.6964670999987,
+  "chunk_events": [
+    {
+      "chunk": "C0000",
+      "section": "front_matter",
+      "pages": [
+        1
+      ],
+      "generated": 0,
+      "grounded": 0,
+      "raw": [],
+      "metrics": {
+        "request_id": "ru_08_analiz-tonalnosti-teksta-metodami-mashinnogo-obucheniya__rep1:C0000",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 53.9120436000012,
+        "load_seconds": 51.661669,
+        "prompt_eval_seconds": 1.613723,
+        "eval_seconds": 0.462323,
+        "total_server_seconds": 53.7435067,
+        "prompt_tokens": 526,
+        "generated_tokens": 5,
+        "tokens_per_second": 10.81,
+        "prompt_tokens_per_second": 325.95,
+        "hardware": {
+          "samples": 47,
+          "max_system_ram_used_bytes": 16780029952,
+          "mean_system_ram_used_bytes": 14508915515.914894,
+          "max_system_ram_percent": 49.0,
+          "mean_system_ram_percent": 42.34255319148936,
+          "max_cpu_percent": 42.9,
+          "mean_cpu_percent": 11.108510638297872,
+          "max_python_process_rss_bytes": 78721024,
+          "mean_python_process_rss_bytes": 78717450.89361702,
+          "max_ollama_process_rss_bytes": 148185088,
+          "mean_ollama_process_rss_bytes": 147736445.27659574,
+          "max_gpu_mem_mb": 6860.0,
+          "mean_gpu_mem_mb": 6148.808510638298,
+          "max_gpu_util_percent": 88.0,
+          "mean_gpu_util_percent": 7.446808510638298,
+          "max_gpu_temperature_c": 56.5,
+          "mean_gpu_temperature_c": 52.05957446808511,
+          "max_gpu_power_w": 73.14,
+          "mean_gpu_power_w": 25.888510638297873,
+          "estimated_gpu_joules": 1342.259009695053
+        }
+      }
+    },
+    {
+      "chunk": "C0001",
+      "section": "abstract",
+      "pages": [
+        1
+      ],
+      "generated": 0,
+      "grounded": 0,
+      "raw": [],
+      "metrics": {
+        "request_id": "ru_08_analiz-tonalnosti-teksta-metodami-mashinnogo-obucheniya__rep1:C0001",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 2.2878436999999394,
+        "load_seconds": 0.0026922,
+        "prompt_eval_seconds": 1.690455,
+        "eval_seconds": 0.445448,
+        "total_server_seconds": 2.1822912,
+        "prompt_tokens": 569,
+        "generated_tokens": 5,
+        "tokens_per_second": 11.22,
+        "prompt_tokens_per_second": 336.6,
+        "hardware": {
+          "samples": 2,
+          "max_system_ram_used_bytes": 15709581312,
+          "mean_system_ram_used_bytes": 15658850304.0,
+          "max_system_ram_percent": 45.8,
+          "mean_system_ram_percent": 45.65,
+          "max_cpu_percent": 55.4,
+          "mean_cpu_percent": 27.7,
+          "max_python_process_rss_bytes": 78757888,
+          "mean_python_process_rss_bytes": 78733312.0,
+          "max_ollama_process_rss_bytes": 147509248,
+          "mean_ollama_process_rss_bytes": 147464192.0,
+          "max_gpu_mem_mb": 6860.0,
+          "mean_gpu_mem_mb": 6860.0,
+          "max_gpu_util_percent": 88.0,
+          "mean_gpu_util_percent": 62.5,
+          "max_gpu_temperature_c": 58.5,
+          "mean_gpu_temperature_c": 56.7,
+          "max_gpu_power_w": 113.95,
+          "mean_gpu_power_w": 83.64500000000001,
+          "estimated_gpu_joules": 61.66520586490631
+        }
+      }
+    },
+    {
+      "chunk": "C0002",
+      "section": "methods",
+      "pages": [
+        1
+      ],
+      "generated": 0,
+      "grounded": 0,
+      "raw": [],
+      "metrics": {
+        "request_id": "ru_08_analiz-tonalnosti-teksta-metodami-mashinnogo-obucheniya__rep1:C0002",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 1.6084633999998914,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 0.989723,
+        "eval_seconds": 0.471821,
+        "total_server_seconds": 1.4995281,
+        "prompt_tokens": 325,
+        "generated_tokens": 5,
+        "tokens_per_second": 10.6,
+        "prompt_tokens_per_second": 328.37,
+        "hardware": {
+          "samples": 2,
+          "max_system_ram_used_bytes": 15943716864,
+          "mean_system_ram_used_bytes": 15855224832.0,
+          "max_system_ram_percent": 46.5,
+          "mean_system_ram_percent": 46.25,
+          "max_cpu_percent": 48.5,
+          "mean_cpu_percent": 24.25,
+          "max_python_process_rss_bytes": 78757888,
+          "mean_python_process_rss_bytes": 78749696.0,
+          "max_ollama_process_rss_bytes": 147509248,
+          "mean_ollama_process_rss_bytes": 147509248.0,
+          "max_gpu_mem_mb": 6860.0,
+          "mean_gpu_mem_mb": 6860.0,
+          "max_gpu_util_percent": 97.0,
+          "mean_gpu_util_percent": 90.5,
+          "max_gpu_temperature_c": 55.8,
+          "mean_gpu_temperature_c": 55.349999999999994,
+          "max_gpu_power_w": 55.93,
+          "mean_gpu_power_w": 55.364999999999995,
+          "estimated_gpu_joules": 63.56651525497436
+        }
+      }
+    },
+    {
+      "chunk": "C0003",
+      "section": "abstract",
+      "pages": [
+        1
+      ],
+      "generated": 0,
+      "grounded": 0,
+      "raw": [],
+      "metrics": {
+        "request_id": "ru_08_analiz-tonalnosti-teksta-metodami-mashinnogo-obucheniya__rep1:C0003",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 1.6536599999999453,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 1.067276,
+        "eval_seconds": 0.470043,
+        "total_server_seconds": 1.5450757,
+        "prompt_tokens": 406,
+        "generated_tokens": 5,
+        "tokens_per_second": 10.64,
+        "prompt_tokens_per_second": 380.41,
+        "hardware": {
+          "samples": 2,
+          "max_system_ram_used_bytes": 15957151744,
+          "mean_system_ram_used_bytes": 15956484096.0,
+          "max_system_ram_percent": 46.6,
+          "mean_system_ram_percent": 46.6,
+          "max_cpu_percent": 46.2,
+          "mean_cpu_percent": 23.1,
+          "max_python_process_rss_bytes": 78757888,
+          "mean_python_process_rss_bytes": 78749696.0,
+          "max_ollama_process_rss_bytes": 147574784,
+          "mean_ollama_process_rss_bytes": 147542016.0,
+          "max_gpu_mem_mb": 6860.0,
+          "mean_gpu_mem_mb": 6860.0,
+          "max_gpu_util_percent": 84.0,
+          "mean_gpu_util_percent": 65.5,
+          "max_gpu_temperature_c": 55.8,
+          "mean_gpu_temperature_c": 55.75,
+          "max_gpu_power_w": 54.61,
+          "mean_gpu_power_w": 54.055,
+          "estimated_gpu_joules": 63.56981768608093
+        }
+      }
+    },
+    {
+      "chunk": "C0004",
+      "section": "abstract",
+      "pages": [
+        2
+      ],
+      "generated": 0,
+      "grounded": 0,
+      "raw": [],
+      "metrics": {
+        "request_id": "ru_08_analiz-tonalnosti-teksta-metodami-mashinnogo-obucheniya__rep1:C0004",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 1.6556799999998475,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 1.073472,
+        "eval_seconds": 0.465737,
+        "total_server_seconds": 1.5467481,
+        "prompt_tokens": 407,
+        "generated_tokens": 5,
+        "tokens_per_second": 10.74,
+        "prompt_tokens_per_second": 379.14,
+        "hardware": {
+          "samples": 2,
+          "max_system_ram_used_bytes": 15957258240,
+          "mean_system_ram_used_bytes": 15955621888.0,
+          "max_system_ram_percent": 46.6,
+          "mean_system_ram_percent": 46.6,
+          "max_cpu_percent": 48.4,
+          "mean_cpu_percent": 24.2,
+          "max_python_process_rss_bytes": 78757888,
+          "mean_python_process_rss_bytes": 78749696.0,
+          "max_ollama_process_rss_bytes": 147574784,
+          "mean_ollama_process_rss_bytes": 147574784.0,
+          "max_gpu_mem_mb": 6860.0,
+          "mean_gpu_mem_mb": 6860.0,
+          "max_gpu_util_percent": 76.0,
+          "mean_gpu_util_percent": 67.0,
+          "max_gpu_temperature_c": 56.3,
+          "mean_gpu_temperature_c": 56.0,
+          "max_gpu_power_w": 69.96,
+          "mean_gpu_power_w": 61.635,
+          "estimated_gpu_joules": 61.60585322856903
+        }
+      }
+    },
+    {
+      "chunk": "C0005",
+      "section": "introduction",
+      "pages": [
+        2
+      ],
+      "generated": 1,
+      "grounded": 0,
+      "raw": [
+        {
+          "statement": "Необходимость исследования современных методов машинного обучения для задачи определения тональности текста, включая как традиционные, так и методы глубокого обучения.",
+          "type": "method",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "Цель данной статьи – исследовать современные методы машинного обучения для задачи определения тональности в тексте на естественном языке на основе публикаций за последние несколько лет.",
+              "verified": false
+            }
+          ],
+          "grounded": false
+        }
+      ],
+      "metrics": {
+        "request_id": "ru_08_analiz-tonalnosti-teksta-metodami-mashinnogo-obucheniya__rep1:C0005",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 14.057720500000869,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 2.374353,
+        "eval_seconds": 11.558597,
+        "total_server_seconds": 13.9496913,
+        "prompt_tokens": 1025,
+        "generated_tokens": 89,
+        "tokens_per_second": 7.7,
+        "prompt_tokens_per_second": 431.7,
+        "hardware": {
+          "samples": 12,
+          "max_system_ram_used_bytes": 16026947584,
+          "mean_system_ram_used_bytes": 16000984746.666666,
+          "max_system_ram_percent": 46.8,
+          "mean_system_ram_percent": 46.666666666666664,
+          "max_cpu_percent": 59.7,
+          "mean_cpu_percent": 48.708333333333336,
+          "max_python_process_rss_bytes": 78778368,
+          "mean_python_process_rss_bytes": 78775296.0,
+          "max_ollama_process_rss_bytes": 147574784,
+          "mean_ollama_process_rss_bytes": 147574784.0,
+          "max_gpu_mem_mb": 6860.0,
+          "mean_gpu_mem_mb": 6860.0,
+          "max_gpu_util_percent": 99.0,
+          "mean_gpu_util_percent": 42.916666666666664,
+          "max_gpu_temperature_c": 58.2,
+          "mean_gpu_temperature_c": 54.99166666666667,
+          "max_gpu_power_w": 84.13,
+          "mean_gpu_power_w": 60.695,
+          "estimated_gpu_joules": 817.1360135793686
+        }
+      }
+    },
+    {
+      "chunk": "C0006",
+      "section": "introduction",
+      "pages": [
+        3
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Наивный байесовский классификатор показывает слабую эффективность из-за предположения о независимости признаков в текстовых документах.",
+          "type": "method",
+          "explicitness": "explicit",
+          "evidence": [
+            {
+              "page": 3,
+              "quote": "предположение о независимости не подтверждается, что делает его слабоэффективным",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "ru_08_analiz-tonalnosti-teksta-metodami-mashinnogo-obucheniya__rep1:C0006",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 13.565003700001398,
+        "load_seconds": 0.0025712,
+        "prompt_eval_seconds": 3.136632,
+        "eval_seconds": 10.270247,
+        "total_server_seconds": 13.461619,
+        "prompt_tokens": 1276,
+        "generated_tokens": 79,
+        "tokens_per_second": 7.69,
+        "prompt_tokens_per_second": 406.81,
+        "hardware": {
+          "samples": 12,
+          "max_system_ram_used_bytes": 16224444416,
+          "mean_system_ram_used_bytes": 16181393066.666666,
+          "max_system_ram_percent": 47.3,
+          "mean_system_ram_percent": 47.199999999999996,
+          "max_cpu_percent": 59.7,
+          "mean_cpu_percent": 48.46666666666667,
+          "max_python_process_rss_bytes": 78626816,
+          "mean_python_process_rss_bytes": 78537728.0,
+          "max_ollama_process_rss_bytes": 147697664,
+          "mean_ollama_process_rss_bytes": 147687424.0,
+          "max_gpu_mem_mb": 6860.0,
+          "mean_gpu_mem_mb": 6860.0,
+          "max_gpu_util_percent": 99.0,
+          "mean_gpu_util_percent": 43.416666666666664,
+          "max_gpu_temperature_c": 58.7,
+          "mean_gpu_temperature_c": 54.5,
+          "max_gpu_power_w": 113.88,
+          "mean_gpu_power_w": 66.7825,
+          "estimated_gpu_joules": 877.7983173084259
+        }
+      }
+    },
+    {
+      "chunk": "C0007",
+      "section": "introduction",
+      "pages": [
+        4
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Традиционные методы машинного обучения показывают низкую эффективность на данных с нарушениями грамматики и синтаксиса (например, сообщения в социальных сетях), что требует улучшения предобработки и отбора признаков.",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 4,
+              "quote": "Качество анализа тональности текста, в которых не соблюдаются правила и грамматика языка, например сообщения в социальных сетях, зачастую оказывается довольно низким.",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "ru_08_analiz-tonalnosti-teksta-metodami-mashinnogo-obucheniya__rep1:C0007",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 16.76152970000112,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 3.104165,
+        "eval_seconds": 13.504112,
+        "total_server_seconds": 16.6581674,
+        "prompt_tokens": 1229,
+        "generated_tokens": 103,
+        "tokens_per_second": 7.63,
+        "prompt_tokens_per_second": 395.92,
+        "hardware": {
+          "samples": 14,
+          "max_system_ram_used_bytes": 16425279488,
+          "mean_system_ram_used_bytes": 16386446482.285715,
+          "max_system_ram_percent": 47.9,
+          "mean_system_ram_percent": 47.82142857142857,
+          "max_cpu_percent": 59.9,
+          "mean_cpu_percent": 53.25714285714286,
+          "max_python_process_rss_bytes": 78630912,
+          "mean_python_process_rss_bytes": 78627401.14285715,
+          "max_ollama_process_rss_bytes": 147726336,
+          "mean_ollama_process_rss_bytes": 147724288.0,
+          "max_gpu_mem_mb": 6860.0,
+          "mean_gpu_mem_mb": 6860.0,
+          "max_gpu_util_percent": 99.0,
+          "mean_gpu_util_percent": 41.0,
+          "max_gpu_temperature_c": 58.3,
+          "mean_gpu_temperature_c": 53.978571428571435,
+          "max_gpu_power_w": 113.58,
+          "mean_gpu_power_w": 65.075,
+          "estimated_gpu_joules": 1027.3362996816636
+        }
+      }
+    },
+    {
+      "chunk": "C0008",
+      "section": "introduction",
+      "pages": [
+        5
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Сравнение эффективности сверточных нейронных сетей и линейных моделей (логической регрессии) в задачах анализа тональности с учетом скорости обучения.",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 5,
+              "quote": "В этом исследовании проводят сравнение сверточных нейронных сетей и логической регрессии по определению тональности в сообщениях из твитера",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "ru_08_analiz-tonalnosti-teksta-metodami-mashinnogo-obucheniya__rep1:C0008",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 15.516611099999864,
+        "load_seconds": 0.0022001,
+        "prompt_eval_seconds": 3.128615,
+        "eval_seconds": 12.236783,
+        "total_server_seconds": 15.4132664,
+        "prompt_tokens": 1212,
+        "generated_tokens": 94,
+        "tokens_per_second": 7.68,
+        "prompt_tokens_per_second": 387.39,
+        "hardware": {
+          "samples": 13,
+          "max_system_ram_used_bytes": 16625205248,
+          "mean_system_ram_used_bytes": 16591881452.307692,
+          "max_system_ram_percent": 48.5,
+          "mean_system_ram_percent": 48.41538461538461,
+          "max_cpu_percent": 59.6,
+          "mean_cpu_percent": 48.784615384615385,
+          "max_python_process_rss_bytes": 78798848,
+          "mean_python_process_rss_bytes": 78774902.15384616,
+          "max_ollama_process_rss_bytes": 147853312,
+          "mean_ollama_process_rss_bytes": 147839763.69230768,
+          "max_gpu_mem_mb": 6860.0,
+          "mean_gpu_mem_mb": 6860.0,
+          "max_gpu_util_percent": 99.0,
+          "mean_gpu_util_percent": 43.0,
+          "max_gpu_temperature_c": 57.6,
+          "mean_gpu_temperature_c": 53.51538461538462,
+          "max_gpu_power_w": 114.07,
+          "mean_gpu_power_w": 65.04230769230769,
+          "estimated_gpu_joules": 944.5072675657273
+        }
+      }
+    },
+    {
+      "chunk": "C0009",
+      "section": "introduction",
+      "pages": [
+        6
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Эффективность сверточных нейронных сетей на коротких сообщениях может превосходить рекуррентные сети, что требует сравнительного анализа в таких условиях.",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 6,
+              "quote": "Допустим исследование, где производится анализ тональности в коротких сообщениях [19].",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "ru_08_analiz-tonalnosti-teksta-metodami-mashinnogo-obucheniya__rep1:C0009",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 11.87923999999839,
+        "load_seconds": 0.0022344,
+        "prompt_eval_seconds": 1.376877,
+        "eval_seconds": 10.360977,
+        "total_server_seconds": 11.776289,
+        "prompt_tokens": 542,
+        "generated_tokens": 81,
+        "tokens_per_second": 7.82,
+        "prompt_tokens_per_second": 393.64,
+        "hardware": {
+          "samples": 10,
+          "max_system_ram_used_bytes": 16825421824,
+          "mean_system_ram_used_bytes": 16795835596.8,
+          "max_system_ram_percent": 49.1,
+          "mean_system_ram_percent": 49.019999999999996,
+          "max_cpu_percent": 60.6,
+          "mean_cpu_percent": 52.85,
+          "max_python_process_rss_bytes": 78782464,
+          "mean_python_process_rss_bytes": 78373683.2,
+          "max_ollama_process_rss_bytes": 147890176,
+          "mean_ollama_process_rss_bytes": 147888128.0,
+          "max_gpu_mem_mb": 6860.0,
+          "mean_gpu_mem_mb": 6860.0,
+          "max_gpu_util_percent": 68.0,
+          "mean_gpu_util_percent": 35.7,
+          "max_gpu_temperature_c": 57.3,
+          "mean_gpu_temperature_c": 52.839999999999996,
+          "max_gpu_power_w": 113.76,
+          "mean_gpu_power_w": 62.812,
+          "estimated_gpu_joules": 683.9031350040435
+        }
+      }
+    },
+    {
+      "chunk": "C0010",
+      "section": "conclusion",
+      "pages": [
+        6
+      ],
+      "generated": 1,
+      "grounded": 1,
+      "raw": [
+        {
+          "statement": "Необходимость проверки эффективности методов глубокого обучения на экспериментальных данных",
+          "type": "method",
+          "explicitness": "implicit",
+          "evidence": [
+            {
+              "page": 6,
+              "quote": "Следующей задачей стоит проверить на экспериментальных данных эффективность методов глубокого обучения",
+              "verified": true
+            }
+          ],
+          "grounded": true
+        }
+      ],
+      "metrics": {
+        "request_id": "ru_08_analiz-tonalnosti-teksta-metodami-mashinnogo-obucheniya__rep1:C0010",
+        "role": "proposer_chunk",
+        "model": "qwen3.5:4b-bf16",
+        "attempt": 0,
+        "success": true,
+        "retried": false,
+        "num_predict": 1100,
+        "num_ctx": 6144,
+        "temperature": 0,
+        "repeat_penalty": null,
+        "repeat_last_n": null,
+        "recovery_mode": null,
+        "seed": 42,
+        "done_reason": "stop",
+        "wall_seconds": 8.786089199998969,
+        "load_seconds": 0.0,
+        "prompt_eval_seconds": 1.182829,
+        "eval_seconds": 7.456665,
+        "total_server_seconds": 8.6749748,
+        "prompt_tokens": 403,
+        "generated_tokens": 60,
+        "tokens_per_second": 8.05,
+        "prompt_tokens_per_second": 340.71,
+        "hardware": {
+          "samples": 8,
+          "max_system_ram_used_bytes": 16999727104,
+          "mean_system_ram_used_bytes": 16970306560.0,
+          "max_system_ram_percent": 49.6,
+          "mean_system_ram_percent": 49.525,
+          "max_cpu_percent": 55.0,
+          "mean_cpu_percent": 51.7625,
+          "max_python_process_rss_bytes": 78770176,
+          "mean_python_process_rss_bytes": 78669824.0,
+          "max_ollama_process_rss_bytes": 147890176,
+          "mean_ollama_process_rss_bytes": 147890176.0,
+          "max_gpu_mem_mb": 6860.0,
+          "mean_gpu_mem_mb": 6860.0,
+          "max_gpu_util_percent": 82.0,
+          "mean_gpu_util_percent": 34.5,
+          "max_gpu_temperature_c": 54.0,
+          "mean_gpu_temperature_c": 52.35,
+          "max_gpu_power_w": 70.15,
+          "mean_gpu_power_w": 56.870000000000005,
+          "estimated_gpu_joules": 481.8264850449562
+        }
+      }
+    }
+  ],
+  "merge_metrics": [],
+  "repetition": 1,
+  "paper_sha256": "60d6405e9b2f3440b2a7174e4f29e6a75386c91fcf1bf150f4c4536bc5ee4f6f"
+}
